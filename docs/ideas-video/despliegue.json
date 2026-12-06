@@ -1,0 +1,236 @@
+{
+  "fecha": "2026-12-06",
+  "assets": [
+    {
+      "archivo": "index.html",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Caja-BHf1RyXe.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/exportar-BTy-z1tf.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/escena-CYhjS1tw.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Categoria-BrLJA_-V.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Editor-fbAqR-PM.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Voz-D2uhDgUZ.css",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Publicar-Bn3cVlJi.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Ideas-DkrCAs4b.css",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Ideas-C3I6xbAC.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/qr-BOFS9Bmc.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/gsap-BsfVyYNe.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Mis-C27CzZQI.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Voz-D3KtOjLy.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Sesion-BPhOnYTx.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/modulos-yu9krUXo.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Esperando-BHwjiIFZ.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Voz-BGdjZawL.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/movimiento-RW03oP1v.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/animar-DzBqar54.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Caja-o4o4fq86.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/index-CEWmnnFS.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Inicio-BmlB_8re.css",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Inicio-itn-JpLN.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Ajustes-DuLyxNz_.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/mp4-muxer-BAw7MvG0.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Resultado-By-KWUmj.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/index-BLQxXb3_.css",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Editor-DnZujJ3h.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Describir-CdmswNwJ.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Editor-C9j5QqFG.css",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/simulado-Yeg3Iyd4.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Voz-NEQd7Azm.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Pantalla-XiF4IKqV.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Mime-D5FhRKLB.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Editar-DkHNf2e4.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/Mime-T81xDRf4.js",
+      "estado": 200,
+      "sha256_coincide": true
+    },
+    {
+      "archivo": "assets/ideas-video-KrzCkJ0M.js",
+      "estado": 200,
+      "sha256_coincide": true
+    }
+  ],
+  "rutas": [
+    {
+      "ruta": "/",
+      "estado": 200,
+      "ms": 794
+    },
+    {
+      "ruta": "/pandora/",
+      "estado": 200,
+      "ms": 407
+    },
+    {
+      "ruta": "/pandora/ideas",
+      "estado": 200,
+      "ms": 537
+    },
+    {
+      "ruta": "/pandora/api/salud",
+      "estado": 200,
+      "ms": 547,
+      "salud": {
+        "ok": true,
+        "fila": 0,
+        "motores": {
+          "paisaje": true,
+          "animar": true,
+          "voz": true,
+          "render": true,
+          "imagen": false,
+          "simulado": false
+        },
+        "version": "1.0.0"
+      }
+    },
+    {
+      "ruta": "/pandora/api/yo",
+      "estado": 401,
+      "ms": 403
+    }
+  ],
+  "respaldo": "/home/ubuntu/backups-pandora/antes-ideas-300-20261206"
+}

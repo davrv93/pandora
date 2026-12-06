@@ -1,0 +1,296 @@
+{
+  "conditions": "Chrome 390×844 táctil, CPU4x, SwiftShader, red 1.6Mbps/150ms, caché HTTP deshabilitada, 3 cargas por ruta; cadencia rAF no equivale a cuadros GPU presentados",
+  "runs": [
+    {
+      "run": 1,
+      "path": "/pandora/",
+      "fcp": 916,
+      "lcp": 916,
+      "longtasks": [],
+      "jsHeap": 2466957,
+      "filas": 0,
+      "resources": [
+        {
+          "url": "index-CEWmnnFS.js",
+          "transfer": 17977
+        },
+        {
+          "url": "index-BLQxXb3_.css",
+          "transfer": 6929
+        },
+        {
+          "url": "simulado-Yeg3Iyd4.js",
+          "transfer": 5224
+        },
+        {
+          "url": "favicon.ico",
+          "transfer": 414
+        },
+        {
+          "url": "Inicio-itn-JpLN.js",
+          "transfer": 2247
+        },
+        {
+          "url": "Pantalla-XiF4IKqV.js",
+          "transfer": 1349
+        },
+        {
+          "url": "modulos-yu9krUXo.js",
+          "transfer": 2193
+        },
+        {
+          "url": "Inicio-BmlB_8re.css",
+          "transfer": 731
+        },
+        {
+          "url": "Mime-T81xDRf4.js",
+          "transfer": 5197
+        },
+        {
+          "url": "movimiento-RW03oP1v.js",
+          "transfer": 541
+        },
+        {
+          "url": "gsap-BsfVyYNe.js",
+          "transfer": 27426
+        },
+        {
+          "url": "animar-DzBqar54.js",
+          "transfer": 5153
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "path": "/pandora/ideas",
+      "fcp": 856,
+      "lcp": 1080,
+      "longtasks": [],
+      "jsHeap": 3343617,
+      "filas": 24,
+      "resources": [
+        {
+          "url": "index-CEWmnnFS.js",
+          "transfer": 17977
+        },
+        {
+          "url": "index-BLQxXb3_.css",
+          "transfer": 6929
+        },
+        {
+          "url": "simulado-Yeg3Iyd4.js",
+          "transfer": 5224
+        },
+        {
+          "url": "Ideas-C3I6xbAC.js",
+          "transfer": 1808
+        },
+        {
+          "url": "Pantalla-XiF4IKqV.js",
+          "transfer": 1349
+        },
+        {
+          "url": "Ideas-DkrCAs4b.css",
+          "transfer": 896
+        },
+        {
+          "url": "ideas-video-KrzCkJ0M.js",
+          "transfer": 9696
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "path": "/pandora/",
+      "fcp": 860,
+      "lcp": 860,
+      "longtasks": [],
+      "jsHeap": 4415722,
+      "filas": 0,
+      "resources": [
+        {
+          "url": "index-CEWmnnFS.js",
+          "transfer": 17977
+        },
+        {
+          "url": "index-BLQxXb3_.css",
+          "transfer": 6929
+        },
+        {
+          "url": "simulado-Yeg3Iyd4.js",
+          "transfer": 5224
+        },
+        {
+          "url": "Inicio-itn-JpLN.js",
+          "transfer": 2247
+        },
+        {
+          "url": "Pantalla-XiF4IKqV.js",
+          "transfer": 1349
+        },
+        {
+          "url": "modulos-yu9krUXo.js",
+          "transfer": 2193
+        },
+        {
+          "url": "Inicio-BmlB_8re.css",
+          "transfer": 731
+        },
+        {
+          "url": "Mime-T81xDRf4.js",
+          "transfer": 5197
+        },
+        {
+          "url": "movimiento-RW03oP1v.js",
+          "transfer": 541
+        },
+        {
+          "url": "gsap-BsfVyYNe.js",
+          "transfer": 27426
+        },
+        {
+          "url": "animar-DzBqar54.js",
+          "transfer": 5153
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "path": "/pandora/ideas",
+      "fcp": 840,
+      "lcp": 1064,
+      "longtasks": [],
+      "jsHeap": 4388978,
+      "filas": 24,
+      "resources": [
+        {
+          "url": "index-BLQxXb3_.css",
+          "transfer": 6929
+        },
+        {
+          "url": "index-CEWmnnFS.js",
+          "transfer": 17977
+        },
+        {
+          "url": "simulado-Yeg3Iyd4.js",
+          "transfer": 5224
+        },
+        {
+          "url": "Ideas-C3I6xbAC.js",
+          "transfer": 1808
+        },
+        {
+          "url": "Pantalla-XiF4IKqV.js",
+          "transfer": 1349
+        },
+        {
+          "url": "Ideas-DkrCAs4b.css",
+          "transfer": 896
+        },
+        {
+          "url": "ideas-video-KrzCkJ0M.js",
+          "transfer": 9696
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "path": "/pandora/",
+      "fcp": 852,
+      "lcp": 864,
+      "longtasks": [],
+      "jsHeap": 5481233,
+      "filas": 0,
+      "resources": [
+        {
+          "url": "index-CEWmnnFS.js",
+          "transfer": 17977
+        },
+        {
+          "url": "index-BLQxXb3_.css",
+          "transfer": 6929
+        },
+        {
+          "url": "simulado-Yeg3Iyd4.js",
+          "transfer": 5224
+        },
+        {
+          "url": "Inicio-itn-JpLN.js",
+          "transfer": 2247
+        },
+        {
+          "url": "Pantalla-XiF4IKqV.js",
+          "transfer": 1349
+        },
+        {
+          "url": "modulos-yu9krUXo.js",
+          "transfer": 2193
+        },
+        {
+          "url": "Inicio-BmlB_8re.css",
+          "transfer": 731
+        },
+        {
+          "url": "Mime-T81xDRf4.js",
+          "transfer": 5197
+        },
+        {
+          "url": "movimiento-RW03oP1v.js",
+          "transfer": 541
+        },
+        {
+          "url": "gsap-BsfVyYNe.js",
+          "transfer": 27426
+        },
+        {
+          "url": "animar-DzBqar54.js",
+          "transfer": 5153
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "path": "/pandora/ideas",
+      "fcp": 840,
+      "lcp": 1056,
+      "longtasks": [],
+      "jsHeap": 4179895,
+      "filas": 24,
+      "resources": [
+        {
+          "url": "index-CEWmnnFS.js",
+          "transfer": 17977
+        },
+        {
+          "url": "index-BLQxXb3_.css",
+          "transfer": 6929
+        },
+        {
+          "url": "simulado-Yeg3Iyd4.js",
+          "transfer": 5224
+        },
+        {
+          "url": "Ideas-C3I6xbAC.js",
+          "transfer": 1808
+        },
+        {
+          "url": "Pantalla-XiF4IKqV.js",
+          "transfer": 1349
+        },
+        {
+          "url": "Ideas-DkrCAs4b.css",
+          "transfer": 896
+        },
+        {
+          "url": "ideas-video-KrzCkJ0M.js",
+          "transfer": 9696
+        }
+      ]
+    }
+  ],
+  "fps": {
+    "fps": 60.20013554997408,
+    "p95_ms": 16.799999999999272
+  },
+  "logs": []
+}

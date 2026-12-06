@@ -1,0 +1,22 @@
+{
+  "motor.py": {
+    "sha256": "f757424148934921e81cbe33202b304bc853b39a787519f1fc87f67720953c28",
+    "bytes": 18918
+  },
+  "residente.py": {
+    "sha256": "154f6fb347def77806ab294396ba28a08944ebe3bb2e8feb10e6dfe63a602efb",
+    "bytes": 5679
+  },
+  "vocabulario.json": {
+    "sha256": "2b63541cb1f3fe7e1c1ac15a9f9b2e17d5a2f687ff01ac6b80e8bcbbd834c095",
+    "bytes": 11694
+  },
+  "pesos/minidance-base-sft.safetensors": {
+    "sha256": "46abe25079770b972e5c2b0b93ffeb78f05f3c097ed2576b15f7b1d08ec3ae43",
+    "bytes": 238951152
+  },
+  "pesos/taew2_2.pth": {
+    "sha256": "d053e216ca50e2bb837bbcd79b85f0366bea00e5938025572382a773b74c559a",
+    "bytes": 22884021
+  }
+}

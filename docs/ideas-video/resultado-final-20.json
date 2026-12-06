@@ -1,0 +1,1057 @@
+{
+  "perfil": {
+    "motor": "MiniDance, pesos locales existentes",
+    "pasos": 20,
+    "latentes": 9,
+    "cfg": 5.0,
+    "bf16": false,
+    "hilos": 4,
+    "agrandador": "lanczos, como producción",
+    "formato": "9:16 a 720×1280, sin audio",
+    "limite": "mismo modelo local, implementación residente más reciente; no mide rendimiento ni sesión del EC2"
+  },
+  "tipo_de_prueba": "20 ideas distintas, una por tema, con 10 prompts afinados y regenerados manteniendo las semillas. No se generaron los 300 videos.",
+  "catalogo_sha256": "1da3da9255255d693592c711a20e6ecb1034263460f51aa83caf5492998855d9",
+  "resultados": [
+    {
+      "id": "video-010",
+      "tema": "montanas",
+      "titulo": "Montañas entre nubes blancas",
+      "prompt": "Montañas rocosas altas bajo nubes blancas, con una ladera verde en primer plano.",
+      "ingles_motor": "Tall rocky mountains under white clouds, with a green slope in.",
+      "semilla": 51000,
+      "estado": "generado",
+      "video": "video-010.mp4",
+      "cuadros_revision": [
+        "video-010-0.jpg",
+        "video-010-1.jpg",
+        "video-010-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "667507"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 2.07,
+          "pasos256": 5.57,
+          "tae_ida_vuelta": 0.99,
+          "pasos384": 3.01,
+          "tae_final": 1.09,
+          "interpolar": 0.64,
+          "mp4": 0.27
+        },
+        "total_seg": 13.7,
+        "agrandador": "lanczos"
+      },
+      "total_s": 14.35,
+      "pico_gib": 2.33,
+      "gris_media": 102.59270685369319,
+      "gris_desviacion": 67.33388762606721,
+      "movimiento_medio_4fps": 2.1103759765625,
+      "alertas": [],
+      "carpeta": "muestra-ajustada"
+    },
+    {
+      "id": "video-029",
+      "tema": "lagos",
+      "titulo": "Lago con cielo rosa",
+      "prompt": "Un cielo de nubes rosadas se refleja en un lago tranquilo rodeado de colinas.",
+      "ingles_motor": "A sky of pink clouds reflects in a calm lake surrounded of hills.",
+      "semilla": 51001,
+      "estado": "generado",
+      "video": "video-029.mp4",
+      "cuadros_revision": [
+        "video-029-0.jpg",
+        "video-029-1.jpg",
+        "video-029-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "364046"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.22,
+          "pasos256": 5.83,
+          "tae_ida_vuelta": 1.04,
+          "pasos384": 2.96,
+          "tae_final": 0.97,
+          "interpolar": 0.62,
+          "mp4": 0.23
+        },
+        "total_seg": 11.9,
+        "agrandador": "lanczos"
+      },
+      "total_s": 12.51,
+      "pico_gib": 2.37,
+      "gris_media": 139.4230291193182,
+      "gris_desviacion": 51.19155504307176,
+      "movimiento_medio_4fps": 1.077001953125,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-032",
+      "tema": "rios",
+      "titulo": "Río sobre piedras",
+      "prompt": "Agua transparente corre sobre piedras redondas dentro de un bosque luminoso.",
+      "ingles_motor": "water on rocks round a forest.",
+      "semilla": 51002,
+      "estado": "generado",
+      "video": "video-032.mp4",
+      "cuadros_revision": [
+        "video-032-0.jpg",
+        "video-032-1.jpg",
+        "video-032-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "1821864"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.22,
+          "pasos256": 6.11,
+          "tae_ida_vuelta": 1.05,
+          "pasos384": 2.97,
+          "tae_final": 1.03,
+          "interpolar": 0.6,
+          "mp4": 0.35
+        },
+        "total_seg": 12.3,
+        "agrandador": "lanczos"
+      },
+      "total_s": 13.34,
+      "pico_gib": 2.37,
+      "gris_media": 102.07750355113636,
+      "gris_desviacion": 61.107588484002896,
+      "movimiento_medio_4fps": 16.1614990234375,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-058",
+      "tema": "cascadas",
+      "titulo": "Cascada y río tranquilo",
+      "prompt": "Una cascada desemboca en un río tranquilo rodeado de árboles y césped.",
+      "ingles_motor": "A waterfall in a calm river surrounded of trees and lawn.",
+      "semilla": 51003,
+      "estado": "generado",
+      "video": "video-058.mp4",
+      "cuadros_revision": [
+        "video-058-0.jpg",
+        "video-058-1.jpg",
+        "video-058-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "1718955"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.22,
+          "pasos256": 5.7,
+          "tae_ida_vuelta": 1.09,
+          "pasos384": 2.95,
+          "tae_final": 1.01,
+          "interpolar": 0.58,
+          "mp4": 0.3
+        },
+        "total_seg": 11.9,
+        "agrandador": "lanczos"
+      },
+      "total_s": 12.8,
+      "pico_gib": 2.37,
+      "gris_media": 114.80024857954545,
+      "gris_desviacion": 65.21051435517602,
+      "movimiento_medio_4fps": 3.136474609375,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-065",
+      "tema": "bosques",
+      "titulo": "Bosque entre nubes",
+      "prompt": "Las ramas altas de un bosque verde emergen entre nubes blancas vistas desde el aire.",
+      "ingles_motor": "The tall branches of a green forest surface among white clouds aerial view.",
+      "semilla": 51004,
+      "estado": "generado",
+      "video": "video-065.mp4",
+      "cuadros_revision": [
+        "video-065-0.jpg",
+        "video-065-1.jpg",
+        "video-065-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "477448"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.22,
+          "pasos256": 5.99,
+          "tae_ida_vuelta": 0.94,
+          "pasos384": 3.34,
+          "tae_final": 1.07,
+          "interpolar": 0.64,
+          "mp4": 0.3
+        },
+        "total_seg": 12.5,
+        "agrandador": "lanczos"
+      },
+      "total_s": 13.2,
+      "pico_gib": 2.4,
+      "gris_media": 109.28619939630681,
+      "gris_desviacion": 55.33784057330087,
+      "movimiento_medio_4fps": 1.03955078125,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-086",
+      "tema": "playas",
+      "titulo": "Playa con agua dorada",
+      "prompt": "El sol bajo forma reflejos dorados sobre las olas que llegan a la arena.",
+      "ingles_motor": "The low sun golden reflections on the waves to the sand.",
+      "semilla": 51005,
+      "estado": "generado",
+      "video": "video-086.mp4",
+      "cuadros_revision": [
+        "video-086-0.jpg",
+        "video-086-1.jpg",
+        "video-086-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "681781"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.24,
+          "pasos256": 6.54,
+          "tae_ida_vuelta": 1.21,
+          "pasos384": 3.23,
+          "tae_final": 1.04,
+          "interpolar": 0.61,
+          "mp4": 0.25
+        },
+        "total_seg": 13.1,
+        "agrandador": "lanczos"
+      },
+      "total_s": 13.78,
+      "pico_gib": 2.4,
+      "gris_media": 98.0231045809659,
+      "gris_desviacion": 54.62156515249419,
+      "movimiento_medio_4fps": 1.098779296875,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-104",
+      "tema": "mares",
+      "titulo": "Mar y horizonte rosa",
+      "prompt": "Un horizonte de color rosa se extiende sobre el océano azul al caer la tarde.",
+      "ingles_motor": "A horizon of pink on the blue ocean falling the.",
+      "semilla": 51006,
+      "estado": "generado",
+      "video": "video-104.mp4",
+      "cuadros_revision": [
+        "video-104-0.jpg",
+        "video-104-1.jpg",
+        "video-104-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "439935"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.23,
+          "pasos256": 5.9,
+          "tae_ida_vuelta": 1.06,
+          "pasos384": 3.06,
+          "tae_final": 0.97,
+          "interpolar": 0.6,
+          "mp4": 0.25
+        },
+        "total_seg": 12.1,
+        "agrandador": "lanczos"
+      },
+      "total_s": 12.78,
+      "pico_gib": 2.41,
+      "gris_media": 145.0458984375,
+      "gris_desviacion": 47.07231602488953,
+      "movimiento_medio_4fps": 0.4340087890625,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-111",
+      "tema": "desiertos",
+      "titulo": "Dunas y sombras largas",
+      "prompt": "Un desierto de dunas de arena dorada, con sombras largas bajo un cielo azul.",
+      "ingles_motor": "A desert of dunes of golden sand, with long shadows under a sky blue.",
+      "semilla": 51007,
+      "estado": "generado",
+      "video": "video-111.mp4",
+      "cuadros_revision": [
+        "video-111-0.jpg",
+        "video-111-1.jpg",
+        "video-111-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "934754"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.23,
+          "pasos256": 6.88,
+          "tae_ida_vuelta": 1.21,
+          "pasos384": 3.64,
+          "tae_final": 1.19,
+          "interpolar": 0.7,
+          "mp4": 0.31
+        },
+        "total_seg": 14.2,
+        "agrandador": "lanczos"
+      },
+      "total_s": 14.97,
+      "pico_gib": 2.36,
+      "gris_media": 139.22170188210228,
+      "gris_desviacion": 49.33104533118301,
+      "movimiento_medio_4fps": 1.614892578125,
+      "alertas": [],
+      "carpeta": "muestra-ajustada"
+    },
+    {
+      "id": "video-129",
+      "tema": "praderas",
+      "titulo": "Pradera abierta",
+      "prompt": "Un campo abierto de césped verde con flores blancas y colinas suaves bajo un cielo azul.",
+      "ingles_motor": "An open field of green lawn with white flowers and soft hills under a sky blue.",
+      "semilla": 51008,
+      "estado": "generado",
+      "video": "video-129.mp4",
+      "cuadros_revision": [
+        "video-129-0.jpg",
+        "video-129-1.jpg",
+        "video-129-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "1071011"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.24,
+          "pasos256": 6.92,
+          "tae_ida_vuelta": 1.16,
+          "pasos384": 3.46,
+          "tae_final": 1.12,
+          "interpolar": 0.7,
+          "mp4": 0.29
+        },
+        "total_seg": 13.9,
+        "agrandador": "lanczos"
+      },
+      "total_s": 14.68,
+      "pico_gib": 2.39,
+      "gris_media": 148.27958540482953,
+      "gris_desviacion": 24.359646544319773,
+      "movimiento_medio_4fps": 1.027783203125,
+      "alertas": [],
+      "carpeta": "muestra-ajustada"
+    },
+    {
+      "id": "video-148",
+      "tema": "flores",
+      "titulo": "Hojas y flores rojas",
+      "prompt": "Flores rojas abiertas entre hojas verdes, iluminadas por una luz suave.",
+      "ingles_motor": "Open red flowers among green leaves, lit by a soft light.",
+      "semilla": 51009,
+      "estado": "generado",
+      "video": "video-148.mp4",
+      "cuadros_revision": [
+        "video-148-0.jpg",
+        "video-148-1.jpg",
+        "video-148-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "829174"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.25,
+          "pasos256": 6.93,
+          "tae_ida_vuelta": 1.29,
+          "pasos384": 3.48,
+          "tae_final": 1.07,
+          "interpolar": 0.63,
+          "mp4": 0.34
+        },
+        "total_seg": 14.0,
+        "agrandador": "lanczos"
+      },
+      "total_s": 14.78,
+      "pico_gib": 2.41,
+      "gris_media": 61.84219637784091,
+      "gris_desviacion": 20.747001648918875,
+      "movimiento_medio_4fps": 1.8892333984375,
+      "alertas": [],
+      "carpeta": "muestra-ajustada"
+    },
+    {
+      "id": "video-164",
+      "tema": "selva",
+      "titulo": "Selva de colinas",
+      "prompt": "Colinas cubiertas de árboles de una selva verde, con un río en el valle.",
+      "ingles_motor": "Hills covered of trees of a green jungle, with a river in the valley.",
+      "semilla": 51010,
+      "estado": "generado",
+      "video": "video-164.mp4",
+      "cuadros_revision": [
+        "video-164-0.jpg",
+        "video-164-1.jpg",
+        "video-164-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "1547462"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.3,
+          "pasos256": 6.86,
+          "tae_ida_vuelta": 1.14,
+          "pasos384": 3.46,
+          "tae_final": 1.15,
+          "interpolar": 0.59,
+          "mp4": 0.31
+        },
+        "total_seg": 13.8,
+        "agrandador": "lanczos"
+      },
+      "total_s": 14.72,
+      "pico_gib": 2.42,
+      "gris_media": 44.67527077414773,
+      "gris_desviacion": 28.62724452741539,
+      "movimiento_medio_4fps": 2.19287109375,
+      "alertas": [],
+      "carpeta": "muestra-ajustada"
+    },
+    {
+      "id": "video-180",
+      "tema": "nieve",
+      "titulo": "Montañas y pinos nevados",
+      "prompt": "Un paisaje de nieve blanca con pinos y montañas, bajo un cielo azul claro.",
+      "ingles_motor": "A landscape of white snow with pines and mountains, under a sky blue clear.",
+      "semilla": 51011,
+      "estado": "generado",
+      "video": "video-180.mp4",
+      "cuadros_revision": [
+        "video-180-0.jpg",
+        "video-180-1.jpg",
+        "video-180-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "1333834"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.24,
+          "pasos256": 7.34,
+          "tae_ida_vuelta": 1.29,
+          "pasos384": 3.95,
+          "tae_final": 1.15,
+          "interpolar": 0.72,
+          "mp4": 0.31
+        },
+        "total_seg": 15.0,
+        "agrandador": "lanczos"
+      },
+      "total_s": 15.8,
+      "pico_gib": 2.43,
+      "gris_media": 144.94657759232953,
+      "gris_desviacion": 25.294546984704343,
+      "movimiento_medio_4fps": 3.0492431640625,
+      "alertas": [],
+      "carpeta": "muestra-ajustada"
+    },
+    {
+      "id": "video-186",
+      "tema": "cielos",
+      "titulo": "Cielo naranja y dorado",
+      "prompt": "Un cielo naranja con nubes doradas se refleja en un lago al atardecer.",
+      "ingles_motor": "A sky orange with golden clouds reflects in a lake at sunset.",
+      "semilla": 51012,
+      "estado": "generado",
+      "video": "video-186.mp4",
+      "cuadros_revision": [
+        "video-186-0.jpg",
+        "video-186-1.jpg",
+        "video-186-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "494203"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.27,
+          "pasos256": 7.47,
+          "tae_ida_vuelta": 1.22,
+          "pasos384": 3.54,
+          "tae_final": 1.18,
+          "interpolar": 0.68,
+          "mp4": 0.25
+        },
+        "total_seg": 14.6,
+        "agrandador": "lanczos"
+      },
+      "total_s": 15.29,
+      "pico_gib": 2.43,
+      "gris_media": 153.13767311789772,
+      "gris_desviacion": 59.71940317763095,
+      "movimiento_medio_4fps": 0.9629638671875,
+      "alertas": [],
+      "carpeta": "muestra-ajustada"
+    },
+    {
+      "id": "video-202",
+      "tema": "acantilados",
+      "titulo": "Pared de roca con agua",
+      "prompt": "Agua transparente baja por una pared de roca gris cubierta de musgo.",
+      "ingles_motor": "water by a wall of rock cover of moss.",
+      "semilla": 51013,
+      "estado": "generado",
+      "video": "video-202.mp4",
+      "cuadros_revision": [
+        "video-202-0.jpg",
+        "video-202-1.jpg",
+        "video-202-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "742325"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.24,
+          "pasos256": 6.09,
+          "tae_ida_vuelta": 1.07,
+          "pasos384": 3.22,
+          "tae_final": 0.98,
+          "interpolar": 0.61,
+          "mp4": 0.29
+        },
+        "total_seg": 12.5,
+        "agrandador": "lanczos"
+      },
+      "total_s": 13.23,
+      "pico_gib": 2.44,
+      "gris_media": 130.5037286931818,
+      "gris_desviacion": 63.302515957739004,
+      "movimiento_medio_4fps": 2.435009765625,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-222",
+      "tema": "islas",
+      "titulo": "Isla tras la lluvia",
+      "prompt": "Una isla verde brilla bajo la luz que sale entre nubes grises.",
+      "ingles_motor": "A green island under the light among clouds.",
+      "semilla": 51014,
+      "estado": "generado",
+      "video": "video-222.mp4",
+      "cuadros_revision": [
+        "video-222-0.jpg",
+        "video-222-1.jpg",
+        "video-222-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "409536"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.24,
+          "pasos256": 6.26,
+          "tae_ida_vuelta": 1.01,
+          "pasos384": 3.1,
+          "tae_final": 1.01,
+          "interpolar": 0.61,
+          "mp4": 0.24
+        },
+        "total_seg": 12.5,
+        "agrandador": "lanczos"
+      },
+      "total_s": 13.2,
+      "pico_gib": 2.44,
+      "gris_media": 167.1986638849432,
+      "gris_desviacion": 55.939770847992186,
+      "movimiento_medio_4fps": 0.4694580078125,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-229",
+      "tema": "valles",
+      "titulo": "Valle de flores blancas",
+      "prompt": "Flores blancas cubren el fondo de un valle con árboles junto a un arroyo.",
+      "ingles_motor": "White flowers cover the of a valley with trees beside a stream.",
+      "semilla": 51015,
+      "estado": "generado",
+      "video": "video-229.mp4",
+      "cuadros_revision": [
+        "video-229-0.jpg",
+        "video-229-1.jpg",
+        "video-229-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "1629234"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.23,
+          "pasos256": 6.25,
+          "tae_ida_vuelta": 1.08,
+          "pasos384": 3.23,
+          "tae_final": 1.05,
+          "interpolar": 0.59,
+          "mp4": 0.31
+        },
+        "total_seg": 12.8,
+        "agrandador": "lanczos"
+      },
+      "total_s": 13.61,
+      "pico_gib": 2.44,
+      "gris_media": 125.78977272727273,
+      "gris_desviacion": 58.72842642297511,
+      "movimiento_medio_4fps": 2.9943603515625,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-241",
+      "tema": "lluvia",
+      "titulo": "Lluvia suave en el lago",
+      "prompt": "Un lago azul rodeado de árboles, con lluvia suave sobre el agua.",
+      "ingles_motor": "A blue lake surrounded of trees, with soft rain on the water.",
+      "semilla": 51016,
+      "estado": "generado",
+      "video": "video-241.mp4",
+      "cuadros_revision": [
+        "video-241-0.jpg",
+        "video-241-1.jpg",
+        "video-241-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "785762"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.25,
+          "pasos256": 6.72,
+          "tae_ida_vuelta": 1.09,
+          "pasos384": 3.61,
+          "tae_final": 1.14,
+          "interpolar": 0.65,
+          "mp4": 0.28
+        },
+        "total_seg": 13.8,
+        "agrandador": "lanczos"
+      },
+      "total_s": 14.5,
+      "pico_gib": 2.43,
+      "gris_media": 118.34255149147727,
+      "gris_desviacion": 63.01158646518281,
+      "movimiento_medio_4fps": 1.2178466796875,
+      "alertas": [],
+      "carpeta": "muestra-ajustada"
+    },
+    {
+      "id": "video-263",
+      "tema": "niebla",
+      "titulo": "Río envuelto en bruma",
+      "prompt": "Un río brillante atraviesa una pradera cubierta de bruma al comienzo del día.",
+      "ingles_motor": "A river a meadow covered of mist to the of the day.",
+      "semilla": 51017,
+      "estado": "generado",
+      "video": "video-263.mp4",
+      "cuadros_revision": [
+        "video-263-0.jpg",
+        "video-263-1.jpg",
+        "video-263-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "355249"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.22,
+          "pasos256": 6.39,
+          "tae_ida_vuelta": 1.23,
+          "pasos384": 3.63,
+          "tae_final": 1.23,
+          "interpolar": 0.62,
+          "mp4": 0.27
+        },
+        "total_seg": 13.6,
+        "agrandador": "lanczos"
+      },
+      "total_s": 14.3,
+      "pico_gib": 2.45,
+      "gris_media": 134.4142178622159,
+      "gris_desviacion": 62.81399012607272,
+      "movimiento_medio_4fps": 0.50361328125,
+      "alertas": [],
+      "carpeta": "muestra"
+    },
+    {
+      "id": "video-281",
+      "tema": "amaneceres",
+      "titulo": "Amanecer entre árboles",
+      "prompt": "Un bosque de árboles verdes iluminado por el sol al amanecer.",
+      "ingles_motor": "A forest of green trees lit by the sun at sunrise.",
+      "semilla": 51018,
+      "estado": "generado",
+      "video": "video-281.mp4",
+      "cuadros_revision": [
+        "video-281-0.jpg",
+        "video-281-1.jpg",
+        "video-281-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "655793"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 2.56,
+          "pasos256": 7.09,
+          "tae_ida_vuelta": 1.33,
+          "pasos384": 3.74,
+          "tae_final": 1.36,
+          "interpolar": 0.63,
+          "mp4": 0.35
+        },
+        "total_seg": 17.1,
+        "agrandador": "lanczos"
+      },
+      "total_s": 17.88,
+      "pico_gib": 2.35,
+      "gris_media": 114.86257102272727,
+      "gris_desviacion": 86.32479117891351,
+      "movimiento_medio_4fps": 1.40625,
+      "alertas": [],
+      "carpeta": "muestra-extra"
+    },
+    {
+      "id": "video-299",
+      "tema": "atardeceres",
+      "titulo": "Valle con cielo de atardecer",
+      "prompt": "Un valle verde entre montañas al atardecer, con un cielo naranja y nubes doradas.",
+      "ingles_motor": "A green valley among mountains at sunset, with a sky orange and golden clouds.",
+      "semilla": 51019,
+      "estado": "generado",
+      "video": "video-299.mp4",
+      "cuadros_revision": [
+        "video-299-0.jpg",
+        "video-299-1.jpg",
+        "video-299-2.jpg"
+      ],
+      "sonda": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 720,
+            "height": 1280,
+            "r_frame_rate": "24/1",
+            "nb_frames": "63"
+          }
+        ],
+        "format": {
+          "duration": "2.625000",
+          "size": "542754"
+        }
+      },
+      "tiempos_motor": {
+        "tiempos": {
+          "texto": 0.27,
+          "pasos256": 7.68,
+          "tae_ida_vuelta": 1.45,
+          "pasos384": 3.54,
+          "tae_final": 1.27,
+          "interpolar": 0.69,
+          "mp4": 0.32
+        },
+        "total_seg": 15.2,
+        "agrandador": "lanczos"
+      },
+      "total_s": 15.98,
+      "pico_gib": 2.36,
+      "gris_media": 113.23410866477273,
+      "gris_desviacion": 58.25928377132568,
+      "movimiento_medio_4fps": 1.7061279296875,
+      "alertas": [],
+      "carpeta": "muestra-extra"
+    }
+  ]
+}

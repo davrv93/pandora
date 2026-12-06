@@ -1,0 +1,4263 @@
+[
+  {
+    "id": "video-001",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A chain of mountains surfaces on an ocean of white clouds, with golden light in the peaks.",
+    "traducido": true,
+    "ingles_motor": "A of mountains surfaces on an ocean of white clouds, with golden light in the peaks.",
+    "quitadas": [
+      "chain"
+    ],
+    "error_motor": "",
+    "texto": "Una cadena de montañas emerge sobre un océano de nubes blancas, con luz dorada en las cumbres."
+  },
+  {
+    "id": "video-002",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Beaks of rock reflect  in a blue lake surrounded of green slopes.",
+    "traducido": true,
+    "ingles_motor": "of rock in a blue lake surrounded of green slopes.",
+    "quitadas": [
+      "beaks",
+      "reflect"
+    ],
+    "error_motor": "",
+    "texto": "Picos de roca se reflejan en un lago azul rodeado de laderas verdes."
+  },
+  {
+    "id": "video-003",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Slopes of red and golden colours extend  under a sky blue with white clouds.",
+    "traducido": true,
+    "ingles_motor": "Slopes of red and golden under a sky blue with white clouds.",
+    "quitadas": [
+      "colours",
+      "extend"
+    ],
+    "error_motor": "",
+    "texto": "Laderas de colores rojos y dorados se extienden bajo un cielo azul con nubes blancas."
+  },
+  {
+    "id": "video-004",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A footpath of earth visits a green mountain and loses  among the clouds.",
+    "traducido": true,
+    "ingles_motor": "A of earth a green mountain and among the clouds.",
+    "quitadas": [
+      "footpath",
+      "visits",
+      "loses"
+    ],
+    "error_motor": "",
+    "texto": "Un sendero de tierra recorre una montaña verde y se pierde entre las nubes."
+  },
+  {
+    "id": "video-005",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Mountains covered of snow shine under the sun, with a sky blue deep.",
+    "traducido": true,
+    "ingles_motor": "Mountains covered of snow under the sun, with a sky blue deep.",
+    "quitadas": [
+      "shine"
+    ],
+    "error_motor": "",
+    "texto": "Montañas cubiertas de nieve brillan bajo el sol, con un cielo azul profundo."
+  },
+  {
+    "id": "video-006",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A green valley opens  among two tall mountains and a river crosses the fund.",
+    "traducido": true,
+    "ingles_motor": "A green valley opens among two tall mountains and a river the.",
+    "quitadas": [
+      "crosses",
+      "fund"
+    ],
+    "error_motor": "",
+    "texto": "Un valle verde se abre entre dos montañas altas y un río atraviesa el fondo."
+  },
+  {
+    "id": "video-007",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A white fog advances by the slopes of a mountain covered of trees.",
+    "traducido": true,
+    "ingles_motor": "A white fog by the slopes of a mountain covered of trees.",
+    "quitadas": [
+      "advances"
+    ],
+    "error_motor": "",
+    "texto": "Una niebla blanca avanza por las laderas de una montaña cubierta de árboles."
+  },
+  {
+    "id": "video-008",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A dark mountain  recorta under a sky nocturnal full of stars.",
+    "traducido": true,
+    "ingles_motor": "A dark mountain under a sky full of stars.",
+    "quitadas": [
+      "recorta",
+      "nocturnal"
+    ],
+    "error_motor": "",
+    "texto": "Una montaña oscura se recorta bajo un cielo nocturno lleno de estrellas."
+  },
+  {
+    "id": "video-009",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A stream of clear water drop by a rocky mountain among small green plants.",
+    "traducido": true,
+    "ingles_motor": "A stream of clear water by a rocky mountain among small green plants.",
+    "quitadas": [
+      "drop"
+    ],
+    "error_motor": "",
+    "texto": "Un arroyo de agua clara baja por una montaña rocosa entre pequeñas plantas verdes."
+  },
+  {
+    "id": "video-010",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Tall rocky mountains under white clouds, with a green slope in first plan.",
+    "traducido": true,
+    "ingles_motor": "Tall rocky mountains under white clouds, with a green slope in.",
+    "quitadas": [
+      "first",
+      "plan"
+    ],
+    "error_motor": "",
+    "texto": "Montañas rocosas altas bajo nubes blancas, con una ladera verde en primer plano."
+  },
+  {
+    "id": "video-011",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A forest of pines covers the slope of a mountain lit by the sun.",
+    "traducido": true,
+    "ingles_motor": "A forest of pines covers the slope of a mountain lit by the sun.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un bosque de pinos cubre la ladera de una montaña iluminada por el sol."
+  },
+  {
+    "id": "video-012",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Mountains of red rock elevate  behind a desert of golden sand.",
+    "traducido": true,
+    "ingles_motor": "Mountains of red rock behind a desert of golden sand.",
+    "quitadas": [
+      "elevate"
+    ],
+    "error_motor": "",
+    "texto": "Montañas de roca roja se elevan detrás de un desierto de arena dorada."
+  },
+  {
+    "id": "video-013",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The moon lights a snowy mountain and his reflection appears in a calm lake.",
+    "traducido": true,
+    "ingles_motor": "The moon lights a snowy mountain and reflection in a calm lake.",
+    "quitadas": [
+      "his",
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "La luna ilumina una montaña nevada y su reflejo aparece en un lago tranquilo."
+  },
+  {
+    "id": "video-014",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Several green hills  suceden until losing  in the mist of the horizon.",
+    "traducido": true,
+    "ingles_motor": "Several green hills in the mist of the horizon.",
+    "quitadas": [
+      "suceden",
+      "until",
+      "losing"
+    ],
+    "error_motor": "",
+    "texto": "Varias colinas verdes se suceden hasta perderse en la neblina del horizonte."
+  },
+  {
+    "id": "video-015",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The clouds open  on some humid mountains and the light lights a green valley.",
+    "traducido": true,
+    "ingles_motor": "The clouds open on some mountains and the light lights a green valley.",
+    "quitadas": [
+      "humid"
+    ],
+    "error_motor": "",
+    "texto": "Las nubes se abren sobre unas montañas húmedas y la luz ilumina un valle verde."
+  },
+  {
+    "id": "video-016",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A lake of blue water reflects a forest of pines and small white clouds.",
+    "traducido": true,
+    "ingles_motor": "A lake of blue water reflects a forest of pines and small white clouds.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un lago de agua azul refleja un bosque de pinos y pequeñas nubes blancas."
+  },
+  {
+    "id": "video-017",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A transparent lake leaves to see rocks round under the water, surrounded of mountains.",
+    "traducido": true,
+    "ingles_motor": "A lake leaves to rocks round under the water, surrounded of mountains.",
+    "quitadas": [
+      "transparent",
+      "see"
+    ],
+    "error_motor": "",
+    "texto": "Un lago transparente deja ver piedras redondas bajo el agua, rodeado de montañas."
+  },
+  {
+    "id": "video-018",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Trees of yellow and red leaves reflect  in the surface of a lake.",
+    "traducido": true,
+    "ingles_motor": "Trees of yellow and red leaves in the surface of a lake.",
+    "quitadas": [
+      "reflect"
+    ],
+    "error_motor": "",
+    "texto": "Árboles de hojas amarillas y rojas se reflejan en la superficie de un lago."
+  },
+  {
+    "id": "video-019",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Small waves arrive to the bank of a blue lake under the light of the evening.",
+    "traducido": true,
+    "ingles_motor": "Small waves to the bank of a blue lake under the light of the.",
+    "quitadas": [
+      "arrive",
+      "evening"
+    ],
+    "error_motor": "",
+    "texto": "Pequeñas olas llegan a la orilla de un lago azul bajo la luz de la tarde."
+  },
+  {
+    "id": "video-020",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A small green island occupies the centre of a calm lake surrounded of hills.",
+    "traducido": true,
+    "ingles_motor": "A small green island the of a calm lake surrounded of hills.",
+    "quitadas": [
+      "occupies",
+      "centre"
+    ],
+    "error_motor": "",
+    "texto": "Una pequeña isla verde ocupa el centro de un lago tranquilo rodeado de colinas."
+  },
+  {
+    "id": "video-021",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A layer of fog glides  on a lake and leaves to see trees in the bank.",
+    "traducido": true,
+    "ingles_motor": "A layer of fog on a lake and leaves to trees in the bank.",
+    "quitadas": [
+      "glides",
+      "see"
+    ],
+    "error_motor": "",
+    "texto": "Una capa de niebla se desliza sobre un lago y deja ver árboles en la orilla."
+  },
+  {
+    "id": "video-022",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A turquoise lake rests among white rocks and a green forest.",
+    "traducido": true,
+    "ingles_motor": "A turquoise lake among white rocks and a green forest.",
+    "quitadas": [
+      "rests"
+    ],
+    "error_motor": "",
+    "texto": "Un lago turquesa descansa entre rocas blancas y un bosque verde."
+  },
+  {
+    "id": "video-023",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The snowy bank of a lake surrounds dark blue water and mountains covered of target.",
+    "traducido": true,
+    "ingles_motor": "The snowy bank of a lake dark blue water and mountains covered of.",
+    "quitadas": [
+      "surrounds",
+      "target"
+    ],
+    "error_motor": "",
+    "texto": "La orilla nevada de un lago rodea agua azul oscura y montañas cubiertas de blanco."
+  },
+  {
+    "id": "video-024",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A small lake appears in the middle of a full green meadow of flowers.",
+    "traducido": true,
+    "ingles_motor": "A small lake in the middle of a full green meadow of flowers.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "Un lago pequeño aparece en medio de una pradera verde llena de flores."
+  },
+  {
+    "id": "video-025",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Grey clouds reflect  in a calm lake with a bank of rocks dark.",
+    "traducido": true,
+    "ingles_motor": "clouds in a calm lake with a bank of rocks dark.",
+    "quitadas": [
+      "grey",
+      "reflect"
+    ],
+    "error_motor": "",
+    "texto": "Nubes grises se reflejan en un lago tranquilo con una orilla de piedras oscuras."
+  },
+  {
+    "id": "video-026",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The full moon form a brilliant reflection on a lake surrounded of dark trees.",
+    "traducido": true,
+    "ingles_motor": "The full moon a reflection on a lake surrounded of dark trees.",
+    "quitadas": [
+      "form",
+      "brilliant"
+    ],
+    "error_motor": "",
+    "texto": "La luna llena forma un reflejo brillante sobre un lago rodeado de árboles oscuros."
+  },
+  {
+    "id": "video-027",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Yellow flowers grow in the bank of a blue lake with mountains in the horizon.",
+    "traducido": true,
+    "ingles_motor": "Yellow flowers in the bank of a blue lake with mountains in the horizon.",
+    "quitadas": [
+      "grow"
+    ],
+    "error_motor": "",
+    "texto": "Flores amarillas crecen en la orilla de un lago azul con montañas en el horizonte."
+  },
+  {
+    "id": "video-028",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A narrow entrance of a lake remains surrounded of trees and rocks covered of moss.",
+    "traducido": true,
+    "ingles_motor": "A narrow entrance of a lake surrounded of trees and rocks covered of moss.",
+    "quitadas": [
+      "remains"
+    ],
+    "error_motor": "",
+    "texto": "Una entrada estrecha de un lago queda rodeada de árboles y rocas cubiertas de musgo."
+  },
+  {
+    "id": "video-029",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky of pink clouds reflects  in a calm lake surrounded of hills.",
+    "traducido": true,
+    "ingles_motor": "A sky of pink clouds reflects in a calm lake surrounded of hills.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un cielo de nubes rosadas se refleja en un lago tranquilo rodeado de colinas."
+  },
+  {
+    "id": "video-030",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A lake of form lengthened crosses some green slopes under a sky allayed.",
+    "traducido": true,
+    "ingles_motor": "A lake of some green slopes under a sky.",
+    "quitadas": [
+      "form",
+      "lengthened",
+      "crosses",
+      "allayed"
+    ],
+    "error_motor": "",
+    "texto": "Un lago de forma alargada atraviesa unas laderas verdes bajo un cielo despejado."
+  },
+  {
+    "id": "video-031",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A blue river forms a wide curve among green hills covers of lawn.",
+    "traducido": true,
+    "ingles_motor": "A blue river a wide among green hills covers of lawn.",
+    "quitadas": [
+      "forms",
+      "curve"
+    ],
+    "error_motor": "",
+    "texto": "Un río azul forma una curva amplia entre colinas verdes cubiertas de césped."
+  },
+  {
+    "id": "video-032",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Transparent water runs on rocks round inside a luminous forest.",
+    "traducido": true,
+    "ingles_motor": "water on rocks round a forest.",
+    "quitadas": [
+      "transparent",
+      "runs",
+      "inside",
+      "luminous"
+    ],
+    "error_motor": "",
+    "texto": "Agua transparente corre sobre piedras redondas dentro de un bosque luminoso."
+  },
+  {
+    "id": "video-033",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A green river crosses a cannon of tall walls of red rock.",
+    "traducido": true,
+    "ingles_motor": "A green river a of tall walls of red rock.",
+    "quitadas": [
+      "crosses",
+      "cannon"
+    ],
+    "error_motor": "",
+    "texto": "Un río verde atraviesa un cañón de altas paredes de roca roja."
+  },
+  {
+    "id": "video-034",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A wide river reflects trees of a dense jungle and small clouds white.",
+    "traducido": true,
+    "ingles_motor": "A wide river reflects trees of a dense jungle and small clouds white.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un río ancho refleja árboles de una selva densa y pequeñas nubes blancas."
+  },
+  {
+    "id": "video-035",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A river crosses a meadow with white flowers and trees of new leaves.",
+    "traducido": true,
+    "ingles_motor": "A river a meadow with white flowers and trees of leaves.",
+    "quitadas": [
+      "crosses",
+      "new"
+    ],
+    "error_motor": "",
+    "texto": "Un río atraviesa una pradera con flores blancas y árboles de hojas nuevas."
+  },
+  {
+    "id": "video-036",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A river of dark water flows among banks covered of white snow.",
+    "traducido": true,
+    "ingles_motor": "A river of dark water flows among banks covered of white snow.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un río de agua oscura fluye entre orillas cubiertas de nieve blanca."
+  },
+  {
+    "id": "video-037",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Yellow leaves float on a river surrounded of trees of autumn.",
+    "traducido": true,
+    "ingles_motor": "Yellow leaves on a river surrounded of trees of autumn.",
+    "quitadas": [
+      "float"
+    ],
+    "error_motor": "",
+    "texto": "Hojas amarillas flotan sobre un río rodeado de árboles de otoño."
+  },
+  {
+    "id": "video-038",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A river descends among big rocks and green mountains, with white water in the jumps.",
+    "traducido": true,
+    "ingles_motor": "A river among big rocks and green mountains, with white water in the.",
+    "quitadas": [
+      "descends",
+      "jumps"
+    ],
+    "error_motor": "",
+    "texto": "Un río desciende entre grandes rocas y montañas verdes, con agua blanca en los saltos."
+  },
+  {
+    "id": "video-039",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The moon lights a river that crosses a dark and calm forest.",
+    "traducido": true,
+    "ingles_motor": "The moon lights a river a dark and calm forest.",
+    "quitadas": [
+      "that",
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "La luna ilumina un río que atraviesa un bosque oscuro y tranquilo."
+  },
+  {
+    "id": "video-040",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Violet flowers grow beside a small river of clear waters.",
+    "traducido": true,
+    "ingles_motor": "flowers beside a small river of clear waters.",
+    "quitadas": [
+      "violet",
+      "grow"
+    ],
+    "error_motor": "",
+    "texto": "Flores violetas crecen junto a un río pequeño de aguas claras."
+  },
+  {
+    "id": "video-041",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A river of blue colour crosses a terrain of clear sand and small plants green.",
+    "traducido": true,
+    "ingles_motor": "A river of blue a terrain of clear sand and small plants green.",
+    "quitadas": [
+      "colour",
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "Un río de color azul atraviesa un terreno de arena clara y pequeñas plantas verdes."
+  },
+  {
+    "id": "video-042",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A brilliant river meanders among green hills aerial view.",
+    "traducido": true,
+    "ingles_motor": "A river meanders among green hills aerial view.",
+    "quitadas": [
+      "brilliant"
+    ],
+    "error_motor": "",
+    "texto": "Un río brillante serpentea entre colinas verdes vistas desde el aire."
+  },
+  {
+    "id": "video-043",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sun lights a wide river and forms golden reflections on the water.",
+    "traducido": true,
+    "ingles_motor": "The sun lights a wide river and golden reflections on the water.",
+    "quitadas": [
+      "forms"
+    ],
+    "error_motor": "",
+    "texto": "El sol ilumina un río ancho y forma reflejos dorados sobre el agua."
+  },
+  {
+    "id": "video-044",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A soft fog covers a river and leaves to see the tall branches of the trees of the bank.",
+    "traducido": true,
+    "ingles_motor": "A soft fog covers a river and leaves to the tall branches of the trees of the bank.",
+    "quitadas": [
+      "see"
+    ],
+    "error_motor": "",
+    "texto": "Una niebla suave cubre un río y deja ver las ramas altas de los árboles de la orilla."
+  },
+  {
+    "id": "video-045",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A river of fast waters visits a forest of wet leaves under a sky clear.",
+    "traducido": true,
+    "ingles_motor": "A river of waters a forest of wet leaves under a sky clear.",
+    "quitadas": [
+      "fast",
+      "visits"
+    ],
+    "error_motor": "",
+    "texto": "Un río de aguas rápidas recorre un bosque de hojas mojadas bajo un cielo claro."
+  },
+  {
+    "id": "video-046",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A waterfall of white water falls among green rocks and plants of big leaves.",
+    "traducido": true,
+    "ingles_motor": "A waterfall of white water falls among green rocks and plants of big leaves.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Una cascada de agua blanca cae entre rocas verdes y plantas de hojas grandes."
+  },
+  {
+    "id": "video-047",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A waterfall falls on a pool blue surrounded of big rocks dark.",
+    "traducido": true,
+    "ingles_motor": "A waterfall falls on a pool blue surrounded of big rocks dark.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Una cascada cae sobre una poza azul rodeada de grandes piedras oscuras."
+  },
+  {
+    "id": "video-048",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A tall waterfall drop by a rocky mountain and ends up in a green valley.",
+    "traducido": true,
+    "ingles_motor": "A tall waterfall by a rocky mountain and up in a green valley.",
+    "quitadas": [
+      "drop",
+      "ends"
+    ],
+    "error_motor": "",
+    "texto": "Una cascada alta baja por una montaña rocosa y termina en un valle verde."
+  },
+  {
+    "id": "video-049",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sun lights the water of a waterfall that falls among green trees.",
+    "traducido": true,
+    "ingles_motor": "The sun lights the water of a waterfall falls among green trees.",
+    "quitadas": [
+      "that"
+    ],
+    "error_motor": "",
+    "texto": "El sol ilumina el agua de una cascada que cae entre árboles verdes."
+  },
+  {
+    "id": "video-050",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The low water in small jumps on natural stairs of grey rock.",
+    "traducido": true,
+    "ingles_motor": "The low water in small on natural of rock.",
+    "quitadas": [
+      "jumps",
+      "stairs",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "El agua baja en pequeños saltos sobre escalones naturales de roca gris."
+  },
+  {
+    "id": "video-051",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A waterfall of blue water falls among rocks covered of white snow.",
+    "traducido": true,
+    "ingles_motor": "A waterfall of blue water falls among rocks covered of white snow.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Una cascada de agua azul cae entre rocas cubiertas de nieve blanca."
+  },
+  {
+    "id": "video-052",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A narrow waterfall shines among dark trees and rocks covered of moss.",
+    "traducido": true,
+    "ingles_motor": "A narrow waterfall among dark trees and rocks covered of moss.",
+    "quitadas": [
+      "shines"
+    ],
+    "error_motor": "",
+    "texto": "Una cascada estrecha brilla entre árboles oscuros y rocas cubiertas de musgo."
+  },
+  {
+    "id": "video-053",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Two small waterfalls fall one beside another on a pool transparent.",
+    "traducido": true,
+    "ingles_motor": "Two small waterfalls fall one beside on a pool.",
+    "quitadas": [
+      "another",
+      "transparent"
+    ],
+    "error_motor": "",
+    "texto": "Dos cascadas pequeñas caen una junto a otra sobre una poza transparente."
+  },
+  {
+    "id": "video-054",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A waterfall of white water appears among trees of red and yellow leaves.",
+    "traducido": true,
+    "ingles_motor": "A waterfall of white water among trees of red and yellow leaves.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "Una cascada de agua blanca aparece entre árboles de hojas rojas y amarillas."
+  },
+  {
+    "id": "video-055",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Green branches frame a waterfall that falls on big rocks humid.",
+    "traducido": true,
+    "ingles_motor": "Green branches frame a waterfall falls on big rocks.",
+    "quitadas": [
+      "that",
+      "humid"
+    ],
+    "error_motor": "",
+    "texto": "Ramas verdes enmarcan una cascada que cae sobre grandes piedras húmedas."
+  },
+  {
+    "id": "video-056",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A waterfall opens  step among two walls of rock covered of plants.",
+    "traducido": true,
+    "ingles_motor": "A waterfall opens among two walls of rock covered of plants.",
+    "quitadas": [
+      "step"
+    ],
+    "error_motor": "",
+    "texto": "Una cascada se abre paso entre dos paredes de roca cubiertas de plantas."
+  },
+  {
+    "id": "video-057",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A cloud of white drops elevates  at the foot of a tall waterfall.",
+    "traducido": true,
+    "ingles_motor": "A cloud of white at the foot of a tall waterfall.",
+    "quitadas": [
+      "drops",
+      "elevates"
+    ],
+    "error_motor": "",
+    "texto": "Una nube de gotas blancas se eleva al pie de una cascada alta."
+  },
+  {
+    "id": "video-058",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A waterfall ends in a calm river surrounded of trees and lawn.",
+    "traducido": true,
+    "ingles_motor": "A waterfall in a calm river surrounded of trees and lawn.",
+    "quitadas": [
+      "ends"
+    ],
+    "error_motor": "",
+    "texto": "Una cascada desemboca en un río tranquilo rodeado de árboles y césped."
+  },
+  {
+    "id": "video-059",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A fine waterfall falls by a wall of golden rock lit in the afternoon.",
+    "traducido": true,
+    "ingles_motor": "A waterfall falls by a wall of golden rock lit in the.",
+    "quitadas": [
+      "fine",
+      "afternoon"
+    ],
+    "error_motor": "",
+    "texto": "Una cascada fina cae por una pared de roca dorada iluminada por la tarde."
+  },
+  {
+    "id": "video-060",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A waterfall of clear water falls in first plan and blue mountains fill the horizon.",
+    "traducido": true,
+    "ingles_motor": "A waterfall of clear water falls in and blue mountains the horizon.",
+    "quitadas": [
+      "first",
+      "plan",
+      "fill"
+    ],
+    "error_motor": "",
+    "texto": "Una cascada de agua clara cae en primer plano y montañas azules llenan el horizonte."
+  },
+  {
+    "id": "video-061",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Rays of sun cross a forest of pines and light up the soil covered of leaves.",
+    "traducido": true,
+    "ingles_motor": "Rays of sun cross a forest of pines and light up the soil covered of leaves.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Rayos de sol atraviesan un bosque de pinos y alumbran el suelo cubierto de hojas."
+  },
+  {
+    "id": "video-062",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A path covered of yellow leaves loses  among tall trees of autumn.",
+    "traducido": true,
+    "ingles_motor": "A path covered of yellow leaves among tall trees of autumn.",
+    "quitadas": [
+      "loses"
+    ],
+    "error_motor": "",
+    "texto": "Un camino cubierto de hojas amarillas se pierde entre altos árboles de otoño."
+  },
+  {
+    "id": "video-063",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Trees of white trunks and green leaves grow on a carpet of lawn.",
+    "traducido": true,
+    "ingles_motor": "Trees of white trunks and green leaves on a of lawn.",
+    "quitadas": [
+      "grow",
+      "carpet"
+    ],
+    "error_motor": "",
+    "texto": "Árboles de troncos blancos y hojas verdes crecen sobre una alfombra de césped."
+  },
+  {
+    "id": "video-064",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A forest of tall trees has rocks and trunks covered of green moss.",
+    "traducido": true,
+    "ingles_motor": "A forest of tall trees rocks and trunks covered of green moss.",
+    "quitadas": [
+      "has"
+    ],
+    "error_motor": "",
+    "texto": "Un bosque de árboles altos tiene rocas y troncos cubiertos de musgo verde."
+  },
+  {
+    "id": "video-065",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The tall branches of a green forest surface among white clouds aerial view.",
+    "traducido": true,
+    "ingles_motor": "The tall branches of a green forest surface among white clouds aerial view.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Las ramas altas de un bosque verde emergen entre nubes blancas vistas desde el aire."
+  },
+  {
+    "id": "video-066",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Drops of water shine in the leaves of a forest lit by soft light.",
+    "traducido": true,
+    "ingles_motor": "of water in the leaves of a forest lit by soft light.",
+    "quitadas": [
+      "drops",
+      "shine"
+    ],
+    "error_motor": "",
+    "texto": "Gotas de agua brillan en las hojas de un bosque iluminado por luz suave."
+  },
+  {
+    "id": "video-067",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A forest of pines surrounds a narrow river that runs on rocks clear.",
+    "traducido": true,
+    "ingles_motor": "A forest of pines a narrow river on rocks clear.",
+    "quitadas": [
+      "surrounds",
+      "that",
+      "runs"
+    ],
+    "error_motor": "",
+    "texto": "Un bosque de pinos rodea un río estrecho que corre sobre piedras claras."
+  },
+  {
+    "id": "video-068",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Trees covered of snow form a white path under a sky blue clear.",
+    "traducido": true,
+    "ingles_motor": "Trees covered of snow a white path under a sky blue clear.",
+    "quitadas": [
+      "form"
+    ],
+    "error_motor": "",
+    "texto": "Árboles cubiertos de nieve forman un camino blanco bajo un cielo azul claro."
+  },
+  {
+    "id": "video-069",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Blue flowers cover the soil of a forest of tall trees and green leaves.",
+    "traducido": true,
+    "ingles_motor": "Blue flowers cover the soil of a forest of tall trees and green leaves.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Flores azules cubren el suelo de un bosque de árboles altos y hojas verdes."
+  },
+  {
+    "id": "video-070",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The light of the evening crosses a full forest of red and golden leaves.",
+    "traducido": true,
+    "ingles_motor": "The light of the a full forest of red and golden leaves.",
+    "quitadas": [
+      "evening",
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "La luz de la tarde atraviesa un bosque lleno de hojas rojas y doradas."
+  },
+  {
+    "id": "video-071",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A clear of green lawn opens  in the middle of a dark and dense forest.",
+    "traducido": true,
+    "ingles_motor": "A clear of green lawn opens in the middle of a dark and dense forest.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un claro de césped verde se abre en medio de un bosque oscuro y denso."
+  },
+  {
+    "id": "video-072",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The moon lights the tall branches of a forest and a clear fog visits the soil.",
+    "traducido": true,
+    "ingles_motor": "The moon lights the tall branches of a forest and a clear fog the soil.",
+    "quitadas": [
+      "visits"
+    ],
+    "error_motor": "",
+    "texto": "La luna ilumina las ramas altas de un bosque y una niebla clara recorre el suelo."
+  },
+  {
+    "id": "video-073",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Branches of green trees bend  on a stream transparent of the forest.",
+    "traducido": true,
+    "ingles_motor": "Branches of green trees on a stream of the forest.",
+    "quitadas": [
+      "bend",
+      "transparent"
+    ],
+    "error_motor": "",
+    "texto": "Ramas de árboles verdes se inclinan sobre un arroyo transparente del bosque."
+  },
+  {
+    "id": "video-074",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A green forest covers several hills and extends  until the horizon.",
+    "traducido": true,
+    "ingles_motor": "A green forest covers several hills and extends the horizon.",
+    "quitadas": [
+      "until"
+    ],
+    "error_motor": "",
+    "texto": "Un bosque verde cubre varias colinas y se extiende hasta el horizonte."
+  },
+  {
+    "id": "video-075",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The leaves of a luminous forest move  with the wind under a sky of clouds.",
+    "traducido": true,
+    "ingles_motor": "The leaves of a forest with the wind under a sky of clouds.",
+    "quitadas": [
+      "luminous",
+      "move"
+    ],
+    "error_motor": "",
+    "texto": "Las hojas de un bosque luminoso se mueven con el viento bajo un cielo de nubes."
+  },
+  {
+    "id": "video-076",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Transparent waves arrive to a beach of white sand surrounded of palms.",
+    "traducido": true,
+    "ingles_motor": "waves to a beach of white sand surrounded of palms.",
+    "quitadas": [
+      "transparent",
+      "arrive"
+    ],
+    "error_motor": "",
+    "texto": "Olas transparentes llegan a una playa de arena blanca rodeada de palmas."
+  },
+  {
+    "id": "video-077",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A wave leaves brilliant lines on the humid sand of an empty beach.",
+    "traducido": true,
+    "ingles_motor": "A wave leaves lines on the sand of an empty beach.",
+    "quitadas": [
+      "brilliant",
+      "humid"
+    ],
+    "error_motor": "",
+    "texto": "Una ola deja líneas brillantes sobre la arena húmeda de una playa vacía."
+  },
+  {
+    "id": "video-078",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A small golden beach remains protected among big dark rocks.",
+    "traducido": true,
+    "ingles_motor": "A small golden beach among big dark rocks.",
+    "quitadas": [
+      "remains",
+      "protected"
+    ],
+    "error_motor": "",
+    "texto": "Una pequeña playa dorada queda protegida entre grandes rocas oscuras."
+  },
+  {
+    "id": "video-079",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A beach of clear sand extends  beside a blue ocean and a sky allayed.",
+    "traducido": true,
+    "ingles_motor": "A beach of clear sand extends beside a blue ocean and a sky.",
+    "quitadas": [
+      "allayed"
+    ],
+    "error_motor": "",
+    "texto": "Una playa de arena clara se extiende junto a un océano azul y un cielo despejado."
+  },
+  {
+    "id": "video-080",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Transparent green water moves  on the clear sand of a calm beach.",
+    "traducido": true,
+    "ingles_motor": "green water on the clear sand of a calm beach.",
+    "quitadas": [
+      "transparent",
+      "moves"
+    ],
+    "error_motor": "",
+    "texto": "Agua verde transparente se mueve sobre la arena clara de una playa tranquila."
+  },
+  {
+    "id": "video-081",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Pink clouds reflect  in the wet sand of a beach of small waves.",
+    "traducido": true,
+    "ingles_motor": "Pink clouds in the wet sand of a beach of small waves.",
+    "quitadas": [
+      "reflect"
+    ],
+    "error_motor": "",
+    "texto": "Nubes rosadas se reflejan en la arena mojada de una playa de olas pequeñas."
+  },
+  {
+    "id": "video-082",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Small waves visit a beach of rocks round grey and white.",
+    "traducido": true,
+    "ingles_motor": "Small waves a beach of rocks round and white.",
+    "quitadas": [
+      "visit",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Pequeñas olas recorren una playa de piedras redondas grises y blancas."
+  },
+  {
+    "id": "video-083",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A narrow beach appears among green mountains and a deep blue ocean.",
+    "traducido": true,
+    "ingles_motor": "A narrow beach among green mountains and a deep blue ocean.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "Una playa estrecha aparece entre montañas verdes y un océano azul profundo."
+  },
+  {
+    "id": "video-084",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The moon lights a beach of clear sand and small waves plateadas.",
+    "traducido": true,
+    "ingles_motor": "The moon lights a beach of clear sand and small waves.",
+    "quitadas": [
+      "plateadas"
+    ],
+    "error_motor": "",
+    "texto": "La luna ilumina una playa de arena clara y pequeñas olas plateadas."
+  },
+  {
+    "id": "video-085",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The leaves of some palms move  beside a beach of turquoise water.",
+    "traducido": true,
+    "ingles_motor": "The leaves of some palms beside a beach of turquoise water.",
+    "quitadas": [
+      "move"
+    ],
+    "error_motor": "",
+    "texto": "Las hojas de unas palmas se mueven junto a una playa de agua turquesa."
+  },
+  {
+    "id": "video-086",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The low sun forms golden reflections on the waves that arrive to the sand.",
+    "traducido": true,
+    "ingles_motor": "The low sun golden reflections on the waves to the sand.",
+    "quitadas": [
+      "forms",
+      "that",
+      "arrive"
+    ],
+    "error_motor": "",
+    "texto": "El sol bajo forma reflejos dorados sobre las olas que llegan a la arena."
+  },
+  {
+    "id": "video-087",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "White waves arrive to a beach of dark sand with black rocks in the background.",
+    "traducido": true,
+    "ingles_motor": "White waves to a beach of dark sand with black rocks in the background.",
+    "quitadas": [
+      "arrive"
+    ],
+    "error_motor": "",
+    "texto": "Olas blancas llegan a una playa de arena oscura con rocas negras al fondo."
+  },
+  {
+    "id": "video-088",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A long beach forms a curve of golden sand aerial view.",
+    "traducido": true,
+    "ingles_motor": "A long beach a of golden sand aerial view.",
+    "quitadas": [
+      "forms",
+      "curve"
+    ],
+    "error_motor": "",
+    "texto": "Una larga playa forma una curva de arena dorada vista desde el aire."
+  },
+  {
+    "id": "video-089",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "An empty beach receives small waves under a sky of grey clouds.",
+    "traducido": true,
+    "ingles_motor": "An empty beach small waves under a sky of clouds.",
+    "quitadas": [
+      "receives",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Una playa vacía recibe pequeñas olas bajo un cielo de nubes grises."
+  },
+  {
+    "id": "video-090",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Green herb grows on small dunes beside a beach of white sand.",
+    "traducido": true,
+    "ingles_motor": "Green on small dunes beside a beach of white sand.",
+    "quitadas": [
+      "herb",
+      "grows"
+    ],
+    "error_motor": "",
+    "texto": "Hierba verde crece sobre pequeñas dunas junto a una playa de arena blanca."
+  },
+  {
+    "id": "video-091",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Blue waves advance in the open ocean under a sky of white clouds.",
+    "traducido": true,
+    "ingles_motor": "Blue waves in the open ocean under a sky of white clouds.",
+    "quitadas": [
+      "advance"
+    ],
+    "error_motor": "",
+    "texto": "Olas azules avanzan en el océano abierto bajo un cielo de nubes blancas."
+  },
+  {
+    "id": "video-092",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Waves of white foam clash against dark rocks beside the ocean.",
+    "traducido": true,
+    "ingles_motor": "Waves of white foam against dark rocks beside the ocean.",
+    "quitadas": [
+      "clash"
+    ],
+    "error_motor": "",
+    "texto": "Olas de espuma blanca chocan contra rocas oscuras junto al océano."
+  },
+  {
+    "id": "video-093",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The blue sea extends  until a horizon of big white clouds.",
+    "traducido": true,
+    "ingles_motor": "The blue sea extends a horizon of big white clouds.",
+    "quitadas": [
+      "until"
+    ],
+    "error_motor": "",
+    "texto": "El mar azul se extiende hasta un horizonte de grandes nubes blancas."
+  },
+  {
+    "id": "video-094",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The clear water of the ocean leaves to see drawings of sand under the surface.",
+    "traducido": true,
+    "ingles_motor": "The clear water of the ocean leaves to of sand under the surface.",
+    "quitadas": [
+      "see",
+      "drawings"
+    ],
+    "error_motor": "",
+    "texto": "El agua clara del océano deja ver dibujos de arena bajo la superficie."
+  },
+  {
+    "id": "video-095",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The light of the moon leaves a path plateado on the ocean of small waves.",
+    "traducido": true,
+    "ingles_motor": "The light of the moon leaves a path on the ocean of small waves.",
+    "quitadas": [
+      "plateado"
+    ],
+    "error_motor": "",
+    "texto": "La luz de la luna deja un camino plateado sobre el océano de olas pequeñas."
+  },
+  {
+    "id": "video-096",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky orange reflects  in the ocean while the waves move  softly.",
+    "traducido": true,
+    "ingles_motor": "A sky orange reflects in the ocean while the waves softly.",
+    "quitadas": [
+      "move"
+    ],
+    "error_motor": "",
+    "texto": "Un cielo naranja se refleja en el océano mientras las olas se mueven suavemente."
+  },
+  {
+    "id": "video-097",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Turquoise water and white waves surround formations of choral aerial view.",
+    "traducido": true,
+    "ingles_motor": "Turquoise water and white waves formations of aerial view.",
+    "quitadas": [
+      "surround",
+      "choral"
+    ],
+    "error_motor": "",
+    "texto": "Agua turquesa y olas blancas rodean formaciones de coral vistas desde el aire."
+  },
+  {
+    "id": "video-098",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The deep blue sea surrounds the base of a big cliff of clear rock.",
+    "traducido": true,
+    "ingles_motor": "The deep blue sea the base of a big cliff of clear rock.",
+    "quitadas": [
+      "surrounds"
+    ],
+    "error_motor": "",
+    "texto": "El mar azul profundo rodea la base de un gran acantilado de roca clara."
+  },
+  {
+    "id": "video-099",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Several long waves advance in rows to a bank of golden sand.",
+    "traducido": true,
+    "ingles_motor": "Several long waves in rows to a bank of golden sand.",
+    "quitadas": [
+      "advance"
+    ],
+    "error_motor": "",
+    "texto": "Varias olas largas avanzan en filas hacia una orilla de arena dorada."
+  },
+  {
+    "id": "video-100",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Bands of clear blue water and dark mix  beside a green island.",
+    "traducido": true,
+    "ingles_motor": "of clear blue water and dark mix beside a green island.",
+    "quitadas": [
+      "bands"
+    ],
+    "error_motor": "",
+    "texto": "Franjas de agua azul clara y oscura se mezclan junto a una isla verde."
+  },
+  {
+    "id": "video-101",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Dark clouds accrue  on an ocean of blue waves and white foam.",
+    "traducido": true,
+    "ingles_motor": "Dark clouds on an ocean of blue waves and white foam.",
+    "quitadas": [
+      "accrue"
+    ],
+    "error_motor": "",
+    "texto": "Nubes oscuras se acumulan sobre un océano de olas azules y espuma blanca."
+  },
+  {
+    "id": "video-102",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A calm sea reflects a luminous aperture among the clouds of the sky.",
+    "traducido": true,
+    "ingles_motor": "A calm sea reflects a among the clouds of the sky.",
+    "quitadas": [
+      "luminous",
+      "aperture"
+    ],
+    "error_motor": "",
+    "texto": "Un mar tranquilo refleja una abertura luminosa entre las nubes del cielo."
+  },
+  {
+    "id": "video-103",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The transparent sea surrounds small rocky islands covers of green plants.",
+    "traducido": true,
+    "ingles_motor": "The sea small rocky islands covers of green plants.",
+    "quitadas": [
+      "transparent",
+      "surrounds"
+    ],
+    "error_motor": "",
+    "texto": "El mar transparente rodea pequeñas islas rocosas cubiertas de plantas verdes."
+  },
+  {
+    "id": "video-104",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A horizon of pink colour elaborates on the blue ocean when falling the evening.",
+    "traducido": true,
+    "ingles_motor": "A horizon of pink on the blue ocean falling the.",
+    "quitadas": [
+      "colour",
+      "elaborates",
+      "when",
+      "evening"
+    ],
+    "error_motor": "",
+    "texto": "Un horizonte de color rosa se extiende sobre el océano azul al caer la tarde."
+  },
+  {
+    "id": "video-105",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A green forest ends up beside an ocean of small waves and clear water.",
+    "traducido": true,
+    "ingles_motor": "A green forest up beside an ocean of small waves and clear water.",
+    "quitadas": [
+      "ends"
+    ],
+    "error_motor": "",
+    "texto": "Un bosque verde termina junto a un océano de olas pequeñas y agua clara."
+  },
+  {
+    "id": "video-106",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Dunes of golden sand form soft lines under the sunlight.",
+    "traducido": true,
+    "ingles_motor": "Dunes of golden sand soft lines under the sunlight.",
+    "quitadas": [
+      "form"
+    ],
+    "error_motor": "",
+    "texto": "Dunas de arena dorada forman líneas suaves bajo la luz del sol."
+  },
+  {
+    "id": "video-107",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The light of the evening draws long shadows on the dunes of the desert.",
+    "traducido": true,
+    "ingles_motor": "The light of the long shadows on the dunes of the desert.",
+    "quitadas": [
+      "evening",
+      "draws"
+    ],
+    "error_motor": "",
+    "texto": "La luz de la tarde dibuja largas sombras sobre las dunas del desierto."
+  },
+  {
+    "id": "video-108",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky full of stars elaborates on dunes of clear sand.",
+    "traducido": true,
+    "ingles_motor": "A sky full of stars on dunes of clear sand.",
+    "quitadas": [
+      "elaborates"
+    ],
+    "error_motor": "",
+    "texto": "Un cielo lleno de estrellas se extiende sobre dunas de arena clara."
+  },
+  {
+    "id": "video-109",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Big red rocks elevate  on a desert of golden sand.",
+    "traducido": true,
+    "ingles_motor": "Big red rocks on a desert of golden sand.",
+    "quitadas": [
+      "elevate"
+    ],
+    "error_motor": "",
+    "texto": "Grandes rocas rojas se elevan sobre un desierto de arena dorada."
+  },
+  {
+    "id": "video-110",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A pool of blue water and several palms appear among dunes of sand.",
+    "traducido": true,
+    "ingles_motor": "A pool of blue water and several palms among dunes of sand.",
+    "quitadas": [
+      "appear"
+    ],
+    "error_motor": "",
+    "texto": "Una poza de agua azul y varias palmas aparecen entre dunas de arena."
+  },
+  {
+    "id": "video-111",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A desert of dunes of golden sand, with long shadows under a sky blue.",
+    "traducido": true,
+    "ingles_motor": "A desert of dunes of golden sand, with long shadows under a sky blue.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un desierto de dunas de arena dorada, con sombras largas bajo un cielo azul."
+  },
+  {
+    "id": "video-112",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Dunes of golden sand arrive until a blue ocean under a sky allayed.",
+    "traducido": true,
+    "ingles_motor": "Dunes of golden sand a blue ocean under a sky.",
+    "quitadas": [
+      "arrive",
+      "until",
+      "allayed"
+    ],
+    "error_motor": "",
+    "texto": "Dunas de arena dorada llegan hasta un océano azul bajo un cielo despejado."
+  },
+  {
+    "id": "video-113",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A desert of rocks clear extends  until some mountains of red colour.",
+    "traducido": true,
+    "ingles_motor": "A desert of rocks clear extends some mountains of red.",
+    "quitadas": [
+      "until",
+      "colour"
+    ],
+    "error_motor": "",
+    "texto": "Un desierto de piedras claras se extiende hasta unas montañas de color rojo."
+  },
+  {
+    "id": "video-114",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky pink lights the crests of some tall and soft dunes.",
+    "traducido": true,
+    "ingles_motor": "A sky pink lights the crests of some tall and soft dunes.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un cielo rosado ilumina las crestas de unas dunas altas y suaves."
+  },
+  {
+    "id": "video-115",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The wind raises a fine layer of sand on the dunes of a desert.",
+    "traducido": true,
+    "ingles_motor": "The wind a layer of sand on the dunes of a desert.",
+    "quitadas": [
+      "raises",
+      "fine"
+    ],
+    "error_motor": "",
+    "texto": "El viento levanta una capa fina de arena sobre las dunas de un desierto."
+  },
+  {
+    "id": "video-116",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A cannon of red walls crosses a desert of clear sand.",
+    "traducido": true,
+    "ingles_motor": "A of red walls a desert of clear sand.",
+    "quitadas": [
+      "cannon",
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "Un cañón de paredes rojas atraviesa un desierto de arena clara."
+  },
+  {
+    "id": "video-117",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A terrain of golden sand extends  to blue mountains in the horizon.",
+    "traducido": true,
+    "ingles_motor": "A terrain of golden sand extends to blue mountains in the horizon.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un terreno de arena dorada se extiende hacia montañas azules en el horizonte."
+  },
+  {
+    "id": "video-118",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Dunes of white sand shine under a sky blue with small clouds.",
+    "traducido": true,
+    "ingles_motor": "Dunes of white sand under a sky blue with small clouds.",
+    "quitadas": [
+      "shine"
+    ],
+    "error_motor": "",
+    "texto": "Dunas de arena blanca brillan bajo un cielo azul con pequeñas nubes."
+  },
+  {
+    "id": "video-119",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Small pozas reflect the clouds on a terrain of red sand and rocks.",
+    "traducido": true,
+    "ingles_motor": "Small the clouds on a terrain of red sand and rocks.",
+    "quitadas": [
+      "pozas",
+      "reflect"
+    ],
+    "error_motor": "",
+    "texto": "Pequeñas pozas reflejan las nubes sobre un terreno de arena roja y piedras."
+  },
+  {
+    "id": "video-120",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sun appears among two dunes and dyes of orange the sand.",
+    "traducido": true,
+    "ingles_motor": "The sun among two dunes and of orange the sand.",
+    "quitadas": [
+      "appears",
+      "dyes"
+    ],
+    "error_motor": "",
+    "texto": "El sol aparece entre dos dunas y tiñe de naranja la arena."
+  },
+  {
+    "id": "video-121",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A meadow of green lawn moves  with the big low wind white clouds.",
+    "traducido": true,
+    "ingles_motor": "A meadow of green lawn with the big low wind white clouds.",
+    "quitadas": [
+      "moves"
+    ],
+    "error_motor": "",
+    "texto": "Una pradera de césped verde se mueve con el viento bajo grandes nubes blancas."
+  },
+  {
+    "id": "video-122",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Yellow flowers cover a wide field surrounded of green hills.",
+    "traducido": true,
+    "ingles_motor": "Yellow flowers cover a wide field surrounded of green hills.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Flores amarillas cubren un campo amplio rodeado de colinas verdes."
+  },
+  {
+    "id": "video-123",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A path of earth crosses a meadow and goes up by a green hill.",
+    "traducido": true,
+    "ingles_motor": "A path of earth a meadow and up by a green hill.",
+    "quitadas": [
+      "crosses",
+      "goes"
+    ],
+    "error_motor": "",
+    "texto": "Un camino de tierra atraviesa una pradera y sube por una colina verde."
+  },
+  {
+    "id": "video-124",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Drops of water shine in the lawn of a meadow lit by the sun.",
+    "traducido": true,
+    "ingles_motor": "of water in the lawn of a meadow lit by the sun.",
+    "quitadas": [
+      "drops",
+      "shine"
+    ],
+    "error_motor": "",
+    "texto": "Gotas de agua brillan en el césped de una pradera iluminada por el sol."
+  },
+  {
+    "id": "video-125",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A field of lawn high extends  until the brink of a green forest.",
+    "traducido": true,
+    "ingles_motor": "A field of lawn high extends the of a green forest.",
+    "quitadas": [
+      "until",
+      "brink"
+    ],
+    "error_motor": "",
+    "texto": "Un campo de césped alto se extiende hasta el borde de un bosque verde."
+  },
+  {
+    "id": "video-126",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Hills of golden lawn  suceden under a sky blue with soft clouds.",
+    "traducido": true,
+    "ingles_motor": "Hills of golden lawn under a sky blue with soft clouds.",
+    "quitadas": [
+      "suceden"
+    ],
+    "error_motor": "",
+    "texto": "Colinas de césped dorado se suceden bajo un cielo azul con nubes suaves."
+  },
+  {
+    "id": "video-127",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A river of clear water crosses a meadow of white flowers.",
+    "traducido": true,
+    "ingles_motor": "A river of clear water a meadow of white flowers.",
+    "quitadas": [
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "Un río de agua clara atraviesa una pradera de flores blancas."
+  },
+  {
+    "id": "video-128",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A field of golden wheat moves  with the wind under the light of the evening.",
+    "traducido": true,
+    "ingles_motor": "A field of golden wheat with the wind under the light of the.",
+    "quitadas": [
+      "moves",
+      "evening"
+    ],
+    "error_motor": "",
+    "texto": "Un campo de trigo dorado se mueve con el viento bajo la luz de la tarde."
+  },
+  {
+    "id": "video-129",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "An open field of green lawn with white flowers and soft hills under a sky blue.",
+    "traducido": true,
+    "ingles_motor": "An open field of green lawn with white flowers and soft hills under a sky blue.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un campo abierto de césped verde con flores blancas y colinas suaves bajo un cielo azul."
+  },
+  {
+    "id": "video-130",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Big grey rocks appear among the green lawn of a highland meadow.",
+    "traducido": true,
+    "ingles_motor": "Big rocks among the green lawn of a meadow.",
+    "quitadas": [
+      "grey",
+      "appear",
+      "highland"
+    ],
+    "error_motor": "",
+    "texto": "Grandes rocas grises aparecen entre el césped verde de una pradera de montaña."
+  },
+  {
+    "id": "video-131",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A tree of green leaves grows in the centre of a field of golden lawn.",
+    "traducido": true,
+    "ingles_motor": "A tree of green leaves in the of a field of golden lawn.",
+    "quitadas": [
+      "grows",
+      "centre"
+    ],
+    "error_motor": "",
+    "texto": "Un árbol de hojas verdes crece en el centro de un campo de césped dorado."
+  },
+  {
+    "id": "video-132",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The pink light of the sky lights a meadow of flowers of purple colour and green lawn.",
+    "traducido": true,
+    "ingles_motor": "The pink light of the sky lights a meadow of flowers of purple and green lawn.",
+    "quitadas": [
+      "colour"
+    ],
+    "error_motor": "",
+    "texto": "La luz rosada del cielo ilumina una pradera de flores de color púrpura y césped verde."
+  },
+  {
+    "id": "video-133",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A wet meadow reflects small shines of sun among the tall lawn.",
+    "traducido": true,
+    "ingles_motor": "A wet meadow reflects small of sun among the tall lawn.",
+    "quitadas": [
+      "shines"
+    ],
+    "error_motor": "",
+    "texto": "Una pradera mojada refleja pequeños brillos de sol entre el césped alto."
+  },
+  {
+    "id": "video-134",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Slopes of green lawn go down to a blue lake under a sky clear.",
+    "traducido": true,
+    "ingles_motor": "Slopes of green lawn go down to a blue lake under a sky clear.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Laderas de césped verde bajan hacia un lago azul bajo un cielo claro."
+  },
+  {
+    "id": "video-135",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Red flowers move  among the lawn of a field with mountains in the background.",
+    "traducido": true,
+    "ingles_motor": "Red flowers among the lawn of a field with mountains in the background.",
+    "quitadas": [
+      "move"
+    ],
+    "error_motor": "",
+    "texto": "Flores rojas se mueven entre el césped de un campo con montañas al fondo."
+  },
+  {
+    "id": "video-136",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "White flowers move  with the wind in a field of green lawn.",
+    "traducido": true,
+    "ingles_motor": "White flowers with the wind in a field of green lawn.",
+    "quitadas": [
+      "move"
+    ],
+    "error_motor": "",
+    "texto": "Flores blancas se mueven con el viento en un campo de césped verde."
+  },
+  {
+    "id": "video-137",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Transparent drops rest on the pink petals of an open flower.",
+    "traducido": true,
+    "ingles_motor": "on the pink petals of an open flower.",
+    "quitadas": [
+      "transparent",
+      "drops",
+      "rest"
+    ],
+    "error_motor": "",
+    "texto": "Gotas transparentes descansan sobre los pétalos rosados de una flor abierta."
+  },
+  {
+    "id": "video-138",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A garden of red flowers, yellow and violets shines under soft light.",
+    "traducido": true,
+    "ingles_motor": "A garden of red flowers, yellow and under soft light.",
+    "quitadas": [
+      "violets",
+      "shines"
+    ],
+    "error_motor": "",
+    "texto": "Un jardín de flores rojas, amarillas y violetas brilla bajo luz suave."
+  },
+  {
+    "id": "video-139",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Small blue flowers grow among rocks covered of green moss.",
+    "traducido": true,
+    "ingles_motor": "Small blue flowers among rocks covered of green moss.",
+    "quitadas": [
+      "grow"
+    ],
+    "error_motor": "",
+    "texto": "Pequeñas flores azules crecen entre piedras cubiertas de musgo verde."
+  },
+  {
+    "id": "video-140",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A field of flowers of purple colour extends  to blue mountains in the horizon.",
+    "traducido": true,
+    "ingles_motor": "A field of flowers of purple extends to blue mountains in the horizon.",
+    "quitadas": [
+      "colour"
+    ],
+    "error_motor": "",
+    "texto": "Un campo de flores de color púrpura se extiende hacia montañas azules en el horizonte."
+  },
+  {
+    "id": "video-141",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Yellow flowers grow in a green slope with snowy beaks in the background.",
+    "traducido": true,
+    "ingles_motor": "Yellow flowers in a green slope with snowy in the background.",
+    "quitadas": [
+      "grow",
+      "beaks"
+    ],
+    "error_motor": "",
+    "texto": "Flores amarillas crecen en una ladera verde con picos nevados al fondo."
+  },
+  {
+    "id": "video-142",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Drops of rain shine on red flowers and green leaves in a garden.",
+    "traducido": true,
+    "ingles_motor": "of rain on red flowers and green leaves in a garden.",
+    "quitadas": [
+      "drops",
+      "shine"
+    ],
+    "error_motor": "",
+    "texto": "Gotas de lluvia brillan sobre flores rojas y hojas verdes en un jardín."
+  },
+  {
+    "id": "video-143",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Pink petals float on a pool of clear water surrounded of plants.",
+    "traducido": true,
+    "ingles_motor": "Pink petals on a pool of clear water surrounded of plants.",
+    "quitadas": [
+      "float"
+    ],
+    "error_motor": "",
+    "texto": "Pétalos rosados flotan sobre una poza de agua clara rodeada de plantas."
+  },
+  {
+    "id": "video-144",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "White flowers cover the lawn under a tree of wide branches and green leaves.",
+    "traducido": true,
+    "ingles_motor": "White flowers cover the lawn under a tree of wide branches and green leaves.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Flores blancas cubren el césped bajo un árbol de ramas anchas y hojas verdes."
+  },
+  {
+    "id": "video-145",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A light fog visits a field of yellow flowers when beginning the day.",
+    "traducido": true,
+    "ingles_motor": "A light fog a field of yellow flowers the day.",
+    "quitadas": [
+      "visits",
+      "when",
+      "beginning"
+    ],
+    "error_motor": "",
+    "texto": "Una niebla ligera recorre un campo de flores amarillas al comenzar el día."
+  },
+  {
+    "id": "video-146",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Pink flowers and violets fill a garden under a sky of white clouds.",
+    "traducido": true,
+    "ingles_motor": "Pink flowers and a garden under a sky of white clouds.",
+    "quitadas": [
+      "violets",
+      "fill"
+    ],
+    "error_motor": "",
+    "texto": "Flores rosadas y violetas llenan un jardín bajo un cielo de nubes blancas."
+  },
+  {
+    "id": "video-147",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Small yellow flowers grow on clear sand beside a blue ocean.",
+    "traducido": true,
+    "ingles_motor": "Small yellow flowers on clear sand beside a blue ocean.",
+    "quitadas": [
+      "grow"
+    ],
+    "error_motor": "",
+    "texto": "Pequeñas flores amarillas crecen sobre arena clara junto a un océano azul."
+  },
+  {
+    "id": "video-148",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Open red flowers among green leaves, lit by a soft light.",
+    "traducido": true,
+    "ingles_motor": "Open red flowers among green leaves, lit by a soft light.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Flores rojas abiertas entre hojas verdes, iluminadas por una luz suave."
+  },
+  {
+    "id": "video-149",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "White flowers grow in the bank of a stream that flows among rocks.",
+    "traducido": true,
+    "ingles_motor": "White flowers in the bank of a stream flows among rocks.",
+    "quitadas": [
+      "grow",
+      "that"
+    ],
+    "error_motor": "",
+    "texto": "Flores blancas crecen en la orilla de un arroyo que fluye entre piedras."
+  },
+  {
+    "id": "video-150",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Pink flowers in first plan frame a calm lake surrounded of mountains.",
+    "traducido": true,
+    "ingles_motor": "Pink flowers in frame a calm lake surrounded of mountains.",
+    "quitadas": [
+      "first",
+      "plan"
+    ],
+    "error_motor": "",
+    "texto": "Flores rosadas en primer plano enmarcan un lago tranquilo rodeado de montañas."
+  },
+  {
+    "id": "video-151",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Big green leaves surround a river of clear water in a dense jungle.",
+    "traducido": true,
+    "ingles_motor": "Big green leaves a river of clear water in a dense jungle.",
+    "quitadas": [
+      "surround"
+    ],
+    "error_motor": "",
+    "texto": "Grandes hojas verdes rodean un río de agua clara en una selva densa."
+  },
+  {
+    "id": "video-152",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The tall branches of a green jungle appear among clouds aerial view.",
+    "traducido": true,
+    "ingles_motor": "The tall branches of a green jungle among clouds aerial view.",
+    "quitadas": [
+      "appear"
+    ],
+    "error_motor": "",
+    "texto": "Las ramas altas de una selva verde aparecen entre nubes vistas desde el aire."
+  },
+  {
+    "id": "video-153",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sunlight shines on big leaves covers of drops of water.",
+    "traducido": true,
+    "ingles_motor": "The sunlight on big leaves covers of of water.",
+    "quitadas": [
+      "shines",
+      "drops"
+    ],
+    "error_motor": "",
+    "texto": "La luz del sol brilla sobre hojas grandes cubiertas de gotas de agua."
+  },
+  {
+    "id": "video-154",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A waterfall of white water appears among tall trees and green plants of the jungle.",
+    "traducido": true,
+    "ingles_motor": "A waterfall of white water among tall trees and green plants of the jungle.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "Una cascada de agua blanca aparece entre árboles altos y plantas verdes de la selva."
+  },
+  {
+    "id": "video-155",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A stream transparent raisin among roots of trees and rocks covers of moss.",
+    "traducido": true,
+    "ingles_motor": "A stream among roots of trees and rocks covers of moss.",
+    "quitadas": [
+      "transparent",
+      "raisin"
+    ],
+    "error_motor": "",
+    "texto": "Un arroyo transparente pasa entre raíces de árboles y piedras cubiertas de musgo."
+  },
+  {
+    "id": "video-156",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The rain falls on the leaves of a green and dense jungle.",
+    "traducido": true,
+    "ingles_motor": "The rain falls on the leaves of a green and dense jungle.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "La lluvia cae sobre las hojas de una selva verde y densa."
+  },
+  {
+    "id": "video-157",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A small clear leaves to go in the light among tall and big trees leaves green.",
+    "traducido": true,
+    "ingles_motor": "A small clear leaves to go in the light among tall and big trees leaves green.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un pequeño claro deja entrar la luz entre árboles altos y grandes hojas verdes."
+  },
+  {
+    "id": "video-158",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The trees of a jungle reflect  in the calm water of a wide river.",
+    "traducido": true,
+    "ingles_motor": "The trees of a jungle in the calm water of a wide river.",
+    "quitadas": [
+      "reflect"
+    ],
+    "error_motor": "",
+    "texto": "Los árboles de una selva se reflejan en el agua tranquila de un río ancho."
+  },
+  {
+    "id": "video-159",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Red flowers stand out among green leaves and dark trunks of a jungle.",
+    "traducido": true,
+    "ingles_motor": "Red flowers stand out among green leaves and dark trunks of a jungle.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Flores rojas destacan entre hojas verdes y troncos oscuros de una selva."
+  },
+  {
+    "id": "video-160",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A white mist visits the space among tall trees of a green jungle.",
+    "traducido": true,
+    "ingles_motor": "A white mist the among tall trees of a green jungle.",
+    "quitadas": [
+      "visits",
+      "space"
+    ],
+    "error_motor": "",
+    "texto": "Una bruma blanca recorre el espacio entre árboles altos de una selva verde."
+  },
+  {
+    "id": "video-161",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A dense jungle arrives until a white beach bathed by turquoise water.",
+    "traducido": true,
+    "ingles_motor": "A dense jungle a white beach bathed by turquoise water.",
+    "quitadas": [
+      "arrives",
+      "until"
+    ],
+    "error_motor": "",
+    "texto": "Una selva densa llega hasta una playa blanca bañada por agua turquesa."
+  },
+  {
+    "id": "video-162",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A pool of green water remains surrounded of big leaves and humid rocks.",
+    "traducido": true,
+    "ingles_motor": "A pool of green water surrounded of big leaves and rocks.",
+    "quitadas": [
+      "remains",
+      "humid"
+    ],
+    "error_motor": "",
+    "texto": "Una poza de agua verde queda rodeada de grandes hojas y rocas húmedas."
+  },
+  {
+    "id": "video-163",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Branches with big green leaves bend  on a river that runs slowly.",
+    "traducido": true,
+    "ingles_motor": "Branches with big green leaves on a river slowly.",
+    "quitadas": [
+      "bend",
+      "that",
+      "runs"
+    ],
+    "error_motor": "",
+    "texto": "Ramas con grandes hojas verdes se inclinan sobre un río que corre lentamente."
+  },
+  {
+    "id": "video-164",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Hills covered of trees of a green jungle, with a river in the valley.",
+    "traducido": true,
+    "ingles_motor": "Hills covered of trees of a green jungle, with a river in the valley.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Colinas cubiertas de árboles de una selva verde, con un río en el valle."
+  },
+  {
+    "id": "video-165",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A ray of sun crosses branches of the jungle and lights up a stream clear.",
+    "traducido": true,
+    "ingles_motor": "A of sun branches of the jungle and lights up a stream clear.",
+    "quitadas": [
+      "ray",
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "Un rayo de sol atraviesa ramas de la selva y alumbra un arroyo claro."
+  },
+  {
+    "id": "video-166",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A forest of pines covered of snow shines under a sky blue clear.",
+    "traducido": true,
+    "ingles_motor": "A forest of pines covered of snow under a sky blue clear.",
+    "quitadas": [
+      "shines"
+    ],
+    "error_motor": "",
+    "texto": "Un bosque de pinos cubiertos de nieve brilla bajo un cielo azul claro."
+  },
+  {
+    "id": "video-167",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Dark blue water appears among big forms of white ice.",
+    "traducido": true,
+    "ingles_motor": "Dark blue water among big of white ice.",
+    "quitadas": [
+      "appears",
+      "forms"
+    ],
+    "error_motor": "",
+    "texto": "Agua azul oscura aparece entre grandes formas de hielo blanco."
+  },
+  {
+    "id": "video-168",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A valley covered of snow extends  among mountains and dark trees.",
+    "traducido": true,
+    "ingles_motor": "A valley covered of snow extends among mountains and dark trees.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un valle cubierto de nieve se extiende entre montañas y árboles oscuros."
+  },
+  {
+    "id": "video-169",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The snow rests on the branches of a tree under soft light.",
+    "traducido": true,
+    "ingles_motor": "The snow on the branches of a tree under soft light.",
+    "quitadas": [
+      "rests"
+    ],
+    "error_motor": "",
+    "texto": "La nieve descansa sobre las ramas de un árbol bajo luz suave."
+  },
+  {
+    "id": "video-170",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Big peaks of white ice reflect  in a calm blue water.",
+    "traducido": true,
+    "ingles_motor": "Big peaks of white ice in a calm blue water.",
+    "quitadas": [
+      "reflect"
+    ],
+    "error_motor": "",
+    "texto": "Grandes cumbres de hielo blanco se reflejan en un agua azul tranquila."
+  },
+  {
+    "id": "video-171",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A narrow river of clear water runs among rocks covered of snow.",
+    "traducido": true,
+    "ingles_motor": "A narrow river of clear water among rocks covered of snow.",
+    "quitadas": [
+      "runs"
+    ],
+    "error_motor": "",
+    "texto": "Un río estrecho de agua clara corre entre piedras cubiertas de nieve."
+  },
+  {
+    "id": "video-172",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky pink lights a landscape of hills covered of white snow.",
+    "traducido": true,
+    "ingles_motor": "A sky pink lights a landscape of hills covered of white snow.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un cielo rosado ilumina un paisaje de colinas cubiertas de nieve blanca."
+  },
+  {
+    "id": "video-173",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The snow falls softly among tall pines of a silent forest.",
+    "traducido": true,
+    "ingles_motor": "The snow falls softly among tall pines of a forest.",
+    "quitadas": [
+      "silent"
+    ],
+    "error_motor": "",
+    "texto": "La nieve cae suavemente entre altos pinos de un bosque silencioso."
+  },
+  {
+    "id": "video-174",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "rocks Dark appear among forms of clear ice and white snow.",
+    "traducido": true,
+    "ingles_motor": "rocks Dark among of clear ice and white snow.",
+    "quitadas": [
+      "appear",
+      "forms"
+    ],
+    "error_motor": "",
+    "texto": "Piedras oscuras aparecen entre formas de hielo claro y nieve blanca."
+  },
+  {
+    "id": "video-175",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The low light of the sun draws blue shadows on a field of snow.",
+    "traducido": true,
+    "ingles_motor": "The low light of the sun blue shadows on a field of snow.",
+    "quitadas": [
+      "draws"
+    ],
+    "error_motor": "",
+    "texto": "La luz baja del sol dibuja sombras azules sobre un campo de nieve."
+  },
+  {
+    "id": "video-176",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "White mountains elevate  behind a lake covered of blue ice.",
+    "traducido": true,
+    "ingles_motor": "White mountains behind a lake covered of blue ice.",
+    "quitadas": [
+      "elevate"
+    ],
+    "error_motor": "",
+    "texto": "Montañas blancas se elevan detrás de un lago cubierto de hielo azul."
+  },
+  {
+    "id": "video-177",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A bank of white snow bordea a dark blue ocean with small waves.",
+    "traducido": true,
+    "ingles_motor": "A bank of white snow a dark blue ocean with small waves.",
+    "quitadas": [
+      "bordea"
+    ],
+    "error_motor": "",
+    "texto": "Una orilla de nieve blanca bordea un océano azul oscuro con pequeñas olas."
+  },
+  {
+    "id": "video-178",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Trees covered of snow appear among a white and soft fog.",
+    "traducido": true,
+    "ingles_motor": "Trees covered of snow among a white and soft fog.",
+    "quitadas": [
+      "appear"
+    ],
+    "error_motor": "",
+    "texto": "Árboles cubiertos de nieve aparecen entre una niebla blanca y suave."
+  },
+  {
+    "id": "video-179",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Big walls of ice have blue reflections under a sky allayed.",
+    "traducido": true,
+    "ingles_motor": "Big walls of ice blue reflections under a sky.",
+    "quitadas": [
+      "have",
+      "allayed"
+    ],
+    "error_motor": "",
+    "texto": "Grandes paredes de hielo tienen reflejos azules bajo un cielo despejado."
+  },
+  {
+    "id": "video-180",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A landscape of white snow with pines and mountains, under a sky blue clear.",
+    "traducido": true,
+    "ingles_motor": "A landscape of white snow with pines and mountains, under a sky blue clear.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un paisaje de nieve blanca con pinos y montañas, bajo un cielo azul claro."
+  },
+  {
+    "id": "video-181",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Big white clouds cross a sky blue on a green field.",
+    "traducido": true,
+    "ingles_motor": "Big white clouds cross a sky blue on a green field.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Grandes nubes blancas atraviesan un cielo azul sobre un campo verde."
+  },
+  {
+    "id": "video-182",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky nocturnal full of stars elaborates on a horizon of mountains.",
+    "traducido": true,
+    "ingles_motor": "A sky full of stars on a horizon of mountains.",
+    "quitadas": [
+      "nocturnal",
+      "elaborates"
+    ],
+    "error_motor": "",
+    "texto": "Un cielo nocturno lleno de estrellas se extiende sobre un horizonte de montañas."
+  },
+  {
+    "id": "video-183",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Grey and white clouds advance on a calm blue ocean.",
+    "traducido": true,
+    "ingles_motor": "and white clouds on a calm blue ocean.",
+    "quitadas": [
+      "grey",
+      "advance"
+    ],
+    "error_motor": "",
+    "texto": "Nubes grises y blancas avanzan sobre un océano azul tranquilo."
+  },
+  {
+    "id": "video-184",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Branches of green trees frame a sky blue with small white clouds.",
+    "traducido": true,
+    "ingles_motor": "Branches of green trees frame a sky blue with small white clouds.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Ramas de árboles verdes enmarcan un cielo azul con pequeñas nubes blancas."
+  },
+  {
+    "id": "video-185",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The full moon appears among clear clouds on a dark forest.",
+    "traducido": true,
+    "ingles_motor": "The full moon among clear clouds on a dark forest.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "La luna llena aparece entre nubes claras sobre un bosque oscuro."
+  },
+  {
+    "id": "video-186",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky orange with golden clouds reflects  in a lake at sunset.",
+    "traducido": true,
+    "ingles_motor": "A sky orange with golden clouds reflects in a lake at sunset.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un cielo naranja con nubes doradas se refleja en un lago al atardecer."
+  },
+  {
+    "id": "video-187",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sunlight exits among big grey clouds on humid hills.",
+    "traducido": true,
+    "ingles_motor": "The sunlight among big clouds on hills.",
+    "quitadas": [
+      "exits",
+      "grey",
+      "humid"
+    ],
+    "error_motor": "",
+    "texto": "La luz del sol sale entre grandes nubes grises sobre colinas húmedas."
+  },
+  {
+    "id": "video-188",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Violet and pink clouds elaborate on a calm blue lake.",
+    "traducido": true,
+    "ingles_motor": "and pink clouds on a calm blue lake.",
+    "quitadas": [
+      "violet",
+      "elaborate"
+    ],
+    "error_motor": "",
+    "texto": "Nubes violetas y rosadas se extienden sobre un lago azul tranquilo."
+  },
+  {
+    "id": "video-189",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky of stars shines on the soft lines of some dunes of sand.",
+    "traducido": true,
+    "ingles_motor": "A sky of stars on the soft lines of some dunes of sand.",
+    "quitadas": [
+      "shines"
+    ],
+    "error_motor": "",
+    "texto": "Un cielo de estrellas brilla sobre las líneas suaves de unas dunas de arena."
+  },
+  {
+    "id": "video-190",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "White clouds surround the peaks of tall mountains covers of snow.",
+    "traducido": true,
+    "ingles_motor": "White clouds the peaks of tall mountains covers of snow.",
+    "quitadas": [
+      "surround"
+    ],
+    "error_motor": "",
+    "texto": "Nubes blancas rodean las cumbres de montañas altas cubiertas de nieve."
+  },
+  {
+    "id": "video-191",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Red clouds reflect  in the calm water of a lake surrounded of trees.",
+    "traducido": true,
+    "ingles_motor": "Red clouds in the calm water of a lake surrounded of trees.",
+    "quitadas": [
+      "reflect"
+    ],
+    "error_motor": "",
+    "texto": "Nubes rojas se reflejan en el agua tranquila de un lago rodeado de árboles."
+  },
+  {
+    "id": "video-192",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "An aperture among dark clouds leaves to spend rays of light to a meadow.",
+    "traducido": true,
+    "ingles_motor": "An among dark clouds leaves to rays of light to a meadow.",
+    "quitadas": [
+      "aperture",
+      "spend"
+    ],
+    "error_motor": "",
+    "texto": "Una abertura entre nubes oscuras deja pasar rayos de luz hacia una pradera."
+  },
+  {
+    "id": "video-193",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky of white clouds raisin on a field of yellow flowers.",
+    "traducido": true,
+    "ingles_motor": "A sky of white clouds on a field of yellow flowers.",
+    "quitadas": [
+      "raisin"
+    ],
+    "error_motor": "",
+    "texto": "Un cielo de nubes blancas pasa sobre un campo de flores amarillas."
+  },
+  {
+    "id": "video-194",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky blue dark conserves an orange band on the horizon of the ocean.",
+    "traducido": true,
+    "ingles_motor": "A sky blue dark an orange on the horizon of the ocean.",
+    "quitadas": [
+      "conserves",
+      "band"
+    ],
+    "error_motor": "",
+    "texto": "Un cielo azul oscuro conserva una franja naranja sobre el horizonte del océano."
+  },
+  {
+    "id": "video-195",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A brilliant moon and small clouds reflect  on a calm river.",
+    "traducido": true,
+    "ingles_motor": "A moon and small clouds on a calm river.",
+    "quitadas": [
+      "brilliant",
+      "reflect"
+    ],
+    "error_motor": "",
+    "texto": "Una luna brillante y pequeñas nubes se reflejan sobre un río tranquilo."
+  },
+  {
+    "id": "video-196",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A big cliff of white rock elevates  on a blue ocean of soft waves.",
+    "traducido": true,
+    "ingles_motor": "A big cliff of white rock on a blue ocean of soft waves.",
+    "quitadas": [
+      "elevates"
+    ],
+    "error_motor": "",
+    "texto": "Un gran acantilado de roca blanca se eleva sobre un océano azul de olas suaves."
+  },
+  {
+    "id": "video-197",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "An arch of dark rock heaves  on turquoise water with white foam.",
+    "traducido": true,
+    "ingles_motor": "An arch of dark rock on turquoise water with white foam.",
+    "quitadas": [
+      "heaves"
+    ],
+    "error_motor": "",
+    "texto": "Un arco de roca oscura se alza sobre agua turquesa con espuma blanca."
+  },
+  {
+    "id": "video-198",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Big round rocks receive small waves of a transparent ocean.",
+    "traducido": true,
+    "ingles_motor": "Big round rocks small waves of a ocean.",
+    "quitadas": [
+      "receive",
+      "transparent"
+    ],
+    "error_motor": "",
+    "texto": "Grandes rocas redondas reciben olas pequeñas de un océano transparente."
+  },
+  {
+    "id": "video-199",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Green herb covers the tall part of a cliff beside a deep blue ocean.",
+    "traducido": true,
+    "ingles_motor": "Green covers the tall of a cliff beside a deep blue ocean.",
+    "quitadas": [
+      "herb",
+      "part"
+    ],
+    "error_motor": "",
+    "texto": "Hierba verde cubre la parte alta de un acantilado junto a un océano azul profundo."
+  },
+  {
+    "id": "video-200",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A big formation of red rock elevates  in a valley surrounded of mountains.",
+    "traducido": true,
+    "ingles_motor": "A big formation of red rock in a valley surrounded of mountains.",
+    "quitadas": [
+      "elevates"
+    ],
+    "error_motor": "",
+    "texto": "Una gran formación de roca roja se eleva en un valle rodeado de montañas."
+  },
+  {
+    "id": "video-201",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Pink clouds light a chain of cliffs beside the ocean.",
+    "traducido": true,
+    "ingles_motor": "Pink clouds light a of cliffs beside the ocean.",
+    "quitadas": [
+      "chain"
+    ],
+    "error_motor": "",
+    "texto": "Nubes rosadas iluminan una cadena de acantilados junto al océano."
+  },
+  {
+    "id": "video-202",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Transparent water drop by a wall of grey rock cover of moss.",
+    "traducido": true,
+    "ingles_motor": "water by a wall of rock cover of moss.",
+    "quitadas": [
+      "transparent",
+      "drop",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Agua transparente baja por una pared de roca gris cubierta de musgo."
+  },
+  {
+    "id": "video-203",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The golden light of the evening lights dark rocks beside a beach.",
+    "traducido": true,
+    "ingles_motor": "The golden light of the lights dark rocks beside a beach.",
+    "quitadas": [
+      "evening"
+    ],
+    "error_motor": "",
+    "texto": "La luz dorada de la tarde ilumina rocas oscuras junto a una playa."
+  },
+  {
+    "id": "video-204",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A big clear rock surfaces in the centre of a lake of blue water.",
+    "traducido": true,
+    "ingles_motor": "A big clear rock surfaces in the of a lake of blue water.",
+    "quitadas": [
+      "centre"
+    ],
+    "error_motor": "",
+    "texto": "Una gran roca clara emerge en el centro de un lago de agua azul."
+  },
+  {
+    "id": "video-205",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A white fog wraps the base of a cliff covered of green plants.",
+    "traducido": true,
+    "ingles_motor": "A white fog the base of a cliff covered of green plants.",
+    "quitadas": [
+      "wraps"
+    ],
+    "error_motor": "",
+    "texto": "Una niebla blanca envuelve la base de un acantilado cubierto de plantas verdes."
+  },
+  {
+    "id": "video-206",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The water of a river leaves to see rocks of clear colours deep down.",
+    "traducido": true,
+    "ingles_motor": "The water of a river leaves to rocks of clear deep down.",
+    "quitadas": [
+      "see",
+      "colours"
+    ],
+    "error_motor": "",
+    "texto": "El agua de un río deja ver piedras de colores claros en el fondo."
+  },
+  {
+    "id": "video-207",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Yellow flowers grow among big grey rocks in a green slope.",
+    "traducido": true,
+    "ingles_motor": "Yellow flowers among big rocks in a green slope.",
+    "quitadas": [
+      "grow",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Flores amarillas crecen entre grandes rocas grises en una ladera verde."
+  },
+  {
+    "id": "video-208",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Tall walls of red rock surround a river of green and calm water.",
+    "traducido": true,
+    "ingles_motor": "Tall walls of red rock a river of green and calm water.",
+    "quitadas": [
+      "surround"
+    ],
+    "error_motor": "",
+    "texto": "Altas paredes de roca roja rodean un río de agua verde y tranquila."
+  },
+  {
+    "id": "video-209",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The moon lights a white cliff on a dark blue ocean.",
+    "traducido": true,
+    "ingles_motor": "The moon lights a white cliff on a dark blue ocean.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "La luna ilumina un acantilado blanco sobre un océano azul oscuro."
+  },
+  {
+    "id": "video-210",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Big dark rocks project among white snow under a sky blue clear.",
+    "traducido": true,
+    "ingles_motor": "Big dark rocks among white snow under a sky blue clear.",
+    "quitadas": [
+      "project"
+    ],
+    "error_motor": "",
+    "texto": "Grandes rocas oscuras sobresalen entre nieve blanca bajo un cielo azul claro."
+  },
+  {
+    "id": "video-211",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A small island of white sand and palms is surrounded of turquoise water.",
+    "traducido": true,
+    "ingles_motor": "A small island of white sand and palms is surrounded of turquoise water.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Una pequeña isla de arena blanca y palmas está rodeada de agua turquesa."
+  },
+  {
+    "id": "video-212",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A rocky island cover of plants surfaces of a calm blue ocean.",
+    "traducido": true,
+    "ingles_motor": "A rocky island cover of plants surfaces of a calm blue ocean.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Una isla rocosa cubierta de plantas emerge de un océano azul tranquilo."
+  },
+  {
+    "id": "video-213",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Several green islands appear among a white mist on the ocean.",
+    "traducido": true,
+    "ingles_motor": "Several green islands among a white mist on the ocean.",
+    "quitadas": [
+      "appear"
+    ],
+    "error_motor": "",
+    "texto": "Varias islas verdes aparecen entre una bruma blanca sobre el océano."
+  },
+  {
+    "id": "video-214",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky pink reflects  in the ocean around a green island.",
+    "traducido": true,
+    "ingles_motor": "A sky pink reflects in the ocean around a green island.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un cielo rosado se refleja en el océano alrededor de una isla verde."
+  },
+  {
+    "id": "video-215",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The clear water leaves to see the sand around a small island of palms.",
+    "traducido": true,
+    "ingles_motor": "The clear water leaves to the sand around a small island of palms.",
+    "quitadas": [
+      "see"
+    ],
+    "error_motor": "",
+    "texto": "El agua clara deja ver la arena alrededor de una pequeña isla de palmas."
+  },
+  {
+    "id": "video-216",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "An island of green trees appears in a lake surrounded of tall mountains.",
+    "traducido": true,
+    "ingles_motor": "An island of green trees in a lake surrounded of tall mountains.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "Una isla de árboles verdes aparece en un lago rodeado de montañas altas."
+  },
+  {
+    "id": "video-217",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "An island of golden sand  curve among clear blue water and blue dark.",
+    "traducido": true,
+    "ingles_motor": "An island of golden sand among clear blue water and blue dark.",
+    "quitadas": [
+      "curve"
+    ],
+    "error_motor": "",
+    "texto": "Una isla de arena dorada se curva entre agua azul clara y azul oscura."
+  },
+  {
+    "id": "video-218",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A small white beach appears among the rocks of a green island.",
+    "traducido": true,
+    "ingles_motor": "A small white beach among the rocks of a green island.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "Una pequeña playa blanca aparece entre las rocas de una isla verde."
+  },
+  {
+    "id": "video-219",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Small islands of round forms deliver  on an ocean of turquoise water.",
+    "traducido": true,
+    "ingles_motor": "Small islands of round on an ocean of turquoise water.",
+    "quitadas": [
+      "forms",
+      "deliver"
+    ],
+    "error_motor": "",
+    "texto": "Pequeñas islas de formas redondas se reparten sobre un océano de agua turquesa."
+  },
+  {
+    "id": "video-220",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The moon lights an island of palms and forms a reflection plateado on the water.",
+    "traducido": true,
+    "ingles_motor": "The moon lights an island of palms and a reflection on the water.",
+    "quitadas": [
+      "forms",
+      "plateado"
+    ],
+    "error_motor": "",
+    "texto": "La luna ilumina una isla de palmas y forma un reflejo plateado sobre el agua."
+  },
+  {
+    "id": "video-221",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "White waves surround an island of dark rocks cover of green lawn.",
+    "traducido": true,
+    "ingles_motor": "White waves an island of dark rocks cover of green lawn.",
+    "quitadas": [
+      "surround"
+    ],
+    "error_motor": "",
+    "texto": "Olas blancas rodean una isla de rocas oscuras cubierta de césped verde."
+  },
+  {
+    "id": "video-222",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A green island shines under the light that exits among grey clouds.",
+    "traducido": true,
+    "ingles_motor": "A green island under the light among clouds.",
+    "quitadas": [
+      "shines",
+      "that",
+      "exits",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Una isla verde brilla bajo la luz que sale entre nubes grises."
+  },
+  {
+    "id": "video-223",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Transparent blue water surrounds a white island with formations of near choral.",
+    "traducido": true,
+    "ingles_motor": "blue water a white island with formations of near.",
+    "quitadas": [
+      "transparent",
+      "surrounds",
+      "choral"
+    ],
+    "error_motor": "",
+    "texto": "Agua azul transparente rodea una isla blanca con formaciones de coral cercanas."
+  },
+  {
+    "id": "video-224",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A small island appears in front of a bank covered of green forest.",
+    "traducido": true,
+    "ingles_motor": "A small island in of a bank covered of green forest.",
+    "quitadas": [
+      "appears",
+      "front"
+    ],
+    "error_motor": "",
+    "texto": "Una isla pequeña aparece frente a una orilla cubierta de bosque verde."
+  },
+  {
+    "id": "video-225",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "An island lengthened of green plants rests in an ocean of small waves.",
+    "traducido": true,
+    "ingles_motor": "An island of green plants in an ocean of small waves.",
+    "quitadas": [
+      "lengthened",
+      "rests"
+    ],
+    "error_motor": "",
+    "texto": "Una isla alargada de plantas verdes descansa en un océano de olas pequeñas."
+  },
+  {
+    "id": "video-226",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A wide valley of green lawn opens  among mountains of peaks dark.",
+    "traducido": true,
+    "ingles_motor": "A wide valley of green lawn opens among mountains of peaks dark.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un valle amplio de césped verde se abre entre montañas de cumbres oscuras."
+  },
+  {
+    "id": "video-227",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A blue river crosses the fund of a valley surrounded of green slopes.",
+    "traducido": true,
+    "ingles_motor": "A blue river the of a valley surrounded of green slopes.",
+    "quitadas": [
+      "crosses",
+      "fund"
+    ],
+    "error_motor": "",
+    "texto": "Un río azul atraviesa el fondo de un valle rodeado de laderas verdes."
+  },
+  {
+    "id": "video-228",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Low clouds visit a valley and leave to see mountains in the background.",
+    "traducido": true,
+    "ingles_motor": "Low clouds a valley and to mountains in the background.",
+    "quitadas": [
+      "visit",
+      "leave",
+      "see"
+    ],
+    "error_motor": "",
+    "texto": "Nubes bajas recorren un valle y dejan ver montañas al fondo."
+  },
+  {
+    "id": "video-229",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "White flowers cover the fund of a valley with trees beside a stream.",
+    "traducido": true,
+    "ingles_motor": "White flowers cover the of a valley with trees beside a stream.",
+    "quitadas": [
+      "fund"
+    ],
+    "error_motor": "",
+    "texto": "Flores blancas cubren el fondo de un valle con árboles junto a un arroyo."
+  },
+  {
+    "id": "video-230",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky orange lights the slopes of a green valley when falling the evening.",
+    "traducido": true,
+    "ingles_motor": "A sky orange lights the slopes of a green valley falling the.",
+    "quitadas": [
+      "when",
+      "evening"
+    ],
+    "error_motor": "",
+    "texto": "Un cielo naranja ilumina las laderas de un valle verde al caer la tarde."
+  },
+  {
+    "id": "video-231",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A valley of red rock has a narrow river and small plants green.",
+    "traducido": true,
+    "ingles_motor": "A valley of red rock a narrow river and small plants green.",
+    "quitadas": [
+      "has"
+    ],
+    "error_motor": "",
+    "texto": "Un valle de roca roja tiene un río estrecho y pequeñas plantas verdes."
+  },
+  {
+    "id": "video-232",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A forest of pines covers the slopes of a valley with a small lake.",
+    "traducido": true,
+    "ingles_motor": "A forest of pines covers the slopes of a valley with a small lake.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un bosque de pinos cubre las laderas de un valle con un lago pequeño."
+  },
+  {
+    "id": "video-233",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A green valley extends  under mountains with snow in his peaks.",
+    "traducido": true,
+    "ingles_motor": "A green valley extends under mountains with snow in peaks.",
+    "quitadas": [
+      "his"
+    ],
+    "error_motor": "",
+    "texto": "Un valle verde se extiende bajo montañas con nieve en sus cumbres."
+  },
+  {
+    "id": "video-234",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The moon lights the river of a valley surrounded of dark mountains.",
+    "traducido": true,
+    "ingles_motor": "The moon lights the river of a valley surrounded of dark mountains.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "La luna ilumina el río de un valle rodeado de montañas oscuras."
+  },
+  {
+    "id": "video-235",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Fields of golden lawn cover the soft slopes of a wide valley.",
+    "traducido": true,
+    "ingles_motor": "Fields of golden lawn cover the soft slopes of a wide valley.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Campos de césped dorado cubren las laderas suaves de un valle amplio."
+  },
+  {
+    "id": "video-236",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sunlight lights small lakes in the wet lawn of a valley.",
+    "traducido": true,
+    "ingles_motor": "The sunlight lights small lakes in the wet lawn of a valley.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "La luz del sol ilumina pequeños lagos en el césped mojado de un valle."
+  },
+  {
+    "id": "video-237",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A narrow valley opens  among walls of grey rock and a stream clear.",
+    "traducido": true,
+    "ingles_motor": "A narrow valley opens among walls of rock and a stream clear.",
+    "quitadas": [
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Un valle estrecho se abre entre paredes de roca gris y un arroyo claro."
+  },
+  {
+    "id": "video-238",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Trees of red and yellow leaves surround a river at the bottom of a valley.",
+    "traducido": true,
+    "ingles_motor": "Trees of red and yellow leaves a river at the bottom of a valley.",
+    "quitadas": [
+      "surround"
+    ],
+    "error_motor": "",
+    "texto": "Árboles de hojas rojas y amarillas rodean un río en el fondo de un valle."
+  },
+  {
+    "id": "video-239",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Small green hills surround a valley lit by soft light.",
+    "traducido": true,
+    "ingles_motor": "Small green hills a valley lit by soft light.",
+    "quitadas": [
+      "surround"
+    ],
+    "error_motor": "",
+    "texto": "Pequeñas colinas verdes rodean un valle iluminado por luz suave."
+  },
+  {
+    "id": "video-240",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A valley of green forest and brilliant river extends  aerial view.",
+    "traducido": true,
+    "ingles_motor": "A valley of green forest and river extends aerial view.",
+    "quitadas": [
+      "brilliant"
+    ],
+    "error_motor": "",
+    "texto": "Un valle de bosque verde y río brillante se extiende visto desde el aire."
+  },
+  {
+    "id": "video-241",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A blue lake surrounded of trees, with soft rain on the water.",
+    "traducido": true,
+    "ingles_motor": "A blue lake surrounded of trees, with soft rain on the water.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un lago azul rodeado de árboles, con lluvia suave sobre el agua."
+  },
+  {
+    "id": "video-242",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The rain falls on big green leaves and leaves brilliant drops in his brinks.",
+    "traducido": true,
+    "ingles_motor": "The rain falls on big green leaves and leaves in.",
+    "quitadas": [
+      "brilliant",
+      "drops",
+      "his",
+      "brinks"
+    ],
+    "error_motor": "",
+    "texto": "La lluvia cae sobre grandes hojas verdes y deja gotas brillantes en sus bordes."
+  },
+  {
+    "id": "video-243",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A forest of tall trees receives a soft rain under a sky grey.",
+    "traducido": true,
+    "ingles_motor": "A forest of tall trees a soft rain under a sky.",
+    "quitadas": [
+      "receives",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Un bosque de árboles altos recibe una lluvia suave bajo un cielo gris."
+  },
+  {
+    "id": "video-244",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Drops of rain shine on yellow flowers and green lawn.",
+    "traducido": true,
+    "ingles_motor": "of rain on yellow flowers and green lawn.",
+    "quitadas": [
+      "drops",
+      "shine"
+    ],
+    "error_motor": "",
+    "texto": "Gotas de lluvia brillan sobre flores amarillas y césped verde."
+  },
+  {
+    "id": "video-245",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The rain forms small circles on the water of a calm river.",
+    "traducido": true,
+    "ingles_motor": "The rain small circles on the water of a calm river.",
+    "quitadas": [
+      "forms"
+    ],
+    "error_motor": "",
+    "texto": "La lluvia forma pequeños círculos sobre el agua de un río tranquilo."
+  },
+  {
+    "id": "video-246",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Curtains of rain advance among green mountains covers of clouds.",
+    "traducido": true,
+    "ingles_motor": "of rain among green mountains covers of clouds.",
+    "quitadas": [
+      "curtains",
+      "advance"
+    ],
+    "error_motor": "",
+    "texto": "Cortinas de lluvia avanzan entre montañas verdes cubiertas de nubes."
+  },
+  {
+    "id": "video-247",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The rain falls on a beach of clear sand beside an ocean of small waves.",
+    "traducido": true,
+    "ingles_motor": "The rain falls on a beach of clear sand beside an ocean of small waves.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "La lluvia cae sobre una playa de arena clara junto a un océano de pequeñas olas."
+  },
+  {
+    "id": "video-248",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Water of rain visits big grey rocks covers of green moss.",
+    "traducido": true,
+    "ingles_motor": "Water of rain big rocks covers of green moss.",
+    "quitadas": [
+      "visits",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Agua de lluvia recorre grandes rocas grises cubiertas de musgo verde."
+  },
+  {
+    "id": "video-249",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The rain moves the petals of pink flowers in a green garden.",
+    "traducido": true,
+    "ingles_motor": "The rain the petals of pink flowers in a green garden.",
+    "quitadas": [
+      "moves"
+    ],
+    "error_motor": "",
+    "texto": "La lluvia mueve los pétalos de flores rosadas en un jardín verde."
+  },
+  {
+    "id": "video-250",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A meadow of lawn high moves  under the rain and a sky of grey clouds.",
+    "traducido": true,
+    "ingles_motor": "A meadow of lawn high under the rain and a sky of clouds.",
+    "quitadas": [
+      "moves",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Una pradera de césped alto se mueve bajo la lluvia y un cielo de nubes grises."
+  },
+  {
+    "id": "video-251",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Drops of rain fall in small lakes surrounded of rocks and wet leaves.",
+    "traducido": true,
+    "ingles_motor": "of rain fall in small lakes surrounded of rocks and wet leaves.",
+    "quitadas": [
+      "drops"
+    ],
+    "error_motor": "",
+    "texto": "Gotas de lluvia caen en pequeños lagos rodeadas de piedras y hojas mojadas."
+  },
+  {
+    "id": "video-252",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The rain crosses the tall branches of a jungle and falls on big green leaves.",
+    "traducido": true,
+    "ingles_motor": "The rain the tall branches of a jungle and falls on big green leaves.",
+    "quitadas": [
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "La lluvia atraviesa las ramas altas de una selva y cae sobre grandes hojas verdes."
+  },
+  {
+    "id": "video-253",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Rays of sun light drops on the lawn while the clouds open .",
+    "traducido": true,
+    "ingles_motor": "Rays of sun light on the lawn while the clouds open.",
+    "quitadas": [
+      "drops"
+    ],
+    "error_motor": "",
+    "texto": "Rayos de sol iluminan gotas sobre el césped mientras las nubes se abren."
+  },
+  {
+    "id": "video-254",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A river of fast water crosses a humid forest under grey clouds.",
+    "traducido": true,
+    "ingles_motor": "A river of water a forest under clouds.",
+    "quitadas": [
+      "fast",
+      "crosses",
+      "humid",
+      "grey"
+    ],
+    "error_motor": "",
+    "texto": "Un río de agua rápida atraviesa un bosque húmedo bajo nubes grises."
+  },
+  {
+    "id": "video-255",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Drops of rain leave marks on the humid sand of an empty beach.",
+    "traducido": true,
+    "ingles_motor": "of rain on the sand of an empty beach.",
+    "quitadas": [
+      "drops",
+      "leave",
+      "marks",
+      "humid"
+    ],
+    "error_motor": "",
+    "texto": "Gotas de lluvia dejan marcas sobre la arena húmeda de una playa vacía."
+  },
+  {
+    "id": "video-256",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A white fog visits several green hills under the light of the morning.",
+    "traducido": true,
+    "ingles_motor": "A white fog several green hills under the light of the morning.",
+    "quitadas": [
+      "visits"
+    ],
+    "error_motor": "",
+    "texto": "Una niebla blanca recorre varias colinas verdes bajo la luz de la mañana."
+  },
+  {
+    "id": "video-257",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Trunks and branches of tall trees appear among a white mist inside a forest.",
+    "traducido": true,
+    "ingles_motor": "Trunks and branches of tall trees among a white mist a forest.",
+    "quitadas": [
+      "appear",
+      "inside"
+    ],
+    "error_motor": "",
+    "texto": "Troncos y ramas de árboles altos aparecen entre una bruma blanca dentro de un bosque."
+  },
+  {
+    "id": "video-258",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A fine fog glides  on a blue lake and reflects the light of the sky.",
+    "traducido": true,
+    "ingles_motor": "A fog on a blue lake and reflects the light of the sky.",
+    "quitadas": [
+      "fine",
+      "glides"
+    ],
+    "error_motor": "",
+    "texto": "Una niebla fina se desliza sobre un lago azul y refleja la luz del cielo."
+  },
+  {
+    "id": "video-259",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Several dark mountains appear like layers among a white fog.",
+    "traducido": true,
+    "ingles_motor": "Several dark mountains like layers among a white fog.",
+    "quitadas": [
+      "appear"
+    ],
+    "error_motor": "",
+    "texto": "Varias montañas oscuras aparecen como capas entre una niebla blanca."
+  },
+  {
+    "id": "video-260",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A path of earth loses  among green lawn and a soft fog.",
+    "traducido": true,
+    "ingles_motor": "A path of earth among green lawn and a soft fog.",
+    "quitadas": [
+      "loses"
+    ],
+    "error_motor": "",
+    "texto": "Un camino de tierra se pierde entre césped verde y una niebla suave."
+  },
+  {
+    "id": "video-261",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A white mist covers the rocks at the foot of a waterfall of clear water.",
+    "traducido": true,
+    "ingles_motor": "A white mist covers the rocks at the foot of a waterfall of clear water.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Una bruma blanca cubre las rocas al pie de una cascada de agua clara."
+  },
+  {
+    "id": "video-262",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The tall branches of some green pines surface above a white fog.",
+    "traducido": true,
+    "ingles_motor": "The tall branches of some green pines surface above a white fog.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Las ramas altas de unos pinos verdes emergen por encima de una niebla blanca."
+  },
+  {
+    "id": "video-263",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A brilliant river crosses a meadow covered of mist to the beginning of the day.",
+    "traducido": true,
+    "ingles_motor": "A river a meadow covered of mist to the of the day.",
+    "quitadas": [
+      "brilliant",
+      "crosses",
+      "beginning"
+    ],
+    "error_motor": "",
+    "texto": "Un río brillante atraviesa una pradera cubierta de bruma al comienzo del día."
+  },
+  {
+    "id": "video-264",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A light fog leaves to see flowers of purple colour and wet lawn in first plan.",
+    "traducido": true,
+    "ingles_motor": "A light fog leaves to flowers of purple and wet lawn in.",
+    "quitadas": [
+      "see",
+      "colour",
+      "first",
+      "plan"
+    ],
+    "error_motor": "",
+    "texto": "Una niebla ligera deja ver flores de color púrpura y césped mojado en primer plano."
+  },
+  {
+    "id": "video-265",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Low clouds surround a green cliff beside a calm blue ocean.",
+    "traducido": true,
+    "ingles_motor": "Low clouds a green cliff beside a calm blue ocean.",
+    "quitadas": [
+      "surround"
+    ],
+    "error_motor": "",
+    "texto": "Nubes bajas rodean un acantilado verde junto a un océano azul tranquilo."
+  },
+  {
+    "id": "video-266",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A white fog moves  among walls of red rock of a valley.",
+    "traducido": true,
+    "ingles_motor": "A white fog among walls of red rock of a valley.",
+    "quitadas": [
+      "moves"
+    ],
+    "error_motor": "",
+    "texto": "Una niebla blanca se mueve entre paredes de roca roja de un valle."
+  },
+  {
+    "id": "video-267",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "An island of green trees appears among a soft mist on the water.",
+    "traducido": true,
+    "ingles_motor": "An island of green trees among a soft mist on the water.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "Una isla de árboles verdes aparece entre una bruma suave sobre el agua."
+  },
+  {
+    "id": "video-268",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Trees of golden leaves lose  among the fog of a forest of autumn.",
+    "traducido": true,
+    "ingles_motor": "Trees of golden leaves among the fog of a forest of autumn.",
+    "quitadas": [
+      "lose"
+    ],
+    "error_motor": "",
+    "texto": "Árboles de hojas doradas se pierden entre la niebla de un bosque de otoño."
+  },
+  {
+    "id": "video-269",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sunlight crosses a white fog among the trees of a forest.",
+    "traducido": true,
+    "ingles_motor": "The sunlight a white fog among the trees of a forest.",
+    "quitadas": [
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "La luz del sol atraviesa una niebla blanca entre los árboles de un bosque."
+  },
+  {
+    "id": "video-270",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A pink mist visits a green meadow with mountains in the background.",
+    "traducido": true,
+    "ingles_motor": "A pink mist a green meadow with mountains in the background.",
+    "quitadas": [
+      "visits"
+    ],
+    "error_motor": "",
+    "texto": "Una bruma rosada recorre una pradera verde con montañas al fondo."
+  },
+  {
+    "id": "video-271",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sun appears on the horizon of the ocean and leaves a path of golden light.",
+    "traducido": true,
+    "ingles_motor": "The sun on the horizon of the ocean and leaves a path of golden light.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "El sol aparece sobre el horizonte del océano y deja un camino de luz dorada."
+  },
+  {
+    "id": "video-272",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The first daylight lights peaks snowy on a dark valley.",
+    "traducido": true,
+    "ingles_motor": "The daylight lights peaks snowy on a dark valley.",
+    "quitadas": [
+      "first"
+    ],
+    "error_motor": "",
+    "texto": "La primera luz del día ilumina cumbres nevadas sobre un valle oscuro."
+  },
+  {
+    "id": "video-273",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A calm lake reflects a sky golden when beginning the day.",
+    "traducido": true,
+    "ingles_motor": "A calm lake reflects a sky golden the day.",
+    "quitadas": [
+      "when",
+      "beginning"
+    ],
+    "error_motor": "",
+    "texto": "Un lago tranquilo refleja un cielo dorado al comenzar el día."
+  },
+  {
+    "id": "video-274",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The light of the sunrise goes in among tall trees and lights up the green lawn.",
+    "traducido": true,
+    "ingles_motor": "The light of the sunrise in among tall trees and lights up the green lawn.",
+    "quitadas": [
+      "goes"
+    ],
+    "error_motor": "",
+    "texto": "La luz del amanecer entra entre altos árboles y alumbra el césped verde."
+  },
+  {
+    "id": "video-275",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The first sunlight lights the crests of some dunes of golden sand.",
+    "traducido": true,
+    "ingles_motor": "The sunlight lights the crests of some dunes of golden sand.",
+    "quitadas": [
+      "first"
+    ],
+    "error_motor": "",
+    "texto": "La primera luz del sol ilumina las crestas de unas dunas de arena dorada."
+  },
+  {
+    "id": "video-276",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A meadow with drops of water shines under a sky pink at sunrise.",
+    "traducido": true,
+    "ingles_motor": "A meadow with of water under a sky pink at sunrise.",
+    "quitadas": [
+      "drops",
+      "shines"
+    ],
+    "error_motor": "",
+    "texto": "Una pradera con gotas de agua brilla bajo un cielo rosado al amanecer."
+  },
+  {
+    "id": "video-277",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A river reflects the sun of the morning while it crosses a green valley.",
+    "traducido": true,
+    "ingles_motor": "A river reflects the sun of the morning while it a green valley.",
+    "quitadas": [
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "Un río refleja el sol de la mañana mientras atraviesa un valle verde."
+  },
+  {
+    "id": "video-278",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sun appears behind the palms of a small island of white sand.",
+    "traducido": true,
+    "ingles_motor": "The sun behind the palms of a small island of white sand.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "El sol aparece detrás de las palmas de una pequeña isla de arena blanca."
+  },
+  {
+    "id": "video-279",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The pink light of the sunrise lights the water of a waterfall among rocks.",
+    "traducido": true,
+    "ingles_motor": "The pink light of the sunrise lights the water of a waterfall among rocks.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "La luz rosada del amanecer ilumina el agua de una cascada entre rocas."
+  },
+  {
+    "id": "video-280",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky golden appears behind mountains of peaks dark and soft clouds.",
+    "traducido": true,
+    "ingles_motor": "A sky golden behind mountains of peaks dark and soft clouds.",
+    "quitadas": [
+      "appears"
+    ],
+    "error_motor": "",
+    "texto": "Un cielo dorado aparece detrás de montañas de cumbres oscuras y nubes suaves."
+  },
+  {
+    "id": "video-281",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A forest of green trees lit by the sun at sunrise.",
+    "traducido": true,
+    "ingles_motor": "A forest of green trees lit by the sun at sunrise.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un bosque de árboles verdes iluminado por el sol al amanecer."
+  },
+  {
+    "id": "video-282",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A landscape of white snow takes golden tones with the first daylight.",
+    "traducido": true,
+    "ingles_motor": "A landscape of white snow golden tones with the daylight.",
+    "quitadas": [
+      "takes",
+      "first"
+    ],
+    "error_motor": "",
+    "texto": "Un paisaje de nieve blanca toma tonos dorados con la primera luz del día."
+  },
+  {
+    "id": "video-283",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "White and pink flowers light  under a sky clear at sunrise.",
+    "traducido": true,
+    "ingles_motor": "White and pink flowers light under a sky clear at sunrise.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Flores blancas y rosadas se iluminan bajo un cielo claro al amanecer."
+  },
+  {
+    "id": "video-284",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sun appears behind green hills and forms long shadows on the lawn.",
+    "traducido": true,
+    "ingles_motor": "The sun behind green hills and long shadows on the lawn.",
+    "quitadas": [
+      "appears",
+      "forms"
+    ],
+    "error_motor": "",
+    "texto": "El sol aparece detrás de colinas verdes y forma sombras largas sobre el césped."
+  },
+  {
+    "id": "video-285",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A sky of pink clouds lights small lakes among the rocks of a beach.",
+    "traducido": true,
+    "ingles_motor": "A sky of pink clouds lights small lakes among the rocks of a beach.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un cielo de nubes rosadas ilumina pequeños lagos entre las rocas de una playa."
+  },
+  {
+    "id": "video-286",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sun goes down on the ocean and dyes of small orange waves near of the beach.",
+    "traducido": true,
+    "ingles_motor": "The sun down on the ocean and of small orange waves near of the beach.",
+    "quitadas": [
+      "goes",
+      "dyes"
+    ],
+    "error_motor": "",
+    "texto": "El sol baja sobre el océano y tiñe de naranja pequeñas olas cerca de la playa."
+  },
+  {
+    "id": "video-287",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The golden light of the evening lights tall mountains and a valley of green lawn.",
+    "traducido": true,
+    "ingles_motor": "The golden light of the lights tall mountains and a valley of green lawn.",
+    "quitadas": [
+      "evening"
+    ],
+    "error_motor": "",
+    "texto": "La luz dorada de la tarde ilumina montañas altas y un valle de césped verde."
+  },
+  {
+    "id": "video-288",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A calm lake reflects red clouds and dark trees when falling the evening.",
+    "traducido": true,
+    "ingles_motor": "A calm lake reflects red clouds and dark trees falling the.",
+    "quitadas": [
+      "when",
+      "evening"
+    ],
+    "error_motor": "",
+    "texto": "Un lago tranquilo refleja nubes rojas y árboles oscuros al caer la tarde."
+  },
+  {
+    "id": "video-289",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The last rays of the sun cross a forest of yellow and red leaves.",
+    "traducido": true,
+    "ingles_motor": "The rays of the sun cross a forest of yellow and red leaves.",
+    "quitadas": [
+      "last"
+    ],
+    "error_motor": "",
+    "texto": "Los últimos rayos del sol atraviesan un bosque de hojas amarillas y rojas."
+  },
+  {
+    "id": "video-290",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The low sun creates long shadows on some dunes of white sand.",
+    "traducido": true,
+    "ingles_motor": "The low sun long shadows on some dunes of white sand.",
+    "quitadas": [
+      "creates"
+    ],
+    "error_motor": "",
+    "texto": "El sol bajo crea largas sombras sobre unas dunas de arena blanca."
+  },
+  {
+    "id": "video-291",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A field of golden lawn moves  under an orange horizon when falling the evening.",
+    "traducido": true,
+    "ingles_motor": "A field of golden lawn under an orange horizon falling the.",
+    "quitadas": [
+      "moves",
+      "when",
+      "evening"
+    ],
+    "error_motor": "",
+    "texto": "Un campo de césped dorado se mueve bajo un horizonte naranja al caer la tarde."
+  },
+  {
+    "id": "video-292",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A brilliant river crosses dark hills under a sky pink at sunset.",
+    "traducido": true,
+    "ingles_motor": "A river dark hills under a sky pink at sunset.",
+    "quitadas": [
+      "brilliant",
+      "crosses"
+    ],
+    "error_motor": "",
+    "texto": "Un río brillante atraviesa colinas oscuras bajo un cielo rosado al atardecer."
+  },
+  {
+    "id": "video-293",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The sun goes down behind an island of palms surrounded of golden water.",
+    "traducido": true,
+    "ingles_motor": "The sun down behind an island of palms surrounded of golden water.",
+    "quitadas": [
+      "goes"
+    ],
+    "error_motor": "",
+    "texto": "El sol baja detrás de una isla de palmas rodeada de agua dorada."
+  },
+  {
+    "id": "video-294",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The golden light of the sunset lights a waterfall of clear water and dark rocks.",
+    "traducido": true,
+    "ingles_motor": "The golden light of the sunset lights a waterfall of clear water and dark rocks.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "La luz dorada del atardecer ilumina una cascada de agua clara y rocas oscuras."
+  },
+  {
+    "id": "video-295",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A white cliff receives pink light beside a blue ocean of small waves.",
+    "traducido": true,
+    "ingles_motor": "A white cliff pink light beside a blue ocean of small waves.",
+    "quitadas": [
+      "receives"
+    ],
+    "error_motor": "",
+    "texto": "Un acantilado blanco recibe luz rosada junto a un océano azul de olas pequeñas."
+  },
+  {
+    "id": "video-296",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "Yellow flowers shine with the last rays of sun in a green meadow.",
+    "traducido": true,
+    "ingles_motor": "Yellow flowers with the rays of sun in a green meadow.",
+    "quitadas": [
+      "shine",
+      "last"
+    ],
+    "error_motor": "",
+    "texto": "Flores amarillas brillan con los últimos rayos de sol en una pradera verde."
+  },
+  {
+    "id": "video-297",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The snow of a mountain has shadows of purple colour under a sky pink at sunset.",
+    "traducido": true,
+    "ingles_motor": "The snow of a mountain shadows of purple under a sky pink at sunset.",
+    "quitadas": [
+      "has",
+      "colour"
+    ],
+    "error_motor": "",
+    "texto": "La nieve de una montaña tiene sombras de color púrpura bajo un cielo rosado al atardecer."
+  },
+  {
+    "id": "video-298",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "The dark leaves of some palms  recortan on a sky orange and red.",
+    "traducido": true,
+    "ingles_motor": "The dark leaves of some palms on a sky orange and red.",
+    "quitadas": [
+      "recortan"
+    ],
+    "error_motor": "",
+    "texto": "Las hojas oscuras de unas palmas se recortan sobre un cielo naranja y rojo."
+  },
+  {
+    "id": "video-299",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A green valley among mountains at sunset, with a sky orange and golden clouds.",
+    "traducido": true,
+    "ingles_motor": "A green valley among mountains at sunset, with a sky orange and golden clouds.",
+    "quitadas": [],
+    "error_motor": "",
+    "texto": "Un valle verde entre montañas al atardecer, con un cielo naranja y nubes doradas."
+  },
+  {
+    "id": "video-300",
+    "moderacion": {
+      "ok": true
+    },
+    "ingles": "A band of pink light reflects  on the calm water of a lake among mountains.",
+    "traducido": true,
+    "ingles_motor": "A of pink light reflects on the calm water of a lake among mountains.",
+    "quitadas": [
+      "band"
+    ],
+    "error_motor": "",
+    "texto": "Una franja de luz rosada se refleja sobre el agua tranquila de un lago entre montañas."
+  }
+]

@@ -7,6 +7,7 @@ import { Toast } from './ui/Toast.jsx';
 import { yo } from './ui/tareas.js';
 
 const Inicio = lazy(() => import('./pantallas/Inicio.jsx'));
+const Ideas = lazy(() => import('./pantallas/Ideas.jsx'));
 const Categoria = lazy(() => import('./pantallas/Categoria.jsx'));
 const Describir = lazy(() => import('./pantallas/Describir.jsx'));
 const Esperando = lazy(() => import('./pantallas/Esperando.jsx'));
@@ -28,6 +29,7 @@ export function App() {
           {S.sinSesion ? <Sesion entrar={S.sinSesion.entrar} /> : (
             <Router>
               <Route path="/pandora/" component={Inicio} />
+              <Route path="/pandora/ideas" component={Ideas} />
               <Route path="/pandora/categoria" component={Categoria} />
               <Route path="/pandora/describir" component={Describir} />
               <Route path="/pandora/espera/:id" component={Esperando} />

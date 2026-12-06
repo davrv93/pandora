@@ -10,6 +10,7 @@ import { useStore, set } from '../estado.js';
 import { TIPOS } from '../ui/textos.js';
 import { yo } from '../ui/tareas.js';
 import { momento } from '../ui/mov.js';
+import '../ideas/acceso.css';
 
 const Logo = () => (
   <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5.5 15.5h21V25a3 3 0 0 1-3 3h-15a3 3 0 0 1-3-3z" fill="#6A52E0" stroke="#24162F" stroke-width="2" stroke-linejoin="round"/><path d="M4.5 15.5l.9-5a3 3 0 0 1 3-2.5h15.2a3 3 0 0 1 3 2.5l.9 5z" fill="#8F7CF5" stroke="#24162F" stroke-width="2" stroke-linejoin="round"/><path d="M16 19.4l.9 1.9 1.9.9-1.9.9-.9 1.9-.9-1.9-1.9-.9 1.9-.9z" fill="#FFF6D6"/></svg>
@@ -84,6 +85,7 @@ export default function Inicio() {
           </li>
         ))}
       </ul>
+      <button type="button" class="ideas-acceso" onClick={() => route(ruta('ideas'))}><span><b>Explorar ideas de video</b><small>300 descripciones para empezar</small></span><Ic n="der" /></button>
       {cupo ? (
         <p class="cupo">
           <span class="barra-c" aria-hidden="true"><i style={{ width: Math.min(100, (cupo.usados / cupo.limite) * 100) + '%' }} /></span>
