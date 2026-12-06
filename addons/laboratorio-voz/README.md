@@ -5,7 +5,7 @@ Texto a voz con Qwen3-TTS corriendo en tu propia Mac, en español e inglés. Tie
 | Modo | Modelo | Qué hace |
 |---|---|---|
 | Describir voz | 1.7B VoiceDesign | Escribes cómo suena la voz («mujer peruana de unos 30 años, voz cálida») y la inventa. |
-| Clonar mi voz | 0.6B Base | Te grabas leyendo una frase (3 a 25 s) y habla con tu voz. La grabación no se guarda. |
+| Clonar mi voz | 1.7B Base (o 0.6B) | Te grabas o subes un audio o video (mp3, ogg, m4a, wav, mp4…) y habla con tu voz. Del archivo se elige solo el mejor tramo de ~12 s y se transcribe. Nada se guarda. |
 | Voces listas | 1.7B o 0.6B CustomVoice | Nueve voces fijas, con un estilo opcional: alegre, serio, susurro… |
 
 ## Requisitos
@@ -61,6 +61,7 @@ Genera una voz a la vez y deja hasta 4 pedidos en espera. Al quinto responde 429
 ## API
 
 - `GET /api/estado`: qué modelos hay, el avance de las descargas y la lista de voces.
+- `POST /api/referencia`: recibe `{"audio": "<archivo en base64>", "idioma": "es"}` (y opcional `inicio`/`fin` en segundos) y devuelve el tramo listo para clonar (`referencia`), su transcripción (`texto`), `inicio`, `fin`, `total` y `picos` para dibujar la onda. Acepta cualquier formato que lea ffmpeg, hasta ~45 MB.
 - `POST /api/generar`: recibe JSON y devuelve `audio/wav`. Las cabeceras `X-Duracion`, `X-Tiempo` y `X-Carga` traen la duración del audio, el tiempo que tardó y el tiempo de espera.
 
 ```json

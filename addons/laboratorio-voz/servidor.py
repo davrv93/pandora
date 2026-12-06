@@ -27,14 +27,16 @@ os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 
 AQUI = Path(__file__).parent
 PUERTO = int(os.environ.get("PUERTO", "18820"))
-INACTIVO_S = 10 * 60          # descarga el modelo tras 10 min sin uso
+INACTIVO_S = 5 * 60           # descarga el modelo tras 5 min sin uso
 MAX_TEXTO = 800
 MAX_DESCRIPCION = 400
 MAX_COLA = int(os.environ.get("MAX_COLA", "4"))   # peticiones esperando a la vez; la quinta recibe 429
 
 MODELOS = {
     "describir": AQUI / "modelos" / "1.7B-VoiceDesign",
-    "clonar": AQUI / "modelos" / "0.6B-Base",
+    # «Clonar»: el 1.7B Base si está (copia mejor el timbre); si no, el 0.6B.
+    "clonar": next((r for r in (AQUI / "modelos" / "1.7B-Base", AQUI / "modelos" / "0.6B-Base")
+                    if (r / "model.safetensors").exists()), AQUI / "modelos" / "0.6B-Base"),
     # «Voces listas»: el 0.6B si se bajó; si no, el 1.7B CustomVoice que ya trae JM VideoGen.
     "voces": next((r for r in (AQUI / "modelos" / "0.6B-CustomVoice",
                                Path.home() / "Downloads/wan-cpu-4gb/voz/modelos/mlx-1.7B")
@@ -58,7 +60,7 @@ def _instalado(modo):
         and (r / "speech_tokenizer" / "model.safetensors").exists()
 
 
-ESPERADO_MB = {"describir": 2390, "clonar": 1305, "voces": 1310}   # pesos sin tokenizador
+ESPERADO_MB = {"describir": 2390, "clonar": 1305, "voces": 1310}   # el 1.7B Base pesa 2417   # pesos sin tokenizador
 
 
 def _avance(modo):
@@ -75,10 +77,32 @@ def _modelo(modo):
     if modo not in _cargados:
         if not _instalado(modo):
             raise LookupError("Ese modelo aún no está instalado. Corre bajar_modelos.py.")
+        # Un solo modelo en memoria: con los tres cargados el proceso llegó a 15 GB y llenó el swap.
+        for otro in list(_cargados):
+            del _cargados[otro]
+        _libera()
         from mlx_audio.tts.utils import load_model
         _cargados[modo] = load_model(str(MODELOS[modo]))
     _ultimo_uso[modo] = time.time()
     return _cargados[modo]
+
+
+def _libera():
+    gc.collect()
+    try:
+        import mlx.core as mx
+        mx.clear_cache()
+    except Exception:
+        pass
+
+
+def _limita_cache():
+    """El caché de MLX crece sin tope entre generaciones; se limita a 512 MB."""
+    try:
+        import mlx.core as mx
+        (getattr(mx, "set_cache_limit", None) or mx.metal.set_cache_limit)(512 * 1024 * 1024)
+    except Exception as e:  # noqa: BLE001
+        print("sin límite de caché MLX:", e, flush=True)
 
 
 def _descargar_inactivos():
@@ -224,6 +248,133 @@ def compacta_silencios(audio, sr, umbral=0.006, max_s=0.6, deja_s=0.35, borde_s=
     return np.concatenate(trozos).astype(np.float32)
 
 
+def ajusta(audio, sr, velocidad=1.0, tono=0.0):
+    """Velocidad sin cambiar el tono (atempo) y tono en semitonos sin cambiar la duración (asetrate+atempo)."""
+    import subprocess
+    import numpy as np
+    if abs(velocidad - 1) < 0.01 and abs(tono) < 0.05:
+        return audio
+    f = 2 ** (tono / 12)
+    tempo = velocidad / f                       # asetrate acelera f veces; atempo lo compensa
+    cadena = [f"asetrate={int(sr * f)}", f"aresample={sr}"] if abs(tono) >= 0.05 else []
+    while tempo > 2.0:
+        cadena.append("atempo=2.0"); tempo /= 2.0
+    while tempo < 0.5:
+        cadena.append("atempo=0.5"); tempo /= 0.5
+    cadena.append(f"atempo={tempo:.4f}")
+    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "pipe:0",
+                        "-af", ",".join(cadena), "-f", "f32le", "-ar", str(sr), "-ac", "1", "pipe:1"],
+                       input=audio.astype(np.float32).tobytes(), capture_output=True)
+    if r.returncode != 0:
+        raise RuntimeError("No se pudo ajustar velocidad o tono.")
+    return np.frombuffer(r.stdout, dtype=np.float32)
+
+
+def intro_arpa(sr=24000, semilla=7):
+    """Glissando de arpa sintetizado (Karplus-Strong) que termina en un acorde: ~2,4 s."""
+    import numpy as np
+    rng = np.random.default_rng(semilla)
+    base = 146.83                                           # re3
+    pasos = [0, 2, 4, 7, 9, 12, 14, 16, 19, 21, 24, 26, 28]  # pentatónica mayor, dos octavas
+    total = int(sr * 2.6)
+    out = np.zeros(total, dtype=np.float64)
+    for k, st in enumerate(pasos):
+        f = base * 2 ** (st / 12)
+        n = int(sr / f)
+        buf = rng.uniform(-1, 1, n)
+        inicio = int(sr * 0.065 * k)
+        largo = total - inicio
+        cuerda = np.empty(largo)
+        decae = 0.996 if k < len(pasos) - 3 else 0.9985     # las últimas notas suenan más
+        for i in range(largo):                              # Karplus-Strong
+            cuerda[i] = buf[i % n]
+            buf[i % n] = decae * 0.5 * (buf[i % n] + buf[(i + 1) % n])
+        cuerda *= 0.55 + 0.45 * (k / len(pasos))
+        out[inicio:] += cuerda
+    for retraso, g in ((0.031, 0.35), (0.047, 0.25), (0.071, 0.18)):   # brillo de sala
+        d = int(sr * retraso)
+        out[d:] += g * out[:-d]
+    out *= np.minimum(1, np.linspace(1.6, 0, total))       # se apaga al final
+    out /= np.abs(out).max() / 0.6
+    return out.astype(np.float32)
+
+
+WHISPER = Path.home() / ".cache/hyperframes/whisper/models/ggml-small.bin"
+MAX_AUDIO_SUBIDO = 60_000_000       # base64 de un audio o video de hasta ~45 MB
+
+
+def preparar_referencia(d):
+    """Audio o video de cualquier duración -> el mejor tramo de ~12 s, normalizado y transcrito.
+
+    Si llegan `inicio` y `fin` (segundos), usa ese tramo en vez de elegirlo solo."""
+    import subprocess
+    import numpy as np
+    import soundfile as sf
+    try:
+        crudo = base64.b64decode(d.get("audio") or "", validate=True)
+    except Exception:
+        raise ValueError("El archivo llegó dañado.")
+    if len(crudo) < 1000:
+        raise ValueError("Sube un audio o un video con voz.")
+    with tempfile.NamedTemporaryFile(suffix=".bin") as f:
+        f.write(crudo)
+        f.flush()
+        r = subprocess.run(["ffmpeg", "-v", "error", "-i", f.name, "-t", "600", "-vn", "-ac", "1", "-ar", "24000",
+                            "-f", "f32le", "pipe:1"], capture_output=True)
+    if r.returncode != 0 or not r.stdout:
+        raise ValueError("No pude leer ese archivo. Prueba con mp3, m4a, wav, ogg o mp4.")
+    sr = 24000
+    audio = np.frombuffer(r.stdout, dtype=np.float32)
+    total = len(audio) / sr
+    if total < 3:
+        raise ValueError("El audio dura menos de 3 segundos.")
+    v = int(sr * 0.02)
+    n = len(audio) // v
+    rms = np.sqrt(np.mean(audio[: n * v].reshape(n, v) ** 2, axis=1))
+    umbral = max(0.008, float(np.percentile(rms, 30)) * 1.5)
+    voz = rms > umbral
+    if d.get("inicio") is not None and d.get("fin") is not None:
+        a, b = max(0.0, float(d["inicio"])), min(total, float(d["fin"]))
+        if not 3 <= b - a <= 25:
+            raise ValueError("El tramo debe durar entre 3 y 25 segundos.")
+    else:
+        largo = min(12.0, total)
+        w = int(largo / 0.02)
+        paso = 25                                             # cada 0,5 s
+        acum = np.concatenate([[0], np.cumsum(voz)])
+        mejor = max(range(0, max(1, n - w + 1), paso), key=lambda i: acum[i + w] - acum[i])
+        # Bordes en un silencio cercano (hasta 1 s), para no cortar palabras.
+        ini, fin = mejor, min(n, mejor + w)
+        for _ in range(50):
+            if ini == 0 or not voz[ini]:
+                break
+            ini -= 1
+        for _ in range(50):
+            if fin >= n or not voz[fin - 1]:
+                break
+            fin += 1
+        a, b = ini * 0.02, fin * 0.02
+    tramo = audio[int(a * sr): int(b * sr)].copy()
+    pico = float(np.abs(tramo).max()) or 1.0
+    tramo *= min(3.0, 0.9 / pico)
+    buf = io.BytesIO()
+    sf.write(buf, tramo, sr, format="WAV", subtype="PCM_16")
+    wav = buf.getvalue()
+    texto = ""
+    if WHISPER.exists():
+        idioma = {"es": "es", "en": "en"}.get(d.get("idioma"), "auto")
+        with tempfile.NamedTemporaryFile(suffix=".wav") as f:
+            f.write(wav)
+            f.flush()
+            t = subprocess.run(["whisper-cli", "-m", str(WHISPER), "-l", idioma, "-f", f.name, "-nt"],
+                               capture_output=True, text=True)
+        texto = " ".join(t.stdout.split())
+    k = max(1, n // 120)                                     # 120 picos del audio completo para dibujarlo
+    picos = [round(float(rms[i:i + k].max()), 4) for i in range(0, n, k)][:120]
+    return {"referencia": base64.b64encode(wav).decode(), "texto": texto, "inicio": round(a, 2),
+            "fin": round(b, 2), "total": round(total, 2), "picos": picos}
+
+
 def generar(d):
     import mlx.core as mx
     import numpy as np
@@ -318,11 +469,18 @@ def generar(d):
                 if otro is not None and (audio is None or len(otro) < len(audio)):
                     audio, sr = otro, sr2
             _ultimo_uso[modo] = time.time()
+            _libera()
     finally:
         if kw.get("ref_audio"):
             os.unlink(kw["ref_audio"])
     if audio is None:
         raise RuntimeError("El modelo no devolvió audio.")
+    # Ajustes por escena: duración objetivo (manda sobre la velocidad), velocidad y tono.
+    velocidad = min(1.4, max(0.7, float(d.get("velocidad") or 1)))
+    if d.get("duracion_objetivo"):
+        velocidad = min(1.4, max(0.7, (len(audio) / sr) / max(0.5, float(d["duracion_objetivo"]))))
+    tono = min(4.0, max(-4.0, float(d.get("tono") or 0)))
+    audio = ajusta(audio, sr, velocidad, tono)
     buf = io.BytesIO()
     sf.write(buf, audio, sr, format="WAV", subtype="PCM_16")
     return buf.getvalue(), len(audio) / sr, time.time() - t0, cargado_en
@@ -384,18 +542,45 @@ class Manejador(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(cuerpo)
             return
+        if ruta == "/api/intro":
+            import soundfile as sf
+            buf = io.BytesIO()
+            sf.write(buf, intro_arpa(), 24000, format="WAV", subtype="PCM_16")
+            cuerpo = buf.getvalue()
+            self.send_response(200)
+            self._cors()
+            self.send_header("Content-Type", "audio/wav")
+            self.send_header("Content-Length", str(len(cuerpo)))
+            self.send_header("Cache-Control", "public, max-age=86400")
+            self.end_headers()
+            self.wfile.write(cuerpo)
+            return
         if ruta == "/api/estado":
             return self._json(200, {
                 "modelos": {m: {"instalado": _instalado(m), "cargado": m in _cargados, "avance": _avance(m)} for m in MODELOS},
                 "voces": voces(),
                 "tamanos": {m: ("1.7B" if "1.7B" in str(r) else "0.6B") for m, r in MODELOS.items()},
+                "clon_1_7b_descargando": not (AQUI / "modelos/1.7B-Base/model.safetensors").exists()
+                                          and (AQUI / "modelos/1.7B-Base").exists(),
                 "idiomas": list(IDIOMAS),
                 "limites": {"texto": MAX_TEXTO, "descripcion": MAX_DESCRIPCION},
             })
         self._json(404, {"error": "No existe."})
 
     def do_POST(self):
-        if urlparse(self.path).path != "/api/generar":
+        ruta = urlparse(self.path).path
+        if ruta == "/api/referencia":
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                if n > MAX_AUDIO_SUBIDO:
+                    return self._json(413, {"error": "El archivo es muy grande (máximo ~45 MB)."})
+                return self._json(200, preparar_referencia(json.loads(self.rfile.read(n) or b"{}")))
+            except ValueError as e:
+                return self._json(400, {"error": str(e)})
+            except Exception as e:  # noqa: BLE001
+                print("error referencia", repr(e), flush=True)
+                return self._json(500, {"error": "No pude preparar ese audio."})
+        if ruta != "/api/generar":
             return self._json(404, {"error": "No existe."})
         try:
             n = int(self.headers.get("Content-Length") or 0)
@@ -434,6 +619,7 @@ class Manejador(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
+    _limita_cache()
     threading.Thread(target=_descargar_inactivos, daemon=True).start()
     srv = ThreadingHTTPServer(("127.0.0.1", PUERTO), Manejador)
     print(f"Laboratorio de voz en http://127.0.0.1:{PUERTO}", flush=True)

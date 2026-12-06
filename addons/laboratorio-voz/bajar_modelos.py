@@ -22,6 +22,9 @@ MODELOS = [
     ("1.7B-VoiceDesign", "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-8bit"),
     ("0.6B-Base", "mlx-community/Qwen3-TTS-12Hz-0.6B-Base-8bit"),
 ]
+import sys  # noqa: E402
+if "--clon-1.7B" in sys.argv:   # clona mejor el timbre; ~2,4 GB más
+    MODELOS = [("1.7B-Base", "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-8bit")]
 if not (JMV / "config.json").exists():
     MODELOS.append(("0.6B-CustomVoice", "mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit"))
 

@@ -29,9 +29,9 @@
   <section class="tarjeta" id="tarjeta" aria-label="Crear audio">
     <div class="segmentos modos" role="group" aria-label="Modo">
       <span class="pastilla" aria-hidden="true"></span>
-      <button type="button" data-modo="describir" aria-pressed="true"><b>Describir voz</b><small data-sub="Inventa una voz">Inventa una voz</small><i class="baja" aria-hidden="true"></i></button>
-      <button type="button" data-modo="clonar" aria-pressed="false"><b>Clonar mi voz</b><small data-sub="Con tu grabación">Con tu grabación</small><i class="baja" aria-hidden="true"></i></button>
-      <button type="button" data-modo="voces" aria-pressed="false"><b>Voces listas</b><small data-sub="9 voces">9 voces</small><i class="baja" aria-hidden="true"></i></button>
+      <button type="button" data-modo="describir" aria-pressed="true"><b>Describir<span class="mas"> voz</span></b><small data-sub="Inventa una voz">Inventa una voz</small><i class="baja" aria-hidden="true"></i></button>
+      <button type="button" data-modo="clonar" aria-pressed="false"><b>Clonar<span class="mas"> mi voz</span></b><small data-sub="Con tu grabación">Con tu grabación</small><i class="baja" aria-hidden="true"></i></button>
+      <button type="button" data-modo="voces" aria-pressed="false"><b>Voces<span class="mas"> listas</span></b><small data-sub="9 voces">9 voces</small><i class="baja" aria-hidden="true"></i></button>
     </div>
 
     <div class="panel" id="panel">
@@ -49,21 +49,23 @@
 
       <div class="campo oculto" id="campo-clonar">
         <div class="fila-rotulo"><label for="ref-texto">Lee esto en voz alta</label><span class="cuenta">o escribe lo que dice tu audio</span></div>
+        <div class="chips animos" id="animos" role="group" aria-label="Ánimo de la próxima toma">
+          <input type="text" id="animo-otro" class="animo-otro" placeholder="Otro ánimo" aria-label="Otro ánimo" maxlength="24" autocomplete="off">
+        </div>
         <textarea id="ref-texto" class="frase" rows="2"></textarea>
         <div class="grabadora" id="grabadora" data-grabando="false">
-          <button class="grabar" id="grabar" type="button" data-grabando="false"><span class="rec" aria-hidden="true"></span><span id="grabar-txt">Grabar</span></button>
+          <button class="grabar" id="grabar" type="button" data-grabando="false"><span class="rec" aria-hidden="true"></span><span id="grabar-txt">Grabar toma</span></button>
           <div class="nivel" aria-hidden="true"><i id="nivel"></i></div>
           <span class="crono" id="crono">0,0 s</span>
-          <button class="escuchar oculto" id="escuchar-ref" type="button" aria-label="Escuchar tu grabación">
-            <svg width="12" height="14" viewBox="0 0 14 16" fill="currentColor" aria-hidden="true"><path d="M2 1.5v13l11-6.5z"/></svg>
-          </button>
           <button class="subir" id="subir-btn" type="button">
             <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11V3M4.5 6.5 8 3l3.5 3.5M3 13.5h10"/></svg>
             Subir audio
           </button>
-          <input type="file" id="subir" accept="audio/*" class="oculto">
+          <input type="file" id="subir" accept="audio/*,video/*,.mp3,.ogg,.oga,.opus,.m4a,.aac,.wav,.flac,.webm,.mp4,.mov" class="oculto">
         </div>
-        <p class="nota">De 3 a 20&nbsp;s, en un lugar callado. Se detiene sola a los 20&nbsp;s.</p>
+        <p class="nota">Graba 10 a 15&nbsp;s en un lugar silencioso, a un palmo del micrófono, con tu tono normal.<br>Sube un audio o video donde hables tú solo, sin música. Elegimos el mejor tramo.</p>
+        <ul class="tomas oculto" id="tomas" aria-label="Tus tomas"></ul>
+        <datalist id="lista-animos"><option value="Neutra"><option value="Alegre"><option value="Seria"><option value="Susurro"></datalist>
         <label class="permiso"><input type="checkbox" id="permiso"><span class="caja-check" aria-hidden="true"><svg width="12" height="10" viewBox="0 0 12 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 5.5 4.5 8.5 10.5 1.5"/></svg></span><span>Es mi voz, o su dueño me dio permiso para clonarla.</span></label>
       </div>
 
@@ -75,16 +77,59 @@
       </div>
     </div>
 
-    <div class="campo">
-      <div class="fila-rotulo"><label for="texto">Texto</label><span class="cuenta" id="cuenta-texto"></span></div>
-      <textarea id="texto" rows="3" placeholder="Escribe lo que quieres que diga. Cada salto de línea es una pausa."></textarea>
-      <div class="chips" id="chips-texto" aria-label="Ejemplos de texto"></div>
+    <div class="campo" id="campo-texto">
+      <div class="fila-rotulo fila-vista">
+        <label for="texto" id="rotulo-texto">Texto</label>
+        <div class="segmentos vista" role="group" aria-label="Cómo armar el audio">
+          <span class="pastilla" aria-hidden="true"></span>
+          <button type="button" data-vista="una" aria-pressed="true">Una toma</button>
+          <button type="button" data-vista="escenas" aria-pressed="false">Por escenas</button>
+        </div>
+      </div>
+      <div id="vista-una" class="vista-cuerpo">
+        <textarea id="texto" rows="3" placeholder="Escribe lo que quieres que diga. Cada salto de línea es una pausa."></textarea>
+        <div class="fila-chips"><div class="chips" id="chips-texto" aria-label="Ejemplos de texto"></div><span class="cuenta" id="cuenta-texto"></span></div>
+      </div>
+      <div id="vista-escenas" class="vista-cuerpo oculto">
+        <ol class="escenas" id="escenas" aria-label="Escenas"></ol>
+        <div class="escenas-acciones">
+          <button class="subir" id="anadir-escena" type="button">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+            Añadir escena
+          </button>
+          <button class="subir" id="pegar-btn" type="button" aria-expanded="false" aria-controls="pegar">
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3" width="9" height="11" rx="2"/><path d="M6 3V2.2h4V3M6 7h4M6 10h3"/></svg>
+            Pegar guion
+          </button>
+          <span class="cuenta" id="cuenta-escenas"></span>
+        </div>
+        <div class="pegar oculto" id="pegar">
+          <label for="guion">Pega el guion. Una línea en blanco separa cada escena.</label>
+          <textarea id="guion" rows="5" placeholder="Primera escena.&#10;&#10;Segunda escena.&#10;&#10;Tercera escena."></textarea>
+          <div class="pegar-botones">
+            <button class="secundario" id="dividir" type="button">Dividir en escenas</button>
+            <button class="enlace" id="cancelar-pegar" type="button">Cancelar</button>
+            <span class="cuenta">Reemplaza las escenas actuales</span>
+          </div>
+        </div>
+        <div class="linea" id="linea">
+          <div class="fila-rotulo"><span class="rotulo">Línea de tiempo</span><span class="total" id="total" data-total="0">0:00</span></div>
+          <div class="barra-tiempo" id="barra-tiempo"><div class="segs" id="segs"></div><i class="cabezal oculto" id="cabezal" aria-hidden="true"></i></div>
+        </div>
+      </div>
+      <p class="nota-idioma oculto" id="nota-idioma"><span id="nota-idioma-txt"></span> <button type="button" class="enlace" id="cambiar-idioma"></button></p>
     </div>
 
     <div class="pie">
-      <p class="aviso" id="aviso" aria-live="polite"><span class="atajo" id="atajo"><kbd id="tecla">⌘</kbd><kbd>Enter</kbd> también genera</span></p>
-      <button class="primario" id="generar" type="button">Generar audio</button>
+      <div class="intro-caja">
+        <button type="button" class="interruptor" id="intro" role="switch" aria-checked="false"><span class="riel" aria-hidden="true"><span class="perilla"></span></span>Intro de arpa</button>
+        <button type="button" class="escuchar chico" id="oir-intro" aria-label="Escuchar la intro de arpa" title="Escuchar la intro">
+          <svg width="11" height="13" viewBox="0 0 14 16" fill="currentColor" aria-hidden="true"><path d="M2.5 1.8v12.4c0 .6.6.9 1.1.6l9.6-6.2c.5-.3.5-.9 0-1.2L3.6 1.2c-.5-.3-1.1 0-1.1.6z"/></svg>
+        </button>
+      </div>
+      <button class="primario" id="generar" type="button" aria-keyshortcuts="Meta+Enter Control+Enter">Generar audio</button>
     </div>
+    <p class="aviso" id="aviso" aria-live="polite"><span class="atajo" id="atajo"><kbd id="tecla">⌘</kbd><kbd>Enter</kbd> también genera</span></p>
 
     <div class="resultado oculto" id="resultado">
       <div class="reproductor" id="reproductor">
@@ -110,7 +155,7 @@
   </section>
 
   <section class="historial oculto" id="historial" aria-labelledby="titulo-historial">
-    <h2 id="titulo-historial">En esta sesión</h2>
+    <div class="historial-cabeza"><h2 id="titulo-historial">En esta sesión</h2><span class="cuenta" id="cuenta-historial"></span></div>
     <ol id="lista"></ol>
   </section>
 </main>
