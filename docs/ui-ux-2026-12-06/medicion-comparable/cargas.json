@@ -1,0 +1,323 @@
+{
+  "conditions": {
+    "viewport": "390×844 táctil",
+    "deviceMemory": 4,
+    "cores": 4,
+    "cpu": 4,
+    "gpu": "SwiftShader",
+    "network": "1.6Mbps,150ms",
+    "httpCache": false,
+    "method": "3 navegaciones alternadas por versión, 5 segundos de observación tras navegación; API simulada explícita"
+  },
+  "runs": [
+    {
+      "phase": "original",
+      "run": 1,
+      "fcp_ms": 884,
+      "lcp_ms": 884,
+      "longtasks": [],
+      "bytes_transfer": 73412,
+      "resources": [
+        {
+          "name": "index-B7Iw0Xgo.js",
+          "bytes": 17359
+        },
+        {
+          "name": "index-d4JZPSPQ.css",
+          "bytes": 6493
+        },
+        {
+          "name": "simulado-VRCK-0eQ.js",
+          "bytes": 5225
+        },
+        {
+          "name": "favicon.ico",
+          "bytes": 414
+        },
+        {
+          "name": "Inicio-DTSLpZEh.js",
+          "bytes": 2088
+        },
+        {
+          "name": "Pantalla-BuluQbAc.js",
+          "bytes": 1329
+        },
+        {
+          "name": "modulos-D1cq9o5L.js",
+          "bytes": 2191
+        },
+        {
+          "name": "Mime-D78Ze2-q.js",
+          "bytes": 5146
+        },
+        {
+          "name": "movimiento-Dm0xqEwi.js",
+          "bytes": 588
+        },
+        {
+          "name": "gsap-BsfVyYNe.js",
+          "bytes": 27426
+        },
+        {
+          "name": "animar-DzBqar54.js",
+          "bytes": 5153
+        }
+      ]
+    },
+    {
+      "phase": "final",
+      "run": 1,
+      "fcp_ms": 880,
+      "lcp_ms": 888,
+      "longtasks": [],
+      "bytes_transfer": 74524,
+      "resources": [
+        {
+          "name": "index-BB3S4MtN.js",
+          "bytes": 17911
+        },
+        {
+          "name": "index-BLQxXb3_.css",
+          "bytes": 6929
+        },
+        {
+          "name": "simulado-BDlE3MUE.js",
+          "bytes": 5224
+        },
+        {
+          "name": "favicon.ico",
+          "bytes": 414
+        },
+        {
+          "name": "Inicio-C8nCbC9r.js",
+          "bytes": 2189
+        },
+        {
+          "name": "Pantalla-BXvWqjyq.js",
+          "bytes": 1349
+        },
+        {
+          "name": "modulos-GOzycHsd.js",
+          "bytes": 2191
+        },
+        {
+          "name": "Mime-cBHQQhMr.js",
+          "bytes": 5197
+        },
+        {
+          "name": "movimiento-1KHenaDP.js",
+          "bytes": 541
+        },
+        {
+          "name": "gsap-BsfVyYNe.js",
+          "bytes": 27426
+        },
+        {
+          "name": "animar-DzBqar54.js",
+          "bytes": 5153
+        }
+      ]
+    },
+    {
+      "phase": "original",
+      "run": 2,
+      "fcp_ms": 832,
+      "lcp_ms": 836,
+      "longtasks": [],
+      "bytes_transfer": 72998,
+      "resources": [
+        {
+          "name": "index-B7Iw0Xgo.js",
+          "bytes": 17359
+        },
+        {
+          "name": "index-d4JZPSPQ.css",
+          "bytes": 6493
+        },
+        {
+          "name": "simulado-VRCK-0eQ.js",
+          "bytes": 5225
+        },
+        {
+          "name": "Inicio-DTSLpZEh.js",
+          "bytes": 2088
+        },
+        {
+          "name": "Pantalla-BuluQbAc.js",
+          "bytes": 1329
+        },
+        {
+          "name": "modulos-D1cq9o5L.js",
+          "bytes": 2191
+        },
+        {
+          "name": "Mime-D78Ze2-q.js",
+          "bytes": 5146
+        },
+        {
+          "name": "movimiento-Dm0xqEwi.js",
+          "bytes": 588
+        },
+        {
+          "name": "gsap-BsfVyYNe.js",
+          "bytes": 27426
+        },
+        {
+          "name": "animar-DzBqar54.js",
+          "bytes": 5153
+        }
+      ]
+    },
+    {
+      "phase": "final",
+      "run": 2,
+      "fcp_ms": 864,
+      "lcp_ms": 864,
+      "longtasks": [],
+      "bytes_transfer": 74110,
+      "resources": [
+        {
+          "name": "index-BB3S4MtN.js",
+          "bytes": 17911
+        },
+        {
+          "name": "index-BLQxXb3_.css",
+          "bytes": 6929
+        },
+        {
+          "name": "simulado-BDlE3MUE.js",
+          "bytes": 5224
+        },
+        {
+          "name": "Inicio-C8nCbC9r.js",
+          "bytes": 2189
+        },
+        {
+          "name": "Pantalla-BXvWqjyq.js",
+          "bytes": 1349
+        },
+        {
+          "name": "modulos-GOzycHsd.js",
+          "bytes": 2191
+        },
+        {
+          "name": "Mime-cBHQQhMr.js",
+          "bytes": 5197
+        },
+        {
+          "name": "movimiento-1KHenaDP.js",
+          "bytes": 541
+        },
+        {
+          "name": "gsap-BsfVyYNe.js",
+          "bytes": 27426
+        },
+        {
+          "name": "animar-DzBqar54.js",
+          "bytes": 5153
+        }
+      ]
+    },
+    {
+      "phase": "original",
+      "run": 3,
+      "fcp_ms": 864,
+      "lcp_ms": 868,
+      "longtasks": [],
+      "bytes_transfer": 72998,
+      "resources": [
+        {
+          "name": "index-B7Iw0Xgo.js",
+          "bytes": 17359
+        },
+        {
+          "name": "index-d4JZPSPQ.css",
+          "bytes": 6493
+        },
+        {
+          "name": "simulado-VRCK-0eQ.js",
+          "bytes": 5225
+        },
+        {
+          "name": "Inicio-DTSLpZEh.js",
+          "bytes": 2088
+        },
+        {
+          "name": "Pantalla-BuluQbAc.js",
+          "bytes": 1329
+        },
+        {
+          "name": "modulos-D1cq9o5L.js",
+          "bytes": 2191
+        },
+        {
+          "name": "Mime-D78Ze2-q.js",
+          "bytes": 5146
+        },
+        {
+          "name": "movimiento-Dm0xqEwi.js",
+          "bytes": 588
+        },
+        {
+          "name": "gsap-BsfVyYNe.js",
+          "bytes": 27426
+        },
+        {
+          "name": "animar-DzBqar54.js",
+          "bytes": 5153
+        }
+      ]
+    },
+    {
+      "phase": "final",
+      "run": 3,
+      "fcp_ms": 868,
+      "lcp_ms": 868,
+      "longtasks": [],
+      "bytes_transfer": 74110,
+      "resources": [
+        {
+          "name": "index-BB3S4MtN.js",
+          "bytes": 17911
+        },
+        {
+          "name": "index-BLQxXb3_.css",
+          "bytes": 6929
+        },
+        {
+          "name": "simulado-BDlE3MUE.js",
+          "bytes": 5224
+        },
+        {
+          "name": "Pantalla-BXvWqjyq.js",
+          "bytes": 1349
+        },
+        {
+          "name": "Inicio-C8nCbC9r.js",
+          "bytes": 2189
+        },
+        {
+          "name": "modulos-GOzycHsd.js",
+          "bytes": 2191
+        },
+        {
+          "name": "Mime-cBHQQhMr.js",
+          "bytes": 5197
+        },
+        {
+          "name": "movimiento-1KHenaDP.js",
+          "bytes": 541
+        },
+        {
+          "name": "gsap-BsfVyYNe.js",
+          "bytes": 27426
+        },
+        {
+          "name": "animar-DzBqar54.js",
+          "bytes": 5153
+        }
+      ]
+    }
+  ],
+  "logs": []
+}

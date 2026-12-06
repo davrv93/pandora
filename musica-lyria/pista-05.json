@@ -1,0 +1,9 @@
+{
+ "id": "pista-05",
+ "nombre": "Horizonte",
+ "prompt": "Gentle cinematic build with strings and soft piano, hopeful and uplifting, swelling to a warm finale, 90 BPM",
+ "modelo": "google/lyria-3-clip-preview",
+ "fuente": "Generada con Lyria 3 (Google) vía OpenRouter para JMD Learning",
+ "costo_usd": 0.04,
+ "fecha": "2026-12-06"
+}

@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pandora · prototipo visual</title>
+<meta name="theme-color" content="#F6F4FB">
+<script>
+(function(){var q=new URLSearchParams(location.search),s=q.get('pantalla'),t=q.get('tema'),d=document.documentElement;
+if(s>=1&&s<=5)d.dataset.solo=s;if(t)d.dataset.tema=t==='oscuro'?'oscuro':'claro';})();
+</script>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3.5"/><path d="M10.5 9.4v5.2l4.3-2.6z"/></symbol>
+  <symbol id="i-imagen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3.5"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M4 17l4.8-4.8 3.7 3.7 2.8-2.8L20 16.5"/></symbol>
+  <symbol id="i-animar" viewBox="0 0 24 24"><rect x="3" y="6" width="13" height="13" rx="3.5"/><circle cx="7.6" cy="10.4" r="1.2"/><path d="M4 17l3.6-3.6 2.6 2.6 2-2 2.2 2.2"/><path d="M19 8.6c1.2 2.2 1.2 4.8 0 7M21.6 6.4c2 3.6 2 7.6 0 11.2" /></symbol>
+  <symbol id="i-der" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-atras" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+  <symbol id="i-caret" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></symbol>
+  <symbol id="i-nube" viewBox="0 0 24 24"><path d="M7.5 18.5a4.5 4.5 0 0 1-.4-8.98 6 6 0 0 1 11.3 1.6 3.7 3.7 0 0 1-.9 7.38z"/></symbol>
+  <symbol id="i-editar" viewBox="0 0 24 24"><path d="M4 20h4L19.2 8.8a2.1 2.1 0 0 0-3-3L5 17z"/><path d="M14.5 7.5l3 3"/></symbol>
+  <symbol id="i-voz" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+  <symbol id="i-otra" viewBox="0 0 24 24"><path d="M19.5 11a7.5 7.5 0 1 0-2.2 5.6"/><path d="M19.5 5v6h-6"/></symbol>
+  <symbol id="i-ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M8 5L4 9l4 4M4 9h9a6 6 0 0 1 0 12h-3"/></symbol>
+  <symbol id="i-redo" viewBox="0 0 24 24"><path d="M16 5l4 4-4 4M20 9h-9a6 6 0 0 0 0 12h3"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8.5 5.5v13l10-6.5z" fill="currentColor"/></symbol>
+  <symbol id="i-pausa" viewBox="0 0 24 24"><rect x="6.5" y="5" width="3.6" height="14" rx="1.2" fill="currentColor"/><rect x="13.9" y="5" width="3.6" height="14" rx="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8.5v5M8.5 11h5"/></symbol>
+  <symbol id="i-dividir" viewBox="0 0 24 24"><path d="M12 3v18"/><rect x="3" y="7" width="6" height="10" rx="2"/><rect x="15" y="7" width="6" height="10" rx="2"/></symbol>
+  <symbol id="i-recortar" viewBox="0 0 24 24"><path d="M7 3v13a2 2 0 0 0 2 2h12M3 7h13a2 2 0 0 1 2 2v12"/></symbol>
+  <symbol id="i-velocidad" viewBox="0 0 24 24"><path d="M4.5 17a8.5 8.5 0 1 1 15 0"/><path d="M12 14l4-4"/><circle cx="12" cy="14.5" r="1.2"/></symbol>
+  <symbol id="i-volumen" viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6l-5 4z"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/></symbol>
+  <symbol id="i-filtros" viewBox="0 0 24 24"><circle cx="9" cy="9.5" r="5"/><circle cx="15" cy="9.5" r="5"/><circle cx="12" cy="15" r="5"/></symbol>
+  <symbol id="i-trans" viewBox="0 0 24 24"><rect x="3" y="6" width="11" height="12" rx="2.5"/><rect x="10" y="6" width="11" height="12" rx="2.5"/></symbol>
+  <symbol id="i-texto" viewBox="0 0 24 24"><path d="M5 7V5h14v2M12 5v14M9 19h6"/></symbol>
+  <symbol id="i-stickers" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.3 14a4.4 4.4 0 0 0 7.4 0"/><circle cx="9.2" cy="10" r=".6"/><circle cx="14.8" cy="10" r=".6"/></symbol>
+  <symbol id="i-musica" viewBox="0 0 24 24"><path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/></symbol>
+  <symbol id="i-formato" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2.5"/><path d="M10 7h4M10 17h4"/></symbol>
+  <g id="paisaje">
+    <rect width="180" height="320" fill="url(#h-cielo)"/>
+    <circle cx="122" cy="112" r="24" fill="#FFE2A6"/><circle cx="122" cy="112" r="38" fill="#FFE2A6" opacity=".35"/>
+    <g fill="#fff" opacity=".7"><ellipse cx="40" cy="70" rx="28" ry="7"/><ellipse cx="58" cy="62" rx="18" ry="6"/><ellipse cx="150" cy="168" rx="24" ry="5"/></g>
+    <path d="M0 200L34 158 60 184 100 138 148 188 180 168V250H0z" fill="#C3B8F3"/>
+    <path d="M0 226L48 178 90 218 136 172 180 214V270H0z" fill="#A395EE"/>
+    <path d="M0 262Q56 226 112 254T180 244V292H0z" fill="#6A52E0"/>
+    <rect y="268" width="180" height="52" fill="url(#h-lago)"/>
+    <g stroke="#fff" stroke-linecap="round" opacity=".5" stroke-width="2"><path d="M30 284h40M96 292h52M52 304h36M118 308h30"/></g>
+  </g>
+  <defs>
+    <linearGradient id="h-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE3EC"/><stop offset=".5" stop-color="#E6DDFA"/><stop offset="1" stop-color="#D3C8F7"/></linearGradient>
+    <linearGradient id="h-lago" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9BEF7"/><stop offset="1" stop-color="#8F7CF5"/></linearGradient>
+  </defs>
+</svg>
+
+<header class="tab-cab">
+  <h1>Pandora · prototipo visual</h1>
+  <p>Actividad E1-A3. Cinco pantallas de 360 × 740, datos falsos y sin servidor. Cada una también se abre sola con <code>?pantalla=1</code> a <code>5</code>.</p>
+</header>
+
+<main class="tablero">
+
+<!-- ===================== 1 · Inicio ===================== -->
+<figure class="dispositivo" id="d1"><div class="marco">
+<section class="pantalla" id="p1" data-n="1" aria-label="Inicio">
+  <header class="encabezado">
+    <div class="marca">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5.5 15.5h21V25a3 3 0 0 1-3 3h-15a3 3 0 0 1-3-3z" fill="#6A52E0" stroke="#24162F" stroke-width="2" stroke-linejoin="round"/><path d="M4.5 15.5l.9-5a3 3 0 0 1 3-2.5h15.2a3 3 0 0 1 3 2.5l.9 5z" fill="#8F7CF5" stroke="#24162F" stroke-width="2" stroke-linejoin="round"/><path d="M16 19.4l.9 1.9 1.9.9-1.9.9-.9 1.9-.9-1.9-1.9-.9 1.9-.9z" fill="#FFF6D6"/></svg>
+      Pandora
+    </div>
+    <button class="modo" type="button" data-modo aria-haspopup="dialog"></button>
+  </header>
+  <div class="contenido">
+    <div class="e-inicio">
+      <span class="plato" aria-hidden="true"></span>
+      <div class="caja" data-caja="inicio" aria-hidden="true"></div>
+      <span class="mime" data-mime="saludando" data-px="64"></span>
+    </div>
+    <h1 class="saludo">Hola. ¿Qué quieres crear hoy?</h1>
+    <ul class="lista">
+      <li><button class="fila" type="button" data-ir="2"><span class="ficha"><svg class="ic" aria-hidden="true"><use href="#i-video"/></svg></span><span class="txt"><b>Video desde texto</b><small>Una escena corta</small></span><svg class="ic" aria-hidden="true"><use href="#i-der"/></svg></button></li>
+      <li><button class="fila" type="button" data-ir="2"><span class="ficha"><svg class="ic" aria-hidden="true"><use href="#i-imagen"/></svg></span><span class="txt"><b>Imagen desde texto</b><small>Una imagen nueva</small></span><svg class="ic" aria-hidden="true"><use href="#i-der"/></svg></button></li>
+      <li><button class="fila" type="button" data-ir="2"><span class="ficha"><svg class="ic" aria-hidden="true"><use href="#i-animar"/></svg></span><span class="txt"><b>Animar una imagen</b><small>Dale movimiento a tu foto</small></span><svg class="ic" aria-hidden="true"><use href="#i-der"/></svg></button></li>
+    </ul>
+    <p class="vacio"><b>Tus piezas</b>Aún no tienes piezas. Lo que crees se guarda aquí.</p>
+  </div>
+</section>
+</div>
+<figcaption><b>1 · Inicio</b> <a href="?pantalla=1">Abrir sola</a> <button type="button" data-rep="1">Repetir</button></figcaption>
+</figure>
+
+<!-- ===================== 2 · Describir ===================== -->
+<figure class="dispositivo" id="d2"><div class="marco">
+<section class="pantalla" id="p2" data-n="2" aria-label="Describir">
+  <header class="encabezado">
+    <button class="atras" type="button" aria-label="Volver" data-ir="1"><svg class="ic" aria-hidden="true"><use href="#i-atras"/></svg></button>
+    <h2>Video</h2>
+    <span class="pasos" role="img" aria-label="Paso 2 de 3: describe"><i class="hecho"></i><i class="act"></i><i></i></span>
+    <button class="modo" type="button" data-modo aria-haspopup="dialog"></button>
+  </header>
+  <div class="contenido">
+    <div class="fila-mime">
+      <span class="mime" data-mime="escuchando" data-px="40" aria-hidden="true"></span>
+      <h1 class="titulo">Cuéntame tu idea</h1>
+    </div>
+    <p class="etq" id="e-cat">De qué trata</p>
+    <div class="chips" role="group" aria-labelledby="e-cat" id="chips"></div>
+    <label class="etq" for="idea">Tu idea</label>
+    <textarea class="campo" id="idea" rows="3">Un colibrí sobre una flor roja</textarea>
+    <p class="etq" id="e-ej">Ejemplos de animalitos</p>
+    <div class="ejemplos" id="ejemplos"></div>
+  </div>
+  <div class="pie"><button class="btn btn-pri" type="button" data-ir="3">Crear video · unos 40 s</button></div>
+</section>
+</div>
+<figcaption><b>2 · Describir</b> <a href="?pantalla=2">Abrir sola</a> <button type="button" data-rep="2">Repetir</button></figcaption>
+</figure>
+
+<!-- ===================== 3 · Esperando ===================== -->
+<figure class="dispositivo" id="d3"><div class="marco">
+<section class="pantalla" id="p3" data-n="3" aria-label="Esperando">
+  <header class="encabezado">
+    <button class="atras" type="button" aria-label="Volver" data-ir="2"><svg class="ic" aria-hidden="true"><use href="#i-atras"/></svg></button>
+    <h2>Creando</h2>
+    <span class="pasos" role="img" aria-label="Paso 3 de 3: crea"><i class="hecho"></i><i class="hecho"></i><i class="act"></i></span>
+    <button class="modo" type="button" data-modo aria-haspopup="dialog"></button>
+  </header>
+  <div class="contenido">
+    <div class="e-espera">
+      <div class="caja" data-caja="espera" aria-hidden="true"></div>
+      <span class="mime" data-mime="cargando" data-px="72"></span>
+      <button class="btn btn-texto cancelar" type="button" data-ir="1">Cancelar</button>
+    </div>
+    <div class="estado" aria-live="polite">
+      <span class="lugar"><svg class="ic" aria-hidden="true"><use href="#i-nube"/></svg>En la nube</span>
+      <h1 class="titulo" id="cab3">Creando el video</h1>
+      <p id="eta3">Tarda unos 40 a 70 s</p>
+    </div>
+    <ol class="etapas" id="etapas"></ol>
+    <div class="idea-ref"><span class="etq">Tu idea</span><p>Un colibrí sobre una flor roja</p></div>
+  </div>
+  <div class="pie"><button class="btn btn-sec" type="button" data-ir="1">Seguir en segundo plano</button></div>
+</section>
+</div>
+<figcaption><b>3 · Esperando</b> <a href="?pantalla=3">Abrir sola</a> <button type="button" data-rep="3">Repetir</button>
+  <span class="demo" role="group" aria-label="Etapa de demostración">Etapa de demo:
+    <button type="button" data-etapa="0">Cola</button><button type="button" data-etapa="1">Preparar</button><button type="button" data-etapa="2">Crear</button><button type="button" data-etapa="3">Ajustar</button><button type="button" data-etapa="4">Lista</button></span>
+</figcaption>
+</figure>
+
+<!-- ===================== 4 · Resultado / Publicar ===================== -->
+<figure class="dispositivo" id="d4"><div class="marco">
+<section class="pantalla" id="p4" data-n="4" aria-label="Resultado">
+  <header class="encabezado">
+    <button class="atras" type="button" aria-label="Volver" data-ir="3"><svg class="ic" aria-hidden="true"><use href="#i-atras"/></svg></button>
+    <h2>Tu video</h2>
+    <button class="modo" type="button" data-modo aria-haspopup="dialog"></button>
+  </header>
+  <div class="contenido">
+    <div class="resultado">
+      <div>
+        <div class="pieza">
+          <span class="luz-f" aria-hidden="true"></span>
+          <svg viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Vista previa del video: un paisaje de montañas lilas con el sol sobre un lago">
+            <defs>
+              <linearGradient id="g-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE3EC"/><stop offset=".5" stop-color="#E6DDFA"/><stop offset="1" stop-color="#D3C8F7"/></linearGradient>
+              <linearGradient id="g-lago" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9BEF7"/><stop offset="1" stop-color="#8F7CF5"/></linearGradient>
+            </defs>
+            <rect width="180" height="320" fill="url(#g-cielo)"/>
+            <circle cx="122" cy="112" r="24" fill="#FFE2A6"/>
+            <circle cx="122" cy="112" r="38" fill="#FFE2A6" opacity=".35"/>
+            <g fill="#fff" opacity=".7"><ellipse cx="40" cy="70" rx="28" ry="7"/><ellipse cx="58" cy="62" rx="18" ry="6"/><ellipse cx="150" cy="168" rx="24" ry="5"/></g>
+            <path d="M0 200L34 158 60 184 100 138 148 188 180 168V250H0z" fill="#C3B8F3"/>
+            <path d="M0 226L48 178 90 218 136 172 180 214V270H0z" fill="#A395EE"/>
+            <path d="M0 262Q56 226 112 254T180 244V292H0z" fill="#6A52E0"/>
+            <rect y="268" width="180" height="52" fill="url(#g-lago)"/>
+            <g stroke="#fff" stroke-linecap="round" opacity=".5" stroke-width="2"><path d="M30 284h40M96 292h52M52 304h36M118 308h30"/></g>
+            <circle cx="90" cy="168" r="26" fill="#fff" opacity=".82"/>
+            <path d="M83 156v24l21-12z" fill="#5A43D1"/>
+          </svg>
+        </div>
+        <p class="pie-pieza"><span>Vista previa</span><span>0:05</span><span>9:16</span></p>
+      </div>
+      <div class="lado">
+        <span class="mime" data-mime="celebrando" data-px="72" aria-hidden="true"></span>
+        <p class="dice">Lista. Se ve muy bien.</p>
+        <button class="btn btn-suave" type="button" data-ir="5"><svg class="ic" aria-hidden="true"><use href="#i-editar"/></svg>Editar</button>
+        <button class="btn btn-suave" type="button"><svg class="ic" aria-hidden="true"><use href="#i-voz"/></svg>Voz</button>
+        <button class="btn btn-texto" type="button"><svg class="ic" aria-hidden="true"><use href="#i-otra"/></svg>Otra versión</button>
+      </div>
+    </div>
+    <div class="idea-card"><div><span class="etq">Tu idea</span><p>Un colibrí sobre una flor roja</p></div><button class="btn btn-texto" type="button" data-ir="2">Cambiar la idea</button></div>
+  </div>
+  <div class="pie">
+    <p class="listo"><svg class="ic" aria-hidden="true"><use href="#i-ok"/></svg>Archivo listo <span>· preparado en la nube</span></p>
+    <button class="btn btn-pri" type="button">Compartir</button>
+  </div>
+</section>
+</div>
+<figcaption><b>4 · Resultado y publicar</b> <a href="?pantalla=4">Abrir sola</a> <button type="button" data-rep="4">Repetir</button></figcaption>
+</figure>
+
+<!-- ===================== 5 · Editar ===================== -->
+<figure class="dispositivo" id="d5"><div class="marco">
+<section class="pantalla" id="p5" data-n="5" aria-label="Editar">
+  <header class="encabezado ed-enc">
+    <button class="atras" type="button" aria-label="Volver" data-ir="4"><svg class="ic" aria-hidden="true"><use href="#i-atras"/></svg></button>
+    <h2>Editar</h2>
+    <button class="atras" type="button" aria-label="Deshacer"><svg class="ic" aria-hidden="true"><use href="#i-undo"/></svg></button>
+    <button class="atras" type="button" aria-label="Rehacer" disabled><svg class="ic" aria-hidden="true"><use href="#i-redo"/></svg></button>
+    <button class="btn btn-listo" type="button" data-ir="4">Listo</button>
+  </header>
+  <div class="contenido ed">
+    <div class="ed-arriba">
+      <div class="ed-pieza">
+        <svg class="foto" id="foto" viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Vista previa del clip"><use href="#paisaje"/></svg>
+        <span class="ed-texto">Un colibrí en su flor</span>
+      </div>
+      <div class="ed-lado">
+        <div><p class="ed-t" id="ed-t">0:04<span> / 0:15</span></p><p class="cap">Clip 1 de 3 · 5 s</p></div>
+        <button class="ed-play" id="ed-play" type="button" aria-label="Reproducir"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg></button>
+        <p class="cap pinch"><svg class="ic" aria-hidden="true"><use href="#i-zoom"/></svg>Pellizca la línea de tiempo para acercar.</p>
+        <span class="mime" data-mime="reposo" data-px="40" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div class="tl" id="tl" role="group" aria-label="Línea de tiempo">
+      <div class="tl-etq" aria-hidden="true"><span></span><span>Clips</span><span>Texto</span><span>Stickers</span><span>Voz</span><span>Música</span></div>
+      <div class="tl-scroll" tabindex="0" aria-label="Línea de tiempo, se desplaza de lado"><div class="tl-lienzo" id="tl-lienzo"></div></div>
+    </div>
+    <div class="panel-tool" id="ed-panel" aria-live="polite"></div>
+  </div>
+  <nav class="barra" id="barra" aria-label="Herramientas"></nav>
+</section>
+</div>
+<figcaption><b>5 · Editar</b> <a href="?pantalla=5">Abrir sola</a> <button type="button" data-rep="5">Repetir</button></figcaption>
+</figure>
+
+</main>
+
+<script src="mime.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

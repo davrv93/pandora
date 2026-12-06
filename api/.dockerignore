@@ -1,0 +1,6 @@
+.venv
+datos
+pruebas
+__pycache__
+*.pyc
+despliegue

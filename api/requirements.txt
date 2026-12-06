@@ -1,0 +1,2 @@
+# Unica dependencia fuera de la biblioteca estandar (texto, stickers y movimiento de las imagenes). ffmpeg va aparte (apt).
+Pillow>=10.1

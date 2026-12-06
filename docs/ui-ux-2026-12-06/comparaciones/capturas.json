@@ -1,0 +1,216 @@
+{
+  "conditions": "Build original y final; mismos pasos por botones, imagen simulada, CPU4x y SwiftShader; ambos tamaños",
+  "captures": [
+    {
+      "file": "antes-inicio-celular.png",
+      "path": "/pandora/"
+    },
+    {
+      "file": "antes-inicio-escritorio.png",
+      "path": "/pandora/"
+    },
+    {
+      "file": "antes-modos-celular.png",
+      "path": "/pandora/"
+    },
+    {
+      "file": "antes-modos-escritorio.png",
+      "path": "/pandora/"
+    },
+    {
+      "file": "antes-categoria-celular.png",
+      "path": "/pandora/categoria"
+    },
+    {
+      "file": "antes-categoria-escritorio.png",
+      "path": "/pandora/categoria"
+    },
+    {
+      "file": "antes-describir-celular.png",
+      "path": "/pandora/describir"
+    },
+    {
+      "file": "antes-describir-escritorio.png",
+      "path": "/pandora/describir"
+    },
+    {
+      "file": "antes-espera-celular.png",
+      "path": "/pandora/espera/trb-1ubau"
+    },
+    {
+      "file": "antes-espera-escritorio.png",
+      "path": "/pandora/espera/trb-1ubau"
+    },
+    {
+      "file": "antes-resultado-celular.png",
+      "path": "/pandora/resultado/trb-1ubau"
+    },
+    {
+      "file": "antes-resultado-escritorio.png",
+      "path": "/pandora/resultado/trb-1ubau"
+    },
+    {
+      "file": "antes-editor-celular.png",
+      "path": "/pandora/editar/trb-1ubau"
+    },
+    {
+      "file": "antes-editor-escritorio.png",
+      "path": "/pandora/editar/trb-1ubau"
+    },
+    {
+      "file": "antes-exportar-celular.png",
+      "path": "/pandora/editar/trb-1ubau"
+    },
+    {
+      "file": "antes-exportar-escritorio.png",
+      "path": "/pandora/editar/trb-1ubau"
+    },
+    {
+      "file": "antes-voz-celular.png",
+      "path": "/pandora/voz/trb-1ubau"
+    },
+    {
+      "file": "antes-voz-escritorio.png",
+      "path": "/pandora/voz/trb-1ubau"
+    },
+    {
+      "file": "antes-compartir-celular.png",
+      "path": "/pandora/publicar/trb-1ubau"
+    },
+    {
+      "file": "antes-compartir-escritorio.png",
+      "path": "/pandora/publicar/trb-1ubau"
+    },
+    {
+      "file": "antes-mis-celular.png",
+      "path": "/pandora/mis"
+    },
+    {
+      "file": "antes-mis-escritorio.png",
+      "path": "/pandora/mis"
+    },
+    {
+      "file": "antes-ajustes-celular.png",
+      "path": "/pandora/ajustes"
+    },
+    {
+      "file": "antes-ajustes-escritorio.png",
+      "path": "/pandora/ajustes"
+    },
+    {
+      "file": "antes-modos-tras-editor-celular.png",
+      "path": "/pandora/ajustes"
+    },
+    {
+      "file": "antes-modos-tras-editor-escritorio.png",
+      "path": "/pandora/ajustes"
+    },
+    {
+      "file": "despues-inicio-celular.png",
+      "path": "/pandora/"
+    },
+    {
+      "file": "despues-inicio-escritorio.png",
+      "path": "/pandora/"
+    },
+    {
+      "file": "despues-modos-celular.png",
+      "path": "/pandora/"
+    },
+    {
+      "file": "despues-modos-escritorio.png",
+      "path": "/pandora/"
+    },
+    {
+      "file": "despues-categoria-celular.png",
+      "path": "/pandora/categoria"
+    },
+    {
+      "file": "despues-categoria-escritorio.png",
+      "path": "/pandora/categoria"
+    },
+    {
+      "file": "despues-describir-celular.png",
+      "path": "/pandora/describir"
+    },
+    {
+      "file": "despues-describir-escritorio.png",
+      "path": "/pandora/describir"
+    },
+    {
+      "file": "despues-espera-celular.png",
+      "path": "/pandora/espera/trb-19cio"
+    },
+    {
+      "file": "despues-espera-escritorio.png",
+      "path": "/pandora/espera/trb-19cio"
+    },
+    {
+      "file": "despues-resultado-celular.png",
+      "path": "/pandora/resultado/trb-19cio"
+    },
+    {
+      "file": "despues-resultado-escritorio.png",
+      "path": "/pandora/resultado/trb-19cio"
+    },
+    {
+      "file": "despues-editor-celular.png",
+      "path": "/pandora/editar/trb-19cio"
+    },
+    {
+      "file": "despues-editor-escritorio.png",
+      "path": "/pandora/editar/trb-19cio"
+    },
+    {
+      "file": "despues-exportar-celular.png",
+      "path": "/pandora/editar/trb-19cio"
+    },
+    {
+      "file": "despues-exportar-escritorio.png",
+      "path": "/pandora/editar/trb-19cio"
+    },
+    {
+      "file": "despues-voz-celular.png",
+      "path": "/pandora/voz/trb-19cio"
+    },
+    {
+      "file": "despues-voz-escritorio.png",
+      "path": "/pandora/voz/trb-19cio"
+    },
+    {
+      "file": "despues-compartir-celular.png",
+      "path": "/pandora/publicar/trb-19cio"
+    },
+    {
+      "file": "despues-compartir-escritorio.png",
+      "path": "/pandora/publicar/trb-19cio"
+    },
+    {
+      "file": "despues-mis-celular.png",
+      "path": "/pandora/mis"
+    },
+    {
+      "file": "despues-mis-escritorio.png",
+      "path": "/pandora/mis"
+    },
+    {
+      "file": "despues-ajustes-celular.png",
+      "path": "/pandora/ajustes"
+    },
+    {
+      "file": "despues-ajustes-escritorio.png",
+      "path": "/pandora/ajustes"
+    },
+    {
+      "file": "despues-modos-tras-editor-celular.png",
+      "path": "/pandora/ajustes"
+    },
+    {
+      "file": "despues-modos-tras-editor-escritorio.png",
+      "path": "/pandora/ajustes"
+    }
+  ],
+  "logs": [
+    "EXC: TypeError: Cannot read properties of null (reading 'getBoundingClientRect')\n    at ResizeObserver.<anonymous> (http://127.0.0.1:5192/pandora/assets/Editor-Bvl5oeQZ.js:2:16862)"
+  ]
+}

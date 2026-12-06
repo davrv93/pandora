@@ -1,0 +1,34 @@
+/* Tokens de docs/UX_DIRECCION.md §2 (copiados del prototipo). Única fuente de color, tipo y movimiento. */
+:root{
+  --porcelana:#F6F4FB;--lienzo:#fff;--bruma:#ECE8F7;--tinta:#24162F;--tinta-suave:#5E5878;
+  --violeta:#5A43D1;--sobre-violeta:#fff;--oro:#F5BD55;--rubor:#FF8FB6;--ok:#1F7A55;--error:#B3243F;
+  --borde:#8C85A8;--linea:#DDD7EE;--borde-sup:transparent;
+  --sombra1:0 1px 2px rgb(36 22 47/.06),0 6px 16px -8px rgb(90 67 209/.22);
+  --sombra2:0 -8px 24px -12px rgb(36 22 47/.25);
+  --tablero:#E6E1F4;
+  --seleccion:rgb(90 67 209/.12);--tr-texto:#D9D1FF;--tr-stk:#FFD3E2;--tr-voz:#D2EEEA;--tr-musica:#E6E1F7;--on-voz:#1F7F77;--on-musica:#5A43D1;
+  /* colores de las notas de Mime sobre fondo claro */
+  --atlas-estrella:#7A66E8;--atlas-teal:#2FA39A;--atlas-oro:#F5BD55;
+  --fuente-texto:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Helvetica Neue",Arial,sans-serif;
+  --fuente-titulo:ui-rounded,"SF Pro Rounded",system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;
+  --t-rapido:120ms;--t-base:200ms;--t-suave:320ms;
+  --sale:cubic-bezier(.22,1,.36,1);--std:cubic-bezier(.4,0,.2,1);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-tema=claro]){
+    --porcelana:#13112A;--lienzo:#1E1B3B;--bruma:#29254D;--tinta:#ECEBF7;--tinta-suave:#A9A5C4;
+    --violeta:#B9ACFF;--sobre-violeta:#14122B;--ok:#7BE0A6;--error:#FF8A8A;--borde:#6F6A94;
+    --linea:rgb(255 255 255/.08);--borde-sup:rgb(255 255 255/.06);--sombra1:none;--sombra2:none;
+    --tablero:#0C0B1D;--atlas-estrella:#F3F0FF;--atlas-teal:#7FE0D2;color-scheme:dark;--seleccion:rgb(185 172 255/.16);--tr-texto:rgb(185 172 255/.30);--tr-stk:rgb(255 143 182/.26);--tr-voz:rgb(127 224 210/.20);--tr-musica:rgb(185 172 255/.14);--on-voz:#7FE0D2;--on-musica:#B9ACFF;
+  }
+}
+:root[data-tema=oscuro]{
+  --porcelana:#13112A;--lienzo:#1E1B3B;--bruma:#29254D;--tinta:#ECEBF7;--tinta-suave:#A9A5C4;
+  --violeta:#B9ACFF;--sobre-violeta:#14122B;--ok:#7BE0A6;--error:#FF8A8A;--borde:#6F6A94;
+  --linea:rgb(255 255 255/.08);--borde-sup:rgb(255 255 255/.06);--sombra1:none;--sombra2:none;
+  --tablero:#0C0B1D;--atlas-estrella:#F3F0FF;--atlas-teal:#7FE0D2;color-scheme:dark;--seleccion:rgb(185 172 255/.16);--tr-texto:rgb(185 172 255/.30);--tr-stk:rgb(255 143 182/.26);--tr-voz:rgb(127 224 210/.20);--tr-musica:rgb(185 172 255/.14);--on-voz:#7FE0D2;--on-musica:#B9ACFF;
+}
+
+
+:root{--radio-panel:20px;--radio-control:14px;--radio-pildora:999px}

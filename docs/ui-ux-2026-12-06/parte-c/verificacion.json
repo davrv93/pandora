@@ -1,0 +1,271 @@
+{
+  "phase": "parte-c",
+  "conditions": {
+    "cpu": 4,
+    "gpu": "SwiftShader",
+    "network": "1.6 Mbps,150 ms",
+    "viewports": [
+      "390×844",
+      "1440×1000"
+    ],
+    "fps": "requestAnimationFrame callback cadence, not GPU presented frames"
+  },
+  "checks": [
+    {
+      "name": "celular-inicio sin overflow",
+      "pass": true
+    },
+    {
+      "name": "celular-modos sin overflow",
+      "pass": true
+    },
+    {
+      "name": "Tab contenido 0",
+      "pass": true
+    },
+    {
+      "name": "Tab contenido 1",
+      "pass": true
+    },
+    {
+      "name": "Tab contenido 2",
+      "pass": true
+    },
+    {
+      "name": "Tab contenido 3",
+      "pass": true
+    },
+    {
+      "name": "Tab contenido 4",
+      "pass": true
+    },
+    {
+      "name": "Tab contenido 5",
+      "pass": true
+    },
+    {
+      "name": "Tab contenido 6",
+      "pass": true
+    },
+    {
+      "name": "Tab contenido 7",
+      "pass": true
+    },
+    {
+      "name": "Shift Tab contenido",
+      "pass": true
+    },
+    {
+      "name": "Escape devuelve foco",
+      "pass": true
+    },
+    {
+      "name": "celular-categoria sin overflow",
+      "pass": true
+    },
+    {
+      "name": "celular-describir sin overflow",
+      "pass": true
+    },
+    {
+      "name": "celular-espera sin overflow",
+      "pass": true
+    },
+    {
+      "name": "celular-resultado sin overflow",
+      "pass": true
+    },
+    {
+      "name": "celular-editor sin overflow",
+      "pass": true
+    },
+    {
+      "name": "Clip seleccionable con Enter",
+      "pass": true
+    },
+    {
+      "name": "Reproducción avanza",
+      "pass": true
+    },
+    {
+      "name": "Cabezal responde a arrastre táctil",
+      "pass": true
+    },
+    {
+      "name": "celular-exportar sin overflow",
+      "pass": true
+    },
+    {
+      "name": "Exportar contiene foco 0",
+      "pass": true
+    },
+    {
+      "name": "Exportar contiene foco 1",
+      "pass": true
+    },
+    {
+      "name": "Exportar contiene foco 2",
+      "pass": true
+    },
+    {
+      "name": "Exportar contiene foco 3",
+      "pass": true
+    },
+    {
+      "name": "Exportar contiene foco 4",
+      "pass": true
+    },
+    {
+      "name": "Inicio estable tras editor",
+      "pass": true
+    },
+    {
+      "name": "celular-inicio-tras-editor sin overflow",
+      "pass": true
+    },
+    {
+      "name": "celular-modos-tras-editor sin overflow",
+      "pass": true
+    },
+    {
+      "name": "escritorio-inicio sin overflow",
+      "pass": true
+    },
+    {
+      "name": "escritorio-editor sin overflow",
+      "pass": true
+    },
+    {
+      "name": "escritorio-publicar sin overflow",
+      "pass": true
+    },
+    {
+      "name": "escritorio-ajustes sin overflow",
+      "pass": true
+    },
+    {
+      "name": "celular-ajustes sin overflow",
+      "pass": true
+    },
+    {
+      "name": "Reducir movimiento gana a Completas",
+      "pass": true
+    },
+    {
+      "name": "celular-oscuro-reducido sin overflow",
+      "pass": true
+    },
+    {
+      "name": "celular-build sin overflow",
+      "pass": true
+    }
+  ],
+  "metrics": {
+    "wait": {
+      "fps": 60.14215418243527,
+      "p95_ms": 16.700000000000728
+    },
+    "editorPlaying": {
+      "fps": 60.40938592102846,
+      "p95_ms": 16.799999999999272
+    },
+    "load": {
+      "paint": [
+        {
+          "name": "first-paint",
+          "ms": 416
+        },
+        {
+          "name": "first-contentful-paint",
+          "ms": 868
+        }
+      ],
+      "lcp_ms": 868,
+      "longtasks": [],
+      "resources": [
+        {
+          "url": "index-C_29Mj4K.js",
+          "transfer": 17911,
+          "decoded": 43287
+        },
+        {
+          "url": "index-BLQxXb3_.css",
+          "transfer": 6929,
+          "decoded": 28374
+        },
+        {
+          "url": "simulado-VmTrPqiD.js",
+          "transfer": 5225,
+          "decoded": 11282
+        },
+        {
+          "url": "favicon.ico",
+          "transfer": 414,
+          "decoded": 114
+        },
+        {
+          "url": "Pantalla-BmKbFCkt.js",
+          "transfer": 1350,
+          "decoded": 1959
+        },
+        {
+          "url": "Inicio-B1TVaFAh.js",
+          "transfer": 2188,
+          "decoded": 3960
+        },
+        {
+          "url": "modulos-BAKgjV6C.js",
+          "transfer": 2193,
+          "decoded": 4500
+        },
+        {
+          "url": "Mime-CSy88N-m.js",
+          "transfer": 5197,
+          "decoded": 14468
+        },
+        {
+          "url": "movimiento-CwWJP0pQ.js",
+          "transfer": 541,
+          "decoded": 241
+        },
+        {
+          "url": "gsap-BsfVyYNe.js",
+          "transfer": 27426,
+          "decoded": 70024
+        },
+        {
+          "url": "animar-DzBqar54.js",
+          "transfer": 5153,
+          "decoded": 12918
+        }
+      ]
+    },
+    "home": {
+      "fps": 60.100943020143,
+      "p95_ms": 16.700000000000728
+    }
+  },
+  "captures": [
+    "celular-inicio",
+    "celular-modos",
+    "celular-categoria",
+    "celular-describir",
+    "celular-espera",
+    "celular-resultado",
+    "celular-editor",
+    "celular-exportar",
+    "celular-inicio-tras-editor",
+    "celular-modos-tras-editor",
+    "escritorio-inicio",
+    "escritorio-editor",
+    "escritorio-publicar",
+    "escritorio-ajustes",
+    "celular-ajustes",
+    "celular-oscuro-reducido",
+    "celular-build"
+  ],
+  "logs": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected."
+  ]
+}

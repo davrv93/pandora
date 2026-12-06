@@ -1,0 +1,297 @@
+{
+ "version": 1,
+ "generado_desde": "web/src/editor/filtros.js (no editar a mano: node web/src/editor/generar_filtros.mjs)",
+ "notas": [
+  "matriz: 4×5 en orden de filas R,G,B,A (20 números); columnas R,G,B,A y desplazamiento (siempre 0, porque colorchannelmixer no lo tiene).",
+  "Se aplica sobre los valores RGB codificados (sRGB, 0..255), igual que feColorMatrix con color-interpolation-filters=sRGB. Con el clip ya escalado/encuadrado y antes de texto y stickers.",
+  "Diferencia medida entre la matriz en JS (vista previa) y ffmpeg: ≤ 3/255 (web/src/editor/pruebas/filtros.test.mjs)."
+ ],
+ "filtros": {
+  "natural": {
+   "nombre": "Natural",
+   "matriz": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "colorchannelmixer": "rr=1:rg=0:rb=0:ra=0:gr=0:gg=1:gb=0:ga=0:br=0:bg=0:bb=1:ba=0:ar=0:ag=0:ab=0:aa=1",
+   "ffmpeg": "null"
+  },
+  "calido": {
+   "nombre": "Cálido",
+   "matriz": [
+    1.1,
+    0.04,
+    0,
+    0,
+    0,
+    0.02,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0.84,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "colorchannelmixer": "rr=1.1:rg=0.04:rb=0:ra=0:gr=0.02:gg=1:gb=0:ga=0:br=0:bg=0:bb=0.84:ba=0:ar=0:ag=0:ab=0:aa=1",
+   "ffmpeg": "colorchannelmixer=rr=1.1:rg=0.04:rb=0:ra=0:gr=0.02:gg=1:gb=0:ga=0:br=0:bg=0:bb=0.84:ba=0:ar=0:ag=0:ab=0:aa=1"
+  },
+  "frio": {
+   "nombre": "Frío",
+   "matriz": [
+    0.88,
+    0,
+    0.02,
+    0,
+    0,
+    0,
+    0.98,
+    0.04,
+    0,
+    0,
+    0,
+    0.02,
+    1.14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "colorchannelmixer": "rr=0.88:rg=0:rb=0.02:ra=0:gr=0:gg=0.98:gb=0.04:ga=0:br=0:bg=0.02:bb=1.14:ba=0:ar=0:ag=0:ab=0:aa=1",
+   "ffmpeg": "colorchannelmixer=rr=0.88:rg=0:rb=0.02:ra=0:gr=0:gg=0.98:gb=0.04:ga=0:br=0:bg=0.02:bb=1.14:ba=0:ar=0:ag=0:ab=0:aa=1"
+  },
+  "pastel": {
+   "nombre": "Pastel",
+   "matriz": [
+    0.806,
+    0.263,
+    0.0511,
+    0,
+    0,
+    0.134,
+    0.935,
+    0.0511,
+    0,
+    0,
+    0.134,
+    0.263,
+    0.7231,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "colorchannelmixer": "rr=0.806:rg=0.263:rb=0.0511:ra=0:gr=0.134:gg=0.935:gb=0.0511:ga=0:br=0.134:bg=0.263:bb=0.7231:ba=0:ar=0:ag=0:ab=0:aa=1",
+   "ffmpeg": "colorchannelmixer=rr=0.806:rg=0.263:rb=0.0511:ra=0:gr=0.134:gg=0.935:gb=0.0511:ga=0:br=0.134:bg=0.263:bb=0.7231:ba=0:ar=0:ag=0:ab=0:aa=1"
+  },
+  "vintage": {
+   "nombre": "Vintage",
+   "matriz": [
+    0.6104,
+    0.4429,
+    0.1089,
+    0,
+    0,
+    0.201,
+    0.7791,
+    0.0968,
+    0,
+    0,
+    0.1567,
+    0.3076,
+    0.4595,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "colorchannelmixer": "rr=0.6104:rg=0.4429:rb=0.1089:ra=0:gr=0.201:gg=0.7791:gb=0.0968:ga=0:br=0.1567:bg=0.3076:bb=0.4595:ba=0:ar=0:ag=0:ab=0:aa=1",
+   "ffmpeg": "colorchannelmixer=rr=0.6104:rg=0.4429:rb=0.1089:ra=0:gr=0.201:gg=0.7791:gb=0.0968:ga=0:br=0.1567:bg=0.3076:bb=0.4595:ba=0:ar=0:ag=0:ab=0:aa=1"
+  },
+  "bn": {
+   "nombre": "B/N",
+   "matriz": [
+    0.299,
+    0.587,
+    0.114,
+    0,
+    0,
+    0.299,
+    0.587,
+    0.114,
+    0,
+    0,
+    0.299,
+    0.587,
+    0.114,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0
+   ],
+   "colorchannelmixer": "rr=0.299:rg=0.587:rb=0.114:ra=0:gr=0.299:gg=0.587:gb=0.114:ga=0:br=0.299:bg=0.587:bb=0.114:ba=0:ar=0:ag=0:ab=0:aa=1",
+   "ffmpeg": "colorchannelmixer=rr=0.299:rg=0.587:rb=0.114:ra=0:gr=0.299:gg=0.587:gb=0.114:ga=0:br=0.299:bg=0.587:bb=0.114:ba=0:ar=0:ag=0:ab=0:aa=1"
+  }
+ },
+ "encuadre": {
+  "nota": "encuadre {x,y,zoom}: x,y = centro (0..1) de la ventana visible dentro del archivo fuente; zoom 1 = «cubrir» el cuadro (recorte centrado), hasta 3. fa = ancho/alto de la fuente, fo = ancho/alto de la salida.",
+  "formulas": "w1 = fo<fa ? fo/fa : 1; h1 = fo<fa ? 1 : fa/fo; w = w1/zoom; h = h1/zoom; cx = clamp(x, w/2, 1-w/2); cy = clamp(y, h/2, 1-h/2); ventana de la fuente = [cx-w/2, cy-h/2, w, h] en fracciones; se escala esa ventana al cuadro de salida.",
+  "ken_burns": "de→a se interpola con k = smoothstep(t/duración_del_clip_en_pantalla) para x, y y zoom; después se aplica la fórmula anterior en cada cuadro."
+ },
+ "tiempos": "clip en pantalla dura (hasta-desde)/velocidad; en = suma de las duraciones anteriores (sin huecos). Audio del clip: atempo=velocidad y volume=volumen. Música: volume=volumen con fundido de entrada y de salida de `fundido` s (afade), cortada en la duración del proyecto.",
+ "transiciones": {
+  "nota": "Se aplican a la ENTRADA del clip, durante `duracion` s, con k=(t-en)/duracion y e=1-(1-k)^3. Parten de negro (no hay solape con el clip anterior).",
+  "fundido": "opacidad = e (ffmpeg: fade=t=in:st=en:d=duracion)",
+  "deslizar": "el clip entra desde la derecha: desplazamiento horizontal = (1-e)*ancho",
+  "zoom": "escala = 1.25-0.25*e y opacidad = e, centrado"
+ },
+ "texto": {
+  "nota": "tam = tamaño de letra en px sobre un lado corto de 1080 px (se escala con el formato). x,y = centro del texto (0..1 del cuadro). Máx. 86 % del ancho, centrado, con saltos de línea por palabras.",
+  "estilos": {
+   "limpio": "blanco, sombra suave",
+   "globo": "blanco sobre píldora oscura rgba(20,18,43,.78)",
+   "titulo": "blanco, peso 800, contorno oscuro de 0.09*tam"
+  },
+  "animaciones": {
+   "aparecer": "opacidad 0→1 en 0.35 s",
+   "subir": "opacidad 0→1 en 0.4 s y sube 44 px (a 1080) en 0.5 s",
+   "maquina": "revela letras de 0 a 100 % en min(1.8, max(0.4, 0.6*duración)) s"
+  }
+ },
+ "stickers": {
+  "estrella": {
+   "nombre": "Estrella",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#F5BD55\" d=\"M50 8l11 30h32L67 57l10 32-27-20-27 20 10-32L7 38h32z\"/></svg>"
+  },
+  "corazon": {
+   "nombre": "Corazón",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#FF8FB6\" d=\"M50 86C20 62 10 44 10 30a20 20 0 0 1 40-6 20 20 0 0 1 40 6c0 14-10 32-40 56z\"/></svg>"
+  },
+  "destello": {
+   "nombre": "Destello",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#F5BD55\" d=\"M50 8C54 34 66 46 92 50 66 54 54 66 50 92 46 66 34 54 8 50 34 46 46 34 50 8z\"/></svg>"
+  },
+  "flecha": {
+   "nombre": "Flecha",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#5A43D1\" d=\"M10 40h46V20l34 30-34 30V60H10z\"/></svg>"
+  },
+  "listo": {
+   "nombre": "Listo",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#2FA39A\"/><path fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" d=\"M30 52l14 14 28-30\"/></svg>"
+  },
+  "rayo": {
+   "nombre": "Rayo",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#F5BD55\" d=\"M58 6L22 56h24l-6 38 38-54H54z\"/></svg>"
+  },
+  "luna": {
+   "nombre": "Luna",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#F5BD55\" d=\"M62 10A40 40 0 1 0 90 66 32 32 0 0 1 62 10z\"/></svg>"
+  },
+  "sol": {
+   "nombre": "Sol",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#F5BD55\"/><path fill=\"none\" stroke=\"#24162F\" stroke-width=\"5\" d=\"M50 8v14M50 78v14M8 50h14M78 50h14M20 20l10 10M70 70l10 10M80 20L70 30M30 70L20 80\"/></svg>"
+  },
+  "nube": {
+   "nombre": "Nube",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#fff\" d=\"M26 74a18 18 0 0 1-2-36 22 22 0 0 1 42-6 20 20 0 0 1 10 42z\"/></svg>"
+  },
+  "gota": {
+   "nombre": "Gota",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#2FA39A\" d=\"M50 8C34 34 22 48 22 64a28 28 0 0 0 56 0C78 48 66 34 50 8z\"/></svg>"
+  },
+  "hoja": {
+   "nombre": "Hoja",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#2FA39A\" d=\"M14 86C10 40 40 12 88 12 90 60 62 90 14 86z\"/><path fill=\"none\" stroke=\"#24162F\" stroke-width=\"4\" d=\"M14 86L58 42\"/></svg>"
+  },
+  "llama": {
+   "nombre": "Llama",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#FF8FB6\" d=\"M50 6C58 28 80 40 80 62a30 30 0 0 1-60 0c0-14 8-22 14-30 2 10 6 14 10 14C42 34 44 20 50 6z\"/></svg>"
+  },
+  "corona": {
+   "nombre": "Corona",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#F5BD55\" d=\"M12 76L8 30l24 20 18-34 18 34 24-20-4 46z\"/></svg>"
+  },
+  "dialogo": {
+   "nombre": "Globo",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#fff\" d=\"M12 14h76a6 6 0 0 1 6 6v46a6 6 0 0 1-6 6H44L24 90V72H12a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z\"/></svg>"
+  },
+  "marco": {
+   "nombre": "Marco",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" stroke=\"#5A43D1\" stroke-width=\"9\" d=\"M10 34V10h24M66 10h24v24M90 66v24H66M34 90H10V66\"/></svg>"
+  },
+  "onda": {
+   "nombre": "Subrayado",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" stroke=\"#FF8FB6\" stroke-width=\"9\" d=\"M8 56q10-16 21 0t21 0 21 0 21 0\"/></svg>"
+  },
+  "circulo": {
+   "nombre": "Marcador",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" stroke=\"#FF8FB6\" stroke-width=\"7\" d=\"M50 20C80 18 94 36 88 54 80 76 34 84 16 62 4 44 24 22 62 22\"/></svg>"
+  },
+  "mas": {
+   "nombre": "Más",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#5A43D1\" d=\"M40 10h20v30h30v20H60v30H40V60H10V40h30z\"/></svg>"
+  },
+  "lugar": {
+   "nombre": "Lugar",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#FF8FB6\" d=\"M50 94C30 66 22 54 22 38a28 28 0 0 1 56 0c0 16-8 28-28 56z\"/><circle cx=\"50\" cy=\"38\" r=\"10\" fill=\"#fff\"/></svg>"
+  },
+  "campana": {
+   "nombre": "Campana",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#F5BD55\" d=\"M50 10c-18 0-26 14-26 32v14L14 70h72L76 56V42C76 24 68 10 50 10zM40 78a10 10 0 0 0 20 0z\"/></svg>"
+  },
+  "reloj": {
+   "nombre": "Reloj",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#fff\"/><path fill=\"none\" stroke=\"#24162F\" stroke-width=\"6\" d=\"M50 26v26l16 10\"/></svg>"
+  },
+  "altavoz": {
+   "nombre": "Anuncio",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"#5A43D1\" d=\"M14 38h22l40-22v68L36 62H14z\"/><path fill=\"#F5BD55\" d=\"M24 62l6 26h14l-6-26z\"/></svg>"
+  },
+  "estrella-linea": {
+   "nombre": "Estrella lineal",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" stroke=\"#F5BD55\" stroke-width=\"7\" d=\"M50 8l11 30h32L67 57l10 32-27-20-27 20 10-32L7 38h32z\"/></svg>"
+  },
+  "flecha-curva": {
+   "nombre": "Flecha curva",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" stroke=\"#24162F\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><path fill=\"none\" stroke=\"#5A43D1\" stroke-width=\"8\" d=\"M16 80C16 44 40 28 74 30M62 12l20 18-22 16\"/></svg>"
+  }
+ },
+ "stickers_nota": "escala 1 = 25 % del lado corto del cuadro (cuadrado, centrado en x,y); giro en grados, sentido horario."
+}

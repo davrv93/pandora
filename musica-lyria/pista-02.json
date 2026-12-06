@@ -1,0 +1,9 @@
+{
+ "id": "pista-02",
+ "nombre": "Mañana acústica",
+ "prompt": "Bright acoustic guitar fingerpicking with light claps and shaker, cheerful and warm, 100 BPM, feel-good morning",
+ "modelo": "google/lyria-3-clip-preview",
+ "fuente": "Generada con Lyria 3 (Google) vía OpenRouter para JMD Learning",
+ "costo_usd": 0.04,
+ "fecha": "2026-12-06"
+}

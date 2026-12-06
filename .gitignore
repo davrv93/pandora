@@ -1,0 +1,27 @@
+# Dependencias y resultados regenerables
+node_modules/
+dist/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.vite/
+.vite-temp/
+
+# Configuración sensible y datos de ejecución
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+*.db
+api/datos/
+
+# Archivos locales y evidencia empaquetada duplicada
+.DS_Store
+*.log
+docs/ui-ux-*.zip

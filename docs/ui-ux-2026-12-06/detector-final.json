@@ -1,0 +1,37 @@
+[
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/david.roncal/Downloads/pandora/web/src/caja/Caja.jsx",
+    "line": 32,
+    "snippet": "cubic-bezier(.34, 1.45, .64, 1)",
+    "advisory": true,
+    "importedBy": [
+      "laboratorio.jsx"
+    ]
+  },
+  {
+    "antipattern": "border-accent-on-rounded",
+    "name": "Border accent on rounded element",
+    "description": "Thick accent border on a rounded card — the border clashes with the rounded corners. Remove the border or the border-radius.",
+    "severity": "warning",
+    "category": "slop",
+    "file": "/Users/david.roncal/Downloads/pandora/web/src/editor/editor.css",
+    "line": 63,
+    "snippet": "border-top:14px solid"
+  },
+  {
+    "antipattern": "bounce-easing",
+    "name": "Bounce or elastic easing",
+    "description": "Bounce and elastic easing feel dated and tacky. Real objects decelerate smoothly — use exponential easing (ease-out-quart/quint/expo) instead.",
+    "severity": "advisory",
+    "category": "slop",
+    "file": "/Users/david.roncal/Downloads/pandora/web/src/ui/ui.css",
+    "line": 55,
+    "snippet": "cubic-bezier(.34, 1.4, .5, 1)",
+    "advisory": true
+  }
+]

@@ -1,0 +1,9 @@
+{
+ "id": "pista-08",
+ "nombre": "Bosque sereno",
+ "prompt": "Ambient nature soundscape with soft pads, distant birds, flowing water texture and slow harp notes, meditative",
+ "modelo": "google/lyria-3-clip-preview",
+ "fuente": "Generada con Lyria 3 (Google) vía OpenRouter para JMD Learning",
+ "costo_usd": 0.04,
+ "fecha": "2026-12-06"
+}

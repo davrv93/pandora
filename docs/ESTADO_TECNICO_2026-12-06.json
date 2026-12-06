@@ -1,0 +1,221 @@
+{
+  "fecha": "2026-12-06",
+  "nota": "Estado técnico de Pandora y de los motores de Paisajes. Cada cifra sale de una corrida guardada; lo no medido se marca como pendiente.",
+  "pandora": {
+    "url": "https://jmd-learn.online/pandora/",
+    "api_base": "https://jmd-learn.online/pandora/api/",
+    "estado": "desplegada en el EC2 a pedido del usuario; probada en la Mac y con humo en producción; sin prueba aún en un celular real ni con una sesión real del LMS",
+    "decisiones_usuario": {
+      "framework": "Preact",
+      "ubicacion": "dentro de jmd-learn.online en /pandora/",
+      "render_3d": "OGL (no Three.js)",
+      "despliegue": "opción 2: ruta real en el EC2"
+    },
+    "supuestos_sin_confirmar": {
+      "cupo_diario": 10,
+      "mi_equipo_v1": "en el equipo corren voz, vista previa del editor y exportación MP4; generar imagen o video va siempre a la nube"
+    },
+    "repo_local": "~/Downloads/pandora (git sin commits)",
+    "documentos": {
+      "plan": "~/Downloads/pandora/PLAN_TRABAJO.md",
+      "direccion_ux": "~/Downloads/pandora/docs/UX_DIRECCION.md",
+      "contrato_api": "~/Downloads/pandora/docs/CONTRATO_API.md",
+      "despliegue": "~/Downloads/pandora/api/despliegue/DESPLIEGUE.md",
+      "prototipo": "~/Downloads/pandora/proto/"
+    },
+    "frontend": {
+      "carpeta": "~/Downloads/pandora/web",
+      "stack": {"preact": "11.3", "preact-iso": "2.12", "vite": "8.4", "ogl": "1.0.11", "gsap": "3.15.1 (perezoso)", "mp4-muxer": "5.2.2 (MIT, perezoso)"},
+      "base": "/pandora/",
+      "fuentes": "solo del sistema, 0 bytes de descarga",
+      "paleta": "«Caja de porcelana» (claro) y «Noche suave» (oscuro)",
+      "pantallas": ["Inicio", "Hoja Elegir modo", "Categoría", "Describir", "Esperando", "Resultado", "Editar", "Voz", "Publicar", "Mis creaciones", "Ajustes", "Sesión"],
+      "categorias": {
+        "disponibles": ["paisaje (video y cuadro central como imagen)", "animar imagen (todas las categorías)"],
+        "pronto": ["animalitos", "personas", "vehículos", "lugares", "personajes animados", "anime", "boceto", "doodles"]
+      },
+      "tamanos_gz_kb": {
+        "carga_inicial_total": 36,
+        "js_index": 17.27,
+        "css": 6.19,
+        "gsap_perezoso": 27.45,
+        "editor": 25.0,
+        "exportar_webcodecs": 3.8,
+        "mp4_muxer": 9.14,
+        "escena_ogl": 17.35,
+        "voz": 7.97,
+        "caja_svg": 2.83,
+        "mime": 5.2,
+        "presupuesto_carga_inicial": 100
+      },
+      "modos_procesamiento": {
+        "nube": "todo en el servidor",
+        "mixto": "generar en la nube; voz, vista previa y exportar en el equipo",
+        "mi_equipo": "igual que mixto en v1",
+        "deteccion": "deviceMemory, hardwareConcurrency, WebGPU, ahorro de datos y batería, microprueba ~1 s",
+        "perfiles_emulados": {"laptop": "Mixto (157)", "cpu4x_8gb": "Mixto (37,8)", "cpu6x_4gb": "Mixto (25,0)", "ipad_cpu2x": "Mixto (76,5)", "android_modesto_2gb": "Nube"},
+        "pendiente": "calibrar umbrales (lento<20, bueno≥80) en teléfonos reales"
+      },
+      "mime": {
+        "estados": ["reposo", "escuchando", "pensando", "hablando", "celebrando", "animando", "saludando", "cantando", "bailando", "sorprendida", "confundida", "dormida", "cargando", "despidiendose", "orgullosa", "leyendo"],
+        "origen": "portado de ~/Documents/jmd/lms/web/src/components/mascota-arpa.tsx sin cambiar la forma",
+        "movimiento": "GSAP perezoso solo si está en pantalla, pestaña visible y sin reduced-motion"
+      },
+      "caja_ogl": {
+        "triangulos": 600, "draw_calls": 7, "texturas": 0, "luces": 1, "dpr_max": 1.5,
+        "respaldo_svg": ["sin WebGL", "deviceMemory ≤ 2 o núcleos ≤ 2", "ahorro de datos o red ≤ 3G", "reduced-motion", "contexto WebGL perdido", "5 cuadros seguidos < 16 fps"],
+        "fps_medidos_webgl_software": {"tapa_moviendose": 24, "chispas": 16, "reposo": "no dibuja"}
+      },
+      "editor": {
+        "pistas": ["clips", "texto", "stickers", "voz", "musica"],
+        "herramientas": ["dividir", "recortar con asas ≥ 44 px", "reordenar", "velocidad 0,5–2×", "volumen y fundidos", "formato 9:16 / 1:1 / 16:9 con encuadre", "texto con estilo y animación", "24 stickers SVG", "Ken Burns", "deshacer/rehacer", "zoom con pellizco"],
+        "filtros": ["natural", "calido", "frio", "pastel", "vintage", "bn"],
+        "transiciones": ["fundido", "deslizar", "zoom"],
+        "pruebas": "23/23 node --test; gestos táctiles por CDP en verde",
+        "rendimiento_cpu4x": "60 fps reproduciendo y desplazando, 0 tareas largas",
+        "exportacion_local": "WebCodecs + mp4-muxer: 1080×1920, 30 fps, H.264 High, AAC; 450 cuadros = 15,000 s exactos (ffprobe)",
+        "paridad_con_ffmpeg_psnr_db": {"exportacion_local": 41.6, "vista_previa": 33.5},
+        "filtros_matriz_vs_ffmpeg": "≤ 3/255",
+        "limites": ["con velocidad ≠ 1 la exportación local cambia el tono del audio (el render del servidor usa atempo)", "sin probar en Safari/iOS: filter:url(#…) sobre <video> y audio que puede pedir gesto previo"]
+      },
+      "voz": {
+        "grabacion": "MediaRecorder (webm/opus, mp4, ogg, aac), medidor de 12 barras, límite 60 s",
+        "presets": ["natural", "kawaii", "gigante", "robot", "radio", "eco", "ardilla"],
+        "fuente_unica": "~/Downloads/pandora/api/pandora/voz_presets.json (cadena Web Audio + cadena ffmpeg)",
+        "cambio_de_tono_web": "WSOLA en JS por tandas",
+        "diferencia_vista_previa_vs_ffmpeg": {
+          "kawaii": "tono −1,9 %, RMS 0,00 dB, espectro medio 0,25 dB",
+          "ardilla": "tono −0,6 %, espectro medio 0,3 dB",
+          "gigante": "tono +0,3 %, espectro medio 0,7 dB",
+          "robot_radio_eco": "prácticamente idénticos"
+        },
+        "pruebas": "15/15 unittest",
+        "limites": ["en la Mac ffmpeg no trae rubberband: se midió con el respaldo asetrate+atempo", "rubberband y arnndn sin medir en el EC2", "no se escucharon los audios: solo medición objetiva"]
+      },
+      "publicar": {
+        "metodo": "Web Share Level 2 con archivo; respaldo: descargar, copiar enlace de 24 h, QR propio y enlace wa.me",
+        "pendiente": "probar en Android (IG, TikTok, WhatsApp) e iPhone (IG, WhatsApp)"
+      },
+      "capturas": "~/Downloads/pandora/web/capturas/{shell,mime,editor,voz}/"
+    },
+    "api": {
+      "carpeta": "~/Downloads/pandora/api",
+      "stack": "Python 3.12 stdlib (ThreadingHTTPServer, SQLite) + ffmpeg + Pillow + Apertium spa-eng",
+      "puerto": "127.0.0.1:18810",
+      "sesion": "cookie lms_session validada con GET http://127.0.0.1:8080/api/v1/me (cache 60 s); sin sesión: 401 con entrar=/?next=%2Fpandora%2F",
+      "endpoints": [
+        "GET /salud", "GET /yo", "GET /categorias", "POST /subir", "POST /trabajos", "POST /voz", "POST /render",
+        "GET /trabajos/{id}", "GET /trabajos/{id}/eventos (SSE)", "DELETE /trabajos/{id}", "GET /mis",
+        "GET /archivo/{id} (Range)", "GET /musica", "GET /musica/{id} (Range)"
+      ],
+      "cola": "carril pesado de a uno (video, imagen, animar) + hilo ligero para voz y render; fila máx 10, 2 por persona",
+      "cupo": "10 por día de Lima, solo video/imagen/animar; se devuelve si el trabajo falla o se cancela",
+      "moderacion": "algoritmo guardLocal de MicroImage + reglas: nada sexual, LGBT, terror ni cerdo; personas con «no earrings»",
+      "motores": {
+        "paisaje": "adaptador HTTP al contenedor paisajes (127.0.0.1:18803: POST /api/crear, GET /api/trabajo/{id}, GET /v/{id}.mp4); recorte al formato sin deformar",
+        "animar": "malla de profundidad con Pillow + empuje y respiración, 4 s; etiqueta «Imagen animada»",
+        "voz": "pandora.voz.render_voz",
+        "render": "Proyecto JSON → ffmpeg; texto y stickers rasterizados con Pillow (DejaVu Sans), filtros de filtros.json, Ken Burns, transiciones, atempo, voz y música con fundidos; etiquetas BT.709",
+        "imagen_otras_categorias": "501 no_disponible"
+      },
+      "pruebas": "53/53 unittest (con Pillow)",
+      "medidas_mac": {
+        "render_10s_1080x1920": "5,0 s, pico RAM ~510 MB (ffmpeg), Python ~60 MB",
+        "render_15s": "7,0 s",
+        "animar_4s_720x1280": "3,2 s"
+      },
+      "pendiente": ["medir el render en el EC2 (meta 15 s en ≤ 20 s)", "Pandora no coordina con la fila interna de Paisajes: pueden coincidir dos trabajos pesados"]
+    },
+    "musica": {
+      "pistas": [
+        {"id": "pista-01", "nombre": "Brisa lo-fi"},
+        {"id": "pista-02", "nombre": "Mañana acústica"},
+        {"id": "pista-03", "nombre": "Piano en calma"},
+        {"id": "pista-04", "nombre": "Chispa pop"},
+        {"id": "pista-05", "nombre": "Horizonte"},
+        {"id": "pista-06", "nombre": "Ukelele soleado"},
+        {"id": "pista-07", "nombre": "Noche chill"},
+        {"id": "pista-08", "nombre": "Bosque sereno"},
+        {"id": "pista-09", "nombre": "Marimba ligera"},
+        {"id": "pista-10", "nombre": "Ritmo funky"}
+      ],
+      "modelo": "google/lyria-3-clip-preview vía OpenRouter",
+      "costo_usd": 0.40,
+      "duracion_s": 30.8,
+      "proceso": "instrumental; loudnorm −16 LUFS, pico −1,5 dBTP, fundido final 1,7 s, MP3 160 kbps",
+      "originales": "~/Downloads/pandora/musica-lyria/ (script generar.py + fichas json)",
+      "servidas_en": "~/Downloads/pandora/api/musica/ → GET /pandora/api/musica",
+      "limite": "no se escucharon; solo se midió duración y volumen"
+    },
+    "despliegue_ec2": {
+      "servidor": "3.151.56.55 (2 vCPU Xeon 8488C, 7,7 GB RAM, swap 4 GB casi llena)",
+      "contenedor": "pandora (imagen pandora:1, 887 MB), --network host, --memory 900m, --cpus 1.2, --cpu-shares 256, --restart unless-stopped",
+      "datos": "/home/ubuntu/pandora-datos (uid 10002), archivos caducan a las 24 h",
+      "fuentes_servidor": "/home/ubuntu/pandora-src",
+      "web_estatica": "/var/www/pandora (copia de /home/ubuntu/pandora-web; nginx no lee /home/ubuntu, modo 750)",
+      "nginx": "/etc/nginx/snippets/pandora.conf incluido tras paisajes.conf en sites-enabled/jmd-learn; location ^~ /pandora/; SSE sin buffering; Range en archivos",
+      "respaldo_nginx": "~/backups-nginx/jmd-learn.antes-pandora-<fecha>",
+      "memoria_medida": {"pandora": "19 MB", "lms": "86 MB", "paisajes": "931 MB"},
+      "humo": {"/pandora/": 200, "/pandora/api/salud": 200, "/pandora/api/yo sin sesión": 401, "/pandora/api/musica": 200, "/": 200, "/paisajes/": 200},
+      "errores_corregidos_al_desplegar": ["regex del snippet sin comillas ({32}) hacía fallar nginx -t (no se recargó hasta corregirlo)", "el botón Entrar apuntaba a /login, que el LMS no tiene; ahora /?next=%2Fpandora%2F"],
+      "redeploy": "rsync api (sin .venv, datos, pruebas) y web/dist; docker build -t pandora:1; docker rm -f pandora; mismo docker run; sudo rsync ~/pandora-web/ /var/www/pandora/"
+    },
+    "pendiente": [
+      "prueba en celular real con sesión del LMS (Android e iPhone)",
+      "modelos para las categorías que no son paisaje (E4)",
+      "conversión de voz con IA (E6-A3)",
+      "Web Share real hacia IG, TikTok y WhatsApp",
+      "medir render y rubberband en el EC2",
+      "commit inicial del repo"
+    ]
+  },
+  "paisajes_turbo_hd": {
+    "informe": "~/Downloads/wan-cpu-4gb/paisajes/turbo/INFORME_TURBO_HD.md",
+    "modelo_base": "MiniDance 119,46 M (DiT, flujo rectificado, shift 3; oficial Euler 30 con CFG 5)",
+    "recomendado": {
+      "pesos": "~/Downloads/wan-cpu-4gb/paisajes/turbo/pesos/e2_cfg_r32.safetensors",
+      "tecnica": "destilación de la guía (CFG) con LoRA rango 32; 12 pasos Euler sin guía",
+      "ec2_s_por_video": 14.1,
+      "maestro_ec2_s_por_video": 49.1,
+      "aceleracion": 3.5,
+      "nitidez_relativa": {"ec2": 0.87, "mac": 0.98}
+    },
+    "tabla_ec2_1_hilo_bf16": [
+      {"modelo": "maestro", "pasos": 30, "s": 49.1, "nitidez": 1.00},
+      {"modelo": "r32", "pasos": 30, "s": 27.6, "nitidez": 1.02},
+      {"modelo": "r32", "pasos": 16, "s": 16.9, "nitidez": 0.90},
+      {"modelo": "r32", "pasos": 12, "s": 14.1, "nitidez": 0.87},
+      {"modelo": "r32", "pasos": 8, "s": 10.4, "nitidez": 0.79},
+      {"modelo": "reflow_a", "pasos": 8, "s": 10.5, "nitidez": 0.70},
+      {"modelo": "reflow_a", "pasos": 4, "s": 7.5, "nitidez": 0.61},
+      {"modelo": "reflow_a", "pasos": 3, "s": 7.3, "nitidez": 0.58}
+    ],
+    "rechazado": {
+      "turbo_4_y_lightning_3": "reflow borroso (regresión a la media con MSE); la ronda b con 1500 pares salió peor (nitidez rel 0,59 a 4 pasos)",
+      "cinco_segundos": "16 latentes se lavan a gris; por ventanas se ablanda la segunda mitad"
+    },
+    "salida": "1280×720, 24 fps, 66 cuadros = 2,75 s exactos",
+    "comparacion_720p": "~/Downloads/wan-cpu-4gb/paisajes/turbo/bench/comparar_720/ (maestro, r32-12, r32-12 + modo mejorado)",
+    "desplegado": false
+  },
+  "motor_fotografico_modo_mejorado": {
+    "carpeta": "~/Downloads/wan-cpu-4gb/paisajes/foto/",
+    "uso": "motor.py --mejorado [--perfil documental]",
+    "modulos": ["especular", "altas_luces", "sombras", "color_oklab", "temporal", "microtextura", "superres", "optica"],
+    "perfiles": 8,
+    "pruebas": "24/24",
+    "tiempo_clip_33_cuadros_384": "3,2 s con 1 hilo; ~600 MB extra",
+    "efecto_medido": {"cascada_parpadeo": "0,248 → 0,131", "agua_movimiento_conservado": "95 %", "playa_luces_quemadas": "3,9 % → 0 %"},
+    "sobre_r32": "sin cambio visible (1 s por clip)",
+    "pendiente": "validación con videos reales; selector en la web local"
+  },
+  "motor_estructural": {
+    "carpeta": "~/Downloads/wan-cpu-4gb/paisajes/estructura/",
+    "hecho": ["banco de 40 clips etiquetados por Sonnet (sin revisión humana)", "indicadores clásicos OpenCV", "máscaras heurísticas de cielo, agua, vegetación, roca y nieve (producción)", "SegFormer B0 solo para calibrar en local (licencia de investigación)"],
+    "deteccion_dejando_uno_fuera": {"rayas_verticales": "P 0,75 / R 0,75", "lavado_a_gris": "P 0,50 / R 0,67", "derretimiento": "P 1,00 / R 0,67", "parpadeo": "débil", "desaparicion": "débil", "horizonte": "sin positivos reales"},
+    "iou_mascaras_vs_segformer_fuera_de_muestra": {"cielo": 0.46, "agua": 0.45, "vegetacion": 0.22, "roca": 0.32, "media": 0.361, "antes_a_mano": 0.337},
+    "tiempo_por_clip": "flujo 0,28 s + máscaras 0,40 s + indicadores 0,33 s, 1 hilo",
+    "reparacion": "no construida (S2 reproyección temporal, S4 regeneración localizada)",
+    "propuesta_siguiente": "corrección de color y contraste por región hacia la estadística del maestro, medida en prompts separados"
+  }
+}

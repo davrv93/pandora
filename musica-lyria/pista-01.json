@@ -1,0 +1,9 @@
+{
+ "id": "pista-01",
+ "nombre": "Brisa lo-fi",
+ "prompt": "Soft lo-fi hip hop, warm Rhodes piano, gentle vinyl crackle, relaxed boom-bap drums, 80 BPM, calm and cozy",
+ "modelo": "google/lyria-3-clip-preview",
+ "fuente": "Generada con Lyria 3 (Google) vía OpenRouter para JMD Learning",
+ "costo_usd": 0.04,
+ "fecha": "2026-12-06"
+}

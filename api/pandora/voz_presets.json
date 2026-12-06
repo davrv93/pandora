@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "nota": "La cola (eco) sale sola: el retardo mas largo de 'retardos'/aecho. Fuente unica de los efectos de voz. La web (web/src/voz/efectos.js) arma la cadena Web Audio de 'web'; api/pandora/voz.py arma la cadena de 'ffmpeg'. Si cambias uno, cambia el otro y corre api/pandora/pruebas_voz.py y la medicion de web/laboratorio/voz.html#medir.",
+  "frecuencia": 44100,
+  "limpieza": {
+    "nota": "Solo en el render del servidor (vista previa sin limpieza). arnndn entra solo si PANDORA_ARNNDN_MODELO apunta a un modelo .rnnn.",
+    "afftdn": "afftdn=nr=8:nf=-50",
+    "arnndn": "arnndn=m={modelo}"
+  },
+  "igualar_volumen": {
+    "nota": "El resultado se iguala al RMS del original sin pasar de este pico (dBFS) ni subir/bajar mas de 'max_db'.",
+    "pico_db": -1.5,
+    "max_db": 12
+  },
+  "orden": ["natural", "kawaii", "ardilla", "gigante", "robot", "radio", "eco"],
+  "presets": {
+    "natural": {
+      "nombre": "Natural",
+      "descripcion": "Tu voz sin efecto",
+      "tono": 0,
+      "web": [],
+      "ffmpeg": []
+    },
+    "kawaii": {
+      "nombre": "Kawaii",
+      "descripcion": "Más aguda y brillante",
+      "tono": 4,
+      "web": [
+        { "t": "tono" },
+        { "t": "biquad", "tipo": "highshelf", "f": 5000, "g": 3 }
+      ],
+      "ffmpeg": [
+        "{TONO}",
+        "treble=g=3:f=5000:t=s:w=1"
+      ]
+    },
+    "ardilla": {
+      "nombre": "Ardilla",
+      "descripcion": "Muy aguda y rápida",
+      "tono": 8,
+      "web": [
+        { "t": "tono" },
+        { "t": "biquad", "tipo": "highpass", "f": 220 },
+        { "t": "biquad", "tipo": "highshelf", "f": 4500, "g": 2 }
+      ],
+      "ffmpeg": [
+        "{TONO}",
+        "highpass=f=220",
+        "treble=g=2:f=4500:t=s:w=1"
+      ]
+    },
+    "gigante": {
+      "nombre": "Gigante",
+      "descripcion": "Grave y con cuerpo",
+      "tono": -5,
+      "web": [
+        { "t": "tono" },
+        { "t": "biquad", "tipo": "lowshelf", "f": 220, "g": 4 },
+        { "t": "biquad", "tipo": "lowpass", "f": 6000 }
+      ],
+      "ffmpeg": [
+        "{TONO}",
+        "bass=g=4:f=220:t=s:w=1",
+        "lowpass=f=6000"
+      ]
+    },
+    "robot": {
+      "nombre": "Robot",
+      "descripcion": "Metálica, como una máquina",
+      "tono": 0,
+      "web": [
+        { "t": "anillo", "f": 50 },
+        { "t": "retardos", "seco": 1, "taps": [ { "s": 0.007, "g": 0.6 } ] }
+      ],
+      "ffmpeg": [
+        "aeval='val(0)*sin(2*PI*50*t)':c=same",
+        "aecho=1:1:7:0.6"
+      ]
+    },
+    "radio": {
+      "nombre": "Radio",
+      "descripcion": "Como por un parlante viejo",
+      "tono": 0,
+      "web": [
+        { "t": "biquad", "tipo": "highpass", "f": 450 },
+        { "t": "biquad", "tipo": "lowpass", "f": 3000 },
+        { "t": "biquad", "tipo": "peaking", "f": 1800, "q": 1, "g": 5 },
+        { "t": "ganancia", "x": 3 },
+        { "t": "saturar" },
+        { "t": "ganancia", "x": 0.4 }
+      ],
+      "ffmpeg": [
+        "highpass=f=450",
+        "lowpass=f=3000",
+        "equalizer=f=1800:t=q:w=1:g=5",
+        "volume=3",
+        "asoftclip=type=tanh",
+        "volume=0.4"
+      ]
+    },
+    "eco": {
+      "nombre": "Eco",
+      "descripcion": "Resuena como en una sala grande",
+      "tono": 0,
+      "web": [
+        { "t": "retardos", "seco": 1, "taps": [ { "s": 0.28, "g": 0.45 }, { "s": 0.56, "g": 0.25 }, { "s": 0.84, "g": 0.12 } ] }
+      ],
+      "ffmpeg": [
+        "aecho=1:1:280|560|840:0.45|0.25|0.12"
+      ]
+    }
+  }
+}

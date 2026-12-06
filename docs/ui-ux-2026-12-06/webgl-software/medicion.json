@@ -1,0 +1,18 @@
+{
+  "conditions": "Estado de trabajo preparado en memoria; CPU4x, SwiftShader, sin composición GPU; frames con draw GL contados por timestamp de rAF, no frames presentados",
+  "renderer": "webgl",
+  "elapsed_ms": 5001.899999991059,
+  "drawCalls": 600,
+  "framesWithDraw": 75,
+  "draw_fps": 14.994302165204035,
+  "median_interval_ms": 66.69999999999982,
+  "p95_interval_ms": 66.70000000000073,
+  "afterReduced": {
+    "renderer": "svg",
+    "canvasCount": 0
+  },
+  "logs": [
+    "debug: [vite] connecting...",
+    "debug: [vite] connected."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "id": "pista-10",
+ "nombre": "Ritmo funky",
+ "prompt": "Light funk groove, clean electric guitar licks, slap bass, tight drums, confident and fun, 108 BPM",
+ "modelo": "google/lyria-3-clip-preview",
+ "fuente": "Generada con Lyria 3 (Google) vía OpenRouter para JMD Learning",
+ "costo_usd": 0.04,
+ "fecha": "2026-12-06"
+}

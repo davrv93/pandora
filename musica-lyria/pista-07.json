@@ -1,0 +1,9 @@
+{
+ "id": "pista-07",
+ "nombre": "Noche chill",
+ "prompt": "Chill deep house, soft pads, smooth bassline, crisp hi-hats, mellow and stylish, 118 BPM",
+ "modelo": "google/lyria-3-clip-preview",
+ "fuente": "Generada con Lyria 3 (Google) vía OpenRouter para JMD Learning",
+ "costo_usd": 0.04,
+ "fecha": "2026-12-06"
+}

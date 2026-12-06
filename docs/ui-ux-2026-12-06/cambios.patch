@@ -1,0 +1,1149 @@
+--- original/web/src/app.jsx
++++ web/src/app.jsx
+@@ -20,7 +20,7 @@
+ 
+ export function App() {
+   const S = useStore();
+-  useEffect(() => { aplicarTema(); yo(); }, []);
++  useEffect(() => { aplicarTema(); document.documentElement.dataset.anim = S.anim; yo(); }, []);
+   return (
+     <LocationProvider scope="/pandora/">
+       <div class="app" inert={S.hojaModo ? true : undefined}>
+--- original/web/src/caja/Caja.jsx
++++ web/src/caja/Caja.jsx
+@@ -91,10 +91,17 @@
+   // ¿Se intenta la escena 3D? Se decide una vez al montar (UX_DIRECCION §5 y §6.4).
+   const [intentar, setIntentar] = useState(false);
+   useEffect(() => {
+-    const q = modo !== 'webgl' && (equipoModesto() || sinMovimiento());
+-    setQuieta(q || modo === 'svg');
+-    if (modo === 'svg' || (modo === 'auto' && (q || !puedeWebGL())) || (modo === 'webgl' && !puedeWebGL(false))) return;
+-    setIntentar(true);
++    const actualizar = () => {
++      const q = sinMovimiento() || (modo !== 'webgl' && equipoModesto());
++      setQuieta(q || modo === 'svg');
++      const permitido = !sinMovimiento() && modo !== 'svg' && (modo === 'webgl' ? puedeWebGL(false) : !q && puedeWebGL());
++      setIntentar(permitido);
++      if (!permitido) setMotor('svg');
++    };
++    actualizar();
++    const media = matchMedia('(prefers-reduced-motion: reduce)');
++    media.addEventListener('change', actualizar); window.addEventListener('pandora:movimiento', actualizar);
++    return () => { media.removeEventListener('change', actualizar); window.removeEventListener('pandora:movimiento', actualizar); };
+   }, [modo]);
+ 
+   useEffect(() => {
+--- original/web/src/editor/Editor.jsx
++++ web/src/editor/Editor.jsx
+@@ -14,6 +14,7 @@
+ import { Linea } from './Linea.jsx';
+ import { Barra, Panel } from './Herramientas.jsx';
+ import { Ic } from './iconos.jsx';
++import { protegerFoco, recordarFoco, focoGuardado } from '../ui/foco.js';
+ 
+ export { nuevoProyecto, validarProyecto };
+ const HERR_CLIP = ['recortar', 'ordenar', 'velocidad', 'volumen', 'filtros', 'transicion', 'movimiento', 'encuadre'];
+@@ -124,6 +125,7 @@
+   const alternar = () => (reloj.playing ? reloj.pausar() : reloj.reproducir());
+ 
+   const tecla = (e) => {
++    if (exp || e.defaultPrevented) return;
+     const el = e.target; if (el !== document.body && !(raiz.current && raiz.current.contains(el))) return;
+     const escribe = el.matches && el.matches('input[type=text],textarea,select');
+     const mod = e.metaKey || e.ctrlKey;
+@@ -143,7 +145,7 @@
+   // exportación
+   const local = donde !== 'nube' && typeof VideoEncoder !== 'undefined' && typeof VideoFrame !== 'undefined';
+   const validez = validarProyecto(p, Object.keys(medios).length ? medios : undefined);
+-  const abrirExp = () => { reloj.pausar(); setExp({ fase: 'ver' }); };
++  const abrirExp = () => { recordarFoco(); reloj.pausar(); setExp({ fase: 'ver' }); };
+   const cerrarExp = () => { if (ctl.current) ctl.current.abort(); setExp(null); };
+   const crear = async () => {
+     if (!validez.ok) return;
+@@ -164,14 +166,14 @@
+   return (
+     <div class="ed" ref={raiz}>
+       <FiltrosSvg />
+-      <header class="ed-enc">
++      <header class="ed-enc" inert={exp ? true : undefined}>
+         {onVolver && <button type="button" class="ib" aria-label="Volver" onClick={onVolver}><Ic n="atras" /></button>}
+-        <h2>Editar</h2><span class="ed-sp" />
++        <h1>Editar</h1><span class="ed-sp" />
+         <button type="button" class="ib" aria-label="Deshacer" disabled={!h.pasado.length} onClick={deshaz}><Ic n="deshacer" /></button>
+         <button type="button" class="ib" aria-label="Rehacer" disabled={!h.futuro.length} onClick={rehaz}><Ic n="rehacer" /></button>
+         <button type="button" class="btn-listo" disabled={!p.pistas.clips.length} onClick={abrirExp}>Listo</button>
+       </header>
+-      <div class="ed-cuerpo">
++      <div class="ed-cuerpo" inert={exp ? true : undefined}>
+         <div class="ed-arriba">
+           <Escena p={p} medios={medios} reloj={reloj} sel={selOk} herramienta={herr} onSel={setSel}
+             onItem={(pista, i, ch) => acc.item(pista, i, ch, `drag:${pista}${i}`)} onEncuadre={(e) => acc.clip({ encuadre: { ...c.encuadre, ...e } }, 'enc')} />
+@@ -187,6 +189,7 @@
+         <Linea p={p} medios={medios} sel={selOk} reloj={reloj} pps={pps} setPps={setPps} acc={acc} onSel={setSel} zoomRef={zoomRef} />
+         <div class="ed-herr">
+           <div class="ed-panel" aria-live="polite"><Panel herr={herr} p={p} medios={medios} sel={selOk} reloj={reloj} acc={acc} pistas={musicas} voces={voces} escuchando={escuchando} puedeGrabar={puedeGrabar} /></div>
++          <p class="ed-ayuda-herr" id="ed-herr-ayuda">Desliza para ver todas las herramientas</p>
+           <Barra herr={herr} onHerr={elegirHerr} p={p} reloj={reloj} />
+         </div>
+       </div>
+@@ -205,11 +208,11 @@
+ 
+ function HojaExportar({ exp, local, p, validez, onCrear, onCerrar, onNube }) {
+   const ref = useRef();
+-  useEffect(() => { const b = ref.current.querySelector('button.btn-listo'); if (b) b.focus(); const k = (e) => e.key === 'Escape' && onCerrar(); window.addEventListener('keydown', k); return () => window.removeEventListener('keydown', k); }, []);
++  useEffect(() => protegerFoco(ref.current, onCerrar, focoGuardado()), []);
+   const F = FORMATOS[p.formato], trabaja = exp.fase === 'trabajando';
+   return (
+     <div class="hoja-fondo" onClick={(e) => e.target === e.currentTarget && !trabaja && onCerrar()}>
+-      <div class="hoja" role="dialog" aria-modal="true" aria-labelledby="hoja-t" ref={ref}>
++      <div class="ed-hoja" role="dialog" aria-modal="true" aria-labelledby="hoja-t" ref={ref} tabIndex={-1}>
+         <h3 id="hoja-t">{trabaja ? 'Creando tu video' : 'Crear el video final'}</h3>
+         <p class="hoja-r">{fmtTiempo(p.duracion)} · {p.formato} · {F.ancho}×{F.alto}</p>
+         <p class="hoja-d"><Ic n={local ? 'equipo' : 'nube'} s={20} /><span>Se crea <b>{local ? 'en tu equipo' : 'en la nube'}</b>{local ? '. Mantén esta pantalla abierta.' : '. Puedes salir de la pantalla mientras tanto.'}</span></p>
+--- original/web/src/editor/Escena.jsx
++++ web/src/editor/Escena.jsx
+@@ -15,8 +15,13 @@
+ 
+   // Escala de texto: lado corto del cuadro / 1080
+   useEffect(() => {
+-    const r = new ResizeObserver(() => { const b = marco.current.getBoundingClientRect(); setEsc(Math.min(b.width, b.height) / 1080); });
+-    r.observe(marco.current); return () => r.disconnect();
++    const el = marco.current;
++    if (!el) return;
++    let vivo = true;
++    const medir = () => { if (!vivo || !el.isConnected) return; const b = el.getBoundingClientRect(); setEsc(Math.min(b.width, b.height) / 1080); };
++    medir();
++    const r = new ResizeObserver(medir);
++    r.observe(el); return () => { vivo = false; r.disconnect(); };
+   }, []);
+ 
+   // Sincronía de medios con el reloj
+--- original/web/src/editor/Herramientas.jsx
++++ web/src/editor/Herramientas.jsx
+@@ -21,7 +21,7 @@
+ export function Barra({ herr, onHerr, p, reloj }) {
+   const [t] = useReloj(reloj, 0.1);
+   return (
+-    <nav class="barra" aria-label="Herramientas">
++    <nav class="barra" aria-label="Herramientas" aria-describedby="ed-herr-ayuda">
+       {HERRAMIENTAS.map((h) => (
+         <button key={h.id} type="button" class={`bt${herr === h.id ? ' on' : ''}`} aria-pressed={h.accion ? undefined : herr === h.id} disabled={h.id === 'dividir' && !puedeDividir(p, t)} onClick={() => onHerr(h.id)}>
+           <Ic n={h.ic} /><span>{h.n}</span>
+@@ -59,7 +59,7 @@
+   const sinClip = <Nada t="Toca un clip en la línea de tiempo para usar esta herramienta." />;
+   const quitar = <button type="button" class="chip pel" onClick={acc.eliminarSel}><Ic n="eliminar" s={18} />Eliminar</button>;
+ 
+-  if (!herr) return <Nada t="Toca un clip para recortarlo, o elige una herramienta abajo. Arrastra el cabezal para moverte en el video." />;
++  if (!herr) return <Nada t="Selecciona un clip para recortarlo o elige una herramienta. Mueve el cabezal para revisar el video." />;
+   if (herr === 'recortar') return !c ? sinClip : (
+     <div class="pn">
+       <p class="pn-t">Este clip dura <b>{fmtSeg(durClip(c))}</b> · El video, <b>{fmtSeg(p.duracion)}</b></p>
+--- original/web/src/editor/Linea.jsx
++++ web/src/editor/Linea.jsx
+@@ -22,6 +22,7 @@
+ 
+ export function Linea({ p, medios, sel, onSel, reloj, pps, setPps, acc, zoomRef }) {
+   const sc = useRef(), li = useRef(), cab = useRef(), g = useRef(null), ppsR = useRef(pps), ancla = useRef(null);
++  useEffect(() => () => clearTimeout(g.current?.timer), []);
+   const [arr, setArr] = useState(null); // {pista,i,dx} arrastrando un bloque
+   if (!pps) pps = 24;
+   ppsR.current = pps;
+@@ -119,7 +120,9 @@
+     const sel1 = sel && sel.pista === pista && sel.i === i, mov = arr && arr.pista === pista && arr.i === i;
+     const x = X(o.en) + (mov && pista !== 'clips' ? 0 : mov ? arr.dx : 0), w = Math.max(6, dur * pps);
+     return (
+-      <div key={pista + i} class={`bl ${cls}${sel1 ? ' sel' : ''}${mov ? ' mov' : ''}`} data-k="bl" data-b={`${pista}:${i}`} role="button" tabIndex={-1} style={{ left: `${x}px`, width: `${w}px` }}>
++      <div key={pista + i} class={`bl ${cls}${sel1 ? ' sel' : ''}${mov ? ' mov' : ''}`} data-k="bl" data-b={`${pista}:${i}`} role="button" tabIndex={0} aria-pressed={!!sel1}
++        aria-label={`${FILAS.find(([k]) => k === pista)[1]} ${i + 1}, desde ${fmtSeg(o.en)}, duración ${fmtSeg(dur)}`}
++        onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); e.stopPropagation(); acc.sel({ pista, i }); } }} style={{ left: `${x}px`, width: `${w}px` }}>
+         {contenido}
+         {sel1 && pista !== 'voz' && pista !== 'musica' && <><span class="asa asa-i" data-k="asa" data-b={`${pista}:${i}`} data-l="inicio" aria-hidden="true" /><span class="asa asa-d" data-k="asa" data-b={`${pista}:${i}`} data-l="final" aria-hidden="true" /></>}
+       </div>
+--- original/web/src/editor/editor.css
++++ web/src/editor/editor.css
+@@ -1,157 +1,186 @@
+ /* Editor de Pandora. Solo tokens de ../ui/tokens.css. Sin sombras internas, sin backdrop-filter. */
+ .ed{display:flex;flex-direction:column;height:100%;min-height:0;background:var(--porcelana);color:var(--tinta);position:relative;overflow:hidden;font:400 16px/24px var(--fuente-texto);font-variant-numeric:tabular-nums}
+ .ed button{touch-action:manipulation}
+-.ed-enc{display:flex;align-items:center;gap:4px;height:56px;padding:0 12px;flex:0 0 auto}
+-.ed-enc h2{margin:0 0 0 4px;font:700 24px/30px var(--fuente-titulo)}
+-.ed-sp{flex:1}
+-.ib{width:48px;height:48px;border:0;border-radius:999px;background:none;display:inline-grid;place-items:center;color:var(--tinta)}
+-.ib:disabled{opacity:.35;cursor:default}
+-.ib:not(:disabled):active{background:var(--bruma)}
+-.btn-listo{min-height:48px;padding:0 24px;border:0;border-radius:999px;background:var(--violeta);color:var(--sobre-violeta);font:700 16px/24px var(--fuente-texto);margin-left:4px}
+-.btn-listo:disabled{opacity:.45}
+-.btn-sec{min-height:48px;padding:0 20px;border:1.5px solid var(--borde);border-radius:999px;background:none;color:var(--tinta);font:500 16px/24px var(--fuente-texto);display:inline-flex;align-items:center;gap:8px;justify-content:center}
+-.btn-listo:active,.btn-sec:active,.chip:active,.bt:active{transform:scale(.97)}
++:where(.ed) .ed-enc{display:flex;align-items:center;gap:4px;height:56px;padding:0 12px;flex:0 0 auto}
++:where(.ed) .ed-enc h1{margin:0 0 0 4px;font:700 24px/30px var(--fuente-titulo)}
++:where(.ed) .ed-sp{flex:1}
++:where(.ed) .ib{width:48px;height:48px;border:0;border-radius:999px;background:none;display:inline-grid;place-items:center;color:var(--tinta)}
++:where(.ed) .ib:disabled{opacity:.35;cursor:default}
++:where(.ed) .ib:not(:disabled):active{background:var(--bruma)}
++:where(.ed) .btn-listo{min-height:48px;padding:0 24px;border:0;border-radius:999px;background:var(--violeta);color:var(--sobre-violeta);font:700 16px/24px var(--fuente-texto);margin-left:4px}
++:where(.ed) .btn-listo:disabled{opacity:.45}
++:where(.ed) .btn-sec{min-height:48px;padding:0 20px;border:1.5px solid var(--borde);border-radius:999px;background:none;color:var(--tinta);font:500 16px/24px var(--fuente-texto);display:inline-flex;align-items:center;gap:8px;justify-content:center}
++:where(.ed) .btn-listo:active,:where(.ed) .btn-sec:active,:where(.ed) .chip:active,:where(.ed) .bt:active{transform:scale(.97)}
+ 
+-.ed-cuerpo{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;padding:0 12px 0}
+-.ed-arriba{flex:1 1 0;min-height:150px;overflow:hidden;display:flex;gap:12px}
+-.pv-caja{flex:0 0 auto;width:47%;container-type:size;display:flex;align-items:center;justify-content:center}
+-.pv{width:min(100cqw,calc(100cqh * var(--ar,.5625)));position:relative;overflow:hidden;border-radius:20px;background:#000;isolation:isolate}
+-.pv-arr{touch-action:none;cursor:grab}
+-.pv-capa{position:absolute;inset:0;overflow:hidden}
+-.pv-med{position:absolute;display:block;max-width:none;object-fit:fill;transform-origin:50% 50%;pointer-events:none;user-select:none}
+-.pv-falta{position:absolute;inset:0;margin:0;display:grid;place-items:center;text-align:center;padding:12px;color:#fff;font-size:14px;line-height:20px;background:#2a2442}
+-.pv-st{position:absolute;aspect-ratio:1;touch-action:none}
+-.pv-st svg{width:100%;height:100%;display:block;pointer-events:none}
+-.pv-tx{position:absolute;max-width:86%;text-align:center;color:#fff;font-weight:700;line-height:1.2;white-space:pre-wrap;word-break:break-word;touch-action:none;font-family:var(--fuente-texto)}
+-.pv-limpio{text-shadow:0 .04em .14em rgb(0 0 0/.6)}
+-.pv-globo{background:rgb(20 18 43/.78);padding:.3em .7em;border-radius:.7em;font-weight:600}
+-.pv-titulo{font-weight:800;-webkit-text-stroke:.09em rgb(20 18 43/.85);paint-order:stroke fill;letter-spacing:.01em}
+-.pv-oculto{opacity:0}
+-.pv-tx.on,.pv-st.on{outline:2px dashed #fff;outline-offset:4px;box-shadow:0 0 0 5px rgb(90 67 209/.75)}
+-.ed-lado{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;align-items:flex-start;justify-content:flex-start}
+-.ed-t{margin:0;font:700 30px/36px var(--fuente-titulo);white-space:nowrap}
+-.ed-t span{font-size:16px;font-weight:500;color:var(--tinta-suave)}
+-.cap{margin:0;font-size:13px;line-height:18px;color:var(--tinta-suave)}
+-.ed-ctl{display:flex;align-items:center;gap:2px}
+-.ed-ctl .ib{width:44px;height:44px;background:var(--bruma)}
+-.ed-play{width:56px;height:56px;margin-right:4px;border:0;border-radius:999px;background:var(--bruma);color:var(--tinta);display:grid;place-items:center}
+-.pinch{display:none}
++:where(.ed) .ed-cuerpo{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;padding:0 12px 0}
++:where(.ed) .ed-arriba{flex:1 1 0;min-height:150px;overflow:hidden;display:flex;gap:12px}
++:where(.ed) .pv-caja{flex:0 0 auto;width:47%;container-type:size;display:flex;align-items:center;justify-content:center}
++:where(.ed) .pv{width:min(100cqw,calc(100cqh * var(--ar,.5625)));position:relative;overflow:hidden;border-radius:20px;background:#000;isolation:isolate}
++:where(.ed) .pv-arr{touch-action:none;cursor:grab}
++:where(.ed) .pv-capa{position:absolute;inset:0;overflow:hidden}
++:where(.ed) .pv-med{position:absolute;display:block;max-width:none;object-fit:fill;transform-origin:50% 50%;pointer-events:none;user-select:none}
++:where(.ed) .pv-falta{position:absolute;inset:0;margin:0;display:grid;place-items:center;text-align:center;padding:12px;color:#fff;font-size:14px;line-height:20px;background:#2a2442}
++:where(.ed) .pv-st{position:absolute;aspect-ratio:1;touch-action:none}
++:where(.ed) .pv-st svg{width:100%;height:100%;display:block;pointer-events:none}
++:where(.ed) .pv-tx{position:absolute;max-width:86%;text-align:center;color:#fff;font-weight:700;line-height:1.2;white-space:pre-wrap;word-break:break-word;touch-action:none;font-family:var(--fuente-texto)}
++:where(.ed) .pv-limpio{text-shadow:0 .04em .14em rgb(0 0 0/.6)}
++:where(.ed) .pv-globo{background:rgb(20 18 43/.78);padding:.3em .7em;border-radius:.7em;font-weight:600}
++:where(.ed) .pv-titulo{font-weight:800;-webkit-text-stroke:.09em rgb(20 18 43/.85);paint-order:stroke fill;letter-spacing:.01em}
++:where(.ed) .pv-oculto{opacity:0}
++:where(.ed) .pv-tx.on,:where(.ed) .pv-st.on{outline:2px dashed #fff;outline-offset:4px;box-shadow:0 0 0 5px rgb(90 67 209/.75)}
++:where(.ed) .ed-lado{flex:1;min-width:0;display:flex;flex-direction:column;gap:6px;align-items:flex-start;justify-content:flex-start}
++:where(.ed) .ed-t{margin:0;font:700 30px/36px var(--fuente-titulo);white-space:nowrap}
++:where(.ed) .ed-t span{font-size:16px;font-weight:500;color:var(--tinta-suave)}
++:where(.ed) .cap{margin:0;font-size:13px;line-height:18px;color:var(--tinta-suave)}
++:where(.ed) .ed-ctl{display:flex;align-items:center;gap:2px}
++:where(.ed) .ed-ctl .ib{width:44px;height:44px;background:var(--bruma)}
++:where(.ed) .ed-play{width:56px;height:56px;margin-right:4px;border:0;border-radius:999px;background:var(--bruma);color:var(--tinta);display:grid;place-items:center}
++:where(.ed) .pinch{display:none}
+ 
+ /* línea de tiempo: texto y asas más grandes (pedido del usuario) */
+-.tl{--h-reg:32px;--h-clip:60px;--h-fila:38px;display:grid;grid-template-columns:76px minmax(0,1fr);background:var(--lienzo);border-radius:20px;box-shadow:var(--sombra1);border:1px solid var(--borde-sup);flex:0 0 auto;overflow:hidden}
+-.tl-etq{display:flex;flex-direction:column;padding-left:10px}
+-.tl-etq>span{display:flex;align-items:center;font:500 14px/18px var(--fuente-texto);color:var(--tinta-suave)}
+-.tl-reg-e{height:var(--h-reg)}
+-.tl-e{height:var(--h-fila)}
+-.tl-e-clips{height:var(--h-clip)!important}
+-.tl-sc{overflow-x:auto;overflow-y:hidden;touch-action:pan-x;scrollbar-width:none;overscroll-behavior-x:contain;position:relative}
+-.tl-sc::-webkit-scrollbar{display:none}
+-.tl-li{position:relative;touch-action:pan-x;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+-.tl-regla{position:relative;height:var(--h-reg);touch-action:none;cursor:pointer}
+-.tl-marca{position:absolute;top:3px;padding-left:12px;font:600 13px/18px var(--fuente-texto);color:var(--tinta);pointer-events:none}
+-.tl-fila{position:relative;height:var(--h-fila)}
+-.tl-f-clips{height:var(--h-clip)}
+-.bl{position:absolute;top:3px;bottom:3px;border-radius:10px;cursor:pointer;min-width:6px}
+-.bl.mov{z-index:3;opacity:.92;box-shadow:0 6px 16px -4px rgb(36 22 47/.4);transform:translateY(-3px)}
+-.bl.sel{outline:2.5px solid var(--violeta);outline-offset:0;z-index:2}
+-.bl-et{position:relative;display:flex;align-items:center;gap:4px;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:600 14px/20px var(--fuente-texto);padding:0 8px;height:100%;pointer-events:none}
+-.bl-clip{background:var(--bruma);overflow:hidden}
+-.bl-clip.sel{overflow:visible}
+-.bl-mini{position:absolute;inset:0;border-radius:inherit;background-color:var(--tablero);background-repeat:repeat-x;background-position:left center}
+-.bl-clip .bl-et{position:absolute;left:6px;bottom:5px;height:22px;width:auto;max-width:calc(100% - 12px);padding:0 8px;border-radius:999px;background:rgb(20 18 43/.78);color:#fff;font-size:13px}
+-.bl-clip .bl-et b{font-weight:700}
+-.bl-tr{position:absolute;left:0;top:0;width:0;height:0;border-top:14px solid var(--oro);border-right:14px solid transparent;border-top-left-radius:10px}
+-.bl-texto{background:var(--tr-texto);color:var(--tinta)}
+-.bl-stk{background:var(--tr-stk);color:var(--tinta)}
+-.bl-sv{width:22px;height:22px;flex:0 0 auto;display:inline-block}
+-.bl-sv svg{width:100%;height:100%}
+-.bl-voz{background:var(--tr-voz);color:var(--on-voz)}
+-.bl-mus{background:var(--tr-musica);color:var(--on-musica)}
+-.bl-onda{position:absolute;inset:3px 4px;width:calc(100% - 8px);height:calc(100% - 6px)}
+-.bl-mus .bl-et{position:absolute;left:4px;top:2px;height:auto;font-size:12px;line-height:14px;padding:0 4px;background:var(--lienzo);border-radius:6px}
+-.asa{position:absolute;top:-4px;bottom:-4px;width:22px;background:var(--violeta);border-radius:9px;touch-action:none;cursor:ew-resize;z-index:4}
+-.asa::after{content:"";position:absolute;left:50%;top:50%;width:3px;height:18px;margin:-9px 0 0 -1.5px;border-radius:2px;background:var(--sobre-violeta);opacity:.9}
+-.asa::before{content:"";position:absolute;inset:-6px -12px}
+-.asa-i{left:-8px}.asa-d{right:-8px}
+-.tl-cab{position:absolute;top:0;bottom:0;left:0;width:0;pointer-events:none;z-index:5}
+-.tl-cab::after{content:"";position:absolute;left:-1.5px;top:16px;bottom:0;width:3px;border-radius:2px;background:var(--tinta)}
+-.tl-cab i{position:absolute;left:-24px;top:0;width:48px;height:var(--h-reg);pointer-events:auto;touch-action:none;cursor:ew-resize}
+-.tl-cab i::before{content:"";position:absolute;left:50%;top:1px;width:18px;height:18px;margin-left:-9px;border-radius:9px 9px 9px 2px;transform:rotate(-45deg);background:var(--tinta)}
++:where(.ed) .tl{--h-reg:32px;--h-clip:60px;--h-fila:38px;display:grid;grid-template-columns:76px minmax(0,1fr);background:var(--lienzo);border-radius:20px;box-shadow:var(--sombra1);border:1px solid var(--borde-sup);flex:0 0 auto;overflow:hidden}
++:where(.ed) .tl-etq{display:flex;flex-direction:column;padding-left:10px}
++:where(.ed) .tl-etq>span{display:flex;align-items:center;font:500 14px/18px var(--fuente-texto);color:var(--tinta-suave)}
++:where(.ed) .tl-reg-e{height:var(--h-reg)}
++:where(.ed) .tl-e{height:var(--h-fila)}
++:where(.ed) .tl-e-clips{height:var(--h-clip)!important}
++:where(.ed) .tl-sc{overflow-x:auto;overflow-y:hidden;touch-action:pan-x;scrollbar-width:none;overscroll-behavior-x:contain;position:relative}
++:where(.ed) .tl-sc::-webkit-scrollbar{display:none}
++:where(.ed) .tl-li{position:relative;touch-action:pan-x;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
++:where(.ed) .tl-regla{position:relative;height:var(--h-reg);touch-action:none;cursor:pointer}
++:where(.ed) .tl-marca{position:absolute;top:3px;padding-left:12px;font:600 13px/18px var(--fuente-texto);color:var(--tinta);pointer-events:none}
++:where(.ed) .tl-fila{position:relative;height:var(--h-fila)}
++:where(.ed) .tl-f-clips{height:var(--h-clip)}
++:where(.ed) .bl{position:absolute;top:3px;bottom:3px;border-radius:10px;cursor:pointer;min-width:6px}
++:where(.ed) .bl.mov{z-index:3;opacity:.92;box-shadow:0 6px 16px -4px rgb(36 22 47/.4);transform:translateY(-3px)}
++:where(.ed) .bl.sel{outline:2.5px solid var(--violeta);outline-offset:0;z-index:2}
++:where(.ed) .bl-et{position:relative;display:flex;align-items:center;gap:4px;max-width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font:600 14px/20px var(--fuente-texto);padding:0 8px;height:100%;pointer-events:none}
++:where(.ed) .bl-clip{background:var(--bruma);overflow:hidden}
++:where(.ed) .bl-clip.sel{overflow:visible}
++:where(.ed) .bl-mini{position:absolute;inset:0;border-radius:inherit;background-color:var(--tablero);background-repeat:repeat-x;background-position:left center}
++:where(.ed) .bl-clip .bl-et{position:absolute;left:6px;bottom:5px;height:22px;width:auto;max-width:calc(100% - 12px);padding:0 8px;border-radius:999px;background:rgb(20 18 43/.78);color:#fff;font-size:13px}
++:where(.ed) .bl-clip .bl-et b{font-weight:700}
++:where(.ed) .bl-tr{position:absolute;left:0;top:0;width:0;height:0;border-top:14px solid var(--oro);border-right:14px solid transparent;border-top-left-radius:10px}
++:where(.ed) .bl-texto{background:var(--tr-texto);color:var(--tinta)}
++:where(.ed) .bl-stk{background:var(--tr-stk);color:var(--tinta)}
++:where(.ed) .bl-sv{width:22px;height:22px;flex:0 0 auto;display:inline-block}
++:where(.ed) .bl-sv svg{width:100%;height:100%}
++:where(.ed) .bl-voz{background:var(--tr-voz);color:var(--on-voz)}
++:where(.ed) .bl-mus{background:var(--tr-musica);color:var(--on-musica)}
++:where(.ed) .bl-onda{position:absolute;inset:3px 4px;width:calc(100% - 8px);height:calc(100% - 6px)}
++:where(.ed) .bl-mus .bl-et{position:absolute;left:4px;top:2px;height:auto;font-size:12px;line-height:14px;padding:0 4px;background:var(--lienzo);border-radius:6px}
++:where(.ed) .asa{position:absolute;top:-4px;bottom:-4px;width:22px;background:var(--violeta);border-radius:9px;touch-action:none;cursor:ew-resize;z-index:4}
++:where(.ed) .asa::after{content:"";position:absolute;left:50%;top:50%;width:3px;height:18px;margin:-9px 0 0 -1.5px;border-radius:2px;background:var(--sobre-violeta);opacity:.9}
++:where(.ed) .asa::before{content:"";position:absolute;inset:-6px -12px}
++:where(.ed) .asa-i{left:-8px}:where(.ed) .asa-d{right:-8px}
++:where(.ed) .tl-cab{position:absolute;top:0;bottom:0;left:0;width:0;pointer-events:none;z-index:5}
++:where(.ed) .tl-cab::after{content:"";position:absolute;left:-1.5px;top:16px;bottom:0;width:3px;border-radius:2px;background:var(--tinta)}
++:where(.ed) .tl-cab i{position:absolute;left:-24px;top:0;width:48px;height:var(--h-reg);pointer-events:auto;touch-action:none;cursor:ew-resize}
++:where(.ed) .tl-cab i::before{content:"";position:absolute;left:50%;top:1px;width:18px;height:18px;margin-left:-9px;border-radius:9px 9px 9px 2px;transform:rotate(-45deg);background:var(--tinta)}
+ 
+ /* herramientas */
+-.ed-herr{display:flex;flex-direction:column;flex:0 0 auto;min-height:0}
+-.ed-panel{padding:6px 4px;max-height:25dvh;overflow:auto;min-height:72px}
+-.pn,.pn-in{display:flex;flex-direction:column;gap:8px}
+-.pn-t{margin:0;font-size:16px}
+-.pn-nota{margin:0;font-size:14px;line-height:20px;color:var(--tinta-suave)}
+-.chips{display:flex;flex-wrap:wrap;gap:8px}
+-.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--borde);background:none;color:var(--tinta);font:500 15px/20px var(--fuente-texto);display:inline-flex;align-items:center;gap:6px}
+-.chip.on,.chip[aria-checked=true],.chip[aria-pressed=true]{background:var(--violeta);border-color:var(--violeta);color:var(--sobre-violeta);font-weight:700}
+-.chip:disabled{opacity:.4}
+-.pel{color:var(--error);border-color:var(--error)}
+-.pn>.pel,.pn-in>.pel{align-self:flex-start}
+-.rec{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+-.rec-g{display:flex;flex-direction:column;gap:2px}.rec-g span{font:500 14px/20px var(--fuente-texto)}.rec-g div{display:flex;gap:6px}.rec-g .chip{padding:0 12px;flex:1}
+-.ds{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px}
+-.ds-e{font:500 14px/20px var(--fuente-texto)}
+-.ds output{font-weight:700;color:var(--violeta)}
+-.ds input[type=range]{grid-column:1/-1;width:100%;height:36px;accent-color:var(--violeta);margin:0}
+-.campo{grid-column:1/-1;min-height:48px;border-radius:16px;border:1.5px solid var(--borde);background:var(--bruma);color:var(--tinta);padding:0 14px;font:400 16px/24px var(--fuente-texto)}
+-.fils{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none}
+-.fil{flex:0 0 auto;width:72px;border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:4px;font:500 13px/18px var(--fuente-texto);color:var(--tinta);padding:0}
+-.fil-i{width:64px;height:64px;border-radius:999px;background:var(--tablero) center/cover;border:2px solid var(--linea)}
+-.fil.on .fil-i{border:3px solid var(--violeta)}.fil.on{color:var(--violeta);font-weight:700}
+-.fmts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+-.fmt{border:1.5px solid var(--borde);background:none;border-radius:16px;padding:8px 4px;color:var(--tinta);display:flex;flex-direction:column;align-items:center;gap:2px;min-height:76px;font:500 12px/16px var(--fuente-texto)}
+-.fmt i{display:block;height:26px;border:2px solid currentColor;border-radius:4px}
+-.fmt b{font-size:14px}
+-.fmt[aria-checked=true]{border-color:var(--violeta);background:var(--seleccion);color:var(--violeta)}
+-.stks{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+-.stk{aspect-ratio:1;min-height:44px;border:0;background:var(--bruma);border-radius:14px;padding:6px}
+-.stk svg{width:100%;height:100%}
+-.lista{display:flex;flex-direction:column;gap:6px}
+-.fila{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 12px;border:0;border-radius:16px;background:var(--bruma);color:var(--tinta);font:500 15px/20px var(--fuente-texto);text-align:left}
+-.fila span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+-.fila small{color:var(--tinta-suave);font-size:13px}
+-.barra{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:6px 8px calc(6px + env(safe-area-inset-bottom));border-top:1px solid var(--linea);background:var(--lienzo);-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
+-.barra::-webkit-scrollbar{display:none}
+-.bt{flex:0 0 auto;min-width:72px;height:58px;border:0;background:none;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:500 13px/16px var(--fuente-texto);color:var(--tinta);padding:0 6px}
+-.bt.on{background:var(--bruma);color:var(--violeta);font-weight:700}
+-.bt:disabled{opacity:.4}
+-.ed-donde{margin:0;display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;line-height:18px;color:var(--tinta-suave);padding:2px 12px calc(4px + env(safe-area-inset-bottom));flex:0 0 auto;background:var(--lienzo)}
+-.aviso{position:absolute;left:50%;top:60px;transform:translate(-50%,-8px);margin:0;max-width:calc(100% - 32px);padding:10px 16px;border-radius:999px;background:var(--tinta);color:var(--porcelana);font:500 14px/20px var(--fuente-texto);opacity:0;pointer-events:none;transition:opacity var(--t-base) var(--sale),transform var(--t-base) var(--sale);z-index:20;text-align:center}
+-.aviso.on{opacity:1;transform:translate(-50%,0)}
++:where(.ed) .ed-herr{display:flex;flex-direction:column;flex:0 0 auto;min-height:0}
++:where(.ed) .ed-panel{padding:6px 4px;max-height:25dvh;overflow:auto;min-height:72px}
++:where(.ed) .pn,:where(.ed) .pn-in{display:flex;flex-direction:column;gap:8px}
++:where(.ed) .pn-t{margin:0;font-size:16px}
++:where(.ed) .pn-nota{margin:0;font-size:14px;line-height:20px;color:var(--tinta-suave)}
++:where(.ed) .chips{display:flex;flex-wrap:wrap;gap:8px}
++:where(.ed) .chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--borde);background:none;color:var(--tinta);font:500 15px/20px var(--fuente-texto);display:inline-flex;align-items:center;gap:6px}
++:where(.ed) .chip.on,:where(.ed) .chip[aria-checked=true],:where(.ed) .chip[aria-pressed=true]{background:var(--violeta);border-color:var(--violeta);color:var(--sobre-violeta);font-weight:700}
++:where(.ed) .chip:disabled{opacity:.4}
++:where(.ed) .pel{color:var(--error);border-color:var(--error)}
++:where(.ed) .pn>.pel,:where(.ed) .pn-in>.pel{align-self:flex-start}
++:where(.ed) .rec{display:grid;grid-template-columns:1fr 1fr;gap:8px}
++:where(.ed) .rec-g{display:flex;flex-direction:column;gap:2px}:where(.ed) .rec-g span{font:500 14px/20px var(--fuente-texto)}:where(.ed) .rec-g div{display:flex;gap:6px}:where(.ed) .rec-g .chip{padding:0 12px;flex:1}
++:where(.ed) .ds{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px}
++:where(.ed) .ds-e{font:500 14px/20px var(--fuente-texto)}
++:where(.ed) .ds output{font-weight:700;color:var(--violeta)}
++:where(.ed) .ds input[type=range]{grid-column:1/-1;width:100%;height:36px;accent-color:var(--violeta);margin:0}
++:where(.ed) .campo{grid-column:1/-1;min-height:48px;border-radius:16px;border:1.5px solid var(--borde);background:var(--bruma);color:var(--tinta);padding:0 14px;font:400 16px/24px var(--fuente-texto)}
++:where(.ed) .fils{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none}
++:where(.ed) .fil{flex:0 0 auto;width:72px;border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:4px;font:500 13px/18px var(--fuente-texto);color:var(--tinta);padding:0}
++:where(.ed) .fil-i{width:64px;height:64px;border-radius:999px;background:var(--tablero) center/cover;border:2px solid var(--linea)}
++:where(.ed) .fil.on .fil-i{border:3px solid var(--violeta)}:where(.ed) .fil.on{color:var(--violeta);font-weight:700}
++:where(.ed) .fmts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
++:where(.ed) .fmt{border:1.5px solid var(--borde);background:none;border-radius:16px;padding:8px 4px;color:var(--tinta);display:flex;flex-direction:column;align-items:center;gap:2px;min-height:76px;font:500 12px/16px var(--fuente-texto)}
++:where(.ed) .fmt i{display:block;height:26px;border:2px solid currentColor;border-radius:4px}
++:where(.ed) .fmt b{font-size:14px}
++:where(.ed) .fmt[aria-checked=true]{border-color:var(--violeta);background:var(--seleccion);color:var(--violeta)}
++:where(.ed) .stks{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
++:where(.ed) .stk{aspect-ratio:1;min-height:44px;border:0;background:var(--bruma);border-radius:14px;padding:6px}
++:where(.ed) .stk svg{width:100%;height:100%}
++:where(.ed) .lista{display:flex;flex-direction:column;gap:6px}
++:where(.ed) .fila{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 12px;border:0;border-radius:16px;background:var(--bruma);color:var(--tinta);font:500 15px/20px var(--fuente-texto);text-align:left}
++:where(.ed) .fila span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
++:where(.ed) .fila small{color:var(--tinta-suave);font-size:13px}
++:where(.ed) .barra{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;padding:6px 8px calc(6px + env(safe-area-inset-bottom));border-top:1px solid var(--linea);background:var(--lienzo);-webkit-mask-image:linear-gradient(90deg,#000 90%,transparent);mask-image:linear-gradient(90deg,#000 90%,transparent)}
++:where(.ed) .barra::-webkit-scrollbar{height:4px}
++:where(.ed) .barra::-webkit-scrollbar-thumb{background:var(--borde);border-radius:var(--radio-pildora)}
++:where(.ed) .bt{flex:0 0 auto;min-width:72px;height:58px;border:0;background:none;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font:500 13px/16px var(--fuente-texto);color:var(--tinta);padding:0 6px}
++:where(.ed) .bt.on{background:var(--bruma);color:var(--violeta);font-weight:700}
++:where(.ed) .bt:disabled{opacity:.4}
++:where(.ed) .ed-donde{margin:0;display:flex;align-items:center;justify-content:center;gap:6px;font-size:13px;line-height:18px;color:var(--tinta-suave);padding:2px 12px calc(4px + env(safe-area-inset-bottom));flex:0 0 auto;background:var(--lienzo)}
++:where(.ed) .aviso{position:absolute;left:50%;top:60px;transform:translate(-50%,-8px);margin:0;max-width:calc(100% - 32px);padding:10px 16px;border-radius:999px;background:var(--tinta);color:var(--porcelana);font:500 14px/20px var(--fuente-texto);opacity:0;pointer-events:none;transition:opacity var(--t-base) var(--sale),transform var(--t-base) var(--sale);z-index:20;text-align:center}
++:where(.ed) .aviso.on{opacity:1;transform:translate(-50%,0)}
+ 
+ /* hoja de exportar */
+-.hoja-fondo{position:absolute;inset:0;background:rgb(20 18 43/.55);display:flex;align-items:flex-end;justify-content:center;z-index:30}
+-.hoja{width:100%;max-width:480px;background:var(--lienzo);color:var(--tinta);border-radius:28px 28px 0 0;padding:24px 20px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px;box-shadow:var(--sombra2);animation:sube var(--t-suave) var(--sale)}
+-@keyframes sube{from{transform:translateY(24px);opacity:0}}
+-.hoja h3{margin:0;font:700 24px/30px var(--fuente-titulo)}
+-.hoja-r{margin:0;font-size:14px;color:var(--tinta-suave)}
+-.hoja-d{margin:0;display:flex;gap:10px;align-items:flex-start;background:var(--bruma);padding:12px;border-radius:16px;font-size:15px;line-height:22px}
+-.hoja-e{border:1.5px solid var(--error);border-radius:16px;padding:12px;color:var(--error);font-size:14px;line-height:20px}
+-.hoja-e ul{margin:4px 0 0;padding-left:20px}.hoja-e p{margin:4px 0 0}
+-.hoja-b{display:flex;flex-direction:column;gap:8px;margin-top:4px}
+-.barra-p{height:10px;border-radius:999px;background:var(--bruma);overflow:hidden}
+-.barra-p i{display:block;height:100%;background:var(--violeta);border-radius:999px;transition:width var(--t-base) linear}
++:where(.ed) .hoja-fondo{position:absolute;inset:0;background:rgb(20 18 43/.55);display:flex;align-items:flex-end;justify-content:center;z-index:30}
++:where(.ed) .ed-hoja{width:100%;max-width:480px;background:var(--lienzo);color:var(--tinta);border-radius:28px 28px 0 0;padding:24px 20px calc(20px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px;box-shadow:var(--sombra2);animation:ed-sube var(--t-suave) var(--sale)}
++@keyframes ed-sube{from{transform:translateY(24px);opacity:0}}
++:where(.ed) .ed-hoja h3{margin:0;font:700 24px/30px var(--fuente-titulo)}
++:where(.ed) .hoja-r{margin:0;font-size:14px;color:var(--tinta-suave)}
++:where(.ed) .hoja-d{margin:0;display:flex;gap:10px;align-items:flex-start;background:var(--bruma);padding:12px;border-radius:16px;font-size:15px;line-height:22px}
++:where(.ed) .hoja-e{border:1.5px solid var(--error);border-radius:16px;padding:12px;color:var(--error);font-size:14px;line-height:20px}
++:where(.ed) .hoja-e ul{margin:4px 0 0;padding-left:20px}:where(.ed) .hoja-e p{margin:4px 0 0}
++:where(.ed) .hoja-b{display:flex;flex-direction:column;gap:8px;margin-top:4px}
++:where(.ed) .barra-p{height:10px;border-radius:999px;background:var(--bruma);overflow:hidden}
++:where(.ed) .barra-p i{display:block;height:100%;background:var(--violeta);border-radius:999px;transition:width var(--t-base) linear}
+ 
+ @media (min-width:768px){
+-  .ed-enc{padding:0 24px}
+-  .ed-cuerpo{display:grid;grid-template-columns:minmax(0,1fr) 380px;grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"arriba herr" "linea linea";gap:12px 20px;padding:0 24px 8px}
+-  .ed-arriba{grid-area:arriba;flex-direction:column;min-height:0;gap:8px}
+-  .pv-caja{width:100%;flex:1 1 0;min-height:0}
+-  .ed-lado{flex:0 0 auto;flex-direction:row;align-items:center;gap:20px;justify-content:center}
+-  .ed-ctl .ib{width:48px;height:48px}.ed-play{width:60px;height:60px}
+-  .ed-t{font-size:26px;line-height:32px}
+-  .pinch{display:block;max-width:200px}
+-  .ed-lado>div:first-child{flex:0 0 auto}
+-  .tl{grid-area:linea;--h-clip:64px;--h-fila:40px}
+-  .ed-herr{grid-area:herr;display:flex;flex-direction:column;min-height:0;background:var(--lienzo);border-radius:20px;box-shadow:var(--sombra1);border:1px solid var(--borde-sup);overflow:hidden}
+-  .barra{order:-1;flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;border-top:0;border-bottom:1px solid var(--linea);padding:8px}
+-  .bt{flex:1 0 calc(25% - 2px);min-width:0;height:60px}
+-  .ed-panel{flex:1;max-height:none;padding:12px 16px}
+-  .ed-donde{padding-top:4px}
+-  .aviso{top:60px}
+-  .hoja-fondo{align-items:center}.hoja{border-radius:28px}
++  :where(.ed) .ed-enc{padding:0 24px}
++  :where(.ed) .ed-cuerpo{display:grid;grid-template-columns:minmax(0,1fr) 380px;grid-template-rows:minmax(0,1fr) auto;grid-template-areas:"arriba herr" "linea linea";gap:12px 20px;padding:0 24px 8px}
++  :where(.ed) .ed-arriba{grid-area:arriba;flex-direction:column;min-height:0;gap:8px}
++  :where(.ed) .pv-caja{width:100%;flex:1 1 0;min-height:0}
++  :where(.ed) .ed-lado{flex:0 0 auto;flex-direction:row;align-items:center;gap:20px;justify-content:center}
++  :where(.ed) .ed-ctl .ib{width:48px;height:48px}:where(.ed) .ed-play{width:60px;height:60px}
++  :where(.ed) .ed-t{font-size:26px;line-height:32px}
++  :where(.ed) .pinch{display:block;max-width:200px}
++  :where(.ed) .ed-lado>div:first-child{flex:0 0 auto}
++  :where(.ed) .tl{grid-area:linea;--h-clip:64px;--h-fila:40px}
++  :where(.ed) .ed-herr{grid-area:herr;display:flex;flex-direction:column;min-height:0;background:var(--lienzo);border-radius:20px;box-shadow:var(--sombra1);border:1px solid var(--borde-sup);overflow:hidden}
++  :where(.ed) .barra{order:-1;flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;border-top:0;border-bottom:1px solid var(--linea);padding:8px}
++  :where(.ed) .bt{flex:1 0 calc(25% - 2px);min-width:0;height:60px}
++  :where(.ed) .ed-panel{flex:1;max-height:none;padding:12px 16px}
++  :where(.ed) .ed-donde{padding-top:4px}
++  :where(.ed) .aviso{top:60px}
++  :where(.ed) .hoja-fondo{align-items:center}:where(.ed) .ed-hoja{border-radius:28px}
+ }
+-@media (max-width:359px){.ed-t{font-size:26px}}
++@media (max-width:359px){:where(.ed) .ed-t{font-size:26px}}
++
++:where(.ed) .bl:focus-visible{outline:3px solid var(--tinta);outline-offset:2px;z-index:6}
++:where(.ed) .tl-fila:not(.tl-f-clips){min-height:44px}
++:where(.ed) .tl-e{height:44px}
++:where(.ed) .tl{--h-fila:44px}
++
++/* El espacio de edición se adapta al formato sin ocultar herramientas. */
++:where(.ed) .ed-arriba{align-items:center}
++:where(.ed) .ed-lado{justify-content:center;gap:12px}
++:where(.ed) .pv-caja{width:54%;align-self:stretch}
++:where(.ed) .ed-panel{min-height:52px}
++:where(.ed) .ed-ayuda-herr{font-size:.8125rem;line-height:1.4;color:var(--tinta-suave);padding:4px 8px 0}
++:where(.ed) .barra{scrollbar-width:thin;scrollbar-color:var(--borde) var(--lienzo);mask-image:none;-webkit-mask-image:none;padding-bottom:calc(8px + env(safe-area-inset-bottom))}
++:where(.ed) .ds input[type=range]{min-height:44px}
++@media(min-width:768px){
++  :where(.ed) .pv-caja{width:100%}
++  :where(.ed) .ed-ayuda-herr{display:none}
++}
++@media(max-width:359px){
++  :where(.ed) .ed-lado{gap:4px}
++  :where(.ed) .ed-t{font-size:1.5rem;line-height:1.25}
++  :where(.ed) .ed-ctl{flex-wrap:wrap}
++}
++
++@media(max-width:767px){
++  :where(.ed) .ed-ctl{display:grid;grid-template-columns:repeat(2,44px);gap:8px}
++  :where(.ed) .ed-play{grid-column:1 / -1;width:48px;height:48px;margin-right:0}
++}
+--- original/web/src/estado.js
++++ web/src/estado.js
+@@ -1,5 +1,6 @@
+ // Estado global mínimo de Pandora (sin librerías). Lo que importa se guarda en localStorage con el prefijo «pandora.».
+ import { useState, useEffect } from 'preact/hooks';
++import { recordarFoco } from './ui/foco.js';
+ 
+ export const ls = {
+   get(k, d) { try { const v = localStorage.getItem('pandora.' + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+@@ -30,10 +31,12 @@
+ 
+ export const get = () => S;
+ export function set(parche) {
++  if (parche.hojaModo && !S.hojaModo) recordarFoco();
+   Object.assign(S, parche);
+   if ('modo' in parche) ls.set('modo', S.modo);
+   if ('tema' in parche) { ls.set('tema', S.tema); aplicarTema(); }
+-  if ('anim' in parche) ls.set('anim', S.anim);
++  if ('anim' in parche) { ls.set('anim', S.anim); document.documentElement.dataset.anim = S.anim; }
++  if ('anim' in parche || 'equipo' in parche) window.dispatchEvent(new Event('pandora:movimiento'));
+   subs.forEach((f) => f());
+ }
+ export function useStore() {
+--- original/web/src/mime/Mime.jsx
++++ web/src/mime/Mime.jsx
+@@ -34,7 +34,7 @@
+     m.parar = null;
+     m.activo = null;
+     m.ocupado = true;
+-    p(m.vis && !document.hidden, () => {
++    p(m.vis && !document.hidden && !sinMovimiento(), () => {
+       m.ocupado = false;
+       sincronizar(m, raiz);
+     });
+@@ -77,9 +77,14 @@
+     }) : null;
+     if (io) io.observe(el);
+     else m.vis = true;
++    const media = matchMedia('(prefers-reduced-motion: reduce)');
++    media.addEventListener('change', alCambiar);
++    window.addEventListener('pandora:movimiento', alCambiar);
+     document.addEventListener('visibilitychange', alCambiar);
+     alCambiar();
+     return () => {
++      media.removeEventListener('change', alCambiar);
++      window.removeEventListener('pandora:movimiento', alCambiar);
+       m.muerto = true;
+       io?.disconnect();
+       document.removeEventListener('visibilitychange', alCambiar);
+--- original/web/src/mime/movimiento.js
++++ web/src/mime/movimiento.js
+@@ -1,8 +1,9 @@
+ // Utilidades de movimiento de Mime y de la caja. GSAP se importa de forma perezosa y se comparte.
++import { reducido, nivel } from '../ui/mov.js';
+ let gsapP = null;
+ 
+ /** true si la persona pidió reducir el movimiento. */
+-export const sinMovimiento = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
++export const sinMovimiento = () => reducido() || nivel() === 'quieta';
+ 
+ /** Carga GSAP (núcleo) una sola vez. Devuelve null con «reducir movimiento» o si falla la carga. */
+ export function cargarGsap() {
+--- original/web/src/pantallas/Ajustes.jsx
++++ web/src/pantallas/Ajustes.jsx
+@@ -25,14 +25,16 @@
+   }
+   const s = e.senales || {};
+   return (
+-    <Pantalla titulo="Ajustes" atras={ruta('')} chip={false}>
+-      <section class="ajuste"><h3>Tema</h3><p>Sigue al sistema por defecto.</p>
++    <Pantalla titulo="Ajustes" tituloPrincipal atras={ruta('')} chip={false}>
++      <section class="ajuste"><h2>Tema</h2><p>Sigue al sistema por defecto.</p>
+         <Seg valor={S.tema} etiqueta="Tema" opciones={[['auto', 'Automático'], ['claro', 'Claro'], ['oscuro', 'Oscuro']]} onElige={(v) => set({ tema: v })} /></section>
+-      <section class="ajuste"><h3>Animaciones</h3><p>Automático las apaga en equipos modestos y si pediste reducir el movimiento.</p>
++      <section class="ajuste"><h2>Animaciones</h2><p>Automático reduce las animaciones en equipos modestos. Siempre respetamos la preferencia de reducir movimiento de tu sistema.</p>
+         <Seg valor={S.anim} etiqueta="Animaciones" opciones={[['auto', 'Automático'], ['reducidas', 'Reducidas'], ['completas', 'Completas']]} onElige={(v) => set({ anim: v })} /></section>
+-      <section class="ajuste"><h3>Dónde se procesa</h3>
+-        <p>Ahora: <b style={{ color: 'var(--tinta)' }}>{m.titulo}</b>. Crear imágenes y videos siempre va a la nube; en tu equipo corren la voz, la vista previa y el video final.</p>
++      <section class="ajuste"><h2>Dónde se procesa</h2>
++        <p>Ahora: <b style={{ color: 'var(--tinta)' }}>{m.titulo}</b>. {m.txt}</p>
+         <button type="button" class="btn btn-suave" onClick={() => set({ hojaModo: true })}>Cambiar dónde se procesa</button>
++        <p class="recomendacion-modo">{e.provisional ? 'Revisando qué modo funciona mejor en tu equipo…' : <>Recomendado para tu equipo: <b>{modoPorId(e.recomienda).titulo}</b>.</>}</p>
++        <details class="detalles-equipo"><summary>Detalles de tu equipo</summary>
+         <dl class="datos">
+           <dt>Tu equipo</dt><dd>{CLASE[e.clase]}{e.provisional ? ' (midiendo)' : ''}</dd>
+           <dt>Recomendado</dt><dd>{modoPorId(e.recomienda).titulo}</dd>
+@@ -45,10 +47,11 @@
+         {e.motivos && e.motivos.length ? <p style={{ marginTop: '8px' }}>Por qué: {e.motivos.join(', ')}.</p> : null}
+         <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginTop: '8px' }}>
+           <button type="button" class="btn btn-suave" onClick={medir} disabled={midiendo}>{midiendo ? 'Midiendo…' : 'Volver a medir'}</button>
+-          <button type="button" class="btn btn-suave" onClick={borrar}>Borrar descargas</button>
+         </div>
++        </details>
++        <button type="button" class="btn btn-suave" onClick={borrar}>Borrar descargas del equipo</button>
+       </section>
+-      <section class="ajuste"><h3>Tus creaciones de hoy</h3>
++      <section class="ajuste"><h2>Tus creaciones de hoy</h2>
+         <p>{S.yo ? `Llevas ${S.yo.cupo.usados} de ${S.yo.cupo.limite}.` : 'Sin datos todavía.'}{api.simulado ? ' Modo de prueba.' : ''}</p></section>
+     </Pantalla>
+   );
+--- original/web/src/pantallas/Categoria.jsx
++++ web/src/pantallas/Categoria.jsx
+@@ -10,23 +10,26 @@
+ import { momento } from '../ui/mov.js';
+ 
+ export default function Categoria() {
+-  const S = useStore(), { route } = useLocation(), [srv, setSrv] = useState({});
++  const S = useStore(), { route } = useLocation(), [srv, setSrv] = useState(null);
++  const [error, setError] = useState(false);
++  const cargar = () => { setError(false); setSrv(null); api.categorias().then((l) => setSrv(Object.fromEntries(l.map((c) => [c.id, c])))).catch(() => setError(true)); };
+   const tipo = TIPOS[S.tipo] ? S.tipo : 'video';
+-  useEffect(() => { api.categorias().then((l) => setSrv(Object.fromEntries(l.map((c) => [c.id, c])))).catch(() => {}); }, []);
++  useEffect(cargar, []);
+   useEffect(() => momento((G) => G.from('.chips .chip', { opacity: 0, y: 8, duration: 0.32, ease: 'power3.out', stagger: 0.04, delay: 0.05 })), []);
+-  const sel = S.categoria;
++  const sel = srv && srv[S.categoria]?.disponible === true ? S.categoria : null;
+   return (
+     <Pantalla titulo={TIPOS[tipo].titulo} atras={ruta('')} pasos={1} chip={false}
+       izqSoloAncho izq={<div class="e-inicio"><span class="plato" aria-hidden="true" /><div class="caja"><CajaSvg ang={0} luz={0.2} /></div><MimeV estado="reposo" tam={64} /></div>}
+       pie={<button type="button" class="btn btn-pri" disabled={!sel} onClick={() => route(ruta('describir'))}>Seguir</button>}>
+       <h1 class="titulo" id="t-cat">¿De qué trata?</h1>
++      {error ? <div class="error-recuperable"><p role="alert">No se pudieron cargar las categorías.</p><button type="button" class="btn btn-sec" onClick={cargar}>Reintentar</button></div> : !srv ? <p role="status">Cargando categorías…</p> : null}
+       <div class="chips" role="group" aria-labelledby="t-cat">
+         {CATEGORIAS.map((c) => {
+-          const s = srv[c.id], off = s && s.disponible === false;
++          const s = srv && srv[c.id], off = !srv || !s || s.disponible === false;
+           return (
+             <button type="button" class="chip" key={c.id} aria-pressed={sel === c.id} disabled={off} aria-describedby={off ? 'n-' + c.id : undefined}
+               onClick={() => set({ categoria: c.id, texto: S.categoria === c.id ? S.texto : '' })}>
+-              {c.nombre}{off ? <small id={'n-' + c.id}>Pronto</small> : null}
++              {c.nombre}{s && s.disponible === false ? <small id={'n-' + c.id}>Pronto</small> : null}
+             </button>
+           );
+         })}
+--- original/web/src/pantallas/Describir.jsx
++++ web/src/pantallas/Describir.jsx
+@@ -29,6 +29,7 @@
+ export default function Describir() {
+   const S = useStore(), { route } = useLocation(), campo = useRef(null);
+   const tipo = TIPOS[S.tipo] ? S.tipo : 'video', animar = tipo === 'animar', cat = catPorId(S.categoria);
++  const [codigo, setCodigo] = useState(null);
+   const [error, setError] = useState(null), [envio, setEnvio] = useState(null), [archivo, setArchivo] = useState(null);
+   const [vista, setVista] = useState(null), [descarta, setDescarta] = useState(false), [mime, setMime] = useState('reposo');
+ 
+@@ -42,14 +43,15 @@
+ 
+   function escoger(e) {
+     const f = e.target.files && e.target.files[0]; if (!f) return;
+-    if (!/^image\//.test(f.type)) { setError('Ese archivo no es una imagen. Elige una foto o imagen (JPG, PNG o WebP).'); return; }
+-    setError(null); setArchivo(f); setVista(URL.createObjectURL(f)); setMime('reposo');
++    if (!/^image\//.test(f.type)) { setCodigo('imagen'); setError('Ese archivo no es una imagen. Elige una foto o imagen (JPG, PNG o WebP).'); return; }
++    if (codigo === 'imagen') { setError(null); setCodigo(null); }
++    setArchivo(f); setVista(URL.createObjectURL(f)); setMime('reposo');
+   }
+   async function crear() {
+-    setError(null);
++    setError(null); setCodigo(null);
+     const texto = S.texto.trim();
+-    if (animar && !archivo) { setError('Elige primero la imagen que quieres animar.'); return; }
+-    if (texto.length < 3) { setError(animar ? 'Cuéntame cómo quieres que se mueva, aunque sea en pocas palabras.' : 'Cuéntame un poco más para poder crearlo.'); if (campo.current) campo.current.focus(); return; }
++    if (animar && !archivo) { setCodigo('imagen'); setError('Elige primero la imagen que quieres animar.'); return; }
++    if (texto.length < 3) { setCodigo('texto'); setError(animar ? 'Cuéntame cómo quieres que se mueva, aunque sea en pocas palabras.' : 'Cuéntame un poco más para poder crearlo.'); if (campo.current) campo.current.focus(); return; }
+     try {
+       let imagen_id;
+       if (animar) {
+@@ -61,6 +63,7 @@
+       const id = await iniciarTrabajo({ tipo, categoria: animar ? 'paisaje' : S.categoria, texto, imagen_id, formato: S.formato });
+       route(ruta('espera/' + id));
+     } catch (e) {
++      setCodigo(e.codigo || 'servicio');
+       setEnvio(null); setMime(e.codigo === 'moderacion' || e.codigo === 'cupo' || e.codigo === 'no_disponible' ? 'duda' : 'error');
+       if (e.codigo === 'sin_sesion') { set({ sinSesion: { entrar: e.entrar || '/?next=%2Fpandora%2F' } }); return; }
+       setError(e.mensaje || 'Algo se desafinó por aquí. Tu texto sigue guardado.');
+@@ -72,7 +75,7 @@
+   return (
+     <Pantalla titulo={TIPOS[tipo].titulo} atras={animar ? ruta('') : ruta('categoria')} pasos={2}
+       izqSoloAncho izq={<div class="e-inicio"><span class="plato" aria-hidden="true" /><div class="caja"><CajaSvg ang={4} luz={0.4} /></div></div>}
+-      pie={<button type="button" class="btn btn-pri" disabled={!!envio} aria-busy={!!envio} onClick={crear}>{envio || verbo}</button>}>
++      pie={<button type="button" class="btn btn-pri" disabled={!!envio || codigo === 'cupo' || codigo === 'no_disponible'} aria-busy={!!envio} onClick={crear}>{envio || (codigo === 'cupo' ? 'Cupo de hoy agotado' : codigo === 'no_disponible' ? 'Categoría no disponible' : verbo)}</button>}>
+       <div class="fila-mime">
+         <MimeV estado={mime} tam={40} />
+         <h1 class="titulo">{animar ? 'Elige la imagen y cómo se mueve' : 'Cuéntame tu idea'}</h1>
+@@ -88,7 +91,7 @@
+           {vista ? (
+             <div class="imagen-sel"><img src={vista} alt="La imagen que elegiste" /><div><p class="etq">Lista para animar</p><p style={{ fontSize: '15px' }}>{archivo.name}</p></div></div>
+           ) : null}
+-          <div class="elige-img" role="group" aria-labelledby="e-img">
++          <div class="elige-img" role="group" aria-labelledby="e-img" aria-describedby={error && codigo === 'imagen' ? 'err-idea' : undefined}>
+             <label><input type="file" accept="image/*" onChange={escoger} aria-label="Elegir una imagen de la galería" /><span><Ic n="imagen" />{vista ? 'Cambiar imagen' : 'Elegir de la galería'}</span></label>
+             <label><input type="file" accept="image/*" capture="environment" onChange={escoger} aria-label="Tomar una foto con la cámara" /><span><Ic n="camara" />Tomar una foto</span></label>
+           </div>
+@@ -96,15 +99,18 @@
+       ) : null}
+ 
+       <label class="etq" for="idea">{animar ? '¿Cómo se mueve?' : 'Tu idea'}</label>
+-      <textarea id="idea" class="campo" ref={campo} rows={3} value={S.texto} aria-invalid={!!error} aria-describedby={error ? 'err-idea' : undefined}
++      <textarea id="idea" class="campo" ref={campo} rows={3} value={S.texto} aria-invalid={!!error && ['texto', 'moderacion'].includes(codigo)} aria-describedby={error && ['texto', 'moderacion'].includes(codigo) ? 'err-idea' : undefined}
+         placeholder={animar ? 'Que las nubes pasen despacio' : cat ? cat.ej[0] : ''}
+-        onInput={(e) => { set({ texto: e.currentTarget.value }); if (error) setError(null); setMime('reposo'); }} />
+-      {error ? <p class="err-campo" id="err-idea" role="alert"><Ic n="alerta" />{error}</p> : null}
++        onInput={(e) => { set({ texto: e.currentTarget.value }); if (['texto', 'moderacion'].includes(codigo)) setError(null); setMime('reposo'); }} />
++      {error ? <div class="error-recuperable" role="alert"><p class="err-campo" id="err-idea"><Ic n="alerta" />{error}</p>
++        {!['texto', 'moderacion', 'imagen'].includes(codigo) ? <><p>Tu idea sigue aquí.</p>
++          <button type="button" class="btn btn-sec" onClick={() => codigo === 'cupo' ? route(ruta('mis')) : codigo === 'no_disponible' ? route(ruta('categoria')) : crear()}>{codigo === 'cupo' ? 'Ver mis creaciones' : codigo === 'no_disponible' ? 'Elegir otra categoría' : 'Reintentar'}</button></> : null}
++      </div> : null}
+ 
+       <p class="etq" id="e-ej">{animar ? 'Ejemplos de movimiento' : 'Ejemplos de ' + (cat ? cat.nombre.toLowerCase() : 'ideas')}</p>
+       <div class="ejemplos" role="group" aria-labelledby="e-ej">
+         {ejemplos.map((t) => (
+-          <button type="button" class="ejemplo" key={t} onClick={() => { set({ texto: t }); setError(null); const c = campo.current; if (c) { c.focus(); setTimeout(() => c.setSelectionRange(t.length, t.length), 0); } }}>{t}</button>
++          <button type="button" class="ejemplo" key={t} onClick={() => { set({ texto: t }); if (['texto', 'moderacion'].includes(codigo)) setError(null); const c = campo.current; if (c) { c.focus(); setTimeout(() => c.setSelectionRange(t.length, t.length), 0); } }}>{t}</button>
+         ))}
+       </div>
+ 
+--- original/web/src/pantallas/Inicio.jsx
++++ web/src/pantallas/Inicio.jsx
+@@ -34,9 +34,11 @@
+ 
+ export default function Inicio() {
+   const S = useStore(), { route } = useLocation(), cajaRef = useRef(null), [piezas, setPiezas] = useState(null);
++  const [errorPiezas, setErrorPiezas] = useState(false);
++  const cargarPiezas = () => { setErrorPiezas(false); setPiezas(null); api.mis().then(setPiezas).catch(() => { setErrorPiezas(true); }); };
+   const [mime, setMime] = useState(sessionStorage.getItem('pandora.saludo') ? 'reposo' : 'saluda');
+ 
+-  useEffect(() => { yo(); api.mis().then(setPiezas).catch(() => setPiezas([])); }, []);
++  useEffect(() => { yo(); cargarPiezas(); }, []);
+   useEffect(() => {
+     if (mime !== 'saluda') return;
+     sessionStorage.setItem('pandora.saludo', '1');
+@@ -59,7 +61,7 @@
+   const cupo = S.yo && S.yo.cupo;
+ 
+   return (
+-    <Pantalla izq={<div class="e-inicio">
++    <Pantalla clase="inicio" izq={<div class="e-inicio">
+         <span class="plato" aria-hidden="true" />
+         <div class="caja" aria-hidden="true"><CajaSvg refe={cajaRef} ang={8} luz={0.85} suave={false} /></div>
+         <MimeV estado={mime} tam={64} />
+@@ -89,7 +91,7 @@
+         </p>
+       ) : null}
+       <div class="piezas-t"><b>Tus piezas</b>{piezas && piezas.length ? <button type="button" onClick={() => route(ruta('mis'))}>Ver todas</button> : null}</div>
+-      {piezas === null ? <p class="vacio" role="status">Buscando tus piezas…</p>
++      {errorPiezas ? <div class="error-recuperable"><p role="alert">No se pudieron cargar tus creaciones.</p><button type="button" class="btn btn-sec" onClick={cargarPiezas}>Reintentar</button></div> : piezas === null ? <p class="vacio" role="status">Buscando tus piezas…</p>
+         : piezas.length ? <Piezas lista={piezas} max={6} />
+         : <p class="vacio"><b>Aún no tienes piezas.</b>Lo que crees se guarda aquí por 24 horas.</p>}
+       {api.simulado ? <p class="nota-sim">Modo de prueba: las piezas se dibujan en tu equipo y no hay servidor. Sirve para recorrer el flujo.</p> : null}
+--- original/web/src/pantallas/Mis.jsx
++++ web/src/pantallas/Mis.jsx
+@@ -9,13 +9,14 @@
+ 
+ export default function Mis() {
+   const { route } = useLocation(), [l, setL] = useState(null), [err, setErr] = useState(null);
+-  useEffect(() => { api.mis().then(setL).catch((e) => { setErr(e); setL([]); }); }, []);
++  const cargar = () => { setErr(null); setL(null); api.mis().then(setL).catch((e) => { setErr(e); setL([]); }); };
++  useEffect(cargar, []);
+   return (
+-    <Pantalla titulo="Mis creaciones" atras={ruta('')} chip={false} clase="ancha"
++    <Pantalla titulo="Mis creaciones" tituloPrincipal atras={ruta('')} chip={false} clase="ancha"
+       pie={<button type="button" class="btn btn-pri" onClick={() => route(ruta(''))}>Crear algo nuevo</button>}>
+       <p class="sub-t" style={{ margin: '4px 0 16px' }}>Se guardan 24 horas. Si algo te gusta, descárgalo desde Publicar.</p>
+       {l === null ? <p class="vacio" role="status">Buscando tus piezas…</p>
+-        : err ? <p class="err-campo" role="alert">{err.mensaje}</p>
++        : err ? <div class="error-recuperable"><p role="alert">{err.mensaje || 'No se pudieron cargar tus creaciones.'}</p><button type="button" class="btn btn-sec" onClick={cargar}>Reintentar</button></div>
+         : l.length === 0 ? <div class="centrado" style={{ paddingTop: '24px' }}><MimeV estado="reposo" tam={72} /><p class="vacio"><b>Aún no tienes piezas.</b>Lo que crees aparece aquí.</p></div>
+         : <div class="rejilla-g">{l.map((j) => {
+             const r = j.resultado, v = r && r.mime.startsWith('video');
+--- original/web/src/pantallas/Publicar.jsx
++++ web/src/pantallas/Publicar.jsx
+@@ -15,7 +15,8 @@
+ const POR_RED = { '9:16': 'Reels, TikTok y estados de WhatsApp', '1:1': 'Publicación cuadrada de Instagram y Facebook', '16:9': 'Videos horizontales de Facebook' };
+ 
+ export default function Publicar({ id }) {
+-  const S = useStore(), { route } = useLocation(), [t] = useTrabajo(id);
++  const S = useStore(), { route } = useLocation(), [t, errorTrabajo] = useTrabajo(id);
++  const [vence, setVence] = useState(null);
+   const [est, setEst] = useState('preparando'), [arch, setArch] = useState(null), [donde, setDonde] = useState('nube'), [nota, setNota] = useState('');
+   const [src, setSrc] = useState(null), [archId, setArchId] = useState(null), [qr, setQr] = useState(null), [texto, setTexto] = useState(''), [mime, setMime] = useState('trabaja');
+   const meta = ideas.leer(id) || {};
+@@ -24,6 +25,7 @@
+   useEffect(() => { setTexto((ideas.leer(id) || {}).texto ? (ideas.leer(id).texto + '. Hecho con Pandora.') : 'Hecho con Pandora.'); }, [id]);
+   useEffect(() => {
+     if (!t || !t.resultado) return;
++    setVence(t.caduca);
+     let vivo = true;
+     (async () => {
+       try {
+@@ -34,6 +36,7 @@
+           if (S.modo !== 'nube') setNota('El video final se armó en la nube porque tu equipo no pudo hacerlo aquí. Tu trabajo está a salvo.');
+           const j = await api.crearRender(proy), fin = await esperarTrabajo(j.id);
+           r = fin.resultado;
++          if (vivo) setVence(fin.caduca);
+         }
+         const f = await bajarArchivo(r.url, 'pandora-' + id + '.' + extension(r.mime), r.mime);
+         if (!vivo) return;
+@@ -67,6 +70,8 @@
+     try { const { qrSvgPath } = await import('../ui/qr.js'); setQr(qrSvgPath(enlace)); } catch { setQr(false); }
+   }
+ 
++  if (errorTrabajo) return <Pantalla titulo="Compartir" tituloPrincipal atras={ruta('mis')}><div class="error-recuperable"><p role="alert">{errorTrabajo.mensaje || 'No se pudo abrir esta pieza.'}</p><button type="button" class="btn btn-sec" onClick={() => route(ruta('mis'))}>Ver mis creaciones</button></div></Pantalla>;
++
+   const pieza = r ? (
+     <div class="pieza-pub"><div class="pieza" style={{ '--ar': r.ancho + '/' + r.alto }}>
+       {esVideo ? <video class="medio" src={src || r.url} muted playsInline controls preload="metadata" aria-label="Tu pieza final" /> : <img class="medio" src={r.url} alt="Tu pieza final" />}
+@@ -74,12 +79,12 @@
+   ) : null;
+ 
+   return (
+-    <Pantalla titulo="Publicar" atras={ruta('resultado/' + id)} izq={pieza}
++    <Pantalla titulo="Compartir" atras={ruta('resultado/' + id)} izq={pieza}
+       pie={<button type="button" class="btn btn-pri" disabled={est !== 'listo'} onClick={accionPrincipal}>
+         {est === 'preparando' ? 'Preparando el archivo…' : cap === 'archivo' ? 'Compartir' : 'Descargar el archivo'}</button>}>
+       <div class="fila-mime"><MimeV estado={mime} tam={56} /><div>
+         <h1 class="titulo">{mime === 'celebra' ? 'Lo hiciste tú' : est === 'preparando' ? 'Preparando el archivo' : 'Listo para compartir'}</h1>
+-        <p class="sub-t">{mime === 'celebra' ? 'Yo solo puse la música.' : est === 'listo' ? (cap === 'archivo' ? 'Elige la app en la hoja que se abre.' : 'Descárgalo o ábrelo en tu celular con el QR.') : ''}</p>
++        <p class="sub-t">{mime === 'celebra' ? 'Tu archivo está listo para guardarlo o compartirlo.' : est === 'listo' ? (cap === 'archivo' ? 'Elige la app en la hoja que se abre y termina la publicación allí.' : 'Descárgalo o ábrelo en tu celular con el QR.') : ''}</p>
+       </div></div>
+ 
+       <p class="listo" role="status">{est === 'listo' ? <><Ic n="ok" />Archivo listo <span>· preparado {donde === 'nube' ? 'en la nube' : 'en tu equipo'}</span></> : est === 'error' ? <span style={{ color: 'var(--error)' }}>No se pudo preparar el archivo</span> : <span>Preparando el archivo… en {donde === 'nube' ? 'la nube' : 'tu equipo'}</span>}</p>
+@@ -89,10 +94,11 @@
+       <label class="etq" for="tp">Texto de la publicación</label>
+       <textarea id="tp" class="campo texto-pub" rows={3} value={texto} onInput={(e) => setTexto(e.currentTarget.value)} />
+       <button type="button" class="btn btn-texto" style={{ paddingLeft: 0 }} onClick={copiarTexto}><Ic n="copiar" t={18} />Copiar texto</button>
++      <p class="caducidad">{vence ? 'Guarda una copia. El enlace vence el ' + new Date(vence).toLocaleString('es', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + '.' : 'Guarda una copia para conservar tu creación.'}</p>
+       <p class="formatos-red">Tu pieza es {f}: sirve para {POR_RED[f]}.</p>
+ 
+       <details class="otras" open={cap !== 'archivo'} onToggle={abrirQr}>
+-        <summary class="btn btn-texto" style={{ paddingLeft: 0, listStyle: 'none', cursor: 'pointer' }}>Otras formas de publicar</summary>
++        <summary class="btn btn-texto" style={{ paddingLeft: 0, listStyle: 'none', cursor: 'pointer' }}>Más opciones para compartir</summary>
+         <div class="btns">
+           <button type="button" class="btn btn-red" disabled={!arch} onClick={() => { descargar(arch, nombre); listoPublicar(); }}><Ic n="descargar" t={20} />Descargar</button>
+           <button type="button" class="btn btn-red" disabled={!archId} onClick={copiarEnlace}><Ic n="enlace" t={20} />Copiar enlace</button>
+--- original/web/src/pantallas/Resultado.jsx
++++ web/src/pantallas/Resultado.jsx
+@@ -52,8 +52,8 @@
+   return (
+     <Pantalla titulo={TIPOS[tipo].tu} atras={ruta('')} clase="ancha pie-der"
+       pie={<>
+-        <p class="listo"><Ic n="ok" />Guardada por 24 horas</p>
+-        <button type="button" class="btn btn-pri" onClick={() => route(ruta('publicar/' + id))}>{tipo === 'imagen' ? 'Usar esta imagen' : 'Seguir a publicar'}</button>
++        <p class="listo"><Ic n="ok" />Guarda una copia antes de que caduque</p>
++        <button type="button" class="btn btn-pri" onClick={() => route(ruta('publicar/' + id))}>Continuar para compartir</button>
+       </>}>
+       <div class="resultado">
+         <div>
+@@ -68,7 +68,7 @@
+         </div>
+         <div class="lado">
+           <MimeV estado={mime} tam={72} />
+-          <p class="dice">{mime === 'celebra' ? 'Lista. Se ve muy bien.' : 'Aquí está.'}</p>
++          <h1 class="dice">{esVideo ? 'Tu video está listo' : 'Tu imagen está lista'}</h1>
+           <button type="button" class="btn btn-suave" onClick={() => route(ruta('editar/' + id))}><Ic n="editar" />Editar</button>
+           {esVideo ? <button type="button" class="btn btn-suave" onClick={() => route(ruta('voz/' + id))}><Ic n="voz" />Voz</button> : null}
+           <button type="button" class="btn btn-texto" onClick={otraVersion}><Ic n="otra" />Otra versión</button>
+--- original/web/src/ui/HojaModo.jsx
++++ web/src/ui/HojaModo.jsx
+@@ -5,24 +5,23 @@
+ import { Ic } from './Ic.jsx';
+ import { detectar, provisional } from './equipo.js';
+ import { momento } from './mov.js';
++import { protegerFoco, focoGuardado } from './foco.js';
+ 
+ export function HojaModo() {
+-  const S = useStore(), abierta = S.hojaModo, ret = useRef(null), panel = useRef(null);
++  const S = useStore(), abierta = S.hojaModo, panel = useRef(null);
+   const [aviso, setAviso] = useState(false), [sel, setSel] = useState(S.modo);
+   const eq = S.equipo || provisional();
+ 
+   useEffect(() => {
+     if (!abierta) return;
+-    ret.current = document.activeElement; setSel(S.modo); setAviso(false);
++    setSel(S.modo); setAviso(false);
+     detectar().then((r) => set({ equipo: r }));
+-    const f = panel.current && panel.current.querySelector('[aria-checked=true]'); if (f) f.focus({ preventScroll: true });
+-    const alPulsar = (e) => { if (e.key === 'Escape') cerrar(); };
+-    document.addEventListener('keydown', alPulsar);
++    const liberar = protegerFoco(panel.current, cerrar, focoGuardado());
+     const fin = momento((G) => G.from(panel.current.querySelectorAll('.opcion'), { opacity: 0, y: 10, duration: 0.32, ease: 'power3.out', stagger: 0.04, delay: 0.12 }));
+-    return () => { document.removeEventListener('keydown', alPulsar); fin(); };
++    return () => { liberar(); fin(); };
+   }, [abierta]);
+ 
+-  function cerrar() { set({ hojaModo: false }); const r = ret.current; if (r && r.focus) setTimeout(() => r.focus({ preventScroll: true }), 0); }
++  function cerrar() { set({ hojaModo: false }); }
+   function elegir(id) {
+     if (id === 'equipo' && eq.clase === 'modesto' && sel !== 'equipo') { setSel('equipo'); setAviso(true); return; }
+     setAviso(false); setSel(id); set({ modo: id });
+@@ -31,14 +30,19 @@
+   return (
+     <div class={'hoja' + (abierta ? ' abierta' : '')} role="dialog" aria-modal="true" aria-label="Dónde se procesa" inert={abierta ? undefined : true}>
+       <div class="velo" onClick={cerrar} />
+-      <div class="panel-hoja" ref={panel}>
++      <div class="panel-hoja" ref={panel} tabIndex={-1}>
+         <h3>Dónde se procesa</h3>
+-        <p class="sub">Se aplica a lo que viene. Una tarea en curso termina donde empezó.</p>
+-        <div role="radiogroup" aria-label="Dónde se procesa">
++        <p class="sub">Elige dónde procesar. El cambio se aplica a las próximas tareas.</p>
++        <div role="radiogroup" aria-label="Dónde se procesa" onKeyDown={(e) => {
++          if (!['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft', 'Home', 'End'].includes(e.key)) return;
++          const radios = [...e.currentTarget.querySelectorAll('[role=radio]')], i = radios.indexOf(document.activeElement);
++          const n = e.key === 'Home' ? 0 : e.key === 'End' ? radios.length - 1 : (i + (['ArrowDown', 'ArrowRight'].includes(e.key) ? 1 : -1) + radios.length) % radios.length;
++          e.preventDefault(); radios[n].focus(); elegir(MODOS[n].id);
++        }}>
+           {MODOS.map((m) => {
+             const rec = eq.recomienda === m.id && !eq.provisional;
+             return (
+-              <button type="button" key={m.id} class="opcion" role="radio" aria-checked={sel === m.id} onClick={() => elegir(m.id)}>
++              <button type="button" key={m.id} class="opcion" role="radio" aria-checked={sel === m.id} tabIndex={sel === m.id ? 0 : -1} onClick={() => elegir(m.id)}>
+                 <span class="radio" />
+                 <span>
+                   <b>{m.titulo}{rec ? <span class="rec">Recomendado</span> : null}{m.id === 'equipo' && eq.equipoOk ? <span class="rec">Disponible con corriente</span> : null}</b>
+--- original/web/src/ui/Pantalla.jsx
++++ web/src/ui/Pantalla.jsx
+@@ -39,7 +39,7 @@
+   );
+ }
+ 
+-export function Pantalla({ titulo, atras, pasos, chip = true, accion, izq, izqSoloAncho, pie, clase = '', encabezado, sinEncabezado, children }) {
++export function Pantalla({ titulo, tituloPrincipal = false, atras, pasos, chip = true, accion, izq, izqSoloAncho, pie, clase = '', encabezado, sinEncabezado, children }) {
+   const { route } = useLocation(), ref = useRef(null);
+   useEffect(() => { if (ref.current) ref.current.focus({ preventScroll: true }); }, []);
+   return (
+@@ -48,7 +48,7 @@
+         {encabezado || (
+           <>
+             {atras ? <button type="button" class="atras" aria-label="Volver" onClick={() => (atras === true ? history.back() : route(atras))}><Ic n="atras" /></button> : <span class="marca-esp" />}
+-            {typeof titulo === 'string' ? <h2>{titulo}</h2> : titulo}
++            {typeof titulo === 'string' ? (tituloPrincipal ? <h1 class="cab-titulo">{titulo}</h1> : <p class="cab-titulo">{titulo}</p>) : titulo}
+             {pasos ? <Pasos n={pasos} /> : null}
+             {accion}
+             {chip ? <ChipModo /> : null}
+--- original/web/src/ui/base.css
++++ web/src/ui/base.css
+@@ -5,4 +5,9 @@
+ button{font:inherit;color:inherit;margin:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+ :focus-visible{outline:3px solid var(--violeta);outline-offset:2px}
+ .so{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
++:root[data-anim=reducidas] *, :root[data-anim=reducidas] *::before, :root[data-anim=reducidas] *::after{animation:none!important;transition-property:opacity,color,background-color,border-color!important;transition-duration:120ms!important}
++@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition-property:opacity,color,background-color,border-color!important;transition-duration:120ms!important}}
++
++::selection{background:var(--violeta);color:var(--sobre-violeta)}
++input,textarea{caret-color:var(--violeta)}
++*{scrollbar-color:var(--borde) var(--porcelana)}
+--- original/web/src/ui/mov.js
++++ web/src/ui/mov.js
+@@ -5,9 +5,7 @@
+ let prom = null;
+ export const reducido = () => {
+   const a = get().anim;
+-  if (a === 'reducidas') return true;
+-  if (a === 'completas') return false;
+-  return matchMedia('(prefers-reduced-motion: reduce)').matches;
++  return a === 'reducidas' || matchMedia('(prefers-reduced-motion: reduce)').matches;
+ };
+ export function nivel() {
+   if (reducido()) return 'sin';
+@@ -22,8 +20,11 @@
+ // Ejecuta fn(gsap) una vez al montar; devuelve la limpieza (mata la línea de tiempo al salir de la pantalla).
+ export function momento(fn) {
+   let ctx = null, vivo = true;
+-  const arrancar = () => cargarGsap().then((G) => { if (!G || !vivo) return; ctx = G.context(() => fn(G)); });
++  const arrancar = () => cargarGsap().then((G) => { if (!G || !vivo || nivel() !== 'completa') return; ctx = G.context(() => fn(G)); });
+   const idle = window.requestIdleCallback || ((f) => setTimeout(f, 60));
+   idle(arrancar);
+-  return () => { vivo = false; if (ctx) ctx.revert(); };
++  const cambio = () => { if (nivel() !== 'completa' && ctx) { ctx.revert(); ctx = null; } };
++  const media = matchMedia('(prefers-reduced-motion: reduce)');
++  media.addEventListener('change', cambio); window.addEventListener('pandora:movimiento', cambio);
++  return () => { vivo = false; media.removeEventListener('change', cambio); window.removeEventListener('pandora:movimiento', cambio); if (ctx) ctx.revert(); };
+ }
+--- original/web/src/ui/textos.js
++++ web/src/ui/textos.js
+@@ -20,9 +20,9 @@
+ };
+ 
+ export const MODOS = [
+-  { id: 'nube', chip: 'En la nube', titulo: 'Nube', icono: 'nube', txt: 'Todo se hace en nuestros servidores. Tu celular casi no trabaja ni se calienta.' },
+-  { id: 'mixto', chip: 'Mixto', titulo: 'Mixto', icono: 'mixto', txt: 'Tu equipo hace la vista previa, los efectos de voz y el video final; la nube crea las imágenes y los videos.' },
+-  { id: 'equipo', chip: 'En tu equipo', titulo: 'Mi equipo', icono: 'equipo', txt: 'La voz, la vista previa y el video final se hacen aquí, sin cola. Crear imágenes y videos todavía va a la nube. Gasta batería y puede calentar el celular.' },
++  { id: 'nube', chip: 'En la nube', titulo: 'Nube', icono: 'nube', txt: 'Las creaciones y el video final se procesan en la nube. Recomendado para usar menos recursos de tu equipo.' },
++  { id: 'mixto', chip: 'Mixto', titulo: 'Mixto', icono: 'mixto', txt: 'Tu equipo aplica los efectos de voz y prepara el video final si tu navegador lo permite. Las imágenes y los videos se generan en la nube.' },
++  { id: 'equipo', chip: 'En tu equipo', titulo: 'Mi equipo', icono: 'equipo', txt: 'En esta versión funciona como Mixto: voz y video final en tu equipo; generación en la nube. Puede consumir más batería.' },
+ ];
+ export const modoPorId = (id) => MODOS.find((m) => m.id === id) || MODOS[0];
+ export const lugarTxt = (modo) => (modo === 'nube' ? 'En la nube' : 'En tu equipo');
+--- original/web/src/ui/tokens.css
++++ web/src/ui/tokens.css
+@@ -30,3 +30,5 @@
+   --tablero:#0C0B1D;--atlas-estrella:#F3F0FF;--atlas-teal:#7FE0D2;color-scheme:dark;--seleccion:rgb(185 172 255/.16);--tr-texto:rgb(185 172 255/.30);--tr-stk:rgb(255 143 182/.26);--tr-voz:rgb(127 224 210/.20);--tr-musica:rgb(185 172 255/.14);--on-voz:#7FE0D2;--on-musica:#B9ACFF;
+ }
+ 
++
++:root{--radio-panel:20px;--radio-control:14px;--radio-pildora:999px}
+--- original/web/src/ui/ui.css
++++ web/src/ui/ui.css
+@@ -8,7 +8,7 @@
+ /* ---------- Marco ---------- */
+ .pantalla{position:relative;display:flex;flex-direction:column;height:100dvh;max-width:520px;margin:0 auto;background:var(--porcelana);color:var(--tinta)}
+ .encabezado{flex:none;height:56px;display:flex;align-items:center;gap:8px;padding:0 12px 0 4px}
+-.encabezado h2{font:700 18px/26px var(--fuente-titulo);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
++.encabezado .cab-titulo{font:700 18px/26px var(--fuente-titulo);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .marca-esp{width:12px;flex:none}
+ .atras{width:48px;height:48px;border:0;border-radius:50%;background:none;display:grid;place-items:center;color:var(--tinta);transition:transform var(--t-rapido);flex:none}
+ .atras:active{transform:scale(.94)}
+@@ -216,7 +216,7 @@
+ .rejilla-g{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+ .ajuste{padding:14px 0;border-top:1px solid var(--linea)}
+ .ajuste:first-child{border-top:0}
+-.ajuste h3{font:700 16px/24px var(--fuente-texto);margin-bottom:2px}
++.ajuste h2{font:700 16px/24px var(--fuente-texto);margin-bottom:2px}
+ .ajuste p{font-size:14px;line-height:20px;color:var(--tinta-suave);margin-bottom:8px}
+ .seg{display:flex;gap:8px;flex-wrap:wrap}
+ dl.datos{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:14px;line-height:20px}
+@@ -289,7 +289,6 @@
+   .hoja.abierta .panel-hoja{transform:translateY(50%);opacity:1}
+ }
+ @media (prefers-reduced-motion:reduce){
+-  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+   .hoja .panel-hoja,.hoja .velo{transition:opacity 120ms linear!important}
+   .contenido{animation:none}
+ }
+@@ -302,3 +301,31 @@
+ .pantalla:not(.editor) .campo{grid-column:auto;min-height:96px;padding:12px 14px;background:var(--lienzo)}
+ .pantalla:not(.editor) .chip{padding:0 16px;font:500 15px/1 var(--fuente-texto)}
+ @media (min-width:768px){.pantalla:not(.editor) .chip{min-height:52px}}
++
++/* Recuperación junto al contexto que falló. */
++.error-recuperable{margin:12px 0;padding:16px;background:var(--lienzo);border:1px solid var(--error);border-radius:var(--radio-panel)}
++.error-recuperable p{margin:0 0 12px}
++.error-recuperable .err-campo{margin:0 0 12px}
++
++/* Inicio: las acciones tienen prioridad sobre la ilustración. */
++.inicio .saludo{font-size:1.75rem;line-height:1.2;max-width:22ch;text-wrap:balance;margin:8px 0 20px}
++.inicio .e-inicio{height:156px;margin-bottom:12px}
++.inicio .e-inicio .caja{width:150px;height:143px;left:calc(50% - 50px);top:0}
++.inicio .e-inicio .plato{width:184px;height:32px;left:calc(50% - 68px);bottom:0}
++.inicio .e-inicio .mime{left:calc(50% - 140px);bottom:18px}
++.inicio .piezas-t{margin-top:24px}
++.inicio .fila{min-height:76px}
++@media(min-width:768px){
++  .inicio .saludo{font-size:2rem;max-width:24ch;margin-top:16px}
++  .inicio .e-inicio{height:252px;margin-top:20px}
++  .inicio .e-inicio .caja{width:204px;height:194px;top:32px;left:calc(50% - 102px);margin-left:0}
++  .inicio .e-inicio .plato{width:236px;height:40px;left:calc(50% - 118px);margin-left:0;bottom:20px}
++  .inicio .e-inicio .mime{left:calc(50% - 188px);bottom:44px}
++}
++
++.detalles-equipo{margin:12px 0}
++.detalles-equipo summary{display:list-item;min-height:48px;padding:12px 0;color:var(--violeta);font-weight:600;cursor:pointer;list-style-position:inside}
++.recomendacion-modo{margin-top:12px}
++.caducidad{font-size:.875rem;line-height:1.5;color:var(--tinta-suave);margin:8px 0 16px}
++.encabezado .cab-titulo{line-height:1.35}
++.pantalla .titulo,.pantalla .dice{text-wrap:balance}
+--- original/web/src/voz/Voz.jsx
++++ web/src/voz/Voz.jsx
+@@ -170,7 +170,7 @@
+       <div class="vz-cab">
+         <div class="vz-mime">{children}</div>
+         <div>
+-          <h2 class="vz-tit">{fase === 'listo' ? 'Elige cómo suena' : grabando ? 'Te escucho' : 'Graba tu voz'}</h2>
++          <h1 class="vz-tit">{fase === 'listo' ? 'Elige cómo suena' : grabando ? 'Te escucho' : 'Graba tu voz'}</h1>
+           <p class="vz-sub">{fase === 'listo' ? 'Toca un efecto y compáralo.' : grabando ? 'Toca otra vez para terminar.' : 'Hasta ' + fmt(maxSegundos) + '. Después eliges el efecto.'}</p>
+         </div>
+       </div>
+--- original/web/src/voz/voz.css
++++ web/src/voz/voz.css
+@@ -71,3 +71,5 @@
+   .vz-medidor i,.vz-mime{transition:none}
+ }
+ @media (min-width:600px){.vz{padding-inline:24px}}
++
++.vz-barra input,.vz-rango input{min-height:44px}
+--- /dev/null
++++ web/src/ui/foco.js
+@@ -0,0 +1,27 @@
++// Foco protegido para los diálogos propios, sin dependencias.
++let anteriorGuardado = null;
++export const recordarFoco = () => { anteriorGuardado = document.activeElement; };
++export const focoGuardado = () => anteriorGuardado;
++
++export function protegerFoco(panel, cerrar, anterior = document.activeElement) {
++  const controles = () => [...panel.querySelectorAll('button:not(:disabled),a[href],input:not(:disabled),select:not(:disabled),textarea:not(:disabled),[tabindex="0"]')].filter(e => e.tabIndex >= 0 && e.getClientRects().length && !e.closest('[inert]'));
++  const enfocar = () => (panel.querySelector('[aria-checked="true"]') || controles()[0] || panel).focus({ preventScroll: true });
++  enfocar();
++  const tecla = e => {
++    if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); cerrar(); }
++    if (e.key !== 'Tab') return;
++    const lista = controles(), i = lista.indexOf(document.activeElement);
++    if (!lista.length) { e.preventDefault(); panel.focus(); return; }
++    if (i < 0 || (e.shiftKey ? i === 0 : i === lista.length - 1)) {
++      e.preventDefault(); lista[e.shiftKey ? lista.length - 1 : 0].focus();
++    }
++  };
++  const foco = e => { if (!panel.contains(e.target)) enfocar(); };
++  document.addEventListener('keydown', tecla, true);
++  document.addEventListener('focusin', foco);
++  return () => {
++    document.removeEventListener('keydown', tecla, true);
++    document.removeEventListener('focusin', foco);
++    if (anterior?.isConnected) anterior.focus({ preventScroll: true });
++  };
++}
+--- /dev/null
++++ web/laboratorio/qa-ui.mjs
+@@ -0,0 +1,49 @@
++// Ejecutar con Vite recién iniciado (sin módulos HMR anteriores), y un preview del build en el puerto indicado.
++// node laboratorio/qa-ui.mjs final 5195 [directorio-de-evidencia]
++import {abrir} from './cdp.mjs';
++import {mkdirSync,writeFileSync} from 'node:fs';
++import assert from 'node:assert/strict';
++const phase=process.argv[2]||'final',port=process.argv[3]||5195;
++const dir=process.argv[4] || '/private/tmp/pandora-qa-ui/'+phase;mkdirSync(dir,{recursive:true});
++const c=await abrir({w:390,h:844,dpr:1,puerto:9337,extra:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--disable-gpu-compositing']});
++const checks=[],metrics={},captures=[];
++const ev=c.ev,delay=c.esperar;
++async function check(n,fn){const value=await fn();assert.ok(value,n);checks.push({name:n,pass:true});console.log('OK',n)}
++async function go(path){await ev(`history.pushState({},'', '/pandora/${path}');dispatchEvent(new PopStateEvent('popstate'))`);await delay(350)}
++async function set(p){await ev(`import('/pandora/src/estado.js').then(m=>m.set(${JSON.stringify(p)}))`)}
++async function snap(n){await delay(400);await c.foto(dir+'/'+n+'.png');captures.push(n);await check(n+' sin overflow',()=>ev('document.documentElement.scrollWidth<=innerWidth'))}
++async function key(k,shift=false){const x={key:k,code:k,windowsVirtualKeyCode:k==='Tab'?9:k==='Enter'?13:k==='Escape'?27:0,modifiers:shift?8:0};await c.enviar('Input.dispatchKeyEvent',{type:'keyDown',...x});await c.enviar('Input.dispatchKeyEvent',{type:'keyUp',...x});await delay(50)}
++async function cadence(ms=3000){return ev(`new Promise(resolve=>{const start=performance.now();let last=start,ds=[];function step(t){ds.push(t-last);last=t;if(t-start<${ms})requestAnimationFrame(step);else resolve({fps:ds.length*1000/(t-start),p95_ms:ds.sort((a,b)=>a-b)[Math.floor(ds.length*.95)]})}requestAnimationFrame(step)})`)}
++try{
++ await c.enviar('Emulation.setCPUThrottlingRate',{rate:4});
++ await c.enviar('Page.addScriptToEvaluateOnNewDocument',{source:`sessionStorage.removeItem('pandora.falla');sessionStorage.removeItem('pandora.sim.usados');localStorage.setItem('pandora.tema','"claro"');localStorage.setItem('pandora.anim','"auto"');Object.defineProperty(navigator,'deviceMemory',{get:()=>4});Object.defineProperty(navigator,'hardwareConcurrency',{get:()=>4});`});
++ await c.ir('http://127.0.0.1:5191/pandora/?simulado=1&lento=0.2');await snap('celular-inicio');
++ const row=await ev('document.querySelector(".fila").getBoundingClientRect().height');
++ await ev(`document.querySelector('.modo').focus()`);await c.clic('.modo');await snap('celular-modos');
++ for(let i=0;i<8;i++){await key('Tab');await check('Tab contenido '+i,()=>ev(`!!document.activeElement.closest('[role=dialog]')`))}
++ await key('Tab',true);await check('Shift Tab contenido',()=>ev(`!!document.activeElement.closest('[role=dialog]')`));await key('Escape');
++ await check('Escape devuelve foco',()=>ev(`document.activeElement.matches('.modo')`));
++ await set({tipo:'video',categoria:'paisaje',texto:'Un lago entre montañas'});await go('categoria');await snap('celular-categoria');await go('describir');await check('Idea presente en formulario',()=>ev("document.querySelector('#idea')?.value==='Un lago entre montañas'"));await snap('celular-describir');
++ const id=await ev(`import('/pandora/src/ui/tareas.js').then(m=>m.iniciarTrabajo({tipo:'video',categoria:'paisaje',texto:'Un lago entre montañas',formato:'9:16'}))`);
++ await go('espera/'+id);await snap('celular-espera');metrics.waitRenderer=await ev("document.querySelector('.pj-caja')?.dataset.modo");metrics.wait=await cadence(2000);await delay(2500);await go('resultado/'+id);await snap('celular-resultado');
++ await go('editar/'+id);await snap('celular-editor');
++ await ev(`document.querySelector('.bl').focus()`);await key('Enter');await check('Clip seleccionable con Enter',()=>ev(`document.querySelector('.bl').getAttribute('aria-pressed')==='true' && document.querySelector('.ed-panel').innerText.includes('clip dura')`));
++ const before=await ev(`document.querySelector('.ed-t').innerText`);await c.clic('.ed-play');metrics.editorPlaying=await cadence(2000);await c.clic('.ed-play');await check('Reproducción avanza',()=>ev(`document.querySelector('.ed-t').innerText!==${JSON.stringify(before)}`));
++ const r=await c.rect('.tl-regla');await c.arrastre(r.x+35,r.y+15,r.x+90,r.y+15);await check('Cabezal responde a arrastre táctil',()=>ev(`!document.querySelector('.ed-t').innerText.startsWith('0:00 /')`));
++ await c.clic('.btn-listo');await snap('celular-exportar');for(let i=0;i<5;i++){await key('Tab');await check('Exportar contiene foco '+i,()=>ev(`!!document.activeElement.closest('[role=dialog]')`))}await key('Escape');
++ await go('');await check('Inicio estable tras editor',()=>ev(`document.querySelector('.fila').getBoundingClientRect().height===${row}`));await snap('celular-inicio-tras-editor');
++ await c.clic('.modo');await snap('celular-modos-tras-editor');await key('Escape');
++ await c.vista(1440,1000);await snap('escritorio-inicio');await go('editar/'+id);await snap('escritorio-editor');await go('publicar/'+id);await snap('escritorio-publicar');await go('ajustes');await snap('escritorio-ajustes');
++ await c.vista(390,844);await go('ajustes');await snap('celular-ajustes');
++ await set({anim:'completas'});await c.enviar('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'},{name:'prefers-color-scheme',value:'dark'}]});
++ await check('Reducir movimiento gana a Completas',()=>ev(`import('/pandora/src/ui/mov.js').then(m=>m.reducido())`));
++ await set({tema:'oscuro'});await go('');await check('Tema oscuro aplicado',()=>ev("getComputedStyle(document.body).backgroundColor==='rgb(19, 17, 42)'"));await snap('celular-oscuro-reducido');
++ await c.enviar('Emulation.setEmulatedMedia',{features:[]});
++ await c.enviar('Network.enable');await c.enviar('Network.setCacheDisabled',{cacheDisabled:true});
++ await c.enviar('Page.addScriptToEvaluateOnNewDocument',{source:`window.__lcp=0;window.__long=[];new PerformanceObserver(l=>{for(const e of l.getEntries())window.__lcp=e.startTime}).observe({type:'largest-contentful-paint',buffered:true});new PerformanceObserver(l=>window.__long.push(...l.getEntries().map(e=>e.duration))).observe({type:'longtask',buffered:true});`});
++ await c.enviar('Network.emulateNetworkConditions',{offline:false,latency:150,downloadThroughput:200000,uploadThroughput:93750});
++ await c.ir(`http://127.0.0.1:${port}/pandora/?simulado=1&lento=0.2`);await delay(6000);
++ metrics.load=await ev(`({paint:performance.getEntriesByType('paint').map(e=>({name:e.name,ms:e.startTime})),lcp_ms:__lcp,longtasks:__long,resources:performance.getEntriesByType('resource').map(e=>({url:e.name.split('/').pop(),transfer:e.transferSize,decoded:e.decodedBodySize}))})`);metrics.home=await cadence();await snap('celular-build');
++ console.log(JSON.stringify(metrics));
++}catch(e){checks.push({pass:false,error:e.stack});console.error(e);process.exitCode=1}
++finally{writeFileSync(dir+'/verificacion.json',JSON.stringify({phase,conditions:{cpu:4,gpu:'SwiftShader',network:'1.6 Mbps,150 ms',viewports:['390×844','1440×1000'],fps:'requestAnimationFrame callback cadence, not GPU presented frames'},checks,metrics,captures,logs:c.logs},null,2));await c.cerrar()}

@@ -1,0 +1,62 @@
+PANDORA — ENTREGA UI/UX, 06-12-2026
+
+Se implementaron los 10 cambios aprobados en tres partes. El trabajo está solo en local.
+No se hizo commit, push ni despliegue. No se leyó .env. No se modificaron el contrato API, endpoints, motores ni la lógica de sesión.
+
+CAMBIOS HECHOS
+1. CSS del editor encapsulado bajo su raíz. Sus clases ya no alteran Inicio ni la hoja de modos. La hoja de exportación tiene nombre propio: se corrigió además la colisión inversa que la mantenía invisible.
+2. ResizeObserver de Escena conserva una referencia estable, comprueba que siga vivo/conectado y se desconecta al desmontar.
+3. Ambos diálogos mantienen el foco, cierran con Escape y devuelven el foco al disparador. La hoja de modos admite flechas, Inicio/Fin y selección mediante teclado. Fondo inerte durante exportación.
+4. Bloques de la línea de tiempo accesibles mediante Tab, Enter y Espacio, con nombre, estado y foco visible. Pistas de al menos 44 px; controles y rangos revisados. Temporizador de pulsación larga limpiado al desmontar. Sin eliminar gestos o alternativas existentes.
+5. Cupo y servicio dejan de marcar la idea como inválida: conservan el texto y ofrecen Ver mis creaciones, Elegir otra categoría o Reintentar. Los fallos de Inicio/Categorías/Mis creaciones ya no se presentan como vacío o se silencian. No se puede avanzar sin cargar categorías. Errores de archivo se asocian al selector de imagen.
+6. La preferencia del sistema de reducir movimiento prevalece sobre Completas. GSAP, Mime y caja reaccionan a cambios en vivo y a Reducidas. Se mantienen las importaciones diferidas y el respaldo SVG; no se añadieron dependencias.
+7. Inicio conserva su identidad y reduce la ilustración móvil de 232 a 156 px; las acciones aparecen antes, con jerarquía y separación ajustadas.
+8. Editor móvil con controles centrados y sin recortes, botones de al menos 44 px, indicación del desplazamiento de herramientas y barra desplazable reconocible. Escritorio conserva todas las herramientas.
+9. Modos explicados según su comportamiento real: Mi equipo funciona como Mixto en esta versión; crear imagen/video sigue en nube. Diagnóstico técnico de Ajustes plegado, con acceso a todos los datos y acciones.
+10. Un encabezado principal por pantalla completada, etiquetas más claras al pasar a compartir, explicación de la hoja del sistema y caducidad real del enlace obtenida del trabajo. Si una pieza ya no existe, Compartir ofrece salida a Mis creaciones.
+
+VALIDACIÓN
+- npm run build en las tres partes y build final habitual: OK. Registro final: build-final.log.
+- 23 pruebas existentes de proyecto/filtros: OK; incluyen equivalencia JS/ffmpeg de filtros dentro de 3/255. No se cambió esa lógica.
+- Guion CDP por etapa: 37 comprobaciones por parte, todas correctas. El guion final guardado en web/laboratorio/qa-ui.mjs: 39 comprobaciones correctas, sin excepciones de consola.
+- Casos adicionales: 33 correctos; cupo, moderación, 501, fallo de trabajo, fallos de listas/categorías y recuperación, caducidad, títulos, objetivos táctiles, texto/deshacer/rehacer, 360×740, 810×1080, permiso de micrófono denegado y enlace de sesión sin cambios.
+- Animar: imagen de laboratorio cargada por el input real, vista previa visible, validación de imagen ausente y recuperación al elegir archivo. Capturas móvil/escritorio en animar-final.
+- 52 capturas comparativas: mismo flujo mediante botones sobre los builds original y final, ambos tamaños. Las únicas excepciones del recorrido comparativo vienen del ResizeObserver del build original en :5192. Ninguna del final en :5195.
+- Detector Impeccable final ejecutado. Conserva dos avisos estéticos sobre easing existente y un falso positivo del borde de una forma de audio en la línea de tiempo; revisados, no son fallos funcionales. Salida en detector-final.json.
+- Paleta sin cambios: combinaciones base de texto claro/oscuro mantienen los contrastes medidos en la auditoría inicial (5,55:1 o superiores para texto secundario comprobado).
+
+MEDIDAS REALES Y SUS LÍMITES
+Condiciones: Chrome headless, 390×844 táctil, CPU 4×, SwiftShader y composición GPU desactivada; señales informadas de 4 GB/4 núcleos; red 1,6 Mbps y 150 ms para carga; caché HTTP deshabilitada. Simulación de API explícita. No equivalen a un teléfono físico ni al servidor de producción.
+
+Comparación repetida, 3 navegaciones alternadas por versión, perfil de Chrome separado, 5 s de observación tras navegación:
+FCP mediano: original 864 ms; final 868 ms.
+LCP mediano: original 868 ms; final 868 ms.
+Tareas largas observadas: 0 en las seis cargas.
+No se atribuye una mejora de velocidad: las cifras son prácticamente iguales. La medición inicial aislada de 2.072 ms no se compara con una muestra final única para afirmar una aceleración.
+
+Gzip calculado directamente sobre archivos, mismo compresor y nivel:
+JS de entrada: 17059 -> 17611 bytes (+552 bytes).
+CSS global: 6193 -> 6629 bytes.
+Todo el build sumando gzip por archivo: 154086 -> 156548 bytes (+1.60 %). Incluye módulos diferidos y simulador; no es primera carga.
+Vite informa sus propias estimaciones: entrada final 17,83 kB gzip, CSS global 6,63 kB, GSAP diferido 27,45 kB, escena OGL diferida 17,35 kB; editor principal 19,55 kB más CSS y módulos compartidos. Las estimaciones del compresor de Vite no son idénticas a la compresión medida del archivo.
+
+Cadencia final requestAnimationFrame:
+Inicio compilado: 60.24 fps, intervalo p95 16.8 ms.
+Espera: 60.22 fps. Respaldo/motor observado: webgl.
+Editor reproduciendo: 60.50 fps, intervalo p95 16.8 ms.
+Son callbacks de interfaz, no cuadros presentados por GPU, ni una prueba del render/exportación, ni una garantía de 60 fps en celulares físicos. La cadencia de rAF no se equipara a la frecuencia de dibujo de OGL.
+Medición adicional de OGL: 14.99 cuadros con llamadas de dibujo por segundo, en una espera preparada con chispas activas; 75 cuadros en 5002 ms. Tampoco son cuadros presentados. Renderer inicial webgl; al activar reducir movimiento pasa a svg con 0 canvas. Datos y capturas: webgl-software.
+
+Cada parte tiene sus capturas, verificacion.json y build propio generado en /private/tmp. Las cifras de cada etapa están en esos JSON; los builds temporales no se empaquetan. El build final está también en web/dist.
+
+CÓMO REVISAR
+Abre revision.html para comparar Antes/Después. La tabla de cada captura identifica el mismo paso y tamaño. Los medios son ejemplos simulados, no resultados de modelos reales. La captura del exportador original muestra el defecto de hoja invisible; no es un archivo perdido.
+Código cambiado: archivos.json y cambios.patch. Guion reproducible: web/laboratorio/qa-ui.mjs.
+Para repetir el guion: iniciar Vite recién arrancado en 5191, servir un build con preview en 5195 y ejecutar desde web:
+node laboratorio/qa-ui.mjs final 5195 /private/tmp/pandora-qa-ui/final
+El guion usa módulos de desarrollo para preparar escenarios; Vite debe estar recién iniciado para evitar versiones HMR previas. Las comparaciones visuales adicionales recorren ambos builds mediante los botones reales y no importan módulos de desarrollo.
+
+PENDIENTE
+Prueba física en Android de 3–4 GB, iPhone antiguo e iPad 9; Safari/iOS y lector de pantalla; evaluación exhaustiva a 200 % de zoom y de todos los gestos/herramientas; generación y exportación con motores reales; sesión real del LMS; compartir de verdad a Instagram/Facebook/WhatsApp/TikTok. No se publicaron archivos en redes. Tampoco se hizo despliegue.
+
+Las mejoras aprobadas están completadas y verificadas dentro del entorno local descrito. El respaldo de los archivos originales se conserva en /private/tmp/pandora-mejoras/respaldo-original; no contiene .env ni credenciales.

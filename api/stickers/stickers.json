@@ -1,0 +1,31 @@
+{
+ "nota": "Copia de web/src/editor/stickers.js (SVG viewBox 0 0 100 100, trazo exterior #24162F de 4). Regenerar: node api/stickers/exportar.mjs",
+ "trazo": "#24162F",
+ "ancho_trazo": 4,
+ "stickers": {
+  "estrella": "<path fill=\"#F5BD55\" d=\"M50 8l11 30h32L67 57l10 32-27-20-27 20 10-32L7 38h32z\"/>",
+  "corazon": "<path fill=\"#FF8FB6\" d=\"M50 86C20 62 10 44 10 30a20 20 0 0 1 40-6 20 20 0 0 1 40 6c0 14-10 32-40 56z\"/>",
+  "destello": "<path fill=\"#F5BD55\" d=\"M50 8C54 34 66 46 92 50 66 54 54 66 50 92 46 66 34 54 8 50 34 46 46 34 50 8z\"/>",
+  "flecha": "<path fill=\"#5A43D1\" d=\"M10 40h46V20l34 30-34 30V60H10z\"/>",
+  "listo": "<circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#2FA39A\"/><path fill=\"none\" stroke=\"#fff\" stroke-width=\"9\" d=\"M30 52l14 14 28-30\"/>",
+  "rayo": "<path fill=\"#F5BD55\" d=\"M58 6L22 56h24l-6 38 38-54H54z\"/>",
+  "luna": "<path fill=\"#F5BD55\" d=\"M62 10A40 40 0 1 0 90 66 32 32 0 0 1 62 10z\"/>",
+  "sol": "<circle cx=\"50\" cy=\"50\" r=\"20\" fill=\"#F5BD55\"/><path fill=\"none\" stroke=\"#24162F\" stroke-width=\"5\" d=\"M50 8v14M50 78v14M8 50h14M78 50h14M20 20l10 10M70 70l10 10M80 20L70 30M30 70L20 80\"/>",
+  "nube": "<path fill=\"#fff\" d=\"M26 74a18 18 0 0 1-2-36 22 22 0 0 1 42-6 20 20 0 0 1 10 42z\"/>",
+  "gota": "<path fill=\"#2FA39A\" d=\"M50 8C34 34 22 48 22 64a28 28 0 0 0 56 0C78 48 66 34 50 8z\"/>",
+  "hoja": "<path fill=\"#2FA39A\" d=\"M14 86C10 40 40 12 88 12 90 60 62 90 14 86z\"/><path fill=\"none\" stroke=\"#24162F\" stroke-width=\"4\" d=\"M14 86L58 42\"/>",
+  "llama": "<path fill=\"#FF8FB6\" d=\"M50 6C58 28 80 40 80 62a30 30 0 0 1-60 0c0-14 8-22 14-30 2 10 6 14 10 14C42 34 44 20 50 6z\"/>",
+  "corona": "<path fill=\"#F5BD55\" d=\"M12 76L8 30l24 20 18-34 18 34 24-20-4 46z\"/>",
+  "dialogo": "<path fill=\"#fff\" d=\"M12 14h76a6 6 0 0 1 6 6v46a6 6 0 0 1-6 6H44L24 90V72H12a6 6 0 0 1-6-6V20a6 6 0 0 1 6-6z\"/>",
+  "marco": "<path fill=\"none\" stroke=\"#5A43D1\" stroke-width=\"9\" d=\"M10 34V10h24M66 10h24v24M90 66v24H66M34 90H10V66\"/>",
+  "onda": "<path fill=\"none\" stroke=\"#FF8FB6\" stroke-width=\"9\" d=\"M8 56q10-16 21 0t21 0 21 0 21 0\"/>",
+  "circulo": "<path fill=\"none\" stroke=\"#FF8FB6\" stroke-width=\"7\" d=\"M50 20C80 18 94 36 88 54 80 76 34 84 16 62 4 44 24 22 62 22\"/>",
+  "mas": "<path fill=\"#5A43D1\" d=\"M40 10h20v30h30v20H60v30H40V60H10V40h30z\"/>",
+  "lugar": "<path fill=\"#FF8FB6\" d=\"M50 94C30 66 22 54 22 38a28 28 0 0 1 56 0c0 16-8 28-28 56z\"/><circle cx=\"50\" cy=\"38\" r=\"10\" fill=\"#fff\"/>",
+  "campana": "<path fill=\"#F5BD55\" d=\"M50 10c-18 0-26 14-26 32v14L14 70h72L76 56V42C76 24 68 10 50 10zM40 78a10 10 0 0 0 20 0z\"/>",
+  "reloj": "<circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#fff\"/><path fill=\"none\" stroke=\"#24162F\" stroke-width=\"6\" d=\"M50 26v26l16 10\"/>",
+  "altavoz": "<path fill=\"#5A43D1\" d=\"M14 38h22l40-22v68L36 62H14z\"/><path fill=\"#F5BD55\" d=\"M24 62l6 26h14l-6-26z\"/>",
+  "estrella-linea": "<path fill=\"none\" stroke=\"#F5BD55\" stroke-width=\"7\" d=\"M50 8l11 30h32L67 57l10 32-27-20-27 20 10-32L7 38h32z\"/>",
+  "flecha-curva": "<path fill=\"none\" stroke=\"#5A43D1\" stroke-width=\"8\" d=\"M16 80C16 44 40 28 74 30M62 12l20 18-22 16\"/>"
+ }
+}

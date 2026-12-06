@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "original",
+    "entry_js_gzip": 17059,
+    "global_css_gzip": 6193,
+    "all_files_gzip": 154086
+  },
+  {
+    "phase": "parte-a",
+    "entry_js_gzip": 17614,
+    "global_css_gzip": 6278,
+    "all_files_gzip": 155543
+  },
+  {
+    "phase": "parte-b",
+    "entry_js_gzip": 17618,
+    "global_css_gzip": 6524,
+    "all_files_gzip": 156042
+  },
+  {
+    "phase": "parte-c",
+    "entry_js_gzip": 17611,
+    "global_css_gzip": 6629,
+    "all_files_gzip": 156548
+  }
+]
