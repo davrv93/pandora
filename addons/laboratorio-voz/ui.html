@@ -32,6 +32,7 @@
       <button type="button" data-modo="describir" aria-pressed="true"><b>Describir<span class="mas"> voz</span></b><small data-sub="Inventa una voz">Inventa una voz</small><i class="baja" aria-hidden="true"></i></button>
       <button type="button" data-modo="clonar" aria-pressed="false"><b>Clonar<span class="mas"> mi voz</span></b><small data-sub="Con tu grabación">Con tu grabación</small><i class="baja" aria-hidden="true"></i></button>
       <button type="button" data-modo="voces" aria-pressed="false"><b>Voces<span class="mas"> listas</span></b><small data-sub="9 voces">9 voces</small><i class="baja" aria-hidden="true"></i></button>
+      <button type="button" data-modo="cantar" aria-pressed="false"><b>Cantar</b><small data-sub="Tu canción, su voz">Tu canción, su voz</small><i class="baja" aria-hidden="true"></i></button>
     </div>
 
     <div class="panel" id="panel">
@@ -74,6 +75,79 @@
         <div class="voces" id="voces" role="radiogroup" aria-labelledby="rotulo-voces"></div>
         <div class="fila-rotulo estilo-fila"><label for="estilo">Estilo <span class="opcional">opcional</span></label><div class="chips" id="chips-estilo" aria-label="Ejemplos de estilo"></div></div>
         <input type="text" id="estilo" autocomplete="off" placeholder="Alegre y cercano, como quien da una buena noticia">
+      </div>
+
+      <div class="campo oculto" id="campo-cantar">
+        <div class="bloque">
+          <span class="rotulo">Tu canción</span>
+          <div class="archivo" id="archivo-cancion"></div>
+          <p class="nota">La canción completa o solo tu voz. Si es completa, separo la voz de la música.</p>
+        </div>
+        <div class="bloque">
+          <span class="rotulo">Pista sin voz <span class="opcional">opcional</span></span>
+          <div class="archivo" id="archivo-musica"></div>
+          <p class="nota">Si tienes la pista instrumental, súbela: suena mejor que separar.</p>
+        </div>
+        <div class="bloque">
+          <span class="rotulo">Voz que va a cantar</span>
+          <div class="archivo" id="archivo-muestra"></div>
+          <div class="grabadora" id="grabadora-canto" data-grabando="false">
+            <button class="grabar" id="grabar-canto" type="button" data-grabando="false"><span class="rec" aria-hidden="true"></span><span id="grabar-canto-txt">Grabar</span></button>
+            <div class="nivel" aria-hidden="true"><i id="nivel-canto"></i></div>
+            <span class="crono" id="crono-canto">hasta 60 s</span>
+            <button class="subir" id="subir-muestra" type="button">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11V3M4.5 6.5 8 3l3.5 3.5M3 13.5h10"/></svg>
+              Subir audio
+            </button>
+          </div>
+          <label class="permiso"><input type="checkbox" id="limpiar-muestra"><span class="caja-check" aria-hidden="true"><svg width="12" height="10" viewBox="0 0 12 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 5.5 4.5 8.5 10.5 1.5"/></svg></span><span>La muestra tiene música de fondo</span></label>
+          <p class="nota">Mejor si canta o habla solo, sin música ni eco. Graba o sube de 30 a 60&nbsp;s.</p>
+        </div>
+        <input type="file" id="subir-canto" accept="audio/*,video/*,.mp3,.ogg,.oga,.opus,.m4a,.aac,.wav,.flac,.webm,.mp4,.mov" class="oculto">
+
+        <div class="opciones">
+          <div class="opcion">
+            <span class="rotulo" id="rotulo-tono">Tono</span>
+            <div class="opcion-cuerpo">
+              <div class="segmentos pildora" id="tono-base" role="group" aria-labelledby="rotulo-tono">
+                <span class="pastilla" aria-hidden="true"></span>
+                <button type="button" data-semitonos="0" aria-pressed="true">Igual</button>
+                <button type="button" data-semitonos="12" aria-pressed="false"><span class="largo">Una octava arriba</span><span class="corto">Octava arriba</span></button>
+                <button type="button" data-semitonos="-12" aria-pressed="false"><span class="largo">Una octava abajo</span><span class="corto">Octava abajo</span></button>
+              </div>
+              <div id="tono-fino"></div>
+            </div>
+          </div>
+          <p class="nota" id="nota-tono">Para la voz de un niño sobre tu voz de adulto, prueba una octava arriba.</p>
+          <div class="opcion">
+            <span class="rotulo" id="rotulo-mezcla">Mezcla</span>
+            <div class="segmentos pildora" id="mezcla" role="group" aria-labelledby="rotulo-mezcla">
+              <span class="pastilla" aria-hidden="true"></span>
+              <button type="button" data-mezcla="solo" aria-pressed="true">Solo su voz</button>
+              <button type="button" data-mezcla="duo" aria-pressed="false">Dúo</button>
+              <button type="button" data-mezcla="partes" aria-pressed="false">Por partes</button>
+            </div>
+          </div>
+          <div class="partes oculto" id="partes">
+            <canvas class="cancion-onda oculto" id="cancion-onda" role="img" aria-label="Onda de tu canción con los tramos marcados"></canvas>
+            <p class="nota" id="nota-partes">La voz nueva canta en estos tramos; en el resto queda la tuya.</p>
+            <ol class="tramos" id="tramos" aria-label="Tramos de la voz nueva"></ol>
+            <button class="subir" id="anadir-tramo" type="button">
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M8 3v10M3 8h10"/></svg>
+              Añadir tramo
+            </button>
+          </div>
+          <div class="opcion">
+            <span class="rotulo" id="rotulo-calidad">Calidad</span>
+            <div class="segmentos pildora" id="calidad" role="group" aria-labelledby="rotulo-calidad">
+              <span class="pastilla" aria-hidden="true"></span>
+              <button type="button" data-pasos="15" aria-pressed="false" title="15 pasos: la más rápida">Rápida</button>
+              <button type="button" data-pasos="30" aria-pressed="true" title="30 pasos">Buena</button>
+              <button type="button" data-pasos="50" aria-pressed="false" title="50 pasos: tarda más">Máxima</button>
+            </div>
+          </div>
+        </div>
+        <label class="permiso"><input type="checkbox" id="permiso-canto"><span class="caja-check" aria-hidden="true"><svg width="12" height="10" viewBox="0 0 12 10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 5.5 4.5 8.5 10.5 1.5"/></svg></span><span>Tengo permiso de la persona dueña de esta voz (o soy su madre o padre).</span></label>
       </div>
     </div>
 
@@ -129,7 +203,7 @@
       </div>
       <button class="primario" id="generar" type="button" aria-keyshortcuts="Meta+Enter Control+Enter">Generar audio</button>
     </div>
-    <p class="aviso" id="aviso" aria-live="polite"><span class="atajo" id="atajo"><kbd id="tecla">⌘</kbd><kbd>Enter</kbd> también genera</span></p>
+    <p class="aviso" id="aviso" aria-live="polite"><span class="atajo" id="atajo"><kbd id="tecla">⌘</kbd><kbd>Enter</kbd> también <span id="atajo-verbo">genera</span></span></p>
 
     <div class="resultado oculto" id="resultado">
       <div class="reproductor" id="reproductor">
@@ -147,8 +221,14 @@
         <span class="dato" id="dato"></span>
         <a class="secundario" id="descargar" download>
           <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg>
-          Descargar WAV
+          <span id="descargar-txt">Descargar WAV</span>
         </a>
+        <a class="secundario oculto" id="descargar-voz" download>
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg>
+          Solo la voz nueva</a>
+        <a class="secundario oculto" id="descargar-musica" download>
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M3 13.5h10"/></svg>
+          Música</a>
       </div>
       <audio id="audio" preload="auto"></audio>
     </div>

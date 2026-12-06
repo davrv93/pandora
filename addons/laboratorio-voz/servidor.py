@@ -811,7 +811,8 @@ class Manejador(BaseHTTPRequestHandler):
             return
         if ruta == "/api/estado":
             return self._json(200, {
-                "cantar": {"instalado": cantar_instalado(), "avance": _cantar_avance(),
+                "cantar": {"disponible": (CANTAR / "cantar.py").exists(), "instalado": cantar_instalado(),
+                           "avance": _cantar_avance(),
                            "trabajando": any(t["estado"] in ("cola", "trabajando") for t in _cantos.values())},
                 "modelos": {m: {"instalado": _instalado(m), "cargado": m in _cargados, "avance": _avance(m)} for m in MODELOS},
                 "voces": voces(),

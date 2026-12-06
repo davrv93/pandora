@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>Laboratorio de voz</title>
+<style>
+:root {
+  --fondo: #F6F4FB; --lienzo: #FFFFFF; --bruma: #ECE8F7; --tinta: #24162F; --suave: #5E5878;
+  --violeta: #5A43D1; --violeta-tenue: rgb(90 67 209 / .1); --sobre-violeta: #FFFFFF; --oro: #F5BD55;
+  --borde: #8C85A8; --linea: #DDD7EE; --error: #B3243F; --ok: #1F7A55;
+  --sombra: 0 1px 2px rgb(36 22 47 / .06), 0 6px 16px -8px rgb(90 67 209 / .22);
+  --sombra-tarjeta: 0 1px 2px rgb(36 22 47 / .04), 0 24px 48px -28px rgb(90 67 209 / .28);
+  --texto: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+  --titulo: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", sans-serif;
+  --salida: cubic-bezier(.22, 1, .36, 1);
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #13112A; --lienzo: #1E1B3B; --bruma: #29254D; --tinta: #ECEBF7; --suave: #A9A5C4;
+    --violeta: #B9ACFF; --violeta-tenue: rgb(185 172 255 / .12); --sobre-violeta: #14122B;
+    --borde: #6F6A94; --linea: rgb(255 255 255 / .08); --error: #FF8A8A; --ok: #7BE0A6;
+    --sombra: none; --sombra-tarjeta: none;
+  }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  background: var(--fondo); color: var(--tinta); font: 15px/1.45 var(--texto);
+  display: grid; place-items: center; padding: 24px 16px; -webkit-font-smoothing: antialiased;
+}
+.hoja { width: min(460px, 100%); display: grid; gap: 16px; }
+.cabecera { display: flex; align-items: center; gap: 12px; padding: 0 4px; }
+.caja {
+  width: 40px; height: 40px; border-radius: 12px; background: var(--lienzo); color: var(--violeta);
+  display: grid; place-items: center; flex: none; position: relative; box-shadow: var(--sombra);
+}
+@media (prefers-color-scheme: dark) { .caja { background: var(--bruma); } }
+.caja::before { content: ""; position: absolute; left: 9px; right: 9px; top: 7px; height: 2px; border-radius: 2px; background: var(--oro); }
+.caja svg { margin-top: 5px; }
+h1 { font: 700 18px/1.2 var(--titulo); margin: 0; letter-spacing: -.01em; }
+.sub { margin: 2px 0 0; font-size: 13px; color: var(--suave); }
+.tarjeta {
+  background: var(--lienzo); border-radius: 24px; padding: 22px; box-shadow: var(--sombra-tarjeta);
+  display: grid; gap: 16px;
+}
+@media (prefers-color-scheme: dark) { .tarjeta { outline: 1px solid var(--linea); } }
+.oculto { display: none !important; }
+
+.barra { height: 8px; border-radius: 8px; background: var(--bruma); overflow: hidden; }
+.barra i { display: block; height: 100%; width: 0; border-radius: 8px; background: var(--violeta); transition: width .5s var(--salida); }
+.barra.indef i { width: 35%; animation: ir 1.4s var(--salida) infinite; }
+@keyframes ir { from { transform: translateX(-100%); } to { transform: translateX(300%); } }
+.cifras { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--suave); margin-top: 6px; }
+.cifras span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+li { display: flex; align-items: center; gap: 10px; color: var(--suave); }
+li .marca {
+  width: 20px; height: 20px; border-radius: 50%; border: 1.6px solid var(--borde); flex: none;
+  display: grid; place-items: center;
+}
+li[data-estado="activo"] { color: var(--tinta); font-weight: 600; }
+li[data-estado="activo"] .marca { border-color: var(--violeta); border-top-color: transparent; animation: girar .9s linear infinite; }
+li[data-estado="listo"] .marca { background: var(--ok); border-color: var(--ok); }
+li[data-estado="listo"] .marca::after { content: ""; width: 8px; height: 4px; border: 2px solid var(--lienzo); border-top: 0; border-right: 0; transform: translateY(-1px) rotate(-45deg); }
+@keyframes girar { to { transform: rotate(360deg); } }
+
+.nota { margin: 0; font-size: 13px; color: var(--suave); }
+.error h2 { margin: 0; font: 700 16px/1.3 var(--titulo); color: var(--error); }
+.error p { margin: 6px 0 0; color: var(--suave); overflow-wrap: anywhere; }
+.botones { display: flex; flex-wrap: wrap; gap: 8px; }
+button {
+  font: 600 14px/1 var(--texto); border-radius: 14px; padding: 11px 16px; cursor: pointer;
+  border: 1.5px solid var(--linea); background: transparent; color: var(--tinta);
+}
+button.principal { background: var(--violeta); color: var(--sobre-violeta); border-color: var(--violeta); }
+button:hover { filter: brightness(1.05); }
+:focus-visible { outline: 2px solid var(--violeta); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<main class="hoja">
+  <header class="cabecera">
+    <span class="caja" aria-hidden="true">
+      <svg width="18" height="14" viewBox="0 0 18 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 6v2M5.5 4v6M9 1.5v11M12.5 4v6M16 6v2"/></svg>
+    </span>
+    <div>
+      <h1>Laboratorio de voz</h1>
+      <p class="sub" id="sub">Abriendo el laboratorio…</p>
+    </div>
+  </header>
+
+  <section class="tarjeta" id="avance" aria-live="polite">
+    <div>
+      <div class="barra indef" id="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+      <div class="cifras"><span id="detalle">Un momento…</span><span id="porcentaje"></span></div>
+    </div>
+    <ol id="pasos" class="oculto">
+      <li data-paso="python"><span class="marca"></span>Instalar Python</li>
+      <li data-paso="entorno"><span class="marca"></span>Crear el entorno</li>
+      <li data-paso="paquetes"><span class="marca"></span>Instalar los paquetes de voz</li>
+      <li data-paso="servidor"><span class="marca"></span>Abrir el laboratorio</li>
+    </ol>
+    <p class="nota oculto" id="nota-primera">Esto ocurre solo la primera vez y puede tardar varios minutos según tu conexión. Después, los modelos de voz se bajan desde la misma ventana del laboratorio.</p>
+  </section>
+
+  <section class="tarjeta error oculto" id="error" role="alert">
+    <div>
+      <h2 id="error-titulo">Algo falló</h2>
+      <p id="error-detalle"></p>
+    </div>
+    <div class="botones">
+      <button type="button" class="principal" id="reintentar">Reintentar</button>
+      <button type="button" id="registro">Abrir registro</button>
+    </div>
+  </section>
+</main>
+<script>
+const $ = (id) => document.getElementById(id);
+const RANGOS = { python: [3, 12], entorno: [12, 18], paquetes: [18, 88], servidor: [88, 100] };
+let primeraVez = false;
+let fraccionPaquetes = 0;
+
+function fijarBarra(valor) {
+  const barra = $('barra');
+  if (valor == null) {
+    barra.classList.add('indef');
+    barra.querySelector('i').style.width = '';
+    barra.removeAttribute('aria-valuenow');
+    $('porcentaje').textContent = '';
+    return;
+  }
+  const v = Math.max(0, Math.min(100, Math.round(valor)));
+  barra.classList.remove('indef');
+  barra.querySelector('i').style.width = v + '%';
+  barra.setAttribute('aria-valuenow', v);
+  $('porcentaje').textContent = v + ' %';
+}
+
+const TEXTOS = {
+  python: 'Instalando Python…',
+  entorno: 'Creando el entorno…',
+  paquetes: 'Instalando los paquetes de voz…',
+  servidor: 'Abriendo el laboratorio…',
+};
+
+function marcar(id, estado) {
+  const li = document.querySelector(`[data-paso="${id}"]`);
+  if (li) li.dataset.estado = estado;
+  if (!primeraVez) { fijarBarra(null); $('detalle').textContent = TEXTOS[id] || 'Un momento…'; return; }
+  const [a, b] = RANGOS[id];
+  if (estado === 'activo') { $('detalle').textContent = TEXTOS[id]; fijarBarra(a); }
+  if (estado === 'listo') fijarBarra(b);
+}
+
+function mostrarError(titulo, detalle) {
+  $('avance').classList.add('oculto');
+  $('error').classList.remove('oculto');
+  $('error-titulo').textContent = titulo;
+  $('error-detalle').textContent = detalle || '';
+  $('sub').textContent = 'No se pudo abrir';
+  $('reintentar').focus();
+}
+
+function reiniciarVista() {
+  $('error').classList.add('oculto');
+  $('avance').classList.remove('oculto');
+  $('sub').textContent = primeraVez ? 'Preparando tu computadora' : 'Abriendo el laboratorio…';
+  document.querySelectorAll('[data-paso]').forEach((li) => delete li.dataset.estado);
+  fijarBarra(null);
+  $('detalle').textContent = 'Un momento…';
+}
+
+const api = window.laboratorio;
+if (api) {
+  api.alEstado((d) => {
+    if (d.tipo === 'modo') {
+      primeraVez = d.primeraVez;
+      $('pasos').classList.toggle('oculto', !primeraVez);
+      $('nota-primera').classList.toggle('oculto', !primeraVez);
+      $('sub').textContent = primeraVez ? 'Preparando tu computadora' : 'Abriendo el laboratorio…';
+      if (primeraVez) fijarBarra(0);
+    } else if (d.tipo === 'paso') {
+      marcar(d.id, d.estado);
+      if (d.detalle) $('detalle').textContent = d.detalle;
+    } else if (d.tipo === 'paquetes') {
+      if (d.detalle) $('detalle').textContent = d.detalle;
+      if (primeraVez && d.fraccion != null) {
+        fraccionPaquetes = Math.max(fraccionPaquetes, d.fraccion);
+        const [a, b] = RANGOS.paquetes;
+        fijarBarra(a + (b - a) * fraccionPaquetes * 0.95);
+      }
+    } else if (d.tipo === 'error') {
+      mostrarError(d.titulo, d.detalle);
+    }
+  });
+  $('reintentar').addEventListener('click', () => { fraccionPaquetes = 0; reiniciarVista(); api.reintentar(); });
+  $('registro').addEventListener('click', () => api.abrirRegistro());
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+name: Laboratorio de voz · escritorio
+
+on:
+  push:
+    tags: ["voz-v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    working-directory: addons/laboratorio-voz/escritorio
+
+jobs:
+  construir:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: macos-14
+            plataforma: mac
+            args: --mac
+          - os: windows-latest
+            plataforma: win
+            args: --win
+          - os: ubuntu-latest
+            plataforma: linux
+            args: --linux
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: addons/laboratorio-voz/escritorio/package-lock.json
+
+      - name: Versión desde la etiqueta
+        if: startsWith(github.ref, 'refs/tags/voz-v')
+        shell: bash
+        run: npm version "${GITHUB_REF_NAME#voz-v}" --no-git-tag-version --allow-same-version
+
+      - run: npm ci
+
+      - name: Bajar uv
+        run: node scripts/bajar-uv.mjs ${{ matrix.plataforma }}
+
+      - name: Construir instaladores
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+        run: npx electron-builder ${{ matrix.args }} --publish never
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: laboratorio-voz-${{ matrix.plataforma }}
+          if-no-files-found: error
+          path: |
+            addons/laboratorio-voz/escritorio/dist/*.dmg
+            addons/laboratorio-voz/escritorio/dist/*.zip
+            addons/laboratorio-voz/escritorio/dist/*.exe
+            addons/laboratorio-voz/escritorio/dist/*.AppImage
+
+  publicar:
+    if: startsWith(github.ref, 'refs/tags/voz-v')
+    needs: construir
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: instaladores
+          merge-multiple: true
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: Laboratorio de voz ${{ github.ref_name }}
+          files: instaladores/*
+          body: |
+            Instaladores del Laboratorio de voz.
+
+            - **macOS (chip Apple):** `laboratorio-voz-*-mac-arm64.dmg`, o por Terminal sin avisos:
+              `curl -fsSL https://raw.githubusercontent.com/davrv93/pandora/main/addons/laboratorio-voz/escritorio/instalar-mac.sh | sh`
+            - **Windows 10/11 (64 bits):** `laboratorio-voz-*-windows-x64.exe`
+            - **Linux (64 bits):** `laboratorio-voz-*-linux-x86_64.AppImage`
+
+            La primera vez baja Python y los modelos de voz (unos 8 GB libres). Guía: `addons/laboratorio-voz/escritorio/README.md`.

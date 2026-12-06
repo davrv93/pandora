@@ -25,7 +25,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 SEED = AQUI / "seed-vc"
-os.environ.setdefault("HF_HOME", str(AQUI / "hf"))
+os.environ["HF_HOME"] = str(AQUI / "hf")          # siempre aquí, aunque el sistema tenga otro HF_HOME
 os.environ.setdefault("HF_HUB_OFFLINE", "1")          # los pesos ya están en cantar/hf
 os.environ.setdefault("PYTORCH_ENABLE_MPS_FALLBACK", "1")
 SR = 44100

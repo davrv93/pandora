@@ -2,7 +2,7 @@
 (() => {
 'use strict';
 const $ = (id) => document.getElementById(id);
-const API = location.protocol.startsWith('http') && location.port === '18820' ? '' : 'http://127.0.0.1:18820';
+const API = location.protocol.startsWith('http') ? '' : 'http://127.0.0.1:18820';   // la app de escritorio usa otro puerto
 const gsap = window.gsap || null;
 const quieto = matchMedia('(prefers-reduced-motion: reduce)');
 const mueve = () => !!gsap && !quieto.matches;
@@ -62,13 +62,14 @@ const FRASES = {
     Susurro: 'Come a little closer, I will tell you a secret: the best ideas arrive when everything is quiet.',
   },
 };
-const MODOS = ['describir', 'clonar', 'voces'];
-const MODELO = { describir: 'describir', clonar: 'clon', voces: 'voces' };
+const MODOS = ['describir', 'clonar', 'voces', 'cantar'];
+const MODELO = { describir: 'describir', clonar: 'clon', voces: 'voces', cantar: 'Seed-VC' };
 const S = {
   modo: 'describir', idioma: 'es', idiomaElegido: false, voz: null, voces: [], limites: { texto: 800, descripcion: 400 },
   tamanos: {}, modelos: null, ocupado: false, historial: [], actual: null, nid: 1,
   vista: 'una', escenas: [], enCurso: null, tomas: [], tomaSel: null, animo: 'Neutra',
   intro: false, introDur: 2.6, arpa: null, una: null, mezcla: null, paraEn: null, caidaDesde: 0,
+  canto: { cancion: null, musica: null, muestra: null, base: 0, fino: 0, mezcla: 'solo', tramos: [], pasos: 30, id: null, ajeno: false },
 };
 const esMac = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
 $('tecla').textContent = esMac ? '⌘' : 'Ctrl';
@@ -100,7 +101,7 @@ class Aviso extends Error {}
 const msg = (e) => (e instanceof Aviso ? e.message : 'No se pudo generar el audio. Vuelve a intentar.');
 
 /* ── aviso y estado ── */
-const atajo = $('atajo');
+const atajo = $('atajo'), atajoVerbo = $('atajo-verbo'); // el aviso los saca del DOM: se guardan aquí
 function aviso(txt, error, etiqueta) {
   const a = $('aviso');
   a.classList.toggle('error', !!(txt && error));
@@ -214,8 +215,14 @@ function ponModo(m, animar) {
   $('campo-descripcion').classList.toggle('oculto', m !== 'describir');
   $('campo-voces').classList.toggle('oculto', m !== 'voces');
   $('campo-clonar').classList.toggle('oculto', m !== 'clonar');
+  $('campo-cantar').classList.toggle('oculto', m !== 'cantar');
+  $('campo-texto').classList.toggle('oculto', m === 'cantar');
+  document.querySelector('.intro-caja').classList.toggle('oculto', m === 'cantar');
+  atajoVerbo.textContent = m === 'cantar' ? 'convierte' : 'genera';
+  if (!S.ocupado) $('generar').textContent = textoBoton();
+  if (m === 'cantar') requestAnimationFrame(dibujaCancion);
   disponible();
-  if (cambio && S.vista === 'escenas') pintaEscenas();
+  if (cambio && S.vista === 'escenas' && m !== 'cantar') pintaEscenas();
   if (animar && cambio && mueve()) {
     gsap.fromTo('#panel', { autoAlpha: 0, y: 6 }, { autoAlpha: 1, y: 0, duration: 0.28, ease: 'power3.out', overwrite: true, clearProps: 'transform,opacity,visibility' });
   }
@@ -284,11 +291,11 @@ function disponible() {
   const bajando = !!info && !info.instalado;
   $('descarga').classList.toggle('oculto', !bajando);
   if (bajando) {
-    $('descarga-txt').textContent = `Descargando en esta Mac · ${info.avance || 0} %`;
+    $('descarga-txt').textContent = `${S.modo === 'cantar' ? 'Descargando el modo Cantar (~2,5 GB)' : 'Descargando en esta Mac'} · ${info.avance || 0} %`;
     $('descarga-barra').style.setProperty('--avance', (info.avance || 0) / 100);
     $('ir-voces').classList.toggle('oculto', S.modo === 'voces' || !S.modelos?.voces?.instalado);
   }
-  if (!S.ocupado) $('generar').disabled = bajando;
+  if (!S.ocupado) $('generar').disabled = bajando || (S.modo === 'cantar' && S.canto.ajeno);
   if (bajando !== S.bajando && !S.ocupado && !$('aviso').classList.contains('error')) {
     aviso(bajando ? 'Podrás generar cuando termine la descarga.' : '');
   }
@@ -305,6 +312,18 @@ async function cargaEstado() {
     const primera = !S.modelos;
     S.caidaDesde = 0;
     S.voces = d.voces || []; S.limites = d.limites || S.limites; S.tamanos = d.tamanos || {}; S.modelos = d.modelos || {};
+    // La app de escritorio no trae el modo Cantar: se oculta la pestaña.
+    const sinCantar = !d.cantar || d.cantar.disponible === false;
+    const tabCantar = document.querySelector('[data-modo="cantar"]');
+    if (tabCantar) tabCantar.hidden = sinCantar;
+    if (sinCantar && S.modo === 'cantar') ponModo('describir', false);
+    if (d.cantar && !sinCantar) {
+      S.modelos.cantar = { instalado: !!d.cantar.instalado, avance: d.cantar.avance || 0, cargado: false };
+      const antes = S.canto.ajeno;
+      S.canto.ajeno = !!d.cantar.trabajando && !S.canto.id;
+      if (S.canto.ajeno && S.modo === 'cantar' && !S.ocupado) aviso('Ya hay una canción en proceso en esta Mac. Espera a que termine.');
+      else if (antes && !S.canto.ajeno && !S.ocupado) aviso('');
+    }
     if (primera) pintaVoces();
     cuentas();
     const claves = Object.keys(S.modelos), listos = claves.filter((k) => S.modelos[k].instalado);
@@ -312,7 +331,7 @@ async function cargaEstado() {
       const b = document.querySelector(`[data-modo="${k}"]`); if (!b) continue;
       const sub = b.querySelector('small'), v = S.modelos[k];
       if (v.instalado) { b.removeAttribute('data-bajando'); sub.textContent = k === 'voces' && S.voces.length ? `${S.voces.length} voces` : sub.dataset.sub; }
-      else { b.dataset.bajando = ''; sub.textContent = `descargando ${v.avance || 0} %`; b.querySelector('.baja').style.setProperty('--avance', (v.avance || 0) / 100); }
+      else { b.dataset.bajando = ''; sub.replaceChildren(el('span', 'largo', 'descargando '), `${v.avance || 0} %`); b.querySelector('.baja').style.setProperty('--avance', (v.avance || 0) / 100); }
     }
     if (primera && !S.modelos[S.modo]?.instalado) {
       const lista = MODOS.find((k) => S.modelos[k]?.instalado);
@@ -323,12 +342,12 @@ async function cargaEstado() {
     if (listos.length === claves.length) estado('Listo en esta Mac', 'ok');
     else if (listos.length) estado(`${listos.length} de ${claves.length} modos listos`, 'baja', '· el resto se descarga');
     else estado('Descargando los modelos', 'baja');
-    if (listos.length < claves.length) tEstado = setTimeout(cargaEstado, 10000);
+    if (listos.length < claves.length || S.canto.ajeno) tEstado = setTimeout(cargaEstado, S.canto.ajeno ? 5000 : 10000);
   } catch {
     if (!S.caidaDesde) S.caidaDesde = performance.now();
     const larga = performance.now() - S.caidaDesde > 30000;
     estado(larga ? 'Sin conexión con el laboratorio' : 'Reconectando con el laboratorio…', larga ? 'error' : 'baja');
-    if (larga && !S.ocupado) aviso('El laboratorio no responde en esta Mac. Ábrelo con iniciar.sh.', true, 'red');
+    if (larga && !S.ocupado) aviso('El laboratorio no responde. Ciérralo y vuelve a abrirlo.', true, 'red');
     tEstado = setTimeout(cargaEstado, larga ? 5000 : 2000);
   }
 }
@@ -380,7 +399,7 @@ function pintaTomas() {
       li.append(usar);
     }
     li.append(icono(SVG.quitar, `Quitar la toma ${i + 1}`, () => quitaToma(t), false, 'quitar'));
-    const texto = el('input', 'toma-texto'); texto.type = 'text'; texto.value = t.texto; texto.lang = S.idioma;
+    const texto = el('textarea', 'toma-texto'); texto.rows = 1; texto.value = t.texto; texto.lang = S.idioma;
     texto.setAttribute('aria-label', `Lo que se dice en la toma ${i + 1}`);
     texto.addEventListener('input', () => { t.texto = texto.value; refrescaEstados(); });
     li.append(texto);
@@ -492,6 +511,7 @@ function estadoEscena(e) {
   else if (e.audio) {
     d.dataset.real = ''; d.textContent = segs(e.audio.dur);
     if (e.audio.firma !== firmaEscena(e)) d.append(el('span', 'cambio', ' · cambió, vuelve a generar'));
+    else if (e.objetivo && Math.abs(e.audio.dur - e.objetivo) > 0.15) d.append(el('span', 'tope', ` · pediste ${segs(e.objetivo)}, el ajuste llega hasta ${e.audio.dur < e.objetivo ? '0,7×' : '1,4×'}`));
   } else d.textContent = e.texto.trim() ? `≈ ${segs(durEst(e))}` : 'Sin texto';
 }
 function refrescaEstados() { if (S.vista === 'escenas') { S.escenas.forEach(estadoEscena); pintaLinea(); } }
@@ -695,7 +715,7 @@ $('oir-intro').addEventListener('click', oyeIntro);
 
 /* ── espera honesta: barras que respiran y un segundero de oro ── */
 const NB = 36;
-const R = { tl: null, reloj: 0, t0: 0 };
+const R = { tl: null, reloj: 0, t0: 0, avance: null };
 (() => {
   const c = $('respira');
   for (let i = 0; i < NB; i++) {
@@ -710,7 +730,7 @@ function empiezaEspera(texto) {
   $('resultado').classList.remove('oculto');
   $('reproductor').setAttribute('aria-busy', 'true');
   $('respira').classList.remove('oculto');
-  $('play').disabled = true; $('descargar').classList.add('oculto');
+  $('play').disabled = true; ['descargar', 'descargar-voz', 'descargar-musica'].forEach((k) => $(k).classList.add('oculto'));
   $('onda').tabIndex = -1;
   const g = $('onda').getContext('2d'); g.clearRect(0, 0, $('onda').width, $('onda').height);
   $('dato').textContent = texto;
@@ -718,13 +738,19 @@ function empiezaEspera(texto) {
   $('cabezal').classList.add('oculto');
   $('resultado').scrollIntoView({ block: 'nearest', behavior: quieto.matches ? 'auto' : 'smooth' });
   const barras = [...$('respira').children];
-  barras.forEach((b) => b.classList.remove('ahora'));
+  barras.forEach((b) => b.classList.remove('ahora', 'hecho'));
   R.t0 = performance.now();
   let ultimo = -1;
   const tic = () => {
     const s = Math.floor((performance.now() - R.t0) / 1000);
-    if (s === ultimo) return;
+    if (s === ultimo && R.avance == null) return;
     ultimo = s;
+    if (R.avance != null) {          // avance real: las barras se llenan y la punta es de oro
+      $('tiempo').textContent = fmt(s);
+      const k = Math.min(NB - 1, Math.floor(R.avance * NB));
+      barras.forEach((b, i) => { b.classList.toggle('hecho', i < k); b.classList.toggle('ahora', i === k); });
+      return;
+    }
     $('tiempo').textContent = `${s} s`;
     barras.forEach((b, i) => b.classList.toggle('ahora', i === s % NB));
     if (S.enCurso) { S.enCurso.seg = Math.floor((performance.now() - S.enCurso.t0) / 1000); estadoEscena(S.enCurso); }
@@ -741,7 +767,7 @@ function empiezaEspera(texto) {
   }
 }
 function terminaEspera() {
-  clearInterval(R.reloj);
+  clearInterval(R.reloj); R.avance = null;
   if (R.tl) { R.tl.kill(); R.tl = null; }
   const barras = [...$('respira').children];
   if (gsap) gsap.set(barras, { clearProps: 'transform' });
@@ -753,9 +779,13 @@ function restaura() { if (S.actual) muestra(S.actual, false, false); else $('res
 function ocupa(si) {
   S.ocupado = si;
   const b = $('generar');
-  b.disabled = si; b.toggleAttribute('aria-busy', si); b.textContent = si ? 'Generando' : 'Generar audio';
+  b.disabled = si; b.toggleAttribute('aria-busy', si); b.textContent = textoBoton();
   document.querySelectorAll('.escena .icono').forEach((x) => { if (si) x.disabled = true; });
   if (!si) { if (S.vista === 'escenas') pintaEscenas(); disponible(); }
+}
+function textoBoton() {
+  if (S.ocupado) return S.cantando ? 'Convirtiendo' : 'Generando';
+  return S.modo === 'cantar' ? 'Convertir canción' : 'Generar audio';
 }
 const cargaMsg = (m) => (!S.modelos?.[m]?.cargado ? 'Cargando el modelo y generando. La primera vez tarda más.' : 'Generando en esta Mac');
 
@@ -796,7 +826,7 @@ async function pideAudio(b) {
   quitaAvisoRed();
   return { blob, dur: +r.headers.get('X-Duracion') || 0, seg: +r.headers.get('X-Tiempo') || 0, carga: +r.headers.get('X-Carga') || 0 };
 }
-function generar() { if (!S.ocupado) return S.vista === 'escenas' ? generaEscenas() : generaUna(); }
+function generar() { if (!S.ocupado) return S.modo === 'cantar' ? convierte() : S.vista === 'escenas' ? generaEscenas() : generaUna(); }
 async function generaUna() {
   const texto = $('texto').value.trim();
   if (!texto) { aviso('Escribe el texto que quieres oír.', true); $('texto').focus(); return; }
@@ -887,6 +917,13 @@ async function muestra(item, animar, sonar) {
   audio.src = item.url; S.paraEn = null;
   $('descargar').classList.remove('oculto');
   $('descargar').href = item.url; $('descargar').download = item.nombre;
+  $('descargar-txt').textContent = item.extras ? 'Canción' : 'Descargar WAV';
+  $('resultado').classList.toggle('con-extras', !!item.extras);
+  for (const k of ['voz', 'musica']) {
+    const a = $(`descargar-${k}`), x = item.extras?.[k];
+    a.classList.toggle('oculto', !x);
+    if (x) { a.href = x.url; a.download = x.nombre; }
+  }
   $('play').disabled = false;
   $('dato').textContent = item.dato || `${segs(item.dur)} de audio`;
   $('tiempo').textContent = fmt(item.dur);
@@ -950,7 +987,7 @@ function pintaHistorial() {
     b.setAttribute('aria-label', `Escuchar: ${it.texto.slice(0, 40)}`);
     b.addEventListener('click', () => muestra(it, false, true));
     const t = el('div', 'txt');
-    t.append(el('b', '', it.texto.replace(/\n/g, ' ')), el('span', '', `${it.voz} · ${it.idioma === 'es' ? 'Español' : 'English'} · ${segs(it.dur)}`));
+    t.append(el('b', '', it.texto.replace(/\n/g, ' ')), el('span', '', it.meta || `${it.voz} · ${it.idioma === 'es' ? 'Español' : 'English'} · ${segs(it.dur)}`));
     const a = el('a', '', 'WAV'); a.href = it.url; a.download = it.nombre; a.setAttribute('aria-label', 'Descargar WAV');
     li.append(b, t, a); l.appendChild(li);
   }
@@ -1006,17 +1043,17 @@ document.addEventListener('keydown', (e) => { if ((e.metaKey || e.ctrlKey) && e.
 $('generar').addEventListener('click', generar);
 
 /* ── grabación para clonar: sin filtros del navegador, WAV 24 kHz mono normalizado ── */
-async function aWav(blob) {
+async function aWav(blob, sr = SR) {
   const buf = await blob.arrayBuffer();
   const tmp = new (window.AudioContext || window.webkitAudioContext)();
   const dec = await tmp.decodeAudioData(buf); tmp.close();
-  const n = Math.ceil(dec.duration * SR);
-  const off = new OfflineAudioContext(1, n, SR);
+  const n = Math.ceil(dec.duration * sr);
+  const off = new OfflineAudioContext(1, n, sr);
   const src = off.createBufferSource(); src.buffer = dec; src.connect(off.destination); src.start();
   const pcm = (await off.startRendering()).getChannelData(0);
   let pico = 0; for (let i = 0; i < pcm.length; i++) pico = Math.max(pico, Math.abs(pcm[i]));
   const g = pico > 0 ? Math.min(0.9 / pico, 3) : 1;          // pico a 0,9, sin subir más de 3 veces
-  const wv = wav(pcm, SR, g);
+  const wv = wav(pcm, sr, g);
   const b64 = await new Promise((ok) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(',')[1]); r.readAsDataURL(wv); });
   return { wav: wv, b64, dur: dec.duration };
 }
@@ -1032,39 +1069,43 @@ async function usaReferencia(blob) {
     aviso(`Toma ${S.tomas.length} lista: ${t.animo}, ${segs(t.dur)}. Escúchala para ver que se oiga clara.`);
   } catch { aviso('No pude leer ese audio. Prueba con otro.', true); }
 }
-const G = { rec: null, t0: 0, raf: 0, stream: null };
-async function grabar() {
-  if (G.rec) { G.rec.stop(); return; }
-  aux.pause();
-  try {
-    // los filtros del navegador cambian el timbre y el clon lo copia: se graban en crudo
-    G.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 } });
-  } catch { aviso('No tengo permiso para usar el micrófono.', true); return; }
-  const partes = [];
-  G.rec = new MediaRecorder(G.stream);
-  G.rec.ondataavailable = (e) => e.data.size && partes.push(e.data);
-  const ctx = new (window.AudioContext || window.webkitAudioContext)();
-  const an = ctx.createAnalyser(); an.fftSize = 512; ctx.createMediaStreamSource(G.stream).connect(an);
-  const datos = new Uint8Array(an.fftSize);
-  G.rec.onstop = async () => {
-    cancelAnimationFrame(G.raf); ctx.close(); G.stream.getTracks().forEach((t) => t.stop());
-    G.rec = null; $('grabar').dataset.grabando = 'false'; $('grabadora').dataset.grabando = 'false';
-    $('grabar-txt').textContent = 'Grabar otra toma'; $('nivel').style.transform = 'scaleX(0)';
-    await usaReferencia(new Blob(partes, { type: partes[0]?.type || 'audio/webm' }));
+/* grabadora reutilizable: la de clonar (20 s) y la de cantar (60 s) */
+function grabadora(c) {
+  const G = { rec: null, t0: 0, raf: 0, stream: null };
+  return async function () {
+    if (G.rec) { G.rec.stop(); return; }
+    aux.pause();
+    try {
+      // los filtros del navegador cambian el timbre y el clon lo copia: se graban en crudo
+      G.stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false, channelCount: 1 } });
+    } catch { aviso('No tengo permiso para usar el micrófono.', true); return; }
+    const partes = [];
+    G.rec = new MediaRecorder(G.stream);
+    G.rec.ondataavailable = (e) => e.data.size && partes.push(e.data);
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const an = ctx.createAnalyser(); an.fftSize = 512; ctx.createMediaStreamSource(G.stream).connect(an);
+    const datos = new Uint8Array(an.fftSize);
+    G.rec.onstop = async () => {
+      cancelAnimationFrame(G.raf); ctx.close(); G.stream.getTracks().forEach((t) => t.stop());
+      G.rec = null; $(c.btn).dataset.grabando = 'false'; $(c.caja).dataset.grabando = 'false';
+      $(c.txt).textContent = c.otra; $(c.nivel).style.transform = 'scaleX(0)';
+      await c.listo(new Blob(partes, { type: partes[0]?.type || 'audio/webm' }));
+    };
+    G.rec.start(); G.t0 = performance.now();
+    $(c.btn).dataset.grabando = 'true'; $(c.caja).dataset.grabando = 'true';
+    $(c.txt).textContent = 'Detener'; aviso(c.inicio);
+    const tick = () => {
+      const s = (performance.now() - G.t0) / 1000;
+      $(c.crono).textContent = `${coma(s)} / ${c.max} s`;
+      an.getByteTimeDomainData(datos); let m = 0; for (const v of datos) m = Math.max(m, Math.abs(v - 128));
+      $(c.nivel).style.transform = `scaleX(${Math.min(1, m / 128 * 1.6)})`;
+      if (s >= c.max) { G.rec.stop(); return; }
+      G.raf = requestAnimationFrame(tick);
+    };
+    tick();
   };
-  G.rec.start(); G.t0 = performance.now();
-  $('grabar').dataset.grabando = 'true'; $('grabadora').dataset.grabando = 'true';
-  $('grabar-txt').textContent = 'Detener'; aviso('Grabando. Lee la frase con calma y pulsa Detener.');
-  const tick = () => {
-    const s = (performance.now() - G.t0) / 1000;
-    $('crono').textContent = coma(s) + ' / 20 s';
-    an.getByteTimeDomainData(datos); let m = 0; for (const v of datos) m = Math.max(m, Math.abs(v - 128));
-    $('nivel').style.transform = `scaleX(${Math.min(1, m / 128 * 1.6)})`;
-    if (s >= 20) { G.rec.stop(); return; }
-    G.raf = requestAnimationFrame(tick);
-  };
-  tick();
 }
+const grabar = grabadora({ btn: 'grabar', caja: 'grabadora', txt: 'grabar-txt', nivel: 'nivel', crono: 'crono', max: 20, otra: 'Grabar otra toma', inicio: 'Grabando. Lee la frase con calma y pulsa Detener.', listo: usaReferencia });
 $('grabar').addEventListener('click', grabar);
 $('subir-btn').addEventListener('click', () => $('subir').click());
 $('subir').addEventListener('change', (e) => { const f = e.target.files[0]; if (f) subeArchivo(f); e.target.value = ''; });
@@ -1185,10 +1226,363 @@ async function recorta(t) {
   finally { t.preparando = false; pintaTomas(); refrescaEstados(); }
 }
 
+/* ── modo Cantar: tu canción, cantada con otra voz y con los mismos tiempos ── */
+const MAX_CANTO = 110 * 1024 * 1024;
+const MAX_TRAMOS = 12;
+const MEZCLAS = { solo: 'Solo su voz', duo: 'Dúo', partes: 'Por partes' };
+const C = S.canto;
+let subiendoA = null;
+const mb = (n) => `${coma(n / 1048576)} MB`;
+const fmtT = (s) => { const m = Math.floor(s / 60), r = s - m * 60, e = Math.floor(r), d = Math.round((r - e) * 10); return d && d < 10 ? `${m}:${String(e).padStart(2, '0')},${d}` : `${m}:${String(Math.round(r)).padStart(2, '0')}`; };
+function leeT(v) {
+  const t = String(v).trim().replace(',', '.');
+  if (!t) return null;
+  const m = t.match(/^(\d{1,3}):([0-5]?\d(?:\.\d+)?)$/);
+  if (m) return +m[1] * 60 + +m[2];
+  return /^\d+(?:\.\d+)?$/.test(t) ? +t : NaN;
+}
+const semi = (n) => (n > 0 ? `+${n}` : n < 0 ? `−${-n}` : '0');
+const SVG_SUBIR = '<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 11V3M4.5 6.5 8 3l3.5 3.5M3 13.5h10"/></svg>';
+
+/* duración y picos en el navegador, a 8 kHz para no gastar memoria; si el formato no se deja, solo el nombre */
+async function leeLigero(blob) {
+  const ctx = new OfflineAudioContext(1, 1, 8000);
+  return ctx.decodeAudioData(await blob.arrayBuffer());
+}
+function picosLargos(buf, n) {
+  const d = buf.getChannelData(0), paso = Math.max(1, Math.floor(d.length / n));
+  const p = Array.from({ length: n }, (_, i) => { let m = 0; for (let j = i * paso, f = Math.min(d.length, j + paso); j < f; j++) { const v = Math.abs(d[j]); if (v > m) m = v; } return m; });
+  const max = Math.max(...p, 0.01);
+  return p.map((x) => x / max);
+}
+
+function pintaArchivo(k) {
+  const c = $(`archivo-${k}`), a = C[k];
+  c.replaceChildren();
+  c.classList.toggle('lleno', !!a);
+  if (k === 'muestra') $('grabadora-canto').classList.toggle('oculto', !!a);
+  if (!a) {
+    if (k === 'muestra') { c.classList.add('oculto'); return; }
+    c.classList.remove('oculto');
+    const b = el('button', 'subir'); b.type = 'button'; b.id = `subir-${k}`;
+    b.innerHTML = SVG_SUBIR; b.append(k === 'cancion' ? ' Subir canción' : ' Subir pista');
+    b.addEventListener('click', () => elige(k));
+    c.append(b);
+    if (k === 'cancion') c.append(el('span', 'cuenta', 'audio o video'));
+    return;
+  }
+  c.classList.remove('oculto');
+  const play = el('button', 'escuchar chico'); play.type = 'button'; play.innerHTML = SVG.play;
+  play.setAttribute('aria-label', `Escuchar ${a.nombre}`); play.title = 'Escuchar';
+  play.addEventListener('click', () => { if (!aux.paused && aux.dataset.que === `canto-${k}`) aux.pause(); else toca(a.url, `canto-${k}`); });
+  const nombre = el('span', 'archivo-nombre', a.nombre); nombre.title = a.nombre;
+  const dato = el('span', 'archivo-dato', a.leyendo ? 'leyendo…' : a.dur ? fmt(a.dur) : mb(a.blob.size));
+  const cambiar = el('button', 'enlace', 'Cambiar'); cambiar.type = 'button';
+  cambiar.setAttribute('aria-label', `Cambiar ${k === 'cancion' ? 'la canción' : k === 'musica' ? 'la pista' : 'la voz'}`);
+  cambiar.addEventListener('click', () => (k === 'muestra' && a.grabada ? quitaArchivo(k) : elige(k)));
+  if (k === 'muestra' && a.grabada) cambiar.textContent = 'Grabar otra';
+  c.append(play, nombre, dato, cambiar, icono(SVG.quitar, `Quitar ${a.nombre}`, () => quitaArchivo(k), S.ocupado));
+}
+function quitaArchivo(k) {
+  const a = C[k]; if (!a) return;
+  if (aux.dataset.que === `canto-${k}`) aux.pause();
+  URL.revokeObjectURL(a.url); C[k] = null;
+  pintaArchivo(k);
+  if (k === 'cancion') { pintaTramos(); dibujaCancion(); }
+  (k === 'muestra' ? $('grabar-canto') : $(`subir-${k}`))?.focus();
+}
+function elige(k) { subiendoA = k; $('subir-canto').click(); }
+$('subir-canto').addEventListener('change', (e) => { const f = e.target.files[0]; if (f && subiendoA) cargaArchivo(subiendoA, f, f.name); e.target.value = ''; });
+$('subir-muestra').addEventListener('click', () => elige('muestra'));
+async function cargaArchivo(k, blob, nombre, extra = {}) {
+  const otros = ['cancion', 'musica', 'muestra'].filter((x) => x !== k).reduce((s, x) => s + (C[x]?.blob.size || 0), 0);
+  if (blob.size + otros > MAX_CANTO) { aviso(`Entre los tres archivos pasan de 110 MB. Recorta ${k === 'cancion' ? 'la canción' : 'este archivo'} o usa un formato más liviano, como MP3.`, true); return; }
+  if (C[k]) { if (aux.dataset.que === `canto-${k}`) aux.pause(); URL.revokeObjectURL(C[k].url); }
+  const a = { nombre, blob, url: URL.createObjectURL(blob), dur: extra.dur || 0, grabada: !!extra.grabada, leyendo: !extra.dur };
+  C[k] = a;
+  if ($('aviso').classList.contains('error')) aviso('');
+  pintaArchivo(k);
+  if (!a.leyendo) return;
+  try {
+    const buf = await leeLigero(blob);
+    a.dur = buf.duration;
+    if (k === 'cancion') a.picos = picosLargos(buf, 480);
+  } catch { a.dur = 0; }
+  a.leyendo = false;
+  if (C[k] !== a) return;
+  pintaArchivo(k);
+  if (k === 'cancion') {
+    for (const t of C.tramos) { if (t.ini != null) t.ini = Math.min(t.ini, a.dur || t.ini); if (t.fin != null) t.fin = Math.min(t.fin, a.dur || t.fin); }
+    pintaTramos(); dibujaCancion();
+  }
+  if (k === 'muestra' && a.dur && a.dur < 15) aviso(`La voz dura ${segs(a.dur)}. Con 30 a 60 s se parece más.`);
+}
+const grabarCanto = grabadora({
+  btn: 'grabar-canto', caja: 'grabadora-canto', txt: 'grabar-canto-txt', nivel: 'nivel-canto', crono: 'crono-canto', max: 60, otra: 'Grabar',
+  inicio: 'Grabando. Que cante o hable solo, de 30 a 60 s, y pulsa Detener.',
+  listo: async (blob) => {
+    try {
+      const r = await aWav(blob, 44100);
+      if (r.dur < 5) { aviso(`La grabación dura ${segs(r.dur)}. Necesito al menos 5 s; mejor 30 a 60.`, true); return; }
+      await cargaArchivo('muestra', r.wav, `Grabación de ${segs(r.dur)}`, { dur: r.dur, grabada: true });
+      aviso(r.dur < 20 ? `Grabación lista: ${segs(r.dur)}. Con 30 a 60 s se parece más.` : `Grabación lista: ${segs(r.dur)}. Escúchala para ver que se oiga clara.`);
+    } catch { aviso('No pude leer la grabación. Prueba otra vez.', true); }
+  },
+});
+$('grabar-canto').addEventListener('click', grabarCanto);
+
+/* tono: octava + ajuste fino */
+const fino = paso('Ajuste fino', () => semi(C.fino), (d) => { C.fino = limita(C.fino + d, -6, 6); fino.refresca(); revisaTono(); });
+fino.caja.title = 'Semitonos, además de la octava';
+$('tono-fino').append(fino.caja);
+function revisaTono() {
+  const total = limita(C.base + C.fino, -24, 24), n = $('nota-tono');
+  const choca = total % 12 !== 0;
+  n.classList.toggle('ojo', choca);
+  n.textContent = choca ? `Cambia la tonalidad: no calzará con la música (${semi(total)} semitonos).` : 'Para la voz de un niño sobre tu voz de adulto, prueba una octava arriba.';
+}
+function grupo(id, attr, alElegir) {
+  const g = $(id), bs = [...g.querySelectorAll(`[${attr}]`)];
+  const marca = (b, animar) => { bs.forEach((x) => x.setAttribute('aria-pressed', String(x === b))); pastilla(g, bs.indexOf(b), animar); };
+  bs.forEach((b) => b.addEventListener('click', () => { marca(b, true); alElegir(b.getAttribute(attr)); }));
+  marca(bs.find((b) => b.getAttribute('aria-pressed') === 'true') || bs[0], false);
+}
+grupo('tono-base', 'data-semitonos', (v) => { C.base = +v; revisaTono(); });
+grupo('calidad', 'data-pasos', (v) => { C.pasos = +v; });
+grupo('mezcla', 'data-mezcla', (v) => {
+  C.mezcla = v;
+  const p = $('partes'), abre = v === 'partes';
+  p.classList.toggle('oculto', !abre);
+  if (abre && !C.tramos.length) C.tramos.push({ ini: null, fin: null });
+  if (abre) { pintaTramos(); requestAnimationFrame(dibujaCancion); if (mueve()) gsap.fromTo(p, { autoAlpha: 0, y: 6 }, { autoAlpha: 1, y: 0, duration: 0.28, ease: 'power3.out', clearProps: 'transform,opacity,visibility' }); }
+});
+
+/* tramos de «Por partes»: campos mm:ss y, si la canción se deja leer, su onda para marcarlos arrastrando */
+const tramoListo = (t) => t.ini != null && t.fin != null && !Number.isNaN(t.ini) && !Number.isNaN(t.fin) && t.fin - t.ini >= 0.5;
+function tramosValidos() {
+  const v = C.tramos.filter(tramoListo).map((t) => [t.ini, t.fin]).sort((a, b) => a[0] - b[0]);
+  const r = [];
+  for (const [a, b] of v) { const u = r[r.length - 1]; if (u && a <= u[1]) u[1] = Math.max(u[1], b); else r.push([a, b]); }
+  return r;
+}
+function pintaTramos(foco) {
+  const ol = $('tramos'); ol.replaceChildren();
+  const total = C.cancion?.dur || 0;
+  C.tramos.forEach((t, i) => {
+    const li = el('li', 'tramo-fila');
+    const num = el('span', 'escena-num', String(i + 1)); num.setAttribute('aria-hidden', 'true');
+    const campo = (clave, etiqueta) => {
+      const inp = el('input'); inp.type = 'text'; inp.inputMode = 'decimal'; inp.autocomplete = 'off';
+      inp.placeholder = clave === 'ini' ? '0:00' : '0:30'; inp.value = t[clave] == null || Number.isNaN(t[clave]) ? '' : fmtT(t[clave]);
+      inp.setAttribute('aria-label', `${etiqueta} del tramo ${i + 1}, minutos y segundos`);
+      inp.addEventListener('change', () => {
+        const x = leeT(inp.value);
+        t[clave] = x == null ? null : Number.isNaN(x) ? NaN : redondea(total ? Math.min(x, total) : x, 1);
+        const mal = Number.isNaN(t[clave]) || (t.ini != null && t.fin != null && !(t.fin - t.ini >= 0.5));
+        inp.setAttribute('aria-invalid', String(mal));
+        if (Number.isNaN(t[clave])) aviso('Escribe el tiempo como 1:25 (minutos y segundos).', true);
+        else if (mal) aviso(`En el tramo ${i + 1}, el final debe ir después del inicio.`, true);
+        else { if ($('aviso').classList.contains('error')) aviso(''); if (!Number.isNaN(t[clave]) && t[clave] != null) inp.value = fmtT(t[clave]); }
+        dur.textContent = tramoListo(t) ? segs(t.fin - t.ini) : '';
+        dibujaCancion();
+      });
+      inp.addEventListener('keydown', (ev) => { if (ev.key === 'Enter') { ev.preventDefault(); inp.blur(); } });
+      return inp;
+    };
+    const dur = el('span', 'tramo-dur', tramoListo(t) ? segs(t.fin - t.ini) : '');
+    li.append(num, campo('ini', 'Inicio'), el('span', 'guion', '–'), campo('fin', 'Fin'), dur,
+      icono(SVG.quitar, `Quitar el tramo ${i + 1}`, () => { C.tramos.splice(i, 1); pintaTramos(); dibujaCancion(); $('anadir-tramo').focus(); }, S.ocupado));
+    ol.append(li);
+  });
+  $('anadir-tramo').disabled = C.tramos.length >= MAX_TRAMOS || S.ocupado;
+  if (foco != null) ol.children[foco]?.querySelector('input')?.focus();
+}
+$('anadir-tramo').addEventListener('click', () => {
+  if (C.tramos.length >= MAX_TRAMOS) return;
+  const u = tramosValidos().at(-1), total = C.cancion?.dur || 0;
+  const ini = u ? Math.min(u[1] + 5, total || u[1] + 5) : null;
+  C.tramos.push(ini != null && (!total || ini + 1 <= total) ? { ini: redondea(ini, 1), fin: redondea(total ? Math.min(ini + 15, total) : ini + 15, 1) } : { ini: null, fin: null });
+  pintaTramos(C.tramos.length - 1); dibujaCancion();
+});
+
+function dibujaCancion() {
+  const lienzo = $('cancion-onda'), a = C.cancion;
+  const ver = S.modo === 'cantar' && C.mezcla === 'partes' && !!a?.picos;
+  lienzo.classList.toggle('oculto', !ver);
+  $('nota-partes').textContent = ver ? 'Arrastra sobre la onda para marcar dónde canta la voz nueva, o escribe los tiempos. Un toque la escucha desde ahí.' : 'La voz nueva canta en estos tramos; en el resto queda la tuya.';
+  if (!ver) return;
+  const r = lienzo.getBoundingClientRect(), dpr = devicePixelRatio || 1;
+  if (!r.width) return;
+  lienzo.width = Math.round(r.width * dpr); lienzo.height = Math.round(r.height * dpr);
+  const g = lienzo.getContext('2d'); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const css = getComputedStyle(document.documentElement);
+  const on = css.getPropertyValue('--violeta').trim(), off = css.getPropertyValue('--borde').trim(), tinta = css.getPropertyValue('--tinta').trim();
+  const W = r.width, H = r.height, X = (s) => (s / a.dur) * W;
+  const rangos = C.tramos.filter(tramoListo).map((t) => [X(t.ini), X(t.fin)]);
+  if (arr?.nuevo) rangos.push([X(Math.min(arr.nuevo[0], arr.nuevo[1])), X(Math.max(arr.nuevo[0], arr.nuevo[1]))]);
+  g.globalAlpha = 0.14; g.fillStyle = on;
+  for (const [x0, x1] of rangos) { g.beginPath(); if (g.roundRect) g.roundRect(x0, 0, x1 - x0, H, 6); else g.rect(x0, 0, x1 - x0, H); g.fill(); }
+  const p = a.picos, w = W / p.length;
+  p.forEach((v, k) => {
+    const x = k * w, h = Math.max(2, v * (H - 10)), dentro = rangos.some(([x0, x1]) => x + w / 2 >= x0 && x + w / 2 <= x1);
+    g.globalAlpha = dentro ? 1 : 0.45; g.fillStyle = dentro ? on : off;
+    g.fillRect(x + w * 0.15, (H - h) / 2, Math.max(1, w * 0.7), h);
+  });
+  g.globalAlpha = 1; g.fillStyle = on;
+  for (const [x0, x1] of rangos) { g.fillRect(x0, 0, 2, H); g.fillRect(Math.max(0, x1 - 2), 0, 2, H); }
+  if (aux.dataset.que === 'canto-cancion' && !aux.paused && aux.duration) { g.fillStyle = tinta; g.fillRect(Math.min(W - 2, (aux.currentTime / aux.duration) * W), 0, 2, H); }
+}
+let arr = null;
+(() => {
+  const lienzo = $('cancion-onda');
+  const seg = (e) => { const r = lienzo.getBoundingClientRect(); return limita(((e.clientX - r.left) / r.width) * C.cancion.dur, 0, C.cancion.dur); };
+  lienzo.addEventListener('pointerdown', (e) => {
+    if (!C.cancion?.dur || S.ocupado) return;
+    const r = lienzo.getBoundingClientRect(), x = e.clientX - r.left, s = seg(e), X = (v) => (v / C.cancion.dur) * r.width;
+    const cerca = matchMedia('(pointer: coarse)').matches ? 14 : 8;
+    let modo = 'nuevo', t = null;
+    for (const u of C.tramos.filter(tramoListo)) {
+      if (Math.abs(x - X(u.ini)) < cerca) { modo = 'ini'; t = u; break; }
+      if (Math.abs(x - X(u.fin)) < cerca) { modo = 'fin'; t = u; break; }
+      if (x > X(u.ini) && x < X(u.fin)) { modo = 'mover'; t = u; }
+    }
+    arr = { modo, t, x0: e.clientX, s0: s, ini: t?.ini, fin: t?.fin, nuevo: null, movio: false };
+    lienzo.setPointerCapture(e.pointerId);
+  });
+  lienzo.addEventListener('pointermove', (e) => {
+    if (!arr) return;
+    if (Math.abs(e.clientX - arr.x0) > 4) arr.movio = true;
+    if (!arr.movio) return;
+    const s = seg(e), d = s - arr.s0, tot = C.cancion.dur;
+    if (arr.modo === 'nuevo') arr.nuevo = [arr.s0, s];
+    else if (arr.modo === 'mover') { const largo = arr.fin - arr.ini, ini = limita(arr.ini + d, 0, tot - largo); arr.t.ini = redondea(ini, 1); arr.t.fin = redondea(ini + largo, 1); }
+    else if (arr.modo === 'ini') arr.t.ini = redondea(limita(s, 0, arr.t.fin - 0.5), 1);
+    else arr.t.fin = redondea(limita(s, arr.t.ini + 0.5, tot), 1);
+    dibujaCancion();
+  });
+  const suelta = (e) => {
+    if (!arr) return;
+    const a = arr; arr = null;
+    if (!a.movio) { toca(C.cancion.url, 'canto-cancion'); aux.currentTime = a.s0; dibujaCancion(); return; }
+    if (a.modo === 'nuevo' && a.nuevo) {
+      const ini = Math.min(...a.nuevo), fin = Math.max(...a.nuevo);
+      if (fin - ini >= 0.5) {
+        const vacio = C.tramos.findIndex((t) => !tramoListo(t));
+        const nuevo = { ini: redondea(ini, 1), fin: redondea(fin, 1) };
+        if (vacio >= 0) C.tramos[vacio] = nuevo;
+        else if (C.tramos.length < MAX_TRAMOS) C.tramos.push(nuevo);
+        else aviso(`Ya hay ${MAX_TRAMOS} tramos. Quita uno para marcar otro.`, true);
+      }
+    }
+    C.tramos.sort((x, y) => (x.ini ?? 1e9) - (y.ini ?? 1e9));
+    pintaTramos(); dibujaCancion();
+    if (e.type === 'pointerup' && $('aviso').classList.contains('error')) aviso('');
+  };
+  lienzo.addEventListener('pointerup', suelta); lienzo.addEventListener('pointercancel', suelta);
+})();
+let rafCancion = 0;
+const sigueCancion = () => { dibujaCancion(); if (!aux.paused && aux.dataset.que === 'canto-cancion') rafCancion = requestAnimationFrame(sigueCancion); };
+aux.addEventListener('play', () => { cancelAnimationFrame(rafCancion); if (aux.dataset.que === 'canto-cancion') sigueCancion(); });
+aux.addEventListener('pause', () => { cancelAnimationFrame(rafCancion); if (aux.dataset.que === 'canto-cancion') dibujaCancion(); });
+
+/* convertir: se suben los archivos y se sondea el avance cada 1,5 s */
+function validaCanto() {
+  if (S.modelos?.cantar && !S.modelos.cantar.instalado) { aviso('El modo Cantar todavía se está descargando en esta Mac. Podrás convertir cuando termine.', true); return false; }
+  if (C.ajeno) { aviso('Ya hay una canción en proceso en esta Mac. Espera a que termine.', true); return false; }
+  if (!C.cancion) { aviso('Sube tu canción.', true); $('subir-cancion')?.focus(); return false; }
+  if (C.cancion.leyendo || C.muestra?.leyendo) { aviso('Espera un momento: estoy leyendo los archivos.', true); return false; }
+  if (!C.muestra) { aviso('Graba o sube la voz que va a cantar.', true); $('grabar-canto').focus(); return false; }
+  if (C.mezcla === 'partes') {
+    const mal = C.tramos.findIndex((t) => (t.ini != null || t.fin != null) && !tramoListo(t));
+    if (mal >= 0) { aviso(`Revisa el tramo ${mal + 1}: necesita inicio y final, y que dure al menos medio segundo.`, true); $('tramos').children[mal]?.querySelector('input')?.focus(); return false; }
+    if (!tramosValidos().length) { aviso('Marca al menos un tramo donde cante la voz nueva.', true); $('tramos').querySelector('input')?.focus(); return false; }
+  }
+  if (!$('permiso-canto').checked) { aviso('Confirma que tienes permiso de la persona dueña de esta voz.', true); $('permiso-canto').focus(); return false; }
+  return true;
+}
+async function convierte() {
+  if (S.ocupado || !validaCanto()) return;
+  const conf = { mezcla: C.mezcla, semitonos: limita(C.base + C.fino, -24, 24), pasos: C.pasos, nombre: C.cancion.nombre };
+  S.cantando = true; ocupa(true); aviso(null);
+  empiezaEspera('Subiendo los archivos a esta Mac'); R.avance = 0;
+  try {
+    const [cancion, muestraB64, musica] = await Promise.all([aBase64(C.cancion.blob), aBase64(C.muestra.blob), C.musica ? aBase64(C.musica.blob) : null]);
+    const b = { cancion, muestra: muestraB64, semitonos: conf.semitonos, mezcla: conf.mezcla, separar: musica ? 'no' : 'auto', limpiar_muestra: $('limpiar-muestra').checked, pasos: conf.pasos };
+    if (musica) b.musica = musica;
+    if (conf.mezcla === 'partes') b.tramos = tramosValidos().map(([x, y]) => [redondea(x, 2), redondea(y, 2)]);
+    const r = await pide('/api/cantar', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }, reconectando);
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok || d.error || !d.id) throw new Aviso(d.error || (r.status === 413 ? 'Los archivos pesan demasiado (máximo ~110 MB entre todos).' : 'No pude empezar la conversión.'));
+    quitaAvisoRed();
+    C.id = d.id;
+    try { sessionStorage.setItem('lab-canto', JSON.stringify({ id: d.id, ...conf })); } catch { /* sin memoria de sesión */ }
+    await sigueCanto(d.id, conf);
+  } catch (e) {
+    terminaEspera(); restaura(); aviso(msg(e), true);
+  } finally {
+    C.id = null; S.cantando = false;
+    try { sessionStorage.removeItem('lab-canto'); } catch { /* nada */ }
+    ocupa(false); pintaTramos(); ['cancion', 'musica', 'muestra'].forEach(pintaArchivo);
+  }
+}
+async function sigueCanto(id, conf, retoma) {
+  for (;;) {
+    const r = await pide(`/api/cantar/${id}`, { cache: 'no-store' }, reconectando);
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Aviso(d.error || 'Perdí el rastro de la canción. Vuelve a convertirla.');
+    quitaAvisoRed();
+    if (d.estado === 'error') throw new Aviso(d.error || 'No se pudo convertir la canción.');
+    if (retoma && d.segundos) { R.t0 = performance.now() - d.segundos * 1000; retoma = false; }
+    R.avance = limita((d.avance || 0) / 100, 0, 1);
+    $('dato').textContent = `${d.estado === 'cola' ? 'En espera' : d.texto || 'Convirtiendo'} · ${d.avance || 0} %`;
+    if (d.estado === 'listo') return listoCanto(id, d, conf);
+    await espera(1500);
+  }
+}
+async function listoCanto(id, d, conf) {
+  $('dato').textContent = 'Trayendo la canción';
+  const r = await pide(`/api/cantar/${id}/mezcla.wav`, {}, reconectando);
+  if (!r.ok) throw new Aviso('No pude traer la canción convertida. Vuelve a intentar.');
+  const blob = await r.blob();
+  const hora = new Date().toTimeString().slice(0, 8).replace(/:/g, '');
+  const base = `${API}/api/cantar/${id}/`, archivos = d.archivos || ['mezcla'];
+  const extras = {};
+  if (archivos.includes('voz')) extras.voz = { url: base + 'voz.wav', nombre: `voz-nueva-${hora}.wav` };
+  if (archivos.includes('musica')) extras.musica = { url: base + 'musica.wav', nombre: `musica-${hora}.wav` };
+  const dur = d.duracion || 0;
+  const item = {
+    id: S.nid++, de: 'canto', blob, url: URL.createObjectURL(blob), texto: conf.nombre.replace(/\.[^.]+$/, ''), voz: 'Voz nueva', modo: 'cantar', idioma: S.idioma, dur,
+    nombre: `cancion-${hora}.wav`, extras,
+    meta: `${MEZCLAS[conf.mezcla]} · ${fmt(dur)}`,
+    dato: `${fmt(dur)} de canción · ${MEZCLAS[conf.mezcla]}${conf.semitonos ? ` · ${semi(conf.semitonos)} semitonos` : ''} · lista en ${fmt(d.segundos)}`,
+  };
+  S.historial.unshift(item);
+  terminaEspera();
+  aviso('Canción lista. Las descargas quedan en esta Mac durante 3 horas.');
+  await muestra(item, true, false);
+}
+/* si la página se recarga a mitad de una conversión, se retoma el sondeo */
+async function retomaCanto() {
+  let g = null;
+  try { g = JSON.parse(sessionStorage.getItem('lab-canto') || 'null'); } catch { g = null; }
+  if (!g?.id) return;
+  ponModo('cantar', false);
+  C.id = g.id; S.cantando = true; ocupa(true); aviso(null);
+  empiezaEspera('Retomando la conversión'); R.avance = 0;
+  try { await sigueCanto(g.id, g, true); } catch (e) { terminaEspera(); restaura(); aviso(msg(e), true); } finally {
+    C.id = null; S.cantando = false;
+    try { sessionStorage.removeItem('lab-canto'); } catch { /* nada */ }
+    ocupa(false);
+  }
+}
+['cancion', 'musica', 'muestra'].forEach(pintaArchivo);
+revisaTono();
+
 /* ── arranque ── */
 pintaAnimos();
 ponIdioma('es', false); ponModo('describir', false); cuentas(); aviso(''); pintaLinea();
 if (mueve()) gsap.from('.cabecera, .tarjeta', { autoAlpha: 0, y: 12, duration: 0.6, ease: 'power3.out', stagger: 0.06, clearProps: 'transform,opacity,visibility' });
 cargaEstado();
+retomaCanto();
 window.__lab = S; // para las pruebas automáticas: solo lectura
 })();

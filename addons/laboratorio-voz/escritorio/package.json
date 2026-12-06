@@ -1,0 +1,128 @@
+{
+  "name": "laboratorio-voz-escritorio",
+  "productName": "Laboratorio de voz",
+  "version": "1.0.0",
+  "description": "Laboratorio de voz (Qwen3-TTS) como aplicación de escritorio para macOS, Windows y Linux.",
+  "author": "JMD Learning <hola@jmd-learn.online>",
+  "homepage": "https://github.com/davrv93/pandora",
+  "license": "MIT",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "bajar-uv": "node scripts/bajar-uv.mjs",
+    "icono": "node scripts/icono.mjs",
+    "dist": "electron-builder --publish never"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "online.jmd-learn.laboratorio-voz",
+    "productName": "Laboratorio de voz",
+    "copyright": "JMD Learning",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "preparar.html",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "..",
+        "to": "laboratorio",
+        "filter": [
+          "servidor.py",
+          "motor*.py",
+          "bajar_modelos.py",
+          "requirements*.txt",
+          "ui.html",
+          "ui.css",
+          "ui.js",
+          "gsap.min.js",
+          "README.md"
+        ]
+      }
+    ],
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ],
+      "category": "public.app-category.music",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "artifactName": "laboratorio-voz-${version}-mac-${arch}.${ext}",
+      "extraResources": [
+        {
+          "from": "uv/mac",
+          "to": "uv"
+        }
+      ],
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "El laboratorio usa el micrófono para grabar tu voz cuando eliges «Clonar mi voz»."
+      }
+    },
+    "dmg": {
+      "title": "Laboratorio de voz"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "laboratorio-voz-${version}-windows-x64.${ext}",
+      "extraResources": [
+        {
+          "from": "uv/win",
+          "to": "uv"
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "shortcutName": "Laboratorio de voz",
+      "deleteAppDataOnUninstall": false
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "AudioVideo",
+      "artifactName": "laboratorio-voz-${version}-linux-x86_64.${ext}",
+      "extraResources": [
+        {
+          "from": "uv/linux",
+          "to": "uv"
+        }
+      ]
+    }
+  }
+}
