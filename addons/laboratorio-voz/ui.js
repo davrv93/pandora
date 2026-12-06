@@ -1265,10 +1265,10 @@ function pintaArchivo(k) {
     if (k === 'muestra') { c.classList.add('oculto'); return; }
     c.classList.remove('oculto');
     const b = el('button', 'subir'); b.type = 'button'; b.id = `subir-${k}`;
-    b.innerHTML = SVG_SUBIR; b.append(k === 'cancion' ? ' Subir canción' : ' Subir pista');
+    b.innerHTML = SVG_SUBIR; b.append(k === 'cancion' ? ' Elegir canción' : ' Elegir música');
     b.addEventListener('click', () => elige(k));
     c.append(b);
-    if (k === 'cancion') c.append(el('span', 'cuenta', 'audio o video'));
+    if (k === 'cancion') c.append(el('span', 'cuenta', 'mp3, wav, m4a o video'));
     return;
   }
   c.classList.remove('oculto');
@@ -1489,7 +1489,7 @@ aux.addEventListener('pause', () => { cancelAnimationFrame(rafCancion); if (aux.
 function validaCanto() {
   if (S.modelos?.cantar && !S.modelos.cantar.instalado) { aviso('El modo Cantar todavía se está descargando en esta Mac. Podrás convertir cuando termine.', true); return false; }
   if (C.ajeno) { aviso('Ya hay una canción en proceso en esta Mac. Espera a que termine.', true); return false; }
-  if (!C.cancion) { aviso('Sube tu canción.', true); $('subir-cancion')?.focus(); return false; }
+  if (!C.cancion) { aviso('Falta el paso 1: elige la canción original.', true); $('subir-cancion')?.focus(); return false; }
   if (C.cancion.leyendo || C.muestra?.leyendo) { aviso('Espera un momento: estoy leyendo los archivos.', true); return false; }
   if (!C.muestra) { aviso('Graba o sube la voz que va a cantar.', true); $('grabar-canto').focus(); return false; }
   if (C.mezcla === 'partes') {

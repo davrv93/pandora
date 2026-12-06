@@ -48,7 +48,8 @@ def a_wav(origen, destino, sr=SR, canales=2, max_s=900):
 def separa(wav, carpeta):
     """Demucs (htdemucs, dos pistas): devuelve (voz, musica)."""
     import torch
-    disp = "mps" if torch.backends.mps.is_available() else "cpu"
+    # En MPS Demucs falla (convolución de más de 65 536 canales): en Mac va directo a CPU (~2 s por cada 1 s de audio).
+    disp = "cuda" if torch.cuda.is_available() else "cpu"
     r = subprocess.run([sys.executable, "-m", "demucs", "--two-stems=vocals", "-n", "htdemucs", "-d", disp,
                         "-o", str(carpeta), str(wav)], capture_output=True, text=True)
     if r.returncode != 0 and disp == "mps":     # algunas versiones fallan en MPS: CPU es más lento pero seguro

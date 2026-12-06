@@ -534,3 +534,8 @@ select:focus { outline: none; border-color: var(--violeta); box-shadow: 0 0 0 3p
 /* La app de escritorio oculta «Cantar» */
 .segmentos [hidden] { display: none !important; }
 .modos:has([data-modo="cantar"][hidden]) .pastilla { --n: 3; }
+
+/* Cantar: pasos numerados y la guía bajo cada título */
+.paso-n { display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 8px; border-radius: 50%;
+  background: var(--violeta-tenue); color: var(--violeta); font: 700 12px/1 var(--texto); font-style: normal; vertical-align: 1px; }
+#campo-cantar .nota.guia { margin: 2px 0 10px; }
