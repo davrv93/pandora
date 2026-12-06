@@ -295,7 +295,10 @@ def para_voz(texto, idioma):
         trozos = re.split(r"([.\-/_@])", d)
         dicho = [SEPARADOR[idioma].get(t) or _deletrear(t, idioma) for t in trozos if t]
         return " ".join(dicho)
-    return RE_DIRECCION.sub(cambia, texto)
+    texto = RE_DIRECCION.sub(cambia, texto)
+    # Siglas sin vocales (JMD, PDF, HTML): se deletrean con las letras del idioma. Si no, el modelo
+    # las lee a la inglesa («yei» por «jota»). Las que tienen vocal (IA, SUNAT, ONU) se leen como palabra.
+    return re.sub(r"\b[B-DF-HJ-NP-TV-Z]{2,5}\b", lambda m: " ".join(LETRAS[idioma][c] for c in m.group(0).lower()), texto)
 
 
 def compacta_silencios(audio, sr, umbral=0.006, max_s=0.6, deja_s=0.35, borde_s=0.08):
