@@ -26,12 +26,15 @@ const S = {
   voces: {},                            // archivo_id -> { url, mime, duracion, nombre } de las voces grabadas
   exportado: null,                      // { id, blob } cuando el editor armó el MP4 en el equipo
   aviso: null,                          // toast
+  curso: null,                          // GET /curso: clases, funciones abiertas y mensaje final (ui/curso.js)
+  bloqueo: null,                        // función bloqueada cuya hoja está abierta (ui/HojaBloqueo.jsx)
+  ejercicio: null,                      // n de la clase cuyo ejercicio se está haciendo
 };
 const subs = new Set();
 
 export const get = () => S;
 export function set(parche) {
-  if (parche.hojaModo && !S.hojaModo) recordarFoco();
+  if ((parche.hojaModo && !S.hojaModo) || (parche.bloqueo && !S.bloqueo)) recordarFoco();
   Object.assign(S, parche);
   if ('modo' in parche) ls.set('modo', S.modo);
   if ('tema' in parche) { ls.set('tema', S.tema); aplicarTema(); }

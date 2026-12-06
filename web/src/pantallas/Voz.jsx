@@ -10,6 +10,8 @@ import { set, get, useStore, avisar } from '../estado.js';
 import { useTrabajo } from './Resultado.jsx';
 import { proyectoDe, proyectoGuardado, guardarProyecto } from './Editar.jsx';
 import { esperarTrabajo } from '../ui/tareas.js';
+import { abierta, siBloqueada } from '../ui/curso.js';
+import { PanelBloqueado } from '../ui/HojaBloqueo.jsx';
 
 export default function VozPantalla({ id }) {
   const S = useStore(), { route } = useLocation(), [t] = useTrabajo(id), [msg, setMsg] = useState('');
@@ -32,9 +34,11 @@ export default function VozPantalla({ id }) {
     } catch (e) {
       setMsg('');
       if (e.codigo === 'sin_sesion') set({ sinSesion: { entrar: e.entrar || '/?next=%2Fpandora%2F' } });
+      siBloqueada(e);
       throw e;
     }
   }
+  if (!abierta('voz')) return <Pantalla titulo="Voz" atras={ruta('resultado/' + id)}><PanelBloqueado f="voz" /></Pantalla>;
   return (
     <Pantalla titulo="Voz" atras={ruta('resultado/' + id)} clase="ancha editor">
       {msg ? <p class="banner" role="status">{msg}</p> : null}

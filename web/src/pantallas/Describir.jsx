@@ -12,6 +12,8 @@ import { aprox } from '../ui/eta.js';
 import { iniciarTrabajo } from '../ui/tareas.js';
 import { detectar, idle } from '../ui/equipo.js';
 import { momento } from '../ui/mov.js';
+import { abierta, cuandoAbre, marcarEjercicio, siBloqueada } from '../ui/curso.js';
+import { PanelBloqueado } from '../ui/HojaBloqueo.jsx';
 
 const FORMATOS = [['9:16', 'Reels, TikTok y estados'], ['1:1', 'Publicación cuadrada'], ['16:9', 'Horizontal']];
 
@@ -61,25 +63,40 @@ export default function Describir() {
       }
       setEnvio('Enviando…');
       const id = await iniciarTrabajo({ tipo, categoria: animar ? 'paisaje' : S.categoria, texto, imagen_id, formato: S.formato });
+      if (S.ejercicio) marcarEjercicio(S.ejercicio, id);
       route(ruta('espera/' + id));
     } catch (e) {
       setCodigo(e.codigo || 'servicio');
       setEnvio(null); setMime(e.codigo === 'moderacion' || e.codigo === 'cupo' || e.codigo === 'no_disponible' ? 'duda' : 'error');
       if (e.codigo === 'sin_sesion') { set({ sinSesion: { entrar: e.entrar || '/?next=%2Fpandora%2F' } }); return; }
+      if (siBloqueada(e)) setMime('reposo');
       setError(e.mensaje || 'Algo se desafinó por aquí. Tu texto sigue guardado.');
     }
   }
   const ejemplos = animar ? MOVIMIENTOS.slice(0, 6) : cat ? cat.ej : CATEGORIAS[0].ej;
   const verbo = TIPOS[tipo].verbo + ' · ' + aprox(tipo);
+  const ej = S.ejercicio && S.curso && S.curso.clases ? S.curso.clases.find((c) => c.n === S.ejercicio && c.ejercicio) : null;
+
+  if (!abierta(tipo)) return (
+    <Pantalla titulo={TIPOS[tipo].titulo} atras={ruta('')}><PanelBloqueado f={tipo} /></Pantalla>
+  );
 
   return (
     <Pantalla titulo={TIPOS[tipo].titulo} atras={animar ? ruta('') : ruta('categoria')} pasos={2}
       izqSoloAncho izq={<div class="e-inicio"><span class="plato" aria-hidden="true" /><div class="caja"><CajaSvg ang={4} luz={0.4} /></div></div>}
-      pie={<button type="button" class="btn btn-pri" disabled={!!envio || codigo === 'cupo' || codigo === 'no_disponible'} aria-busy={!!envio} onClick={crear}>{envio || (codigo === 'cupo' ? 'Cupo de hoy agotado' : codigo === 'no_disponible' ? 'Categoría no disponible' : verbo)}</button>}>
+      pie={<button type="button" class="btn btn-pri" disabled={!!envio || codigo === 'cupo' || codigo === 'no_disponible' || codigo === 'bloqueada'} aria-busy={!!envio} onClick={crear}>{envio || (codigo === 'cupo' ? 'Cupo de hoy agotado' : codigo === 'no_disponible' ? 'Categoría no disponible' : codigo === 'bloqueada' ? cuandoAbre(tipo) : verbo)}</button>}>
       <div class="fila-mime">
         <MimeV estado={mime} tam={40} />
         <h1 class="titulo">{animar ? 'Elige la imagen y cómo se mueve' : 'Cuéntame tu idea'}</h1>
       </div>
+
+      {ej ? (
+        <div class="ej-banner" role="note">
+          <p>Clase {ej.n} · Ejercicio</p>
+          <b>{ej.ejercicio.titulo}</b>
+          <p>La descripción ya está escrita. Cámbiala si quieres y toca «{TIPOS[tipo].verbo}».</p>
+        </div>
+      ) : null}
 
       {!animar && cat ? (
         <p class="etq" style={{ marginBottom: '8px' }}>De qué trata: <b style={{ color: 'var(--tinta)' }}>{cat.nombre}</b> · <button type="button" class="btn-texto" style={{ minHeight: '44px', padding: '0 6px' }} onClick={() => route(ruta('categoria'))}>Cambiar</button></p>
@@ -103,7 +120,7 @@ export default function Describir() {
         placeholder={animar ? 'Que las nubes pasen despacio' : cat ? cat.ej[0] : ''}
         onInput={(e) => { set({ texto: e.currentTarget.value }); if (['texto', 'moderacion'].includes(codigo)) setError(null); setMime('reposo'); }} />
       {error ? <div class="error-recuperable" role="alert"><p class="err-campo" id="err-idea"><Ic n="alerta" />{error}</p>
-        {!['texto', 'moderacion', 'imagen'].includes(codigo) ? <><p>Tu idea sigue aquí.</p>
+        {!['texto', 'moderacion', 'imagen', 'bloqueada'].includes(codigo) ? <><p>Tu idea sigue aquí.</p>
           <button type="button" class="btn btn-sec" onClick={() => codigo === 'cupo' ? route(ruta('mis')) : codigo === 'no_disponible' ? route(ruta('categoria')) : crear()}>{codigo === 'cupo' ? 'Ver mis creaciones' : codigo === 'no_disponible' ? 'Elegir otra categoría' : 'Reintentar'}</button></> : null}
       </div> : null}
 

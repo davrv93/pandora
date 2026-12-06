@@ -9,6 +9,13 @@ import { useStore, set, ls, ideas } from '../estado.js';
 import { TIPOS } from '../ui/textos.js';
 import { iniciarTrabajo } from '../ui/tareas.js';
 import { momento } from '../ui/mov.js';
+import { abierta, cuandoAbre, siBloqueada, verBloqueo } from '../ui/curso.js';
+
+// Botón de una función: si su clase no se abrió, se ve apagado con candado y explica cuándo llega.
+function BotonFn({ f, icono, clase = 'btn-suave', onClick, children }) {
+  if (abierta(f)) return <button type="button" class={'btn ' + clase} onClick={onClick}><Ic n={icono} />{children}</button>;
+  return <button type="button" class="btn bloq" aria-label={children + '. ' + cuandoAbre(f)} onClick={() => verBloqueo(f)}><Ic n={icono} />{children}<span class="ic-cand"><Ic n="candado" t={16} /></span></button>;
+}
 
 export const formatoDe = (w, h) => { const r = w / h; return r < 0.7 ? '9:16' : r > 1.5 ? '16:9' : '1:1'; };
 export const dur = (s) => '0:' + String(Math.round(s)).padStart(2, '0');
@@ -41,9 +48,9 @@ export default function Resultado({ id }) {
   function jugar() { const x = v.current; if (!x) return; setFin(false); x.currentTime = 0; x.play(); }
   async function otraVersion() {
     try { const nid = await iniciarTrabajo({ tipo, categoria: meta.categoria, texto: meta.texto, imagen_id: meta.imagen_id, formato: meta.formato || '9:16' }); route(ruta('espera/' + nid)); }
-    catch (e) { set({ aviso: { texto: e.mensaje, tipo: 'error', n: Date.now() } }); }
+    catch (e) { if (!siBloqueada(e)) set({ aviso: { texto: e.mensaje, tipo: 'error', n: Date.now() } }); }
   }
-  function cambiarIdea() { set({ tipo, categoria: meta.categoria || null, texto: meta.texto || '', formato: meta.formato || '9:16' }); route(ruta('describir')); }
+  function cambiarIdea() { set({ ejercicio: null, tipo, categoria: meta.categoria || null, texto: meta.texto || '', formato: meta.formato || '9:16' }); route(ruta('describir')); }
 
   if (err) return <Pantalla titulo="Tu pieza" atras={ruta('')} chip={false} clase="ancha"><div class="centrado"><MimeV estado="duda" tam={72} /><h1 class="titulo">Esa pieza ya no está</h1><p class="sub-t">{err.mensaje}</p><button type="button" class="btn btn-pri" style={{ marginTop: '12px' }} onClick={() => route(ruta('describir'))}>Crear otra</button></div></Pantalla>;
   if (!r) return <Pantalla titulo="Tu pieza" atras={ruta('')} chip={false} clase="ancha"><p class="vacio" role="status" style={{ paddingTop: '24px' }}>Abriendo tu pieza…</p></Pantalla>;
@@ -53,7 +60,7 @@ export default function Resultado({ id }) {
     <Pantalla titulo={TIPOS[tipo].tu} atras={ruta('')} clase="ancha pie-der"
       pie={<>
         <p class="listo"><Ic n="ok" />Guarda una copia antes de que caduque</p>
-        <button type="button" class="btn btn-pri" onClick={() => route(ruta('publicar/' + id))}>Continuar para compartir</button>
+        <button type="button" class="btn btn-pri" onClick={() => route(ruta('publicar/' + id))}>{abierta('publicar') ? 'Continuar para compartir' : 'Guardar en tu equipo'}</button>
       </>}>
       <div class="resultado">
         <div>
@@ -69,9 +76,9 @@ export default function Resultado({ id }) {
         <div class="lado">
           <MimeV estado={mime} tam={72} />
           <h1 class="dice">{esVideo ? 'Tu video está listo' : 'Tu imagen está lista'}</h1>
-          <button type="button" class="btn btn-suave" onClick={() => route(ruta('editar/' + id))}><Ic n="editar" />Editar</button>
-          {esVideo ? <button type="button" class="btn btn-suave" onClick={() => route(ruta('voz/' + id))}><Ic n="voz" />Voz</button> : null}
-          <button type="button" class="btn btn-texto" onClick={otraVersion}><Ic n="otra" />Otra versión</button>
+          <BotonFn f="editor" icono="editar" onClick={() => route(ruta('editar/' + id))}>Editar</BotonFn>
+          {esVideo ? <BotonFn f="voz" icono="voz" onClick={() => route(ruta('voz/' + id))}>Voz</BotonFn> : null}
+          <BotonFn f={tipo} icono="otra" clase="btn-texto" onClick={otraVersion}>Otra versión</BotonFn>
         </div>
       </div>
       {meta.texto ? <div class="idea-card"><div><span class="etq">Tu idea</span><p>{meta.texto}</p></div><button type="button" class="btn btn-texto" onClick={cambiarIdea}>Cambiar la idea</button></div> : null}

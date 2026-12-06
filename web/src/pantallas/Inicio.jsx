@@ -10,6 +10,8 @@ import { useStore, set } from '../estado.js';
 import { TIPOS } from '../ui/textos.js';
 import { yo } from '../ui/tareas.js';
 import { momento } from '../ui/mov.js';
+import { abierta, cargarCurso, cuandoAbre, verBloqueo } from '../ui/curso.js';
+import { RutaCurso, TarjetaEjercicio } from '../ui/RutaCurso.jsx';
 import '../ideas/acceso.css';
 
 const Logo = () => (
@@ -39,7 +41,13 @@ export default function Inicio() {
   const cargarPiezas = () => { setErrorPiezas(false); setPiezas(null); api.mis().then(setPiezas).catch(() => { setErrorPiezas(true); }); };
   const [mime, setMime] = useState(sessionStorage.getItem('pandora.saludo') ? 'reposo' : 'saluda');
 
-  useEffect(() => { yo(); cargarPiezas(); }, []);
+  useEffect(() => { yo(); cargarPiezas(); cargarCurso(); }, []);
+  // «Ver la ruta del curso» desde otra pantalla: baja hasta la ruta en cuanto se dibuja.
+  useEffect(() => {
+    if (!sessionStorage.getItem('pandora.verRuta') || !S.curso) return;
+    sessionStorage.removeItem('pandora.verRuta');
+    requestAnimationFrame(() => { const el = document.getElementById('ruta'); if (el) el.scrollIntoView({ block: 'start' }); });
+  }, [!!S.curso]);
   useEffect(() => {
     if (mime !== 'saluda') return;
     sessionStorage.setItem('pandora.saludo', '1');
@@ -56,10 +64,11 @@ export default function Inicio() {
   }), []);
 
   const elegir = (tipo) => {
-    set({ tipo, ...(tipo === 'animar' ? { categoria: null } : {}) });
+    if (!abierta(tipo)) { verBloqueo(tipo); return; }
+    set({ tipo, ejercicio: null, ...(tipo === 'animar' ? { categoria: null } : {}) });
     route(ruta(tipo === 'animar' ? 'describir' : 'categoria'));
   };
-  const cupo = S.yo && S.yo.cupo;
+  const cupo = S.yo && S.yo.cupo, curso = S.curso && S.curso.activa ? S.curso : null;
 
   return (
     <Pantalla clase="inicio" izq={<div class="e-inicio">
@@ -74,18 +83,23 @@ export default function Inicio() {
       </>
     }>
       <h1 class="saludo">Hola. ¿Qué quieres crear hoy?</h1>
+      {curso ? <TarjetaEjercicio curso={curso} /> : null}
       <ul class="lista">
-        {Object.entries(TIPOS).map(([id, t]) => (
-          <li key={id}>
-            <button type="button" class="fila" onClick={() => elegir(id)}>
-              <span class="ficha"><Ic n={t.icono} /></span>
-              <span class="txt"><b>{t.fila}</b><small>{t.sub}</small></span>
-              <Ic n="der" />
-            </button>
-          </li>
-        ))}
+        {Object.entries(TIPOS).map(([id, t]) => {
+          const bloq = !abierta(id);
+          return (
+            <li key={id}>
+              <button type="button" class={'fila' + (bloq ? ' bloq' : '')} onClick={() => elegir(id)}>
+                <span class="ficha"><Ic n={t.icono} /></span>
+                <span class="txt"><b>{t.fila}</b><small>{bloq ? cuandoAbre(id) : t.sub}</small></span>
+                <Ic n={bloq ? 'candado' : 'der'} />
+              </button>
+            </li>
+          );
+        })}
       </ul>
-      <button type="button" class="ideas-acceso" onClick={() => route(ruta('ideas'))}><span><b>Explorar ideas de video</b><small>300 descripciones para empezar</small></span><Ic n="der" /></button>
+      {abierta('video') ? <button type="button" class="ideas-acceso" onClick={() => route(ruta('ideas'))}><span><b>Explorar ideas de video</b><small>300 descripciones para empezar</small></span><Ic n="der" /></button> : null}
+      {curso ? <RutaCurso curso={curso} /> : null}
       {cupo ? (
         <p class="cupo">
           <span class="barra-c" aria-hidden="true"><i style={{ width: Math.min(100, (cupo.usados / cupo.limite) * 100) + '%' }} /></span>

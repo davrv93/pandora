@@ -11,7 +11,7 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
 
-from . import VERSION, categorias, config, grafica, medios, moderacion, motores, musica, sesion, traduccion
+from . import VERSION, categorias, config, curso, grafica, medios, moderacion, motores, musica, sesion, traduccion
 from .almacen import Almacen
 from .cola import CARRIL, GASTAN_CUPO, Cola
 from .db import Base, dia_lima, iso, reinicio_cupo
@@ -180,6 +180,8 @@ class Manejador(BaseHTTPRequestHandler):
             return self.json({"ok": True, "fila": E.cola.largo("pesada"), "motores": motores.estado(), "version": VERSION})
         if p == "/categorias":
             return self.json(categorias.listar())
+        if p == "/curso":
+            return self.json(curso.estado())
         if p == "/yo":
             u = self.usuario()
             dia = dia_lima()
@@ -387,6 +389,7 @@ class Manejador(BaseHTTPRequestHandler):
         tipo, ext, mime = medios.tipo_por_firma(datos)
         if tipo is None:
             raise ErrorApi("invalido", "Ese formato no se puede usar. Imágenes: jpg, png o webp. Audio: webm, ogg, mp4 o wav.")
+        curso.exigir("animar" if tipo == "imagen" else "voz")     # 403 si su clase aún no se abrió
         if tipo == "imagen" and len(datos) > c.max_img:
             raise ErrorApi("demasiado_grande", "La imagen pesa más de %d MB." % (c.max_img // 1048576), 413)
         if tipo == "audio" and len(datos) > c.max_audio:
@@ -450,6 +453,7 @@ class Manejador(BaseHTTPRequestHandler):
         tipo, cat, fmt = d.get("tipo"), d.get("categoria"), d.get("formato")
         if tipo not in TIPOS:
             raise ErrorApi("invalido", "El tipo debe ser video, imagen o animar.")
+        curso.exigir(tipo)                              # 403 si su clase aún no se abrió (antes de gastar nada)
         if cat not in categorias.IDS:
             raise ErrorApi("invalido", "Esa categoría no existe.")
         if fmt not in FORMATOS:
@@ -492,6 +496,7 @@ class Manejador(BaseHTTPRequestHandler):
     # --- /voz
     def _voz(self, u, d):
         E = estado()
+        curso.exigir("voz")
         if set(d) - {"audio_id", "preset"}:
             raise ErrorApi("invalido", "Campo desconocido.")
         presets = motores.voz.presets()
@@ -508,6 +513,7 @@ class Manejador(BaseHTTPRequestHandler):
     # --- /render
     def _render(self, u, d):
         E = estado()
+        curso.exigir("editor")                          # el render arma lo que se hizo en el editor
         if set(d) - {"proyecto"}:
             raise ErrorApi("invalido", "Campo desconocido.")
         # validar de verdad ahora (da 400 al instante); el motor lo vuelve a validar al ejecutar

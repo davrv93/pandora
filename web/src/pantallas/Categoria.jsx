@@ -8,6 +8,8 @@ import { api } from '../api/index.js';
 import { useStore, set } from '../estado.js';
 import { CATEGORIAS, TIPOS } from '../ui/textos.js';
 import { momento } from '../ui/mov.js';
+import { abierta } from '../ui/curso.js';
+import { PanelBloqueado } from '../ui/HojaBloqueo.jsx';
 
 export default function Categoria() {
   const S = useStore(), { route } = useLocation(), [srv, setSrv] = useState(null);
@@ -17,6 +19,7 @@ export default function Categoria() {
   useEffect(cargar, []);
   useEffect(() => momento((G) => G.from('.chips .chip', { opacity: 0, y: 8, duration: 0.32, ease: 'power3.out', stagger: 0.04, delay: 0.05 })), []);
   const sel = srv && srv[S.categoria]?.disponible === true ? S.categoria : null;
+  if (!abierta(tipo)) return <Pantalla titulo={TIPOS[tipo].titulo} atras={ruta('')}><PanelBloqueado f={tipo} /></Pantalla>;
   return (
     <Pantalla titulo={TIPOS[tipo].titulo} atras={ruta('')} pasos={1} chip={false}
       izqSoloAncho izq={<div class="e-inicio"><span class="plato" aria-hidden="true" /><div class="caja"><CajaSvg ang={0} luz={0.2} /></div><MimeV estado="reposo" tam={64} /></div>}

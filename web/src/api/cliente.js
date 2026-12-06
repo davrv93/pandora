@@ -11,7 +11,7 @@ async function pedir(ruta, opc = {}) {
   catch { throw new ApiError('sin_red', 'Sin conexión. Tu avance sigue aquí; vuelve a intentarlo cuando regrese la red.'); }
   if (r.ok) return r.status === 204 ? null : r.json();
   let c = {}; try { c = await r.json(); } catch { /* cuerpo no JSON */ }
-  throw new ApiError(c.error || 'falla', c.mensaje || 'Algo se desafinó por aquí. Tu texto sigue guardado.', r.status, { entrar: c.entrar });
+  throw new ApiError(c.error || 'falla', c.mensaje || 'Algo se desafinó por aquí. Tu texto sigue guardado.', r.status, { entrar: c.entrar, funcion: c.funcion, clase: c.clase });
 }
 const json = (m, cuerpo) => ({ method: m, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(cuerpo) });
 
@@ -22,6 +22,7 @@ export const clienteReal = {
   salud: () => pedir('/salud'),
   yo: () => pedir('/yo'),
   categorias: () => pedir('/categorias'),
+  curso: () => pedir('/curso'),
   musica: () => pedir('/musica'),
   crearTrabajo: (d) => pedir('/trabajos', json('POST', d)),
   crearVoz: (d) => pedir('/voz', json('POST', d)),
@@ -43,7 +44,7 @@ export const clienteReal = {
       x.onload = () => {
         let c = {}; try { c = JSON.parse(x.responseText); } catch { /* vacío */ }
         if (x.status >= 200 && x.status < 300) ok(c);
-        else fallo(new ApiError(c.error || 'falla', c.mensaje || 'No se pudo subir el archivo.', x.status, { entrar: c.entrar }));
+        else fallo(new ApiError(c.error || 'falla', c.mensaje || 'No se pudo subir el archivo.', x.status, { entrar: c.entrar, funcion: c.funcion, clase: c.clase }));
       };
       x.send(f);
     });

@@ -37,6 +37,7 @@ Redeploy: rsync, `docker build`, `docker rm -f pandora`, el mismo `docker run`.
 | `PANDORA_FFMPEG_HILOS` | 2 | `-threads` de ffmpeg |
 | `PANDORA_MUSICA` | api/musica | pistas del servidor (`<pista_id>.mp3`...) |
 | `PANDORA_ORIGENES` | vacío | orígenes extra permitidos en POST (por defecto solo el mismo Host) |
+| `PANDORA_CURSO` | vacío | ruta del curso (qué abre cada clase). Vacío: `<datos>/curso.json` o la de fábrica; `abierta`: sin curso, todo abierto. Abrir una clase: `sudo docker exec pandora python -m pandora.curso abrir N` (ver `docs/CONTRATO_API.md`, «Ruta del curso») |
 | `PANDORA_SIN_LMS=1`, `PANDORA_MOTOR_SIMULADO=1` | apagado | **solo pruebas locales**; nunca en producción |
 
 ## Comprobaciones antes de abrir

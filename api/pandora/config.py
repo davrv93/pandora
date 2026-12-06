@@ -57,6 +57,7 @@ class Config:
         self.fuentes = RAIZ_API / "fuentes"
         self.stickers = RAIZ_API / "stickers" / "stickers.json"
         self.limpieza_cada = _int("PANDORA_LIMPIEZA_CADA", 600, 1)
+        self.curso = e("PANDORA_CURSO", "")   # ruta del curso: vacío = <datos>/curso.json o la de fábrica; «abierta» = sin curso
 
     @property
     def archivos(self):

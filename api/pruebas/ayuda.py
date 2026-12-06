@@ -91,7 +91,9 @@ class Entorno:
     """Prepara variables de entorno, carpeta temporal y servidor. Uso: with Entorno(**env) as e: e.cliente"""
 
     def __init__(self, **env):
-        self.env = {"PANDORA_SIN_LMS": "1", "PANDORA_MOTOR_SIMULADO": "1", "PANDORA_SIM_PAUSA": "0.02", **{k: str(v) for k, v in env.items()}}
+        # Sin ruta de curso por defecto (todo abierto); test_curso.py la prueba aparte.
+        self.env = {"PANDORA_SIN_LMS": "1", "PANDORA_MOTOR_SIMULADO": "1", "PANDORA_SIM_PAUSA": "0.02", "PANDORA_CURSO": "abierta",
+                    **{k: str(v) for k, v in env.items()}}
 
     def __enter__(self):
         from pandora import config, servidor, sesion

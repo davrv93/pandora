@@ -14,6 +14,28 @@ const CATS = [
   ['personajes', 'Personajes animados'], ['anime', 'Anime'], ['boceto', 'Boceto'], ['doodles', 'Doodles'],
 ].map(([id, nombre]) => ({ id, nombre, tipos: ['video', 'imagen', 'animar'], disponible: id !== 'doodles', nota: id === 'doodles' ? 'Estará lista pronto.' : '' }));
 
+// Ruta del curso simulada (misma forma que GET /curso). ?clase=N abre hasta la clase N; ?clase=0 quita el curso.
+if (Q.get('clase') != null) sessionStorage.setItem('pandora.sim.clase', Q.get('clase'));
+const HASTA = Number(sessionStorage.getItem('pandora.sim.clase') ?? 1);
+const FN = { video: 'Video desde texto', imagen: 'Imagen desde texto', animar: 'Animar una imagen', editor: 'Editor de video', voz: 'Cambiar tu voz', publicar: 'Compartir en redes' };
+const CLASES = [
+  [1, 'Tu primer video', '2026-12-06T15:00:00-05:00', 'domingo 6 de diciembre, 3:00 p. m.', ['video']],
+  [2, 'Imágenes y movimiento', '2026-12-13T15:00:00-05:00', 'domingo 13 de diciembre, 3:00 p. m.', ['imagen', 'animar']],
+  [3, 'Edita tu pieza', null, null, ['editor']], [4, 'Ponle tu voz', null, null, ['voz']], [5, 'Comparte tu trabajo', null, null, ['publicar']],
+];
+function cursoSim() {
+  if (!HASTA) return { activa: false, clases: [], funciones: Object.fromEntries(Object.entries(FN).map(([f, nombre]) => [f, { nombre, abierta: true, clase: null }])), final: null };
+  const clases = CLASES.map(([n, titulo, fecha, fecha_texto, funciones]) => ({ n, titulo, fecha, fecha_texto, funciones, abierta: n <= HASTA, estado: n <= HASTA ? 'abierta' : 'bloqueada',
+    ...(n === 1 ? { ejercicio: { titulo: 'Crea tu primer video: una cascada', texto: 'Una cascada cae sobre una poza azul rodeada de grandes piedras oscuras.', tipo: 'video', categoria: 'paisaje', formato: '9:16' } } : {}) }));
+  const funciones = {};
+  clases.forEach((c) => c.funciones.forEach((f) => { funciones[f] = { nombre: FN[f], abierta: c.abierta, clase: c.n }; }));
+  return { activa: true, curso: 'PandoraGenBox', clases, funciones, final: { titulo: 'Al final del curso te llevas Pandora para ti', texto: 'Con todas sus funciones abiertas, para seguir creando por tu cuenta.' } };
+}
+function exigir(f) {
+  const c = cursoSim(), i = c.funciones[f];
+  if (i && !i.abierta) throw new ApiError('bloqueada', '«' + i.nombre + '» se abre en la Clase ' + i.clase + '. Mientras tanto, sigue con lo que ya está abierto.', 403, { funcion: f, clase: i.clase });
+}
+
 const trabajos = new Map(), archivos = new Map(), oyentes = new Map();
 let usados = Number(sessionStorage.getItem('pandora.sim.usados') || 0), n = 0;
 const ES = (s) => new Promise((r) => setTimeout(r, s * 1000 * K));
@@ -137,15 +159,16 @@ export const clienteSimulado = {
     return { usuario: { id: 'sim', nombre: 'Persona de prueba' }, cupo: { usados: FALLA === 'cupo' ? LIMITE : usados, limite: LIMITE, reinicia: MIN() } };
   },
   async categorias() { return CATS; },
+  async curso() { return cursoSim(); },
   async subir(archivo, { onProgreso } = {}) {
-    pideSesion();
+    pideSesion(); exigir(archivo.type.startsWith('audio') ? 'voz' : 'animar');
     for (let i = 1; i <= 4; i++) { await ES(0.15); onProgreso && onProgreso(i / 4); }
     const aid = id('sub'), url = URL.createObjectURL(archivo), b = await bitmapDe(archivo);
     archivos.set(aid, { blob: archivo, url, mime: archivo.type });
     return { id: aid, tipo: archivo.type.startsWith('audio') ? 'audio' : 'imagen', ancho: b ? b.width : 0, alto: b ? b.height : 0, duracion: 0 };
   },
   async crearTrabajo(d) {
-    pideSesion();
+    pideSesion(); exigir(d.tipo);
     if (FALLA === 'cupo' || usados >= LIMITE) throw new ApiError('cupo', 'Llegaste al límite de hoy: ' + LIMITE + ' creaciones. Se reinicia mañana.', 429);
     if (FALLA === '501' || d.categoria === 'doodles') throw new ApiError('no_disponible', 'Esta categoría aún no está lista. Prueba con otra.', 501);
     if (FALLA === 'moderacion' || /(sangre|desnud|sexo|terror|cerdo|asesin|arete|pendiente)/i.test(d.texto || '')) throw new ApiError('moderacion', 'Esto no lo puedo crear. ¿Lo contamos de otra forma? Tu texto sigue aquí.', 422);
@@ -156,8 +179,8 @@ export const clienteSimulado = {
     correr(j, { ...d, fuente: d.tipo === 'animar' ? archivos.get(d.imagen_id).blob : null });
     return { id: j.id, posicion: 2 };
   },
-  async crearVoz(d) { return rapido('voz', d.audio_id); },
-  async crearRender() { return rapido('render', [...archivos.keys()].filter((k) => k.startsWith('arc')).pop()); },
+  async crearVoz(d) { exigir('voz'); return rapido('voz', d.audio_id); },
+  async crearRender() { exigir('editor'); return rapido('render', [...archivos.keys()].filter((k) => k.startsWith('arc')).pop()); },
   async trabajo(i) { const j = trabajos.get(i); if (!j) throw new ApiError('no_existe', 'Esa pieza ya no está (caduca a las 24 h).', 404); return { ...j }; },
   async mis() { return [...trabajos.values()].filter((j) => j.estado === 'listo' && ['video', 'imagen', 'animar'].includes(j.tipo)).reverse().map((j) => ({ ...j })); },
   async cancelar(i) { const j = trabajos.get(i); if (j && j.estado !== 'listo') { j.estado = 'error'; j.error = { error: 'cancelado', mensaje: 'Cancelaste este trabajo.' }; avisa(j); } },

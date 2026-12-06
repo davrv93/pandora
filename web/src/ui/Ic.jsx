@@ -20,6 +20,9 @@ const D = {
   camara: <><path d="M4 8.5A2.5 2.5 0 0 1 6.5 6h1.2l1.3-2h6l1.3 2h1.2A2.5 2.5 0 0 1 20 8.5v8a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5z"/><circle cx="12" cy="12.5" r="3.3"/></>,
   alerta: <><path d="M12 4l9 16H3z"/><path d="M12 10v4.5M12 17.4v.2"/></>,
   cerrar: <path d="M6 6l12 12M18 6L6 18"/>,
+  candado: <><rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/><path d="M12 14.5v2"/></>,
+  caja: <><path d="M4.5 10h15v8.5a2 2 0 0 1-2 2h-11a2 2 0 0 1-2-2z"/><path d="M3.5 6.5h17V10h-17z"/><path d="M12 6.5v14"/><path d="M12 6.5C10.6 3.6 7.4 3.6 7.6 5.4c.2 1.4 2.7 1.1 4.4 1.1zM12 6.5c1.4-2.9 4.6-2.9 4.4-1.1-.2 1.4-2.7 1.1-4.4 1.1z"/></>,
+  ruta: <><circle cx="6" cy="6" r="2"/><circle cx="18" cy="18" r="2"/><path d="M8 6h7.5a3 3 0 0 1 0 6h-7a3 3 0 0 0 0 6H16"/></>,
 };
 export const Ic = ({ n, t = 24 }) => (
   <svg class="ic" width={t} height={t} viewBox="0 0 24 24" aria-hidden="true" focusable="false">{D[n]}</svg>

@@ -8,6 +8,8 @@ import { ModuloV, MimeV } from '../ui/modulos.jsx';
 import { get, set, ls, useStore } from '../estado.js';
 import { useTrabajo, formatoDe } from './Resultado.jsx';
 import { api } from '../api/index.js';
+import { abierta, verBloqueo } from '../ui/curso.js';
+import { PanelBloqueado } from '../ui/HojaBloqueo.jsx';
 
 const DUR_IMAGEN = 4;
 export function proyectoDe(t) {
@@ -41,12 +43,13 @@ export default function Editar({ id }) {
     set({ exportado: { id, blob: r.blob || null } });
     route(ruta('publicar/' + id));
   };
+  if (!abierta('editor')) return <Pantalla titulo="Editar" atras={ruta('resultado/' + id)}><PanelBloqueado f="editor" /></Pantalla>;
   if (err) return <Pantalla titulo="Editar" atras={ruta('')}><div class="centrado"><MimeV estado="confundida" tam={72} /><h1 class="titulo">Esa pieza ya no está</h1><p class="sub-t">{err.mensaje}</p></div></Pantalla>;
   return (
     <Pantalla sinEncabezado clase="ancha editor">
       {p && t && t.resultado
         ? <ModuloV k="editor" proyecto={p} medios={medios} donde={S.modo} onCambio={cambio} onExportar={exportar}
-            onVolver={() => route(ruta('resultado/' + id))} onGrabarVoz={() => route(ruta('voz/' + id))} />
+            onVolver={() => route(ruta('resultado/' + id))} onGrabarVoz={() => (abierta('voz') ? route(ruta('voz/' + id)) : verBloqueo('voz'))} />
         : <p class="vacio" role="status" style={{ paddingTop: '24px' }}>Preparando el editor…</p>}
     </Pantalla>
   );

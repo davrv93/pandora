@@ -1,7 +1,8 @@
 """Errores de la API: siempre JSON {"error": codigo, "mensaje": texto en espanol} (ver docs/CONTRATO_API.md)."""
 
 CODIGOS = {"sin_sesion": 401, "cupo": 429, "moderacion": 422, "no_disponible": 501, "invalido": 400,
-           "no_existe": 404, "ocupado": 503, "falla": 500, "demasiado_grande": 413}
+           "no_existe": 404, "ocupado": 503, "falla": 500, "demasiado_grande": 413,
+           "bloqueada": 403}
 
 
 class ErrorApi(Exception):

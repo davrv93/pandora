@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "activa": true,
+  "curso": "PandoraGenBox",
+  "nota": "Ruta por defecto. Para abrir una clase sin tocar código: python -m pandora.curso abrir N (escribe <PANDORA_DATOS>/curso.json). Estados: abierta, bloqueada o por_fecha (se abre sola cuando llega «fecha»). Abrir una clase abre también las anteriores.",
+  "funciones": {
+    "video": {"nombre": "Video desde texto"},
+    "imagen": {"nombre": "Imagen desde texto"},
+    "animar": {"nombre": "Animar una imagen"},
+    "editor": {"nombre": "Editor de video"},
+    "voz": {"nombre": "Cambiar tu voz"},
+    "publicar": {"nombre": "Compartir en redes"}
+  },
+  "clases": [
+    {
+      "n": 1,
+      "titulo": "Tu primer video",
+      "fecha": "2026-12-06T15:00:00-05:00",
+      "estado": "abierta",
+      "funciones": ["video"],
+      "ejercicio": {
+        "titulo": "Crea tu primer video: una cascada",
+        "texto": "Una cascada cae sobre una poza azul rodeada de grandes piedras oscuras.",
+        "tipo": "video",
+        "categoria": "paisaje",
+        "formato": "9:16"
+      }
+    },
+    {
+      "n": 2,
+      "titulo": "Imágenes y movimiento",
+      "fecha": "2026-12-13T15:00:00-05:00",
+      "estado": "por_fecha",
+      "funciones": ["imagen", "animar"]
+    },
+    {"n": 3, "titulo": "Edita tu pieza", "fecha": null, "estado": "bloqueada", "funciones": ["editor"]},
+    {"n": 4, "titulo": "Ponle tu voz", "fecha": null, "estado": "bloqueada", "funciones": ["voz"]},
+    {"n": 5, "titulo": "Comparte tu trabajo", "fecha": null, "estado": "bloqueada", "funciones": ["publicar"]}
+  ],
+  "final": {
+    "titulo": "Al final del curso te llevas Pandora para ti",
+    "texto": "Con todas sus funciones abiertas, para seguir creando por tu cuenta."
+  }
+}

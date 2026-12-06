@@ -10,6 +10,7 @@ import { useStore, set, ls, avisar, ideas } from '../estado.js';
 import { useTrabajo, formatoDe } from './Resultado.jsx';
 import { proyectoGuardado } from './Editar.jsx';
 import { esperarTrabajo } from '../ui/tareas.js';
+import { abierta, cuandoAbre, nombreDe, siBloqueada, verBloqueo } from '../ui/curso.js';
 import { bajarArchivo, capacidad, compartir, copiar, descargar, dentroDeRed, enlaceAbsoluto, extension, REDES, waMe } from '../ui/compartir.js';
 
 const POR_RED = { '9:16': 'Reels, TikTok y estados de WhatsApp', '1:1': 'Publicación cuadrada de Instagram y Facebook', '16:9': 'Videos horizontales de Facebook' };
@@ -41,7 +42,7 @@ export default function Publicar({ id }) {
         const f = await bajarArchivo(r.url, 'pandora-' + id + '.' + extension(r.mime), r.mime);
         if (!vivo) return;
         setArch(f); setDonde(d); setArchId(r.archivo_id); setEst('listo'); setMime('reposo');
-      } catch (e) { if (vivo) { setEst('error'); setMime('error'); setNota(e.mensaje || 'No se pudo preparar el archivo. Tu pieza sigue guardada.'); } }
+      } catch (e) { siBloqueada(e); if (vivo) { setEst('error'); setMime('error'); setNota(e.mensaje || 'No se pudo preparar el archivo. Tu pieza sigue guardada.'); } }
     })();
     return () => { vivo = false; };
   }, [t && t.id]);
@@ -49,10 +50,13 @@ export default function Publicar({ id }) {
   const cap = arch ? capacidad(arch) : 'no', enlace = archId ? enlaceAbsoluto(api.urlArchivo(archId)) : '';
   const primera = !ls.get('publico', false), r = t && t.resultado, f = r ? formatoDe(r.ancho, r.alto) : '9:16', esVideo = r && r.mime.startsWith('video');
   const nombre = arch ? arch.name : 'pandora';
+  // Mientras la clase de «Compartir» no se abre, la pieza se puede descargar (es tuya); compartir se ve con candado.
+  const bloq = !abierta('publicar');
 
   function listoPublicar() { if (primera) { ls.set('publico', true); setMime('celebra'); setTimeout(() => setMime('reposo'), 4800); } else avisar('Listo. Buen trabajo.'); }
   async function accionPrincipal() {
     if (!arch) return;
+    if (bloq) { descargar(arch, nombre); avisar('Se descargó tu archivo.'); return; }
     if (cap === 'archivo') {
       try { if (await compartir(arch, texto)) listoPublicar(); } catch { avisar('No se pudo abrir la hoja de compartir. Prueba descargar el archivo.', 'error'); }
     } else { descargar(arch, nombre); listoPublicar(); }
@@ -79,18 +83,24 @@ export default function Publicar({ id }) {
   ) : null;
 
   return (
-    <Pantalla titulo="Compartir" atras={ruta('resultado/' + id)} izq={pieza}
+    <Pantalla titulo={bloq ? 'Guardar' : 'Compartir'} atras={ruta('resultado/' + id)} izq={pieza}
       pie={<button type="button" class="btn btn-pri" disabled={est !== 'listo'} onClick={accionPrincipal}>
-        {est === 'preparando' ? 'Preparando el archivo…' : cap === 'archivo' ? 'Compartir' : 'Descargar el archivo'}</button>}>
+        {est === 'preparando' ? 'Preparando el archivo…' : cap === 'archivo' && !bloq ? 'Compartir' : 'Descargar el archivo'}</button>}>
       <div class="fila-mime"><MimeV estado={mime} tam={56} /><div>
-        <h1 class="titulo">{mime === 'celebra' ? 'Lo hiciste tú' : est === 'preparando' ? 'Preparando el archivo' : 'Listo para compartir'}</h1>
-        <p class="sub-t">{mime === 'celebra' ? 'Tu archivo está listo para guardarlo o compartirlo.' : est === 'listo' ? (cap === 'archivo' ? 'Elige la app en la hoja que se abre y termina la publicación allí.' : 'Descárgalo o ábrelo en tu celular con el QR.') : ''}</p>
+        <h1 class="titulo">{mime === 'celebra' ? 'Lo hiciste tú' : est === 'preparando' ? 'Preparando el archivo' : bloq ? 'Listo para guardar' : 'Listo para compartir'}</h1>
+        <p class="sub-t">{bloq ? (est === 'listo' ? 'Descárgalo para tenerlo en tu equipo.' : '') : mime === 'celebra' ? 'Tu archivo está listo para guardarlo o compartirlo.' : est === 'listo' ? (cap === 'archivo' ? 'Elige la app en la hoja que se abre y termina la publicación allí.' : 'Descárgalo o ábrelo en tu celular con el QR.') : ''}</p>
       </div></div>
 
       <p class="listo" role="status">{est === 'listo' ? <><Ic n="ok" />Archivo listo <span>· preparado {donde === 'nube' ? 'en la nube' : 'en tu equipo'}</span></> : est === 'error' ? <span style={{ color: 'var(--error)' }}>No se pudo preparar el archivo</span> : <span>Preparando el archivo… en {donde === 'nube' ? 'la nube' : 'tu equipo'}</span>}</p>
       {nota ? <p class="banner" role={est === 'error' ? 'alert' : 'status'}><Ic n="alerta" />{nota}</p> : null}
-      {dentroDeRed() ? <p class="banner" role="status"><Ic n="alerta" />Estás dentro de otra app. Abre esta página en tu navegador para compartir con un toque; mientras tanto puedes descargar el archivo.</p> : null}
+      {!bloq && dentroDeRed() ? <p class="banner" role="status"><Ic n="alerta" />Estás dentro de otra app. Abre esta página en tu navegador para compartir con un toque; mientras tanto puedes descargar el archivo.</p> : null}
 
+      {bloq ? <>
+        <p class="caducidad">{vence ? 'Guarda una copia. El archivo vence el ' + new Date(vence).toLocaleString('es', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) + '.' : 'Guarda una copia para conservar tu creación.'}</p>
+        <button type="button" class="fila-bloq" aria-label={nombreDe('publicar') + '. ' + cuandoAbre('publicar')} onClick={() => verBloqueo('publicar')}>
+          <Ic n="candado" /><span><b>{nombreDe('publicar')}</b><small>{cuandoAbre('publicar')}: Instagram, TikTok, WhatsApp, enlace y QR.</small></span>
+        </button>
+      </> : <>
       <label class="etq" for="tp">Texto de la publicación</label>
       <textarea id="tp" class="campo texto-pub" rows={3} value={texto} onInput={(e) => setTexto(e.currentTarget.value)} />
       <button type="button" class="btn btn-texto" style={{ paddingLeft: 0 }} onClick={copiarTexto}><Ic n="copiar" t={18} />Copiar texto</button>
@@ -112,6 +122,7 @@ export default function Publicar({ id }) {
         {archId ? <p class="etq" style={{ marginTop: '10px' }}>Enlace (dura 24 horas)</p> : null}
         {archId ? <code class="caja-url">{enlace}</code> : null}
       </details>
+      </>}
     </Pantalla>
   );
 }

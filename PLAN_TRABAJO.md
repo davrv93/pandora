@@ -224,6 +224,11 @@ La Mac está ocupada hasta ~07:30 con la destilación de Paisajes (entrega a las
   según la detección), pero quien tenga equipo puede correr todo localmente. Todos los motores se diseñan con un solo
   contrato, con adaptador de servidor y adaptador web.
 - **06-12, presets de voz sin modelo primero.** Cuestan casi cero; el modelo de conversión entra solo si pasa E6-A4.
+- **06-12, ruta del curso (pedido del usuario).** «El día 1 hacemos un video de una cascada; las demás funciones se
+  desbloquean en cada clase; al final te llevas el software». Inicio muestra el ejercicio de la clase abierta y la ruta
+  con candados; la API responde 403 `bloqueada` a lo cerrado. La ruta es un JSON (`api/pandora/curso.json`, o
+  `<datos>/curso.json` que escribe `python -m pandora.curso abrir N`). El LMS solo tiene dos sesiones con fecha (dom 6 y
+  dom 13 de diciembre, 15:00); las clases 3 a 5 quedan sin fecha hasta que el usuario las confirme. Sin desplegar.
 
 ## Estado de Paisajes turbo (dependencia de E5)
 

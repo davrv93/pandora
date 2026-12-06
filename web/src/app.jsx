@@ -3,6 +3,8 @@ import { useEffect } from 'preact/hooks';
 import { LocationProvider, Router, Route, lazy, ErrorBoundary } from 'preact-iso';
 import { useStore, aplicarTema } from './estado.js';
 import { HojaModo } from './ui/HojaModo.jsx';
+import { HojaBloqueo } from './ui/HojaBloqueo.jsx';
+import { cargarCurso } from './ui/curso.js';
 import { Toast } from './ui/Toast.jsx';
 import { yo } from './ui/tareas.js';
 
@@ -21,10 +23,10 @@ const Sesion = lazy(() => import('./pantallas/Sesion.jsx'));
 
 export function App() {
   const S = useStore();
-  useEffect(() => { aplicarTema(); document.documentElement.dataset.anim = S.anim; yo(); }, []);
+  useEffect(() => { aplicarTema(); document.documentElement.dataset.anim = S.anim; yo(); cargarCurso(); }, []);
   return (
     <LocationProvider scope="/pandora/">
-      <div class="app" inert={S.hojaModo ? true : undefined}>
+      <div class="app" inert={S.hojaModo || S.bloqueo ? true : undefined}>
         <ErrorBoundary>
           {S.sinSesion ? <Sesion entrar={S.sinSesion.entrar} /> : (
             <Router>
@@ -45,6 +47,7 @@ export function App() {
         </ErrorBoundary>
       </div>
       <HojaModo />
+      <HojaBloqueo />
       <Toast />
     </LocationProvider>
   );
