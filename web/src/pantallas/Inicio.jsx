@@ -99,6 +99,7 @@ export default function Inicio() {
         })}
       </ul>
       {abierta('video') ? <button type="button" class="ideas-acceso" onClick={() => route(ruta('ideas'))}><span><b>Explorar ideas de video</b><small>300 descripciones para empezar</small></span><Ic n="der" /></button> : null}
+      {abierta('video') ? <button type="button" class="ideas-acceso" onClick={() => route(ruta('foto-viva'))}><span><b>Foto viva</b><small>Tu foto se mueve: agua, nubes y pasto</small></span><Ic n="der" /></button> : null}
       {curso ? <RutaCurso curso={curso} /> : null}
       {cupo ? (
         <p class="cupo">

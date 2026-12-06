@@ -19,6 +19,7 @@ export function TarjetaEjercicio({ curso }) {
       <blockquote class="ej-texto">{ej.texto}</blockquote>
       <p class="ej-ayuda">La descripción ya está escrita. Puedes cambiarla antes de crear.</p>
       <button type="button" class={'btn ' + (hecho ? 'btn-sec' : 'btn-pri')} onClick={empezar}>{hecho ? 'Hacerlo otra vez' : 'Empezar el ejercicio'}</button>
+      {c.n === 1 ? <button type="button" class="btn btn-texto ej-ver" onClick={() => route(ruta('foto-viva'))}><Ic n="animar" t={18} />O dale vida a la foto de una cascada</button> : null}
       {hecho ? <button type="button" class="btn btn-texto ej-ver" onClick={() => route(ruta('resultado/' + hecho))}><Ic n="ok" t={18} />Ya lo hiciste · Ver tu video</button> : null}
     </section>
   );
