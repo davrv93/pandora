@@ -1070,6 +1070,7 @@ async function usaReferencia(blob) {
   } catch { aviso('No pude leer ese audio. Prueba con otro.', true); }
 }
 /* grabadora reutilizable: la de clonar (20 s) y la de cantar (60 s) */
+const SIN_MIC = 'No llegó sonido del micrófono. Si estás en el navegador de VS Code, abre http://127.0.0.1:18820 en Chrome o Safari, o usa «Subir grabación».';
 function grabadora(c) {
   const G = { rec: null, t0: 0, raf: 0, stream: null };
   return async function () {
@@ -1089,15 +1090,20 @@ function grabadora(c) {
       cancelAnimationFrame(G.raf); ctx.close(); G.stream.getTracks().forEach((t) => t.stop());
       G.rec = null; $(c.btn).dataset.grabando = 'false'; $(c.caja).dataset.grabando = 'false';
       $(c.txt).textContent = c.otra; $(c.nivel).style.transform = 'scaleX(0)';
-      await c.listo(new Blob(partes, { type: partes[0]?.type || 'audio/webm' }));
+      const blob = new Blob(partes, { type: partes[0]?.type || 'audio/webm' });
+      const info = { seg: (performance.now() - G.t0) / 1000, pico: G.pico };
+      // Sin sonido: el navegador no dejó usar el micrófono (pasa en el navegador interno de VS Code).
+      if (blob.size < 2000 || G.pico < 3) { aviso(SIN_MIC, true); return; }
+      await c.listo(blob, info);
     };
-    G.rec.start(); G.t0 = performance.now();
+    G.rec.start(); G.t0 = performance.now(); G.pico = 0;
     $(c.btn).dataset.grabando = 'true'; $(c.caja).dataset.grabando = 'true';
     $(c.txt).textContent = 'Detener'; aviso(c.inicio);
     const tick = () => {
       const s = (performance.now() - G.t0) / 1000;
       $(c.crono).textContent = `${coma(s)} / ${c.max} s`;
       an.getByteTimeDomainData(datos); let m = 0; for (const v of datos) m = Math.max(m, Math.abs(v - 128));
+      G.pico = Math.max(G.pico, m);
       $(c.nivel).style.transform = `scaleX(${Math.min(1, m / 128 * 1.6)})`;
       if (s >= c.max) { G.rec.stop(); return; }
       G.raf = requestAnimationFrame(tick);
@@ -1320,13 +1326,14 @@ async function cargaArchivo(k, blob, nombre, extra = {}) {
 const grabarCanto = grabadora({
   btn: 'grabar-canto', caja: 'grabadora-canto', txt: 'grabar-canto-txt', nivel: 'nivel-canto', crono: 'crono-canto', max: 60, otra: 'Grabar',
   inicio: 'Grabando. Que cante o hable solo, de 30 a 60 s, y pulsa Detener.',
-  listo: async (blob) => {
-    try {
-      const r = await aWav(blob, 44100);
-      if (r.dur < 5) { aviso(`La grabación dura ${segs(r.dur)}. Necesito al menos 5 s; mejor 30 a 60.`, true); return; }
-      await cargaArchivo('muestra', r.wav, `Grabación de ${segs(r.dur)}`, { dur: r.dur, grabada: true });
-      aviso(r.dur < 20 ? `Grabación lista: ${segs(r.dur)}. Con 30 a 60 s se parece más.` : `Grabación lista: ${segs(r.dur)}. Escúchala para ver que se oiga clara.`);
-    } catch { aviso('No pude leer la grabación. Prueba otra vez.', true); }
+  listo: async (blob, info) => {
+    let wavb = blob, dur = info.seg;
+    try { const r = await aWav(blob, 44100); wavb = r.wav; dur = r.dur; }
+    catch { /* el navegador no la decodifica: se manda tal cual y el servidor la convierte con ffmpeg */ }
+    if (dur < 5) { aviso(`La grabación dura ${segs(dur)}. Necesito al menos 5 s; mejor 30 a 60.`, true); return; }
+    const ext = wavb === blob ? (blob.type.includes('mp4') ? 'm4a' : 'webm') : 'wav';
+    await cargaArchivo('muestra', wavb, `Grabación de ${segs(dur)}.${ext}`, { dur, grabada: true });
+    aviso(dur < 20 ? `Grabación lista: ${segs(dur)}. Con 30 a 60 s se parece más.` : `Grabación lista: ${segs(dur)}. Escúchala para ver que se oiga clara.`);
   },
 });
 $('grabar-canto').addEventListener('click', grabarCanto);
