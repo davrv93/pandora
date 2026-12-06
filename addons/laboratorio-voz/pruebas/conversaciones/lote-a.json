@@ -1,0 +1,3245 @@
+[
+  {
+    "id": "a001",
+    "idioma": "es",
+    "categoria": "discusion",
+    "genero_texto": "drama cotidiano",
+    "titulo": "El vuelo de las 5:40",
+    "personajes": [
+      {
+        "nombre": "Lucía",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 35 años, voz cálida pero firme, habla rápido cuando se enoja.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Marco",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "molestia",
+        "estilo": "Molesta, subiendo el tono, rápido.",
+        "texto": "¿Otra vez vas a decirle que sí a tu hermano? ¡Es la tercera vez este mes, Marco!"
+      },
+      {
+        "p": 1,
+        "emocion": "calma",
+        "estilo": "Tranquilo, quitándole importancia.",
+        "texto": "Eh… bueno, solo me pidió que lo lleve al aeropuerto. Son veinte minutos, nada más."
+      },
+      {
+        "p": 0,
+        "emocion": "indignación",
+        "estilo": "Indignada, remarcando cada número.",
+        "texto": "¿Veinte minutos? Ida y vuelta son dos horas, y el vuelo sale a las 5:40 de la mañana. ¡De la mañana!"
+      },
+      {
+        "p": 1,
+        "emocion": "vergüenza",
+        "estilo": "Bajito, avergonzado, con pausas.",
+        "texto": "Ay… tienes razón. No lo pensé."
+      },
+      {
+        "p": 0,
+        "emocion": "resignación",
+        "estilo": "Suspirando, cansada pero más suave.",
+        "texto": "Ay, Marco… dile que pida un taxi. Cuesta S/ 45, no es el fin del mundo."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviado, agradecido, algo más animado.",
+        "texto": "Gracias, amor. Le escribo ahorita… y yo pago el taxi."
+      }
+    ],
+    "que_prueba": "Cambio de molestia a alivio; cifras y horas (20 minutos, 5:40, S/ 45); preguntas con ¿?."
+  },
+  {
+    "id": "a002",
+    "idioma": "es",
+    "categoria": "enojo",
+    "genero_texto": "drama de vecinos",
+    "titulo": "La cochera bloqueada",
+    "personajes": [
+      {
+        "nombre": "Héctor",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 63 años, voz ronca y cálida, de buen humor.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Andrés",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 37 años, voz serena y cortés, profesional.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "enojo",
+        "estilo": "Enojado, voz alta y áspera.",
+        "texto": "¡Oiga, joven! Es la segunda vez que me bloquea la cochera. ¡La segunda!"
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa apurada",
+        "estilo": "Apurado, disculpándose rápido.",
+        "texto": "Perdone, don Héctor, fueron cinco minutitos, estaba descargando unas cosas."
+      },
+      {
+        "p": 0,
+        "emocion": "furia",
+        "estilo": "Furioso, remarcando cada frase.",
+        "texto": "¡Cinco minutitos! Yo tenía cita en la clínica a las 9:15 y llegué tarde. ¿Le parece poco?"
+      },
+      {
+        "p": 1,
+        "emocion": "vergüenza",
+        "estilo": "Avergonzado, bajando la voz.",
+        "texto": "Ay… no sabía. De verdad lo siento, no volverá a pasar."
+      },
+      {
+        "p": 0,
+        "emocion": "calma a regañadientes",
+        "estilo": "Calmándose de mala gana, firme.",
+        "texto": "Mmm… eso espero. Ponga sus luces de emergencia, al menos, y deje su número en el parabrisas."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviado, cortés.",
+        "texto": "Hecho. Le dejo mi número ahorita. Disculpe otra vez."
+      }
+    ],
+    "que_prueba": "Hombre mayor muy enojado vs. joven apenado; énfasis con ¡! y repeticiones; hora 9:15."
+  },
+  {
+    "id": "a003",
+    "idioma": "es",
+    "categoria": "sarcasmo",
+    "genero_texto": "comedia de pareja",
+    "titulo": "Qué puntualidad",
+    "personajes": [
+      {
+        "nombre": "Lucía",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 35 años, voz cálida pero firme, habla rápido cuando se enoja.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Marco",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "sarcasmo",
+        "estilo": "Sarcástica, alargando «qué puntualidad».",
+        "texto": "¡Qué puntualidad, Marco! Solo cuarenta minutos tarde. Casi un récord."
+      },
+      {
+        "p": 1,
+        "emocion": "vergüenza risueña",
+        "estilo": "Riendo con vergüenza.",
+        "texto": "Ja, ja… muy graciosa. Había un accidente en la autopista, de verdad."
+      },
+      {
+        "p": 0,
+        "emocion": "ironía dulce",
+        "estilo": "Dulzura falsa, irónica.",
+        "texto": "Claro, claro, siempre hay un accidente justo cuando tienes que llegar. Qué mala suerte la tuya."
+      },
+      {
+        "p": 1,
+        "emocion": "sinceridad",
+        "estilo": "Serio, sincero, bajando el tono.",
+        "texto": "Lucía, en serio, no fue mi intención. Te compré tu pastel favorito, mira: S/ 28."
+      },
+      {
+        "p": 0,
+        "emocion": "ablandarse",
+        "estilo": "Cede, risueña.",
+        "texto": "Hmm… eso sí es un buen argumento. Pero la próxima, llama."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviado, bromeando.",
+        "texto": "Prometido. Llamo, escribo, mando una paloma mensajera…"
+      }
+    ],
+    "que_prueba": "Ironía con voz dulce falsa frente a sinceridad; risa «ja, ja»; precio S/ 28."
+  },
+  {
+    "id": "a004",
+    "idioma": "es",
+    "categoria": "negociacion",
+    "genero_texto": "mercado",
+    "titulo": "Palta a S/ 10,50",
+    "personajes": [
+      {
+        "nombre": "Carmen",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 68 años, voz grave y lenta, cariñosa pero terca.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Héctor",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 63 años, voz ronca y cálida, de buen humor.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cortesía",
+        "estilo": "Cortés, voz lenta de clienta experta.",
+        "texto": "Buenos días, caballero. ¿A cuánto el kilo de palta?"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, vendedor, voz fuerte.",
+        "texto": "A S/ 12 el kilo, señito. Es palta fuerte, de la buena."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa fingida",
+        "estilo": "Fingiendo susto, regateando.",
+        "texto": "¡Doce soles! No, no, eso es carísimo. Le pago S/ 8."
+      },
+      {
+        "p": 1,
+        "emocion": "ofensa bromista",
+        "estilo": "Bromista, ofendido de mentira.",
+        "texto": "¿Ocho? Ay, señora, me quiebra. Le dejo a S/ 10,50 y le regalo un limón."
+      },
+      {
+        "p": 0,
+        "emocion": "astucia",
+        "estilo": "Pensativa, astuta.",
+        "texto": "Mmm… dos kilos a S/ 20 y me da tres limones."
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo, rendido.",
+        "texto": "Jajaja, usted sí sabe. Trato hecho. Dos kilos, S/ 20, y los tres limones."
+      },
+      {
+        "p": 0,
+        "emocion": "satisfacción",
+        "estilo": "Satisfecha, cálida.",
+        "texto": "Así me gusta. Hasta mañana, caballero."
+      }
+    ],
+    "que_prueba": "Regateo con muchos precios en soles (12, 8, 10,50, 20); risa «jajaja»; mercado."
+  },
+  {
+    "id": "a005",
+    "idioma": "es",
+    "categoria": "queja",
+    "genero_texto": "restaurante",
+    "titulo": "El pedido equivocado",
+    "personajes": [
+      {
+        "nombre": "Paola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz firme y clara, profesional y directa.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 26 años, voz clara y ligera, bromista.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cortesía molesta",
+        "estilo": "Cortés pero molesta, clara.",
+        "texto": "Disculpe, pedí un arroz con pollo y me trajeron pescado. Además llegó frío."
+      },
+      {
+        "p": 1,
+        "emocion": "apuro",
+        "estilo": "Apurado, disculpándose.",
+        "texto": "Ay, perdón, señora. Hay mucha gente hoy, a veces se cruzan los pedidos."
+      },
+      {
+        "p": 0,
+        "emocion": "firmeza",
+        "estilo": "Más firme, seca.",
+        "texto": "Eso no es excusa. Pagué S/ 24 por un plato que no comí, y ya son las 2:30."
+      },
+      {
+        "p": 1,
+        "emocion": "pena",
+        "estilo": "Apenado, sincero.",
+        "texto": "Tiene razón. Le preparo uno nuevo ahora mismo y no le cobro la bebida."
+      },
+      {
+        "p": 0,
+        "emocion": "cansancio",
+        "estilo": "Cansada, aceptando.",
+        "texto": "Está bien. Pero que sea caliente, por favor."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio cortés",
+        "estilo": "Cortés, aliviado.",
+        "texto": "Diez minutos y se lo llevo yo mismo. Disculpe de nuevo."
+      }
+    ],
+    "que_prueba": "Queja educada y firme; precio S/ 24 y hora 2:30; empleado que se disculpa."
+  },
+  {
+    "id": "a006",
+    "idioma": "es",
+    "categoria": "reconciliacion",
+    "genero_texto": "drama entre hermanos",
+    "titulo": "Tres semanas sin hablarnos",
+    "personajes": [
+      {
+        "nombre": "Marco",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Diego",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 23 años, voz relajada y juvenil, algo despreocupado.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "incomodidad",
+        "estilo": "Incómodo, bajito, vacilante.",
+        "texto": "Hola, Diego. Eh… ¿tienes un minuto?"
+      },
+      {
+        "p": 1,
+        "emocion": "frialdad",
+        "estilo": "Frío, sorprendido, seco.",
+        "texto": "…Hola. ¿Qué pasa?"
+      },
+      {
+        "p": 0,
+        "emocion": "sinceridad",
+        "estilo": "Sincero, serio, despacio.",
+        "texto": "Perdóname. Lo que te dije en el cumpleaños de mamá estuvo mal. No era para tanto."
+      },
+      {
+        "p": 1,
+        "emocion": "emoción",
+        "estilo": "Emocionado, voz quebrada.",
+        "texto": "Yo también te dije cosas feas. Ay, me da cosa que pasen tres semanas sin hablarnos."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, riendo.",
+        "texto": "Tres semanas y dos días. Jajaja, hasta conté."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Riendo, animado.",
+        "texto": "Entonces vamos a comer algo. Yo invito, a las 7 en la esquina de siempre."
+      },
+      {
+        "p": 0,
+        "emocion": "contento",
+        "estilo": "Contento, corto.",
+        "texto": "Dale. A las 7."
+      }
+    ],
+    "que_prueba": "Empieza en frialdad y termina en risa; pausa inicial «…»; turnos muy cortos; hora 7."
+  },
+  {
+    "id": "a007",
+    "idioma": "es",
+    "categoria": "discusion",
+    "genero_texto": "comedia doméstica",
+    "titulo": "El recibo de luz",
+    "personajes": [
+      {
+        "nombre": "Diego",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 23 años, voz relajada y juvenil, algo despreocupado.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Fabrizio",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 21 años, voz juvenil y rápida, algo impulsivo.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "molestia",
+        "estilo": "Molesto pero contenido, con un dato exacto.",
+        "texto": "Fabri, llegó el recibo de luz: S/ 148,60. ¿Me explicas por qué subió tanto?"
+      },
+      {
+        "p": 1,
+        "emocion": "despreocupación",
+        "estilo": "Relajado, evasivo, alargando las palabras.",
+        "texto": "Eh… no sé, bro. Será el calor, ¿no? Además tú también usas el ventilador."
+      },
+      {
+        "p": 0,
+        "emocion": "incredulidad",
+        "estilo": "Incrédulo, con una risa nerviosa a medias.",
+        "texto": "¿Yo? ¡Tú dejas la computadora prendida toda la noche! Ja, ja… no, en serio, ¿para qué?"
+      },
+      {
+        "p": 1,
+        "emocion": "defensiva",
+        "estilo": "A la defensiva, subiendo el volumen.",
+        "texto": "¡Estaba descargando unos archivos! Además el mes pasado pagué yo los S/ 120 completos, ¿o ya te olvidaste?"
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Pausado, recordando, un poco avergonzado.",
+        "texto": "Mmm… cierto. Ok, ok, tienes razón en eso."
+      },
+      {
+        "p": 1,
+        "emocion": "conciliación",
+        "estilo": "Conciliador, amable.",
+        "texto": "Mira, pagamos mitad y mitad, y yo apago todo a las doce. ¿Trato?"
+      },
+      {
+        "p": 0,
+        "emocion": "aceptación",
+        "estilo": "Más ligero, aceptando con una sonrisa.",
+        "texto": "Trato. Son S/ 74,30 cada uno."
+      }
+    ],
+    "que_prueba": "Decimales en soles (148,60 y 74,30); risa nerviosa escrita; jerga juvenil; ¿?"
+  },
+  {
+    "id": "a008",
+    "idioma": "es",
+    "categoria": "enojo",
+    "genero_texto": "drama familiar",
+    "titulo": "El carro rayado",
+    "personajes": [
+      {
+        "nombre": "Sandra",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz cansada y paciente, tono práctico.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Fabrizio",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 21 años, voz juvenil y rápida, algo impulsivo.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "enojo explosivo",
+        "estilo": "Gritando, a punto de perder el control.",
+        "texto": "¡Fabrizio! ¿Quién rayó el carro? ¡Mira esa línea! ¡Y todavía huele a pintura fresca!"
+      },
+      {
+        "p": 1,
+        "emocion": "nerviosismo",
+        "estilo": "Nervioso, inventando, entrecortado.",
+        "texto": "Mamá, eh… fue en el estacionamiento del instituto. Alguien pasó y…"
+      },
+      {
+        "p": 0,
+        "emocion": "furia cortante",
+        "estilo": "Cortándolo en seco, seca y rápida.",
+        "texto": "¡No me cuentes cuentos! La cámara de la cochera lo grabó todo."
+      },
+      {
+        "p": 1,
+        "emocion": "confesión",
+        "estilo": "Confesando en voz baja, abatido.",
+        "texto": "…Fui yo. Di marcha atrás y no vi el poste. Me dio vergüenza decirte."
+      },
+      {
+        "p": 0,
+        "emocion": "enojo que baja",
+        "estilo": "Respirando hondo, enojo que se apaga.",
+        "texto": "Ay, Fabrizio. Arreglarlo cuesta S/ 600. Lo vas a pagar con tu trabajo de los domingos."
+      },
+      {
+        "p": 1,
+        "emocion": "arrepentimiento",
+        "estilo": "Arrepentido, sincero.",
+        "texto": "Sí, mamá. Lo pago, lo prometo. Perdóname."
+      },
+      {
+        "p": 0,
+        "emocion": "ternura seria",
+        "estilo": "Suave pero todavía seria.",
+        "texto": "Lo importante es que me dijiste la verdad. Aunque tarde."
+      }
+    ],
+    "que_prueba": "Gritos y exclamaciones seguidas, luego voz que baja; precio S/ 600; madre e hijo."
+  },
+  {
+    "id": "a009",
+    "idioma": "es",
+    "categoria": "sarcasmo",
+    "genero_texto": "comedia de oficina",
+    "titulo": "Excelente idea",
+    "personajes": [
+      {
+        "nombre": "Mariela",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 42 años, voz media y segura, tono de oficina, se impacienta con facilidad.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Andrés",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 37 años, voz serena y cortés, profesional.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "sarcasmo seco",
+        "estilo": "Sarcasmo seco, sin elevar la voz.",
+        "texto": "Excelente idea, Andrés: dejar el reporte para el último día. Nunca falla."
+      },
+      {
+        "p": 1,
+        "emocion": "risita defensiva",
+        "estilo": "A la defensiva, con risita.",
+        "texto": "Eh… en mi defensa, el reporte tiene cuarenta páginas."
+      },
+      {
+        "p": 0,
+        "emocion": "ironía pesada",
+        "estilo": "Irónica, exagerando cada palabra.",
+        "texto": "Ah, claro. Cuarenta páginas. Tú solo tienes veinticuatro horas. Qué justo."
+      },
+      {
+        "p": 1,
+        "emocion": "derrota",
+        "estilo": "Derrotado, rápido.",
+        "texto": "Ya, ya, ya entendí. Me quedo hasta las nueve y lo termino."
+      },
+      {
+        "p": 0,
+        "emocion": "suavidad divertida",
+        "estilo": "Suaviza, algo divertida.",
+        "texto": "No tienes que quedarte hasta las nueve. Yo te ayudo con las tablas, pero me debes un café."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, agradecido.",
+        "texto": "¡Dos cafés! Y un sándwich de pollo. Gracias, de verdad."
+      }
+    ],
+    "que_prueba": "Sarcasmo seco entre colegas; repeticiones «ya, ya, ya»; cifras (40 páginas, 24 horas)."
+  },
+  {
+    "id": "a010",
+    "idioma": "es",
+    "categoria": "negociacion",
+    "genero_texto": "compraventa",
+    "titulo": "El celular usado",
+    "personajes": [
+      {
+        "nombre": "Andrés",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 37 años, voz serena y cortés, profesional.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 22 años, voz clara y animada, muy expresiva, a veces sarcástica.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cortesía",
+        "estilo": "Educado, directo.",
+        "texto": "Hola, vi tu anuncio. ¿El celular sigue disponible? Dice S/ 900."
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, comercial.",
+        "texto": "Sí, está como nuevo: batería al 92 %, con caja y cargador."
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudando, proponiendo.",
+        "texto": "Está bien, pero… ¿podrías dejarlo en S/ 700? Tiene un rayoncito en la esquina."
+      },
+      {
+        "p": 1,
+        "emocion": "firmeza sorprendida",
+        "estilo": "Sorprendida, firme.",
+        "texto": "¿Setecientos? No, no. Rayoncito, sí, pero casi no se nota. Mi mínimo es S/ 820."
+      },
+      {
+        "p": 0,
+        "emocion": "propuesta",
+        "estilo": "Seguro, proponiendo con calma.",
+        "texto": "Te doy S/ 780 en efectivo, ahora mismo, y me lo llevo."
+      },
+      {
+        "p": 1,
+        "emocion": "cesión",
+        "estilo": "Suspira y cede, con condición.",
+        "texto": "Ay… ok. S/ 780. Pero me lo pagas aquí y revisas bien, no hay devoluciones."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, bromeando.",
+        "texto": "¡Perfecto! Cuéntalo tú misma: setecientos ochenta."
+      }
+    ],
+    "que_prueba": "Porcentaje (92 %) y precios en soles; negociación que sube y baja; cifra dicha en letras y en número."
+  },
+  {
+    "id": "a011",
+    "idioma": "es",
+    "categoria": "queja",
+    "genero_texto": "teléfono de servicio",
+    "titulo": "Diez días sin internet",
+    "personajes": [
+      {
+        "nombre": "Marco",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Elena",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 60 años, voz tranquila y elegante, habla despacio y con ironía.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "profesionalismo amable",
+        "estilo": "Amable y profesional, tono de call center.",
+        "texto": "Buenas tardes, servicio al cliente, le habla Marco. ¿En qué puedo ayudarle?"
+      },
+      {
+        "p": 1,
+        "emocion": "irritación educada",
+        "estilo": "Irritada pero educada.",
+        "texto": "Buenas. Llevo diez días sin internet. Es la cuarta vez que llamo y me dicen que ya está resuelto."
+      },
+      {
+        "p": 0,
+        "emocion": "cuidado",
+        "estilo": "Cuidadoso, revisando.",
+        "texto": "Lamento mucho eso, señora. Déjeme revisar su caso… veo que el técnico fue el 28 de noviembre."
+      },
+      {
+        "p": 1,
+        "emocion": "indignación",
+        "estilo": "Indignada, alzando la voz.",
+        "texto": "¡Pero nunca llegó! Estuve esperando todo el día, de 8 a 6, ¡con la puerta abierta!"
+      },
+      {
+        "p": 0,
+        "emocion": "sinceridad apenada",
+        "estilo": "Sincero, apenado.",
+        "texto": "Tiene toda la razón. Voy a programar una visita prioritaria para mañana, entre las 9 y las 11."
+      },
+      {
+        "p": 1,
+        "emocion": "escepticismo",
+        "estilo": "Seca, escéptica.",
+        "texto": "Eso espero. Y quiero que me descuenten los diez días del recibo."
+      },
+      {
+        "p": 0,
+        "emocion": "decisión",
+        "estilo": "Decidido, servicial.",
+        "texto": "Se lo aplico hoy mismo. Son S/ 33,00 de descuento."
+      }
+    ],
+    "que_prueba": "Tono de call center; rangos de horas (8 a 6, 9 a 11), fecha 28 de noviembre; S/ 33,00."
+  },
+  {
+    "id": "a012",
+    "idioma": "es",
+    "categoria": "reconciliacion",
+    "genero_texto": "amistad",
+    "titulo": "El cumpleaños olvidado",
+    "personajes": [
+      {
+        "nombre": "Lucía",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 35 años, voz cálida pero firme, habla rápido cuando se enoja.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Paola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz firme y clara, profesional y directa.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "vergüenza",
+        "estilo": "Apenada, voz baja.",
+        "texto": "Paola… sé que olvidé tu cumpleaños. No tengo excusa, de verdad."
+      },
+      {
+        "p": 1,
+        "emocion": "dolor",
+        "estilo": "Dolida, seria, pausada.",
+        "texto": "Me dolió, Lucía. Fueron veinte años de amistad y ni un mensaje."
+      },
+      {
+        "p": 0,
+        "emocion": "sinceridad llorosa",
+        "estilo": "Sincera, con la voz casi quebrada.",
+        "texto": "Tienes razón. Fue un mes horrible en el trabajo, pero eso no justifica nada."
+      },
+      {
+        "p": 1,
+        "emocion": "suavidad",
+        "estilo": "Se suaviza, reconociendo.",
+        "texto": "Ya… yo también estuve distante. No te contesté tres llamadas."
+      },
+      {
+        "p": 0,
+        "emocion": "esperanza",
+        "estilo": "Esperanzada, rápida.",
+        "texto": "¿Entonces me das otra oportunidad? Te invito a almorzar el domingo 13, a la 1:30."
+      },
+      {
+        "p": 1,
+        "emocion": "risa ligera",
+        "estilo": "Riendo, ligera.",
+        "texto": "Jajaja… ok, pero escoges el lugar con postre incluido."
+      },
+      {
+        "p": 0,
+        "emocion": "felicidad",
+        "estilo": "Aliviada, feliz.",
+        "texto": "¡Trato hecho!"
+      }
+    ],
+    "que_prueba": "Dos mujeres de voces parecidas: del dolor a la risa; «veinte años», fecha domingo 13 y hora 1:30."
+  },
+  {
+    "id": "a013",
+    "idioma": "es",
+    "categoria": "discusion",
+    "genero_texto": "comedia doméstica",
+    "titulo": "El volumen de la tele",
+    "personajes": [
+      {
+        "nombre": "Ernesto",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 66 años, voz grave y áspera, habla lento y con orgullo.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Rosa",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 62 años, voz algo ronca y pausada, tono de abuela que no se deja.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "fastidio",
+        "estilo": "Fastidiada, alzando la voz para que la oiga.",
+        "texto": "¡Ernesto, baja esa televisión! Se oye hasta en la tienda de la esquina."
+      },
+      {
+        "p": 0,
+        "emocion": "sordera",
+        "estilo": "Gritando sin querer, como quien no oye bien.",
+        "texto": "¿Eh? ¿Qué dices, Rosa? ¡No te escucho con el partido!"
+      },
+      {
+        "p": 1,
+        "emocion": "exasperación",
+        "estilo": "Exasperada, marcando cada palabra.",
+        "texto": "¡Que bajes el volumen! Son las diez y media de la noche, los vecinos van a venir a tocar la puerta."
+      },
+      {
+        "p": 0,
+        "emocion": "indignación",
+        "estilo": "Ofendido, con orgullo de viejo.",
+        "texto": "Ay, ya… si es el único gusto que tengo después de trabajar cuarenta años."
+      },
+      {
+        "p": 1,
+        "emocion": "burla suave",
+        "estilo": "Burlona y cariñosa, bajando el tono.",
+        "texto": "Cuarenta años, y todavía no sabes usar el control remoto. Dame, yo te lo bajo a quince."
+      },
+      {
+        "p": 0,
+        "emocion": "rendición",
+        "estilo": "Rendido, con humor.",
+        "texto": "Está bien, está bien… pero no me quites el partido. Ya van uno a uno."
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riéndose de buena gana.",
+        "texto": "Jajaja… ¿ves? Con quince también se escucha."
+      }
+    ],
+    "que_prueba": "Pareja mayor; gritos y bajada de volumen; risa «jajaja»; hora (10:30) y número (15)."
+  },
+  {
+    "id": "a014",
+    "idioma": "es",
+    "categoria": "enojo",
+    "genero_texto": "drama de oficina",
+    "titulo": "Cuatro errores en el informe",
+    "personajes": [
+      {
+        "nombre": "Paola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz firme y clara, profesional y directa.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 26 años, voz clara y ligera, bromista.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "enojo contenido",
+        "estilo": "Furiosa pero controlada, tono cortante.",
+        "texto": "Renzo, el informe de ventas tenía cuatro errores. ¡Cuatro! Y ya estaba enviado al gerente."
+      },
+      {
+        "p": 1,
+        "emocion": "nerviosismo",
+        "estilo": "Nervioso, respetuoso, hablando rápido.",
+        "texto": "Señorita Paola, yo lo revisé dos veces, de verdad. Tal vez el sistema…"
+      },
+      {
+        "p": 0,
+        "emocion": "alteración",
+        "estilo": "Alterada, subiendo el volumen.",
+        "texto": "¡No me eches la culpa al sistema! La cifra del lunes decía S/ 12.480 y tú pusiste S/ 21.480."
+      },
+      {
+        "p": 1,
+        "emocion": "vergüenza",
+        "estilo": "Abochornado, casi susurrando.",
+        "texto": "Ay, no… invertí los números. Qué tonto soy."
+      },
+      {
+        "p": 0,
+        "emocion": "firmeza serena",
+        "estilo": "Respira, firme pero serena.",
+        "texto": "Los errores pasan. Lo que no puede pasar es no avisar a tiempo. Corrígelo y mándalo antes de la una."
+      },
+      {
+        "p": 1,
+        "emocion": "gratitud",
+        "estilo": "Agradecido, rápido, decidido.",
+        "texto": "Sí, ahora mismo. Gracias por darme la oportunidad. Lo tengo antes de las 12:30."
+      }
+    ],
+    "que_prueba": "Cifras largas con separador de miles (12.480 y 21.480); jefa enojada que se calma."
+  },
+  {
+    "id": "a015",
+    "idioma": "es",
+    "categoria": "sarcasmo",
+    "genero_texto": "comedia de pareja mayor",
+    "titulo": "Cinco minutos en el jardín",
+    "personajes": [
+      {
+        "nombre": "Elena",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 60 años, voz tranquila y elegante, habla despacio y con ironía.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Héctor",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 63 años, voz ronca y cálida, de buen humor.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "ironía",
+        "estilo": "Irónica, con voz elegante y pausada.",
+        "texto": "Claro, Héctor, tú siempre dices «solo cinco minutos» y terminas en el jardín tres horas."
+      },
+      {
+        "p": 1,
+        "emocion": "ofensa fingida",
+        "estilo": "Fingiendo ofensa, teatral.",
+        "texto": "¡Cinco minutos! Las plantas no se riegan solas, mujer."
+      },
+      {
+        "p": 0,
+        "emocion": "burla",
+        "estilo": "Burlona, con pena exagerada.",
+        "texto": "Ay, qué dedicación… a las plantas. A mí ni un «buenos días» me das."
+      },
+      {
+        "p": 1,
+        "emocion": "cariño",
+        "estilo": "Cariñoso, riéndose.",
+        "texto": "Buenos días, Elenita. Hoy amaneciste más guapa que el geranio."
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo con gusto, cálida.",
+        "texto": "Jajaja… ahora sí me convenciste. Anda, toma tu desayuno antes de que se enfríe."
+      }
+    ],
+    "que_prueba": "Citas con «comillas» y sarcasmo cariñoso; risa «jajaja»; pareja mayor."
+  },
+  {
+    "id": "a016",
+    "idioma": "es",
+    "categoria": "negociacion",
+    "genero_texto": "oficina",
+    "titulo": "Pedir un aumento",
+    "personajes": [
+      {
+        "nombre": "Luis",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz amable y algo nerviosa, habla con rapidez.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Paola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz firme y clara, profesional y directa.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "nerviosismo respetuoso",
+        "estilo": "Nervioso, respetuoso, hablando despacio.",
+        "texto": "Señora Paola, ¿tiene un minuto? Quería conversar sobre mi sueldo."
+      },
+      {
+        "p": 1,
+        "emocion": "atención",
+        "estilo": "Profesional, atenta.",
+        "texto": "Claro, siéntate. Dime."
+      },
+      {
+        "p": 0,
+        "emocion": "seguridad",
+        "estilo": "Más seguro, firme.",
+        "texto": "Llevo dos años, cumplí todas las metas, y sigo ganando S/ 2.400. Quisiera pedir S/ 3.000."
+      },
+      {
+        "p": 1,
+        "emocion": "cautela",
+        "estilo": "Cautelosa, mesurada.",
+        "texto": "Seiscientos soles de golpe es mucho. El presupuesto de este año está cerrado."
+      },
+      {
+        "p": 0,
+        "emocion": "insistencia suave",
+        "estilo": "Suave pero insistente.",
+        "texto": "Entiendo. ¿Y si fueran S/ 2.800 desde enero, con revisión en junio?"
+      },
+      {
+        "p": 1,
+        "emocion": "sonrisa",
+        "estilo": "Sonriendo, positiva.",
+        "texto": "Eso sí puedo llevarlo a gerencia. Te confirmo el martes 15, antes de las 5."
+      },
+      {
+        "p": 0,
+        "emocion": "emoción",
+        "estilo": "Emocionado, agradecido.",
+        "texto": "¡Muchas gracias! De verdad lo aprecio."
+      }
+    ],
+    "que_prueba": "Cifras con separador de miles (2.400, 3.000, 2.800); nerviosismo que gana seguridad; fecha y hora."
+  },
+  {
+    "id": "a017",
+    "idioma": "es",
+    "categoria": "queja",
+    "genero_texto": "zapatería",
+    "titulo": "La suela despegada",
+    "personajes": [
+      {
+        "nombre": "Rosa",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 62 años, voz algo ronca y pausada, tono de abuela que no se deja.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Milagros",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz aguda y juguetona, se ríe seguido.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "calma firme",
+        "estilo": "Calmada pero reclamando, voz de señora mayor.",
+        "texto": "Buenas tardes, hija. Compré estos zapatos hace dos semanas por S/ 85 y ya se despegó la suela."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, amable.",
+        "texto": "Ay, señora, déjeme ver… sí, se nota. ¿Tiene su boleta?"
+      },
+      {
+        "p": 0,
+        "emocion": "molestia",
+        "estilo": "Molesta, buscando en la bolsa, entrecortada.",
+        "texto": "Aquí la tengo… ¡a ver si no se me perdió! ¡Aquí está! Fecha 22 de noviembre."
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, profesional.",
+        "texto": "Perfecto, sí está dentro de la garantía. Puede cambiarlos por otro par o le devolvemos el dinero."
+      },
+      {
+        "p": 0,
+        "emocion": "tranquilidad",
+        "estilo": "Más tranquila, pensando.",
+        "texto": "Prefiero otro par, pero de mejor material. Los de cuero, si hay."
+      },
+      {
+        "p": 1,
+        "emocion": "ánimo",
+        "estilo": "Animada, vendedora.",
+        "texto": "¡Claro! Tenemos unos de cuero a S/ 95. Solo paga la diferencia de S/ 10."
+      },
+      {
+        "p": 0,
+        "emocion": "sonrisa",
+        "estilo": "Sonriendo, amable.",
+        "texto": "Está bien, trato hecho. Gracias por la paciencia."
+      }
+    ],
+    "que_prueba": "Mujer mayor y joven; búsqueda del papel con interrupciones; fecha y precios S/ 85, 95, 10."
+  },
+  {
+    "id": "a018",
+    "idioma": "es",
+    "categoria": "reconciliacion",
+    "genero_texto": "padre e hijo",
+    "titulo": "Treinta años de ferretería",
+    "personajes": [
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 26 años, voz clara y ligera, bromista.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Ernesto",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 66 años, voz grave y áspera, habla lento y con orgullo.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "timidez",
+        "estilo": "Tímido, vacilante.",
+        "texto": "Papá… quería decirte algo. Perdón por lo que dije el otro día del negocio."
+      },
+      {
+        "p": 1,
+        "emocion": "orgullo herido",
+        "estilo": "Seco, orgulloso, voz áspera.",
+        "texto": "Hmm. Hablaste como si yo no supiera nada de ferretería. Treinta años en esto, hijo."
+      },
+      {
+        "p": 0,
+        "emocion": "sinceridad",
+        "estilo": "Sincero, despacio.",
+        "texto": "Lo sé, papá. Estaba cansado y me desahogué contigo. No debí."
+      },
+      {
+        "p": 1,
+        "emocion": "ablandamiento",
+        "estilo": "Suspirando, ablandándose.",
+        "texto": "Ay… yo tampoco debí gritarte frente a los clientes."
+      },
+      {
+        "p": 0,
+        "emocion": "esperanza",
+        "estilo": "Esperanzado, animado.",
+        "texto": "¿Entonces seguimos? Yo abro mañana a las 7 y tú vienes a las 9, como siempre."
+      },
+      {
+        "p": 1,
+        "emocion": "cariño",
+        "estilo": "Cariñoso, riendo.",
+        "texto": "Ven aquí, tonto. Abre tú a las 7, yo llevo el pan."
+      }
+    ],
+    "que_prueba": "Hombre joven y hombre mayor; orgullo que se ablanda; horas 7 y 9; ternura."
+  },
+  {
+    "id": "a019",
+    "idioma": "es",
+    "categoria": "discusion",
+    "genero_texto": "comedia de hermanas",
+    "titulo": "La montaña de platos",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 22 años, voz clara y animada, muy expresiva, a veces sarcástica.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Milagros",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz aguda y juguetona, se ríe seguido.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "acusación",
+        "estilo": "Acusadora, rápida, con énfasis.",
+        "texto": "¿Tú crees que los platos se lavan solos? ¡Hay una montaña desde el martes!"
+      },
+      {
+        "p": 1,
+        "emocion": "defensiva",
+        "estilo": "A la defensiva, ofendida.",
+        "texto": "¡Eh! Anoche los lavé yo, tú ni te acordaste. Hoy te toca a ti, Cami."
+      },
+      {
+        "p": 0,
+        "emocion": "confusión",
+        "estilo": "Pensando en voz alta, ritmo entrecortado.",
+        "texto": "No, no, espera… el lunes lavé yo, el martes tú, el miércoles… ¿el miércoles quién?"
+      },
+      {
+        "p": 1,
+        "emocion": "risa nerviosa",
+        "estilo": "Con risita al final, dudando.",
+        "texto": "Ehh… el miércoles pedimos pollo a la brasa y comimos en cajitas, ja, ja."
+      },
+      {
+        "p": 0,
+        "emocion": "fastidio",
+        "estilo": "Riendo molesta, cayendo en cuenta.",
+        "texto": "¡Es verdad! Entonces nadie lavó. Qué fastidio."
+      },
+      {
+        "p": 1,
+        "emocion": "resignación",
+        "estilo": "Resignada, proponiendo.",
+        "texto": "Lavamos las dos, ¿ya? Tú lavas, yo seco. Dale, que mamá llega a las siete."
+      },
+      {
+        "p": 0,
+        "emocion": "suspiro",
+        "estilo": "Suspirando largo, cediendo.",
+        "texto": "Ay… está bien. Pero tú pones la música."
+      }
+    ],
+    "que_prueba": "Dos mujeres jóvenes con voces distintas; risa «ja, ja»; interrupciones con puntos suspensivos; días y hora."
+  },
+  {
+    "id": "a020",
+    "idioma": "es",
+    "categoria": "enojo",
+    "genero_texto": "drama entre hermanos",
+    "titulo": "Los audífonos prestados",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 22 años, voz clara y animada, muy expresiva, a veces sarcástica.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Diego",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 23 años, voz relajada y juvenil, algo despreocupado.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "indignación",
+        "estilo": "Indignada, voz clara y alta.",
+        "texto": "¡Diego! ¿Dónde están mis audífonos? Me costaron S/ 180 y me dijiste que los cuidabas."
+      },
+      {
+        "p": 1,
+        "emocion": "apuro",
+        "estilo": "Apenado, hablando bajito.",
+        "texto": "Eh… los presté a un amigo. Prometió devolverlos el lunes."
+      },
+      {
+        "p": 0,
+        "emocion": "explosión",
+        "estilo": "Explotando, gritando.",
+        "texto": "¿¡Los prestaste!? ¡Eran míos! ¡Nunca me preguntaste!"
+      },
+      {
+        "p": 1,
+        "emocion": "defensiva",
+        "estilo": "A la defensiva, tono juvenil.",
+        "texto": "Pensé que no te importaba, siempre los dejas tirados en la mesa."
+      },
+      {
+        "p": 0,
+        "emocion": "tensión baja",
+        "estilo": "Voz baja y tensa, casi temblando.",
+        "texto": "Que los deje tirados no significa que los puedas regalar. Es mi cosa… y me importa."
+      },
+      {
+        "p": 1,
+        "emocion": "sinceridad",
+        "estilo": "Sincero, arrepentido.",
+        "texto": "Tienes razón. Hoy mismo se los pido. Si no vuelven, te compro unos nuevos."
+      }
+    ],
+    "que_prueba": "Signos ¿¡ ... ?! combinados; gritos y luego voz baja y temblorosa; precio S/ 180."
+  },
+  {
+    "id": "a021",
+    "idioma": "es",
+    "categoria": "sarcasmo",
+    "genero_texto": "comedia entre hermanos",
+    "titulo": "El internet maravilloso",
+    "personajes": [
+      {
+        "nombre": "Fabrizio",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 21 años, voz juvenil y rápida, algo impulsivo.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Milagros",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz aguda y juguetona, se ríe seguido.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "sarcasmo",
+        "estilo": "Sarcástico, exagerando la admiración.",
+        "texto": "Wow, qué maravilla el internet: cuatro megas para toda la casa. Ideal para ver videos… de hace diez años."
+      },
+      {
+        "p": 1,
+        "emocion": "sarcasmo",
+        "estilo": "Sarcástica también, tono dulce.",
+        "texto": "Sí, sí, es lo mejor. Y lo pagamos con tanto cariño, S/ 89 al mes."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa fingida",
+        "estilo": "Fingiendo sorpresa, teatral.",
+        "texto": "¿¡Ochenta y nueve!? Nos tratan como reyes."
+      },
+      {
+        "p": 1,
+        "emocion": "risa y queja",
+        "estilo": "Riendo y luego quejándose.",
+        "texto": "Jajaja… Ya llamé tres veces y me dijeron que «se está revisando». Llevan una semana revisándolo."
+      },
+      {
+        "p": 0,
+        "emocion": "decisión",
+        "estilo": "Serio, decidido.",
+        "texto": "Entonces cambiamos de empresa. Hoy pregunto en la tienda de al lado cuánto cobran."
+      }
+    ],
+    "que_prueba": "Sarcasmo entre jóvenes; precio S/ 89 dicho como número; palabras entre comillas; ¿¡?!"
+  },
+  {
+    "id": "a022",
+    "idioma": "es",
+    "categoria": "negociacion",
+    "genero_texto": "taller mecánico",
+    "titulo": "El embrague",
+    "personajes": [
+      {
+        "nombre": "Jorge",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz media y pausada, educado pero terco.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Ernesto",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 66 años, voz grave y áspera, habla lento y con orgullo.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cautela",
+        "estilo": "Cauteloso, pausado.",
+        "texto": "Don Ernesto, ¿cuánto me cuesta cambiar el embrague? Me dijeron S/ 1.500 en otro taller."
+      },
+      {
+        "p": 1,
+        "emocion": "seguridad",
+        "estilo": "Seguro, voz grave.",
+        "texto": "Aquí le cobro S/ 1.350 con repuesto y mano de obra. Y sale el jueves a las 4."
+      },
+      {
+        "p": 0,
+        "emocion": "regateo",
+        "estilo": "Regateando, probando.",
+        "texto": "¿Y si le llevo yo el repuesto? Mi primo lo consigue en S/ 600."
+      },
+      {
+        "p": 1,
+        "emocion": "desconfianza",
+        "estilo": "Firme, algo desconfiado.",
+        "texto": "Hmm… si usted trae el repuesto, le cobro solo la mano de obra: S/ 500. Pero sin garantía del repuesto."
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Pensando, suspirando.",
+        "texto": "Eh… bueno, prefiero con garantía. ¿Me deja la mano de obra en S/ 450 y lo pido con usted?"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo, cediendo.",
+        "texto": "Jajaja, usted no se rinde. Está bien: S/ 1.300 todo incluido. Y le lavo el carro."
+      }
+    ],
+    "que_prueba": "Muchas cifras con puntos de miles (1.500, 1.350, 1.300); dos hombres de edades distintas; risa."
+  },
+  {
+    "id": "a023",
+    "idioma": "es",
+    "categoria": "queja",
+    "genero_texto": "hotel",
+    "titulo": "Música a las once",
+    "personajes": [
+      {
+        "nombre": "Jorge",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz media y pausada, educado pero terco.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Gabriela",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 27 años, voz suave y rápida, algo nerviosa cuando discute.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "molestia controlada",
+        "estilo": "Molesto pero controlado, pausado.",
+        "texto": "Buenas noches. Disculpe, estoy en la habitación 304. Hay música a todo volumen desde las 11."
+      },
+      {
+        "p": 1,
+        "emocion": "pena",
+        "estilo": "Amable, apenada.",
+        "texto": "Lo lamento mucho, señor. Es una fiesta en el salón de abajo, termina a las 12:30."
+      },
+      {
+        "p": 0,
+        "emocion": "irritación",
+        "estilo": "Irritado, subiendo un poco.",
+        "texto": "¿Hasta las 12:30? ¡Mi vuelo sale a las 6 de la mañana! No me avisaron nada al hacer la reserva."
+      },
+      {
+        "p": 1,
+        "emocion": "preocupación",
+        "estilo": "Preocupada, proponiendo.",
+        "texto": "Tiene razón, debieron avisarle. ¿Le cambio a una habitación del cuarto piso, al fondo?"
+      },
+      {
+        "p": 0,
+        "emocion": "ablandarse",
+        "estilo": "Suspirando, ablandándose.",
+        "texto": "Ay… ¿y no hay costo extra? Ya pagué S/ 220 la noche."
+      },
+      {
+        "p": 1,
+        "emocion": "tranquilidad",
+        "estilo": "Tranquilizadora, cálida.",
+        "texto": "Ninguno. Y mañana le damos el desayuno temprano, sin costo."
+      },
+      {
+        "p": 0,
+        "emocion": "gratitud",
+        "estilo": "Agradecido, aliviado.",
+        "texto": "Gracias, señorita. Eso sí es un buen servicio."
+      }
+    ],
+    "que_prueba": "Número de habitación (304), horas y precio S/ 220; queja que termina en agradecimiento."
+  },
+  {
+    "id": "a024",
+    "idioma": "es",
+    "categoria": "reconciliacion",
+    "genero_texto": "vecinas",
+    "titulo": "La maceta rota",
+    "personajes": [
+      {
+        "nombre": "Rosa",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 62 años, voz algo ronca y pausada, tono de abuela que no se deja.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Carmen",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 68 años, voz grave y lenta, cariñosa pero terca.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "arrepentimiento",
+        "estilo": "Arrepentida, voz baja.",
+        "texto": "Carmen, vengo a pedirte disculpas por la maceta. Se me cayó de la ventana, y no te lo dije."
+      },
+      {
+        "p": 1,
+        "emocion": "dignidad herida",
+        "estilo": "Digna, algo dolida.",
+        "texto": "Rosa, pensé que había sido el gato del tercer piso. Estuve días enojada con él."
+      },
+      {
+        "p": 0,
+        "emocion": "risa nerviosa",
+        "estilo": "Con risa nerviosa.",
+        "texto": "Ja, ja, ay, pobre gato. Te traje otra maceta, con un geranio nuevo. Me costó S/ 18."
+      },
+      {
+        "p": 1,
+        "emocion": "emoción",
+        "estilo": "Conmovida, cálida.",
+        "texto": "Qué detalle… no tenías por qué. Pero te lo agradezco. Pasa, que ya preparé el té."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Feliz, aliviada.",
+        "texto": "¡Gracias! Y de ahora en adelante, las macetas solo en el suelo."
+      },
+      {
+        "p": 1,
+        "emocion": "broma",
+        "estilo": "Bromeando, riendo.",
+        "texto": "Hasta el suelo se te caen, mujer. Jajaja."
+      }
+    ],
+    "que_prueba": "Dos mujeres mayores; risa «ja, ja» y «jajaja»; calidez; precio S/ 18."
+  },
+  {
+    "id": "a025",
+    "idioma": "es",
+    "categoria": "discusion",
+    "genero_texto": "drama de pareja",
+    "titulo": "Playa o sierra",
+    "personajes": [
+      {
+        "nombre": "Mariela",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 42 años, voz media y segura, tono de oficina, se impacienta con facilidad.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Jorge",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz media y pausada, educado pero terco.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasta, rápida, orgullosa de su plan.",
+        "texto": "Ya reservé el hotel en Paracas: tres noches, del 12 al 15 de enero, S/ 980 en total."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa y molestia",
+        "estilo": "Sorprendido, algo molesto, pausado.",
+        "texto": "¿Reservaste sin preguntarme? Mariela, yo quería ir a Oxapampa, a la sierra, con los chicos."
+      },
+      {
+        "p": 0,
+        "emocion": "frustración",
+        "estilo": "Frustrada, subiendo el tono.",
+        "texto": "¡Llevas dos años diciendo lo mismo! Yo quiero mar, sol, descansar… ¿es mucho pedir?"
+      },
+      {
+        "p": 1,
+        "emocion": "calma",
+        "estilo": "Suspira y baja el tono, razonable.",
+        "texto": "No, no es mucho. Es que en enero las playas están llenas… y el sol quema."
+      },
+      {
+        "p": 0,
+        "emocion": "decisión",
+        "estilo": "Decidida, práctica.",
+        "texto": "Entonces vamos en febrero. Cambio la fecha, y tú eliges el lugar del fin de semana largo."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa agradable",
+        "estilo": "Sorprendido, sonriendo en la voz.",
+        "texto": "¿En serio? Eh… bueno. Oxapampa en marzo, entonces."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre y bromista.",
+        "texto": "¡Trato hecho! Pero tú manejas las ocho horas."
+      }
+    ],
+    "que_prueba": "Fechas (12 al 15 de enero), precio S/ 980; frustración que pasa a acuerdo; ¿? y puntos suspensivos."
+  },
+  {
+    "id": "a026",
+    "idioma": "es",
+    "categoria": "enojo",
+    "genero_texto": "drama en la calle",
+    "titulo": "El taxista y la tarifa",
+    "personajes": [
+      {
+        "nombre": "Elena",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 60 años, voz tranquila y elegante, habla despacio y con ironía.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Walter",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 52 años, voz grave y cansada, directo.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "indignación elegante",
+        "estilo": "Indignada pero con voz educada y firme.",
+        "texto": "Señor, le dije claramente: Avenida Arequipa, cuadra doce. ¡Esto es Miraflores otra vez!"
+      },
+      {
+        "p": 1,
+        "emocion": "defensiva",
+        "estilo": "A la defensiva, excusándose.",
+        "texto": "Señora, hay tráfico, tuve que dar la vuelta por otro lado."
+      },
+      {
+        "p": 0,
+        "emocion": "enojo",
+        "estilo": "Enojada, remarcando la cifra.",
+        "texto": "¡Me está cobrando S/ 38 por un trayecto de S/ 20! Y el taxímetro ni siquiera estaba prendido."
+      },
+      {
+        "p": 1,
+        "emocion": "incomodidad",
+        "estilo": "Incómodo, dubitativo.",
+        "texto": "Bueno… ehh… le cobro S/ 25, y quedamos en paz."
+      },
+      {
+        "p": 0,
+        "emocion": "frialdad",
+        "estilo": "Fría, cortante, sin gritar.",
+        "texto": "Veinte soles. Es lo que acordamos, y ni un céntimo más."
+      },
+      {
+        "p": 1,
+        "emocion": "resignación",
+        "estilo": "Resignado, entre dientes.",
+        "texto": "Está bien, veinte. Que le vaya bien… señora."
+      }
+    ],
+    "que_prueba": "Contraste de enojo educado vs. a la defensiva; dinero (S/ 38, 25, 20); nombre de calle."
+  },
+  {
+    "id": "a027",
+    "idioma": "es",
+    "categoria": "sarcasmo",
+    "genero_texto": "comedia familiar",
+    "titulo": "Arroz o carbón",
+    "personajes": [
+      {
+        "nombre": "Rosa",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 62 años, voz algo ronca y pausada, tono de abuela que no se deja.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Luis",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz amable y algo nerviosa, habla con rapidez.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "sarcasmo dulce",
+        "estilo": "Dulce e irónica, con voz de madre.",
+        "texto": "Qué rico huele, hijo. ¿Es arroz o carbón? Es para saber con qué lo acompaño."
+      },
+      {
+        "p": 1,
+        "emocion": "vergüenza",
+        "estilo": "Avergonzado, justificándose.",
+        "texto": "Mamá, se me pasó la hora… solo se quemó el fondo. Lo de arriba está bien."
+      },
+      {
+        "p": 0,
+        "emocion": "ironía cariñosa",
+        "estilo": "Irónica y cariñosa.",
+        "texto": "Ah, qué bien, qué optimista. El fondo quemado es el secreto de familia, supongo."
+      },
+      {
+        "p": 1,
+        "emocion": "risa nerviosa",
+        "estilo": "Riendo nervioso.",
+        "texto": "Ja, ja… no te burles. Es mi segunda vez cocinando solo."
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Tierna, práctica.",
+        "texto": "Está bien, está bien. Pidamos pollo a la brasa, que son solo S/ 52 el pollo entero, y mañana practicamos juntos."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Contento, agradecido.",
+        "texto": "¡Gracias, mamá! Yo pago la gaseosa."
+      }
+    ],
+    "que_prueba": "Madre mayor e hijo adulto; ironía suave; risa «ja, ja»; precio S/ 52."
+  },
+  {
+    "id": "a028",
+    "idioma": "es",
+    "categoria": "negociacion",
+    "genero_texto": "alquiler",
+    "titulo": "El cuarto en alquiler",
+    "personajes": [
+      {
+        "nombre": "Gabriela",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 27 años, voz suave y rápida, algo nerviosa cuando discute.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Sandra",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz cansada y paciente, tono práctico.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "amabilidad nerviosa",
+        "estilo": "Amable, algo nerviosa.",
+        "texto": "Señora Sandra, el cuarto me gusta mucho. Pero S/ 700 al mes me queda un poco alto."
+      },
+      {
+        "p": 1,
+        "emocion": "practicidad",
+        "estilo": "Práctica, calmada.",
+        "texto": "Incluye agua, luz e internet, hija. Es un buen precio."
+      },
+      {
+        "p": 0,
+        "emocion": "propuesta",
+        "estilo": "Proponiendo con cuidado.",
+        "texto": "Lo sé, y se lo agradezco. ¿Podría ser S/ 620 si pago los seis meses por adelantado?"
+      },
+      {
+        "p": 1,
+        "emocion": "cálculo",
+        "estilo": "Pensando en voz alta.",
+        "texto": "¿Seis meses adelantados? Eso son S/ 3.720… hmm. Me conviene."
+      },
+      {
+        "p": 1,
+        "emocion": "decisión",
+        "estilo": "Decidida, clara.",
+        "texto": "Te lo dejo en S/ 650, adelantados, y firmamos el contrato el lunes 7."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría y alivio",
+        "estilo": "Alegre, aliviada.",
+        "texto": "¡Perfecto! Gracias, señora Sandra. Lunes 7, a las 10 de la mañana, ahí estaré."
+      }
+    ],
+    "que_prueba": "Dos mujeres; cálculo en voz alta (S/ 3.720); mismo personaje con dos turnos seguidos; fecha y hora."
+  },
+  {
+    "id": "a029",
+    "idioma": "es",
+    "categoria": "queja",
+    "genero_texto": "lavandería",
+    "titulo": "La camisa rosada",
+    "personajes": [
+      {
+        "nombre": "Sandra",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz cansada y paciente, tono práctico.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Fabrizio",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 21 años, voz juvenil y rápida, algo impulsivo.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "alteración",
+        "estilo": "Alterada, rápida.",
+        "texto": "Joven, mi camisa blanca salió rosada. ¡Rosada! Y es para la fiesta del domingo."
+      },
+      {
+        "p": 1,
+        "emocion": "nerviosismo",
+        "estilo": "Nervioso, buscando una explicación.",
+        "texto": "Señora, déjeme ver… eh… tal vez se coló un polo rojo en la misma carga."
+      },
+      {
+        "p": 0,
+        "emocion": "enojo",
+        "estilo": "Enojada, remarcando.",
+        "texto": "¡Tal vez! Eso no debió pasar. Son S/ 120 de camisa nueva."
+      },
+      {
+        "p": 1,
+        "emocion": "sinceridad apenada",
+        "estilo": "Apenado, sincero.",
+        "texto": "Tiene razón, es nuestra culpa. Le reembolsamos los S/ 120 y no le cobramos el lavado."
+      },
+      {
+        "p": 0,
+        "emocion": "enfriamiento",
+        "estilo": "Se enfría, suspira.",
+        "texto": "Ay, gracias… pero necesito una camisa para el domingo, ¿qué hago?"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad animada",
+        "estilo": "Animado, proponiendo.",
+        "texto": "Hay una tienda de ropa aquí al lado, cierra a las 8. Si quiere, mi hermana la acompaña y le hacen descuento."
+      },
+      {
+        "p": 0,
+        "emocion": "gratitud",
+        "estilo": "Sorprendida, agradecida.",
+        "texto": "Mira qué amable. Gracias, joven, eso ayuda mucho."
+      }
+    ],
+    "que_prueba": "Queja con tono elevado que baja a gratitud; frase con ¡! repetido; S/ 120 y hora 8."
+  },
+  {
+    "id": "a030",
+    "idioma": "es",
+    "categoria": "reconciliacion",
+    "genero_texto": "oficina",
+    "titulo": "Interrumpir tres veces",
+    "personajes": [
+      {
+        "nombre": "Andrés",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 37 años, voz serena y cortés, profesional.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Mariela",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 42 años, voz media y segura, tono de oficina, se impacienta con facilidad.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "incomodidad formal",
+        "estilo": "Formal, algo incómodo.",
+        "texto": "Mariela, ¿podemos hablar un minuto? Sobre lo de la reunión del martes."
+      },
+      {
+        "p": 1,
+        "emocion": "reserva",
+        "estilo": "Reservada, seca.",
+        "texto": "Sí, claro. Dime."
+      },
+      {
+        "p": 0,
+        "emocion": "honestidad",
+        "estilo": "Honesto, pausado.",
+        "texto": "Te interrumpí tres veces y minimicé tu propuesta. Lo he pensado… no estuvo bien."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa suave",
+        "estilo": "Sorprendida, suavizándose.",
+        "texto": "No esperaba esto. Gracias por decirlo. Yo también fui seca contigo."
+      },
+      {
+        "p": 0,
+        "emocion": "sonrisa",
+        "estilo": "Sonriente, entusiasta.",
+        "texto": "Tu propuesta de reducir costos en 15 % era buena. La vamos a presentar juntos."
+      },
+      {
+        "p": 1,
+        "emocion": "ánimo",
+        "estilo": "Animada, práctica.",
+        "texto": "¡Perfecto! El jueves a las 10:00. Repasamos hoy a las 4."
+      }
+    ],
+    "que_prueba": "Disculpa profesional; porcentaje 15 %; horas 10:00 y 4; de reserva a ánimo."
+  },
+  {
+    "id": "a031",
+    "idioma": "es",
+    "categoria": "discusion",
+    "genero_texto": "comedia de estudiantes",
+    "titulo": "La exposición de las 8:30",
+    "personajes": [
+      {
+        "nombre": "Gabriela",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 27 años, voz suave y rápida, algo nerviosa cuando discute.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 26 años, voz clara y ligera, bromista.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 22 años, voz clara y animada, muy expresiva, a veces sarcástica.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "preocupación",
+        "estilo": "Preocupada, rápida, algo ansiosa.",
+        "texto": "Chicos, la exposición es mañana a las 8:30 y todavía no tenemos las diapositivas."
+      },
+      {
+        "p": 1,
+        "emocion": "relajación",
+        "estilo": "Relajado, confiado, medio bromista.",
+        "texto": "Tranquila, Gabi, en dos horas lo armamos todo. Yo ya hice mi parte."
+      },
+      {
+        "p": 2,
+        "emocion": "irritación",
+        "estilo": "Irritada, sarcástica, enfatizando.",
+        "texto": "¿Tu parte? Renzo, enviaste tres líneas y una foto borrosa. ¡Eso no es una parte!"
+      },
+      {
+        "p": 1,
+        "emocion": "ofensa",
+        "estilo": "Ofendido, subiendo la voz.",
+        "texto": "¡Oye! Esa foto me costó una hora buscarla. Además, ¿tú qué has hecho?"
+      },
+      {
+        "p": 2,
+        "emocion": "orgullo indignado",
+        "estilo": "Indignada pero orgullosa, rápida.",
+        "texto": "Diez páginas de resumen. ¡Diez! Las tengo aquí, mira."
+      },
+      {
+        "p": 0,
+        "emocion": "autoridad",
+        "estilo": "Firme, cortando la discusión, clara.",
+        "texto": "Basta los dos. Camila pasa el resumen a láminas, Renzo busca imágenes buenas, y yo ensayo. A las 11 de la noche cerramos."
+      },
+      {
+        "p": 1,
+        "emocion": "arrepentimiento",
+        "estilo": "Arrepentido, bromeando al final.",
+        "texto": "Ok, jefa. Y si nos va mal, la culpa es de la foto borrosa, jajaja."
+      }
+    ],
+    "que_prueba": "Tres voces en un mismo diálogo; interrupciones y mediación; hora 8:30 y 11 de la noche; risa «jajaja»."
+  },
+  {
+    "id": "a032",
+    "idioma": "es",
+    "categoria": "enojo",
+    "genero_texto": "drama de pareja",
+    "titulo": "Tres horas de retraso",
+    "personajes": [
+      {
+        "nombre": "Gabriela",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 27 años, voz suave y rápida, algo nerviosa cuando discute.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Luis",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz amable y algo nerviosa, habla con rapidez.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "enojo reprimido",
+        "estilo": "Voz tensa, controlándose.",
+        "texto": "Son las 4:50 de la tarde, Luis. Quedamos a las 2:00. ¡Casi tres horas!"
+      },
+      {
+        "p": 1,
+        "emocion": "excusas",
+        "estilo": "Excusándose, rápido y nervioso.",
+        "texto": "El tráfico estaba terrible, y el camión no llegaba… tú sabes cómo es."
+      },
+      {
+        "p": 0,
+        "emocion": "explosión",
+        "estilo": "Explota, gritando.",
+        "texto": "¡Siempre hay una excusa! ¡Yo cargando cajas sola, con el casero mirando, con el sol…!"
+      },
+      {
+        "p": 1,
+        "emocion": "honestidad",
+        "estilo": "Calmado, honesto, pausado.",
+        "texto": "Tienes razón. Me dormí, Gabi. Me desvelé terminando el trabajo y no escuché la alarma."
+      },
+      {
+        "p": 0,
+        "emocion": "cansancio",
+        "estilo": "Se enfría, cansada, suspirando.",
+        "texto": "Ay… al menos dilo desde el principio. Odio las excusas más que el retraso."
+      },
+      {
+        "p": 1,
+        "emocion": "ánimo",
+        "estilo": "Animado, queriendo reparar.",
+        "texto": "Hoy cargo yo los muebles pesados. Tú solo me dices dónde va cada cosa."
+      }
+    ],
+    "que_prueba": "Explosión de enojo con frase que se corta (…!); luego cansancio; horas 2:00 y 4:50."
+  },
+  {
+    "id": "a033",
+    "idioma": "es",
+    "categoria": "sarcasmo",
+    "genero_texto": "comedia de oficina",
+    "titulo": "La reunión eterna",
+    "personajes": [
+      {
+        "nombre": "Gabriela",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 27 años, voz suave y rápida, algo nerviosa cuando discute.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Walter",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 52 años, voz grave y cansada, directo.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Paola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz firme y clara, profesional y directa.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "susurro irónico",
+        "estilo": "Susurrando, irónica, divertida.",
+        "texto": "Qué emocionante la reunión, ¿no? Llevamos dos horas y todavía no llegamos al punto uno."
+      },
+      {
+        "p": 1,
+        "emocion": "susurro divertido",
+        "estilo": "Susurrando, aguantando la risa.",
+        "texto": "Fantástico. A este paso salimos para el almuerzo… de mañana."
+      },
+      {
+        "p": 2,
+        "emocion": "seriedad",
+        "estilo": "Voz normal, seria y clara.",
+        "texto": "Perdón, ¿ustedes dos tienen algo que compartir con el grupo?"
+      },
+      {
+        "p": 0,
+        "emocion": "sobresalto",
+        "estilo": "Sobresaltada, tartamudeando.",
+        "texto": "¡No, no! Eh… solo comentábamos lo… interesante del tema."
+      },
+      {
+        "p": 2,
+        "emocion": "seriedad con humor",
+        "estilo": "Seria al inicio, luego guiñando con humor.",
+        "texto": "Qué bueno. Entonces ¿quieren presentar el punto tres? Tienen cinco minutos. Son las 11:20."
+      },
+      {
+        "p": 1,
+        "emocion": "resignación",
+        "estilo": "Resignado, bromeando.",
+        "texto": "Ay, mi lengua… Sí, claro. Con mucho gusto."
+      }
+    ],
+    "que_prueba": "Susurros vs. voz normal; tres voces; cambio brusco de sarcasmo a vergüenza; hora 11:20."
+  },
+  {
+    "id": "a034",
+    "idioma": "es",
+    "categoria": "negociacion",
+    "genero_texto": "familia",
+    "titulo": "El regalo de mamá",
+    "personajes": [
+      {
+        "nombre": "Lucía",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 35 años, voz cálida pero firme, habla rápido cuando se enoja.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Marco",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Diego",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 23 años, voz relajada y juvenil, algo despreocupado.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "organización",
+        "estilo": "Organizada, clara.",
+        "texto": "El regalo de mamá cuesta S/ 360. Si dividimos entre tres, son S/ 120 cada uno."
+      },
+      {
+        "p": 2,
+        "emocion": "apuro",
+        "estilo": "Apenado, hablando bajo.",
+        "texto": "Eh… yo estoy sin plata este mes. ¿Puedo poner S/ 60 ahora y completar el 20?"
+      },
+      {
+        "p": 1,
+        "emocion": "fastidio leve",
+        "estilo": "Algo molesto, resignado.",
+        "texto": "Siempre pides lo mismo, Diego. Pero bueno… yo pongo S/ 150 y tú pones 90. ¿Te parece?"
+      },
+      {
+        "p": 0,
+        "emocion": "justicia",
+        "estilo": "Calculando, justa.",
+        "texto": "Entonces yo pongo 120, Marco 150 y Diego 90. Suma 360. ¿Todos de acuerdo?"
+      },
+      {
+        "p": 2,
+        "emocion": "alivio emocionado",
+        "estilo": "Aliviado, conmovido.",
+        "texto": "¡Sí! Gracias, hermano. Les devuelvo la diferencia en enero, lo juro."
+      },
+      {
+        "p": 1,
+        "emocion": "broma",
+        "estilo": "Bromeando, riendo.",
+        "texto": "Con intereses, jajaja."
+      },
+      {
+        "p": 0,
+        "emocion": "calidez",
+        "estilo": "Cálida, cerrando el trato.",
+        "texto": "Perfecto. Yo lo compro mañana y lo envuelvo."
+      }
+    ],
+    "que_prueba": "Tres hermanos repartiendo dinero (360, 120, 150, 90); suma dicha en voz alta; risa «jajaja»."
+  },
+  {
+    "id": "a035",
+    "idioma": "es",
+    "categoria": "queja",
+    "genero_texto": "gimnasio",
+    "titulo": "Cobro doble",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 22 años, voz clara y animada, muy expresiva, a veces sarcástica.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Andrés",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 37 años, voz serena y cortés, profesional.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cortesía firme",
+        "estilo": "Cortés pero firme.",
+        "texto": "Hola, me cobraron dos veces la mensualidad de noviembre: S/ 90 el día 3 y otros S/ 90 el día 5."
+      },
+      {
+        "p": 1,
+        "emocion": "concentración",
+        "estilo": "Revisando, pausado.",
+        "texto": "Un momento… déjeme ver en el sistema. Ah, sí, aquí aparece duplicado. Qué extraño."
+      },
+      {
+        "p": 0,
+        "emocion": "impaciencia",
+        "estilo": "Impaciente, seca.",
+        "texto": "No es extraño, es un error de ustedes. Quiero el reembolso hoy, por favor."
+      },
+      {
+        "p": 1,
+        "emocion": "apuro",
+        "estilo": "Apurado, incómodo.",
+        "texto": "Hoy no es posible… el reembolso demora de tres a cinco días hábiles."
+      },
+      {
+        "p": 0,
+        "emocion": "molestia irónica",
+        "estilo": "Molesta, con ironía.",
+        "texto": "¿Cinco días? ¡Ustedes tardaron cinco segundos en cobrarme!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa apenada",
+        "estilo": "Riendo apenado.",
+        "texto": "Ja, ja… tiene razón, qué buen punto. Déjeme hablar con mi jefa. Dos minutos."
+      },
+      {
+        "p": 0,
+        "emocion": "relajación",
+        "estilo": "Más relajada.",
+        "texto": "Está bien. Aquí espero."
+      }
+    ],
+    "que_prueba": "Fechas (día 3 y 5), plazos 3 a 5 días; ironía en la queja; risa «ja, ja»."
+  },
+  {
+    "id": "a036",
+    "idioma": "es",
+    "categoria": "reconciliacion",
+    "genero_texto": "amigos",
+    "titulo": "El otro Fabrizio",
+    "personajes": [
+      {
+        "nombre": "Milagros",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz aguda y juguetona, se ríe seguido.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Fabrizio",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 21 años, voz juvenil y rápida, algo impulsivo.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Diego",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 23 años, voz relajada y juvenil, algo despreocupado.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "seriedad dolida",
+        "estilo": "Seria, dolida, clara.",
+        "texto": "Chicos, necesito aclarar algo: alguien dijo que yo hablé mal de Fabri. Y no es verdad."
+      },
+      {
+        "p": 1,
+        "emocion": "incomodidad",
+        "estilo": "Incómodo, sorprendido.",
+        "texto": "Eh… yo lo creí, Mili. Me lo contó Diego, y me enojé."
+      },
+      {
+        "p": 2,
+        "emocion": "vergüenza",
+        "estilo": "Apenado, con risa al final.",
+        "texto": "Ay… yo malentendí el audio. Pensé que hablabas de él, y era de otro Fabrizio del trabajo, jajaja."
+      },
+      {
+        "p": 0,
+        "emocion": "incredulidad y risa",
+        "estilo": "Incrédula, luego riendo.",
+        "texto": "¿¡Otro Fabrizio!? ¡Increíble! Dos semanas ignorándome por eso."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviado, riendo.",
+        "texto": "Perdón, Mili. Soy un tonto. Te invito un helado, de S/ 6, el que quieras."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, bromista.",
+        "texto": "Dos helados. Y tú, Diego, pagas el otro."
+      }
+    ],
+    "que_prueba": "Tres voces jóvenes; del malentendido a la risa; ¿¡...!? y «jajaja»; precio S/ 6."
+  },
+  {
+    "id": "a037",
+    "idioma": "es",
+    "categoria": "discusion",
+    "genero_texto": "drama familiar",
+    "titulo": "Quién recoge a los niños",
+    "personajes": [
+      {
+        "nombre": "Sandra",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz cansada y paciente, tono práctico.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Walter",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 52 años, voz grave y cansada, directo.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cansancio molesto",
+        "estilo": "Cansada y molesta, hablando bajo.",
+        "texto": "Walter, hoy te tocaba recoger a los niños a las 3:15. La profesora me llamó."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, confundido.",
+        "texto": "¿Hoy? Pensé que era jueves… ay, no. Se me pasó por completo."
+      },
+      {
+        "p": 0,
+        "emocion": "enfado",
+        "estilo": "Enfadada, enumerando con dureza.",
+        "texto": "Se te pasa todo últimamente. Las citas, las compras, el recibo del colegio de S/ 350…"
+      },
+      {
+        "p": 1,
+        "emocion": "defensiva",
+        "estilo": "Defensivo, subiendo la voz.",
+        "texto": "¡No exageres! He tenido semanas pesadas, ¿sabes? El jefe me tiene con tres reportes a la vez."
+      },
+      {
+        "p": 0,
+        "emocion": "dolor tranquilo",
+        "estilo": "Calmada, algo dolida.",
+        "texto": "Ya lo sé. Por eso te pido que pongas una alarma, nada más."
+      },
+      {
+        "p": 1,
+        "emocion": "arrepentimiento",
+        "estilo": "Suavizándose, sincero.",
+        "texto": "…Tienes razón. Voy ahora mismo. Pongo alarma a las 3:00, todos los días."
+      }
+    ],
+    "que_prueba": "Discusión de pareja que se enfría; pausa inicial «…»; cifras (3:15, S/ 350, tres reportes)."
+  },
+  {
+    "id": "a038",
+    "idioma": "es",
+    "categoria": "enojo",
+    "genero_texto": "drama de vecinos",
+    "titulo": "El perro de las cinco",
+    "personajes": [
+      {
+        "nombre": "Carmen",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 68 años, voz grave y lenta, cariñosa pero terca.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Marco",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "molestia",
+        "estilo": "Molesta, voz grave y lenta.",
+        "texto": "Joven Marco, su perro empezó a ladrar a las cinco de la mañana. ¡A las cinco!"
+      },
+      {
+        "p": 1,
+        "emocion": "somnolencia apenada",
+        "estilo": "Somnoliento, apenado.",
+        "texto": "Doña Carmen, perdone… Se asusta con los camiones de la basura."
+      },
+      {
+        "p": 0,
+        "emocion": "alteración",
+        "estilo": "Alterada, remarcando.",
+        "texto": "Yo tengo casi setenta años, y mi presión no está para sustos. ¡Haga algo, por favor!"
+      },
+      {
+        "p": 1,
+        "emocion": "preocupación",
+        "estilo": "Preocupado, más atento.",
+        "texto": "¿Su presión? Ay, qué pena… ¿Está bien? ¿Quiere que le traiga agua?"
+      },
+      {
+        "p": 0,
+        "emocion": "vergüenza suave",
+        "estilo": "Se ablanda, algo avergonzada.",
+        "texto": "No, no, estoy bien. Solo… cansada de dormir mal."
+      },
+      {
+        "p": 1,
+        "emocion": "firmeza amable",
+        "estilo": "Sincero y firme, amable.",
+        "texto": "Le prometo que desde mañana lo entrenamos y lo ponemos a dormir adentro. Si vuelve a pasar, toque mi puerta."
+      }
+    ],
+    "que_prueba": "Mujer mayor con enojo que se ablanda; preguntas encadenadas; hora de madrugada."
+  },
+  {
+    "id": "a039",
+    "idioma": "en",
+    "categoria": "sarcasmo",
+    "genero_texto": "office comedy",
+    "titulo": "Monday crackers",
+    "personajes": [
+      {
+        "nombre": "Paul",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man around 38, clear and measured voice, quietly sarcastic.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Megan",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman around 41, steady, polished voice, dry sense of humor.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "sarcasm",
+        "estilo": "Dry sarcasm, flat tone.",
+        "texto": "Oh, great, another Monday morning meeting at 8:00. My favorite thing in the entire world."
+      },
+      {
+        "p": 1,
+        "emocion": "dry humor",
+        "estilo": "Dry, deadpan.",
+        "texto": "Yes, and they promised donuts. Which turned out to be one sad bag of crackers."
+      },
+      {
+        "p": 0,
+        "emocion": "mock excitement",
+        "estilo": "Fake excitement, exaggerated.",
+        "texto": "Crackers! They're really spoiling us. Next week, maybe a glass of water."
+      },
+      {
+        "p": 1,
+        "emocion": "laughter",
+        "estilo": "Laughing, then whispering.",
+        "texto": "Ha! Don't give them ideas. Okay, okay, be nice, the boss is walking in."
+      },
+      {
+        "p": 0,
+        "emocion": "fake cheer",
+        "estilo": "Suddenly cheerful and fake, loud.",
+        "texto": "Good morning, Mr. Hayes! What a wonderful, wonderful agenda."
+      },
+      {
+        "p": 1,
+        "emocion": "stifled laughter",
+        "estilo": "Stifling laughter.",
+        "texto": "Oh, you're terrible…"
+      }
+    ],
+    "que_prueba": "Deadpan sarcasm and exaggerated fake cheer; whisper vs. loud; time 8:00."
+  },
+  {
+    "id": "a040",
+    "idioma": "es",
+    "categoria": "negociacion",
+    "genero_texto": "bodega",
+    "titulo": "Cuarenta cajas de gaseosa",
+    "personajes": [
+      {
+        "nombre": "Elena",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 60 años, voz tranquila y elegante, habla despacio y con ironía.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Walter",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 52 años, voz grave y cansada, directo.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, pausada.",
+        "texto": "Buenas tardes. Necesito cuarenta cajas de gaseosa para una reunión de familia el 20 de diciembre. ¿Cuánto me hace?"
+      },
+      {
+        "p": 1,
+        "emocion": "calidez",
+        "estilo": "Cálido, comercial.",
+        "texto": "Cada caja a S/ 18. Por cuarenta, son S/ 720."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, regateando.",
+        "texto": "¡Setecientos veinte! Por cantidad debería haber descuento. ¿Y a S/ 15?"
+      },
+      {
+        "p": 1,
+        "emocion": "duda",
+        "estilo": "Dudando, rascándose la cabeza.",
+        "texto": "S/ 15 no puedo, señora, pierdo. Le doy a S/ 16,50 y se la llevo hasta su casa."
+      },
+      {
+        "p": 0,
+        "emocion": "cálculo",
+        "estilo": "Calculando, decidida.",
+        "texto": "Cuarenta por 16,50… son S/ 660. Hecho, pero llega antes de las 9 de la mañana."
+      },
+      {
+        "p": 1,
+        "emocion": "conformidad",
+        "estilo": "Conforme, amable.",
+        "texto": "A las 8:30 estará en su puerta. Gracias por su compra."
+      }
+    ],
+    "que_prueba": "Multiplicación en voz alta (40 x 16,50 = 660); fecha 20 de diciembre; horas."
+  },
+  {
+    "id": "a041",
+    "idioma": "en",
+    "categoria": "queja",
+    "genero_texto": "restaurant",
+    "titulo": "Cold soup and no salmon",
+    "personajes": [
+      {
+        "nombre": "Megan",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman around 41, steady, polished voice, dry sense of humor.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Jake",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Young man around 22, relaxed and youthful voice, a little cheeky.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "polite annoyance",
+        "estilo": "Polite but annoyed, clear.",
+        "texto": "Excuse me, we ordered the grilled salmon forty-five minutes ago. Is it coming?"
+      },
+      {
+        "p": 1,
+        "emocion": "nervous",
+        "estilo": "Nervous, apologetic, fast.",
+        "texto": "I'm so sorry, ma'am. The kitchen's backed up tonight, let me check right now."
+      },
+      {
+        "p": 0,
+        "emocion": "firm",
+        "estilo": "Firmer, dry.",
+        "texto": "It's 8:15. We were told fifteen minutes. And my husband's soup arrived cold."
+      },
+      {
+        "p": 1,
+        "emocion": "earnest",
+        "estilo": "Earnest, quick.",
+        "texto": "That's on us. I'll bring a fresh soup and take twenty percent off the bill."
+      },
+      {
+        "p": 0,
+        "emocion": "tired calm",
+        "estilo": "Tired, calming down.",
+        "texto": "Twenty percent… fine. Just please hurry. We have a babysitter until nine."
+      },
+      {
+        "p": 1,
+        "emocion": "relief",
+        "estilo": "Relieved, brisk.",
+        "texto": "Absolutely. The salmon will be at your table in five minutes. Thank you for your patience."
+      }
+    ],
+    "que_prueba": "Customer complaint with times and percentages (8:15, 45 minutes, twenty percent)."
+  },
+  {
+    "id": "a042",
+    "idioma": "es",
+    "categoria": "reconciliacion",
+    "genero_texto": "madre e hija",
+    "titulo": "El pan que te gusta",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 22 años, voz clara y animada, muy expresiva, a veces sarcástica.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Sandra",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz cansada y paciente, tono práctico.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "nerviosismo suave",
+        "estilo": "Suave, nerviosa.",
+        "texto": "Mamá… ¿puedo pasar? Traje el pan que te gusta."
+      },
+      {
+        "p": 1,
+        "emocion": "emoción",
+        "estilo": "Sorprendida, emocionada.",
+        "texto": "¡Hija! Pasa, pasa. Pensé que seguías molesta conmigo."
+      },
+      {
+        "p": 0,
+        "emocion": "sinceridad",
+        "estilo": "Sincera, despacio.",
+        "texto": "Lo estaba. Pero extraño tus llamadas a las 8 de la noche, aunque me quejara."
+      },
+      {
+        "p": 1,
+        "emocion": "risa y llanto",
+        "estilo": "Riendo y a punto de llorar.",
+        "texto": "Ay, mi niña. Yo también me pasé: quería controlarlo todo. Perdóname."
+      },
+      {
+        "p": 0,
+        "emocion": "voz quebrada",
+        "estilo": "Voz quebrada, cariñosa.",
+        "texto": "Te quiero, mamá. Y gracias por dejarme intentar sola."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, secándose las lágrimas.",
+        "texto": "Siéntate, que ya está el almuerzo. Hoy hay lentejas, tus favoritas."
+      }
+    ],
+    "que_prueba": "Voz quebrada y risa con llanto; madre e hija; hora 8 de la noche."
+  },
+  {
+    "id": "a043",
+    "idioma": "en",
+    "categoria": "discusion",
+    "genero_texto": "domestic comedy",
+    "titulo": "The thermostat",
+    "personajes": [
+      {
+        "nombre": "Emma",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her mid-30s, warm but firm voice, speeds up when annoyed.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Tom",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man around 45, deep calm voice, easygoing and a bit tired.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "annoyed",
+        "estilo": "Annoyed, voice rising, fast.",
+        "texto": "Tom, did you touch the thermostat again? It's sixty-four degrees in here!"
+      },
+      {
+        "p": 1,
+        "emocion": "defensive",
+        "estilo": "Defensive, a little sheepish.",
+        "texto": "Seventy-four was making me sweat! I was cooking, Emma. The oven's been on since 5:30."
+      },
+      {
+        "p": 0,
+        "emocion": "disbelief",
+        "estilo": "Disbelieving, dry.",
+        "texto": "Cooking? You reheated a lasagna. Twice! Honestly…"
+      },
+      {
+        "p": 1,
+        "emocion": "amused",
+        "estilo": "Laughing, caught.",
+        "texto": "Ha, ha. Okay, okay. Fair point. But it was a very big lasagna."
+      },
+      {
+        "p": 0,
+        "emocion": "softening",
+        "estilo": "Softening, warm.",
+        "texto": "Let's just set it at seventy and leave it alone. Deal?"
+      },
+      {
+        "p": 1,
+        "emocion": "relief",
+        "estilo": "Relieved, playful.",
+        "texto": "Deal. Seventy. Hands off. Scout's honor."
+      }
+    ],
+    "que_prueba": "English numbers (64, 74, 70, 5:30); annoyed to playful; laugh «Ha, ha»."
+  },
+  {
+    "id": "a044",
+    "idioma": "en",
+    "categoria": "enojo",
+    "genero_texto": "roommate drama",
+    "titulo": "The labeled pasta",
+    "personajes": [
+      {
+        "nombre": "Grace",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Woman around 26, soft and quick voice, emotional.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Ben",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man around 31, friendly and fast voice, a bit anxious.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "fury",
+        "estilo": "Furious, voice rising, fast.",
+        "texto": "Ben! Where's my pasta? I labeled it. I wrote my name on the lid!"
+      },
+      {
+        "p": 1,
+        "emocion": "sheepish",
+        "estilo": "Sheepish, hesitant.",
+        "texto": "Oh… that was yours? I thought the label said, «Gracie's leftovers, free to take.»"
+      },
+      {
+        "p": 0,
+        "emocion": "shouting",
+        "estilo": "Shouting, spelling it out.",
+        "texto": "It said «Grace's, DO NOT TOUCH»! That was my dinner for tonight!"
+      },
+      {
+        "p": 1,
+        "emocion": "apologetic",
+        "estilo": "Apologetic, quick.",
+        "texto": "I'm sorry, I'm sorry. I'll order you something. Thai? It's twelve fifty, on me."
+      },
+      {
+        "p": 0,
+        "emocion": "calming down",
+        "estilo": "Breathing out, calming down.",
+        "texto": "…Thai is fine. But add spring rolls, and don't ever touch my food again."
+      },
+      {
+        "p": 1,
+        "emocion": "gratitude",
+        "estilo": "Grateful, relieved.",
+        "texto": "Understood. Spring rolls, no touching. Ordering now."
+      }
+    ],
+    "que_prueba": "Anger peaking in a shout then calming; quoted text; price twelve fifty; pause «…»."
+  },
+  {
+    "id": "a045",
+    "idioma": "en",
+    "categoria": "sarcasmo",
+    "genero_texto": "old-couple comedy",
+    "titulo": "The meatloaf",
+    "personajes": [
+      {
+        "nombre": "Frank",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Man around 67, gravelly voice, grumpy but kind, slow speaker.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Linda",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Woman around 64, slightly husky, patient voice, motherly and witty.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "dry sarcasm",
+        "estilo": "Dry, slow, gravelly.",
+        "texto": "Linda, this meatloaf is… wow. It's a meal I will certainly remember for the rest of my life."
+      },
+      {
+        "p": 1,
+        "emocion": "suspicion",
+        "estilo": "Eyebrow raised, suspicious.",
+        "texto": "Frank, was that a compliment, or are you being sarcastic again?"
+      },
+      {
+        "p": 0,
+        "emocion": "false innocence",
+        "estilo": "Pretending to be innocent.",
+        "texto": "Me? Sarcastic? Never. The crust is just… very strong. I think my fork bent."
+      },
+      {
+        "p": 1,
+        "emocion": "mock offense",
+        "estilo": "Laughing, mock offended.",
+        "texto": "Oh, you! I used the recipe your mother gave me!"
+      },
+      {
+        "p": 0,
+        "emocion": "grinning",
+        "estilo": "Grinning, teasing then warm.",
+        "texto": "Which explains a lot, dear. Ha, ha! I'm kidding. It's, okay, it's pretty good."
+      },
+      {
+        "p": 1,
+        "emocion": "warmth",
+        "estilo": "Warm, affectionate.",
+        "texto": "Eat your dinner. Dessert is apple pie, and I didn't bake that one."
+      }
+    ],
+    "que_prueba": "Older couple; teasing sarcasm; false innocence; laughs «Ha, ha!»."
+  },
+  {
+    "id": "a046",
+    "idioma": "en",
+    "categoria": "negociacion",
+    "genero_texto": "garage sale",
+    "titulo": "The oak chair",
+    "personajes": [
+      {
+        "nombre": "Ben",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man around 31, friendly and fast voice, a bit anxious.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Linda",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Woman around 64, slightly husky, patient voice, motherly and witty.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "friendly",
+        "estilo": "Friendly, easy.",
+        "texto": "Hi, how much for the wooden chair? The tag says thirty dollars."
+      },
+      {
+        "p": 1,
+        "emocion": "proud",
+        "estilo": "Warm but firm, proud.",
+        "texto": "That's an antique, young man. Solid oak. Thirty is a bargain."
+      },
+      {
+        "p": 0,
+        "emocion": "testing",
+        "estilo": "Trying his luck, polite.",
+        "texto": "I believe you. But there's a scratch on the leg. Would you take eighteen?"
+      },
+      {
+        "p": 1,
+        "emocion": "amused",
+        "estilo": "Amused, teasing.",
+        "texto": "Eighteen? You're breaking my heart. Twenty-five, and I'll throw in the cushion."
+      },
+      {
+        "p": 0,
+        "emocion": "thinking",
+        "estilo": "Thinking, careful.",
+        "texto": "Twenty-two with the cushion, and I'll carry it to my car myself."
+      },
+      {
+        "p": 1,
+        "emocion": "laughter",
+        "estilo": "Laughing, giving in.",
+        "texto": "Ha! Fine. Twenty-two. You drive a hard bargain."
+      },
+      {
+        "p": 0,
+        "emocion": "pleased",
+        "estilo": "Pleased, polite.",
+        "texto": "Thank you, ma'am. Here, a twenty and two ones."
+      }
+    ],
+    "que_prueba": "Haggling with spoken dollar amounts (30, 18, 25, 22); older woman vs. young man; laugh."
+  },
+  {
+    "id": "a047",
+    "idioma": "en",
+    "categoria": "queja",
+    "genero_texto": "phone support",
+    "titulo": "Three days after the warranty",
+    "personajes": [
+      {
+        "nombre": "Emma",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her mid-30s, warm but firm voice, speeds up when annoyed.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Frank",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Man around 67, gravelly voice, grumpy but kind, slow speaker.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cheerful script",
+        "estilo": "Cheerful, scripted call-center voice.",
+        "texto": "Thank you for calling Home Appliance Support, this is Emma. How can I help?"
+      },
+      {
+        "p": 1,
+        "emocion": "grumpy",
+        "estilo": "Grumpy, sarcastic, slow.",
+        "texto": "Yes, hello. My washing machine broke three days after the warranty ended. Isn't that a coincidence?"
+      },
+      {
+        "p": 0,
+        "emocion": "sympathy",
+        "estilo": "Sympathetic, careful.",
+        "texto": "Oh, I'm sorry to hear that, sir. Let me check… it says the warranty ended on November 28th."
+      },
+      {
+        "p": 1,
+        "emocion": "anger",
+        "estilo": "Angry, voice rising.",
+        "texto": "Today is December 1st! Three days! I paid four hundred and fifty dollars for it."
+      },
+      {
+        "p": 0,
+        "emocion": "kindness",
+        "estilo": "Thoughtful, kind.",
+        "texto": "I understand, sir. I can't promise anything, but I can ask a supervisor for an exception."
+      },
+      {
+        "p": 1,
+        "emocion": "surprise",
+        "estilo": "Surprised, softer.",
+        "texto": "…Well. That would be very kind. Thank you, young lady."
+      },
+      {
+        "p": 0,
+        "emocion": "warmth",
+        "estilo": "Warm, reassuring.",
+        "texto": "Please hold for two minutes. I'll do my best."
+      }
+    ],
+    "que_prueba": "Call-center voice vs. grumpy older man; dates (November 28th, December 1st); $450."
+  },
+  {
+    "id": "a048",
+    "idioma": "en",
+    "categoria": "reconciliacion",
+    "genero_texto": "siblings",
+    "titulo": "The loan",
+    "personajes": [
+      {
+        "nombre": "Paul",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man around 38, clear and measured voice, quietly sarcastic.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Grace",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Woman around 26, soft and quick voice, emotional.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "hesitation",
+        "estilo": "Hesitant, low, slow.",
+        "texto": "Hey, Grace. It's me. I know you didn't want to hear from me, but… can I say something?"
+      },
+      {
+        "p": 1,
+        "emocion": "coldness",
+        "estilo": "Cold, guarded.",
+        "texto": "…Go ahead."
+      },
+      {
+        "p": 0,
+        "emocion": "sincerity",
+        "estilo": "Sincere, careful.",
+        "texto": "I was wrong about the loan. I shouldn't have said you were irresponsible. You paid back every single dollar."
+      },
+      {
+        "p": 1,
+        "emocion": "emotion",
+        "estilo": "Voice cracking, emotional.",
+        "texto": "Thanks. That… that actually means a lot. I said some awful things too."
+      },
+      {
+        "p": 0,
+        "emocion": "soft laughter",
+        "estilo": "Relieved, laughing softly.",
+        "texto": "We're both stubborn. Mom would be rolling her eyes right now."
+      },
+      {
+        "p": 1,
+        "emocion": "laughing through tears",
+        "estilo": "Laughing through tears.",
+        "texto": "Ha, she really would. Come over on Sunday at two? I'm making lasagna."
+      },
+      {
+        "p": 0,
+        "emocion": "happiness",
+        "estilo": "Happy, warm.",
+        "texto": "I'll bring dessert. Two o'clock. See you then."
+      }
+    ],
+    "que_prueba": "Cold to warm; voice cracking; laugh «Ha»; time «two o'clock»."
+  },
+  {
+    "id": "a049",
+    "idioma": "en",
+    "categoria": "discusion",
+    "genero_texto": "family comedy",
+    "titulo": "Are we there yet",
+    "personajes": [
+      {
+        "nombre": "Chloe",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Young woman around 22, bright and expressive voice, quick to react.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Linda",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Woman around 64, slightly husky, patient voice, motherly and witty.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Jake",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Young man around 22, relaxed and youthful voice, a little cheeky.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "impatience",
+        "estilo": "Impatient, whiny, fast.",
+        "texto": "Mom, we've been driving for three hours. Can we please stop at the next gas station?"
+      },
+      {
+        "p": 1,
+        "emocion": "firm calm",
+        "estilo": "Calm and firm, motherly.",
+        "texto": "Honey, the next one is in twelve miles. Your brother wants to get to the lake by 4:30."
+      },
+      {
+        "p": 2,
+        "emocion": "irritation",
+        "estilo": "Annoyed, quick, pointing the blame.",
+        "texto": "Don't blame me! Chloe's the one who spent forty minutes picking snacks at the last stop."
+      },
+      {
+        "p": 0,
+        "emocion": "outrage",
+        "estilo": "Offended, loud.",
+        "texto": "Excuse me?! I picked ONE bag of chips. One!"
+      },
+      {
+        "p": 1,
+        "emocion": "stern",
+        "estilo": "Stern, tired, low voice.",
+        "texto": "Enough, both of you. Another word and nobody gets ice cream."
+      },
+      {
+        "p": 2,
+        "emocion": "sheepish humor",
+        "estilo": "Muttering, then laughing.",
+        "texto": "Fine… Sorry, Chlo. Ha, ha, you do chew really loud, though."
+      }
+    ],
+    "que_prueba": "Three voices in English; ?! combo; emphasised word in capitals (ONE); quick overlap of blame."
+  },
+  {
+    "id": "a050",
+    "idioma": "en",
+    "categoria": "negociacion",
+    "genero_texto": "family",
+    "titulo": "Borrowing the car",
+    "personajes": [
+      {
+        "nombre": "Chloe",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Young woman around 22, bright and expressive voice, quick to react.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Tom",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man around 45, deep calm voice, easygoing and a bit tired.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "hopeful",
+        "estilo": "Hopeful, sweet, a bit fast.",
+        "texto": "Dad, can I borrow the car on Thursday night? Just until ten thirty. Please?"
+      },
+      {
+        "p": 1,
+        "emocion": "suspicion",
+        "estilo": "Suspicious, slow.",
+        "texto": "Where are you going? And who's driving back?"
+      },
+      {
+        "p": 0,
+        "emocion": "quick",
+        "estilo": "Quick, eager.",
+        "texto": "Study group at Ana's house, fifteen minutes away. I'll fill the tank, I promise."
+      },
+      {
+        "p": 1,
+        "emocion": "bargaining",
+        "estilo": "Bargaining, firm, a little amused.",
+        "texto": "Fill the tank AND wash the car on Sunday. And you're home by ten. Not ten thirty."
+      },
+      {
+        "p": 0,
+        "emocion": "mock groan",
+        "estilo": "Groaning, then laughing.",
+        "texto": "Ugh… ten fifteen, and I'll wash it AND vacuum. Deal?"
+      },
+      {
+        "p": 1,
+        "emocion": "giving in",
+        "estilo": "Chuckling, giving in.",
+        "texto": "Ten fifteen. Ha, you're good. Deal."
+      }
+    ],
+    "que_prueba": "Father-daughter bargaining; times in words (ten thirty, ten fifteen); capital AND."
+  }
+]

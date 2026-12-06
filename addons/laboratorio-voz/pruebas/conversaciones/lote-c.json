@@ -1,0 +1,2882 @@
+[
+ {
+  "id": "c001",
+  "idioma": "es",
+  "categoria": "tristeza",
+  "genero_texto": "drama cotidiano",
+  "titulo": "Despedida en el aeropuerto",
+  "personajes": [
+   {
+    "nombre": "Rosa",
+    "genero": "mujer",
+    "edad": "mayor",
+    "descripcion": "Mujer de unos 62 años, voz suave y cálida, se le quiebra cuando se emociona.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Diego",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Hombre de unos 26 años, voz clara y afectuosa, contiene el llanto.",
+    "voz_lista": "ryan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "tristeza",
+    "estilo": "Voz temblorosa, conteniendo el llanto.",
+    "texto": "Tu vuelo sale a las 6:45, hijo… ya casi es hora. Ay… no quería llorar, perdóname."
+   },
+   {
+    "p": 1,
+    "emocion": "cariño",
+    "estilo": "Suave, con la voz entrecortada.",
+    "texto": "No te disculpes, mamá. Yo tampoco quería… es que son dos años, ¿sabes? Dos años sin tu sopa de los domingos."
+   },
+   {
+    "p": 0,
+    "emocion": "risa entre lágrimas",
+    "estilo": "Una risa pequeña entre lágrimas.",
+    "texto": "Ja… mmm, tú siempre pensando en la comida. Llámame apenas llegues, aunque sea medianoche en Lima. ¿Me lo prometes?"
+   },
+   {
+    "p": 1,
+    "emocion": "promesa",
+    "estilo": "Firme pero emocionado.",
+    "texto": "Te lo prometo. Apenas aterrice, el 14 de marzo, a la hora que sea. Te quiero mucho, mamá."
+   },
+   {
+    "p": 0,
+    "emocion": "ternura serena",
+    "estilo": "Tranquila, suspirando, con una sonrisa débil.",
+    "texto": "Y yo a ti, mi amor. Anda… anda ya, que se te hace tarde. Cuídate mucho."
+   }
+  ],
+  "que_prueba": "Voz quebrada, risa entre lágrimas, hora y fecha dichas en voz alta."
+ },
+ {
+  "id": "c002",
+  "idioma": "es",
+  "categoria": "tristeza",
+  "genero_texto": "drama cotidiano",
+  "titulo": "La mecedora de la abuela",
+  "personajes": [
+   {
+    "nombre": "Carla",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 38 años, voz suave, pausada, se le humedece la voz al recordar.",
+    "voz_lista": "vivian"
+   },
+   {
+    "nombre": "Jorge",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 42 años, voz grave y cansada, intenta ser práctico.",
+    "voz_lista": "dylan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "nostalgia",
+    "estilo": "Voz baja, mirando alrededor, pausas largas.",
+    "texto": "Mira… todavía huele a su café. La firma de la venta es el lunes 21, ¿no? Se me hace un nudo de solo pensarlo."
+   },
+   {
+    "p": 1,
+    "emocion": "tristeza contenida",
+    "estilo": "Grave, cansado, intentando ser práctico.",
+    "texto": "Lo sé, Carla. A mí también… mmm. Pero ya no podemos mantenerla. Son 3,200 soles al mes entre impuestos y arreglos."
+   },
+   {
+    "p": 0,
+    "emocion": "quiebre",
+    "estilo": "Voz rota, llorando un poco.",
+    "texto": "Perdón… es que aquí aprendí a leer. Sentada en esa mecedora, ¿te acuerdas? Con su dedo siguiendo las letras… y yo… y yo…"
+   },
+   {
+    "p": 1,
+    "emocion": "ternura",
+    "estilo": "Suave, acercándose, voz cálida.",
+    "texto": "Me acuerdo. Ven, ven acá. Nos llevamos la mecedora, ¿sí? Esa no se vende. Te lo juro."
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Un respiro hondo, sonriendo un poco.",
+    "texto": "¿De verdad? Ay, gracias, Jorge… gracias. Entonces sí puedo cerrar esa puerta."
+   }
+  ],
+  "que_prueba": "Llanto contenido, frases cortadas con puntos suspensivos, cifras con coma de miles."
+ },
+ {
+  "id": "c003",
+  "idioma": "es",
+  "categoria": "tristeza",
+  "genero_texto": "drama de amistad",
+  "titulo": "Mil kilómetros de distancia",
+  "personajes": [
+   {
+    "nombre": "Mariana",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Mujer de unos 26 años, voz alegre que se apaga fácilmente, habla rápido cuando está nerviosa.",
+    "voz_lista": "vivian"
+   },
+   {
+    "nombre": "Sofía",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Mujer de unos 27 años, voz dulce y sincera, se quiebra al llorar.",
+    "voz_lista": "sohee"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "alegría forzada",
+    "estilo": "Animada a la fuerza, voz demasiado alegre que se apaga.",
+    "texto": "¡Oye! ¿Ya tienes todo en las cajas? Bueno… sé que tu bus a Arequipa sale mañana a las 8:15 p. m. Y yo aquí haciéndome la fuerte."
+   },
+   {
+    "p": 1,
+    "emocion": "tristeza",
+    "estilo": "Voz apagada, sincera.",
+    "texto": "Ay, Mari… no te hagas la fuerte conmigo. Son 1,000 kilómetros. Ya no voy a poder tocar tu puerta a las once de la noche."
+   },
+   {
+    "p": 0,
+    "emocion": "llanto",
+    "estilo": "Sollozando, hablando entrecortado.",
+    "texto": "Eso era… eso era lo mejor de mis días. ¿Y ahora quién me va a escuchar cuando mi jefe me grite? Perdón, perdón, estoy llorando en plena calle."
+   },
+   {
+    "p": 1,
+    "emocion": "risa llorosa",
+    "estilo": "Risa llorosa, aguantando el llanto.",
+    "texto": "Jajá… mira cómo estamos, las dos hechas un desastre. Escucha: videollamada cada domingo a las 9. Sin falta. ¿Trato?"
+   },
+   {
+    "p": 0,
+    "emocion": "esperanza",
+    "estilo": "Sonriendo, secándose las lágrimas.",
+    "texto": "Trato hecho. Y cuando te instales, yo voy a visitarte… con mis chifles y todo."
+   }
+  ],
+  "que_prueba": "Alegría forzada que se rompe en llanto; cifras y horas; dos voces de mujer jóvenes."
+ },
+ {
+  "id": "c004",
+  "idioma": "es",
+  "categoria": "tristeza",
+  "genero_texto": "drama cotidiano",
+  "titulo": "La escuadra del maestro",
+  "personajes": [
+   {
+    "nombre": "Don Aurelio",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Hombre de unos 70 años, voz ronca y lenta, orgulloso y melancólico.",
+    "voz_lista": "uncle_fu"
+   },
+   {
+    "nombre": "Luis",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 22 años, voz algo aguda, se le quiebra cuando se emociona.",
+    "voz_lista": "aiden"
+   },
+   {
+    "nombre": "Marta",
+    "genero": "mujer",
+    "edad": "mayor",
+    "descripcion": "Mujer de unos 66 años, voz dulce y maternal, habla con calma.",
+    "voz_lista": "sohee"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "nostalgia",
+    "estilo": "Lento, ronco, con orgullo y tristeza.",
+    "texto": "Cuarenta y dos años en este taller, Luis… y hoy, 30 de noviembre, le echo llave por última vez. Qué silencio tan raro tiene la madera."
+   },
+   {
+    "p": 1,
+    "emocion": "emoción",
+    "estilo": "Joven, emocionado, voz que se quiebra.",
+    "texto": "Maestro… yo no sé qué voy a hacer sin usted. Usted me enseñó a medir dos veces y… y a cortar una. ¿Quién me va a corregir ahora?"
+   },
+   {
+    "p": 2,
+    "emocion": "ternura",
+    "estilo": "Voz de esposa, dulce, desde la puerta.",
+    "texto": "Aurelio, ya es tarde, son las 7:20. Déjalo, hombre. Luis va a cuidar el taller como si fuera suyo. ¿Verdad, Luis?"
+   },
+   {
+    "p": 1,
+    "emocion": "promesa",
+    "estilo": "Tragando saliva, firme.",
+    "texto": "Como si fuera mío, señora Marta. Se lo prometo."
+   },
+   {
+    "p": 0,
+    "emocion": "aceptación",
+    "estilo": "Suspiro largo, voz serena.",
+    "texto": "Entonces… puedo irme tranquilo. Toma, Luis. La escuadra de mi padre. Ahora es tuya."
+   },
+   {
+    "p": 1,
+    "emocion": "conmoción",
+    "estilo": "Casi sin voz.",
+    "texto": "No… no puedo aceptarla. ¿De verdad? Gracias, maestro… gracias."
+   }
+  ],
+  "que_prueba": "Tres voces (anciano, joven, mayor); emoción creciente hasta casi sin voz."
+ },
+ {
+  "id": "c005",
+  "idioma": "es",
+  "categoria": "tristeza",
+  "genero_texto": "drama familiar",
+  "titulo": "Nueve días sin papá",
+  "personajes": [
+   {
+    "nombre": "Lucía",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Mujer de unos 25 años, voz cansada pero cariñosa, trata de no preocupar.",
+    "voz_lista": "ono_anna"
+   },
+   {
+    "nombre": "Hernán",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 55 años, voz grave con eco de teléfono, cariñoso y algo culpable.",
+    "voz_lista": "eric"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "alegría cansada",
+    "estilo": "Contenta pero con voz cansada, por teléfono.",
+    "texto": "¡Hola, papá! ¿Me escuchas? Dicen que ahí en la mina hay poca señal. ¿Cuándo bajas?"
+   },
+   {
+    "p": 1,
+    "emocion": "cansancio",
+    "estilo": "Grave, afectuoso, con eco.",
+    "texto": "Te escucho, hija, te escucho. Me faltan 9 días todavía. Salgo el 22 y llego a Lima el 23 en la tarde."
+   },
+   {
+    "p": 0,
+    "emocion": "tristeza",
+    "estilo": "Voz que baja, casi susurrando.",
+    "texto": "Nueve días… mmm. Es que hoy cumplí 25 y la torta la partí sola, papá. Mamá trabajó, y… no importa. No importa, de verdad."
+   },
+   {
+    "p": 1,
+    "emocion": "culpa y cariño",
+    "estilo": "Voz grave, con un nudo, pausas.",
+    "texto": "Ay, mi Lucía… perdóname. Cantaría contigo, ¿sabes? Aquí, a las 6 de la mañana, cantaría fuerte para que me escuches. Feliz cumpleaños, hijita."
+   },
+   {
+    "p": 0,
+    "emocion": "risa suave",
+    "estilo": "Sonríe, voz quebrada.",
+    "texto": "Jajá… no cantes, que espantas a las llamas. Gracias, papá. Ya me hiciste el día. Nos vemos el 23."
+   }
+  ],
+  "que_prueba": "Voz de teléfono con distancia; edad y fechas; paso de tristeza a risa suave."
+ },
+ {
+  "id": "c006",
+  "idioma": "es",
+  "categoria": "tristeza",
+  "genero_texto": "drama de pareja",
+  "titulo": "El último café",
+  "personajes": [
+   {
+    "nombre": "Andrea",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 33 años, voz serena, firme pero muy dolida.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Marco",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 35 años, voz grave, algo seco al inicio y luego vulnerable.",
+    "voz_lista": "ryan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "calma triste",
+    "estilo": "Calma triste, voz baja.",
+    "texto": "Gracias por venir. Sé que dijimos que ya no… pero quería devolverte tus llaves. Son las 7:30 y ya cierran el café."
+   },
+   {
+    "p": 1,
+    "emocion": "dolor",
+    "estilo": "Seco al inicio, luego humilde, con pausas.",
+    "texto": "Sí… claro. Mmm. Andrea, ¿de verdad no hay otra forma? Tres años no se borran en una tarde."
+   },
+   {
+    "p": 0,
+    "emocion": "honestidad dolida",
+    "estilo": "Voz temblorosa, honesta.",
+    "texto": "No se borran. Por eso me duele tanto. Pero cada vez que hablamos terminamos igual, ¿no ves? Y yo ya no quiero… odiarte."
+   },
+   {
+    "p": 1,
+    "emocion": "resignación",
+    "estilo": "Suspiro, resignación, voz suave.",
+    "texto": "Tienes razón. Tienes razón y eso es lo peor. Ay… ya, ya. Te deseo lo mejor, de verdad. Cuídate mucho."
+   },
+   {
+    "p": 0,
+    "emocion": "paz",
+    "estilo": "Sonrisa pequeña, aliviada.",
+    "texto": "Tú también. Y… oye, si algún día nos cruzamos, saludo sin problema, ¿sí? Sin rencor. Adiós, Marco."
+   }
+  ],
+  "que_prueba": "Diálogo contenido sin gritos; pausas, suspiros y voz al borde del llanto."
+ },
+ {
+  "id": "c007",
+  "idioma": "es",
+  "categoria": "tristeza",
+  "genero_texto": "drama de barrio",
+  "titulo": "La última reja de la bodega",
+  "personajes": [
+   {
+    "nombre": "Doña Hilda",
+    "genero": "mujer",
+    "edad": "anciana",
+    "descripcion": "Mujer de unos 75 años, voz lenta y quebradiza, humor cariñoso.",
+    "voz_lista": "ono_anna"
+   },
+   {
+    "nombre": "Don Pedro",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Hombre de unos 72 años, voz grave y melancólica, vecino de toda la vida.",
+    "voz_lista": "uncle_fu"
+   },
+   {
+    "nombre": "Valeria",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 21 años, voz cálida, un poco emocionada.",
+    "voz_lista": "vivian"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "nostalgia",
+    "estilo": "Voz anciana, lenta, quebradiza.",
+    "texto": "Cuarenta y ocho años abriendo a las 6 de la mañana… y mañana, domingo 6, ya no levanto la reja. Ay, mis rodillas ya no… ya no pueden."
+   },
+   {
+    "p": 1,
+    "emocion": "melancolía",
+    "estilo": "Voz grave, melancólica.",
+    "texto": "Hilda, sin tu bodega el barrio queda mudo. ¿Dónde voy a comprar mi pan de las 7? ¿Con quién voy a conversar de fútbol?"
+   },
+   {
+    "p": 2,
+    "emocion": "gratitud",
+    "estilo": "Joven, voz cálida, emocionada.",
+    "texto": "Doña Hilda, mi mamá dice que usted le fiaba cuando no había plata. Yo vine hoy solo para decirle… gracias. De corazón."
+   },
+   {
+    "p": 0,
+    "emocion": "llanto y risa",
+    "estilo": "Llorosa, sorprendida, risa al final.",
+    "texto": "Ay, hijita… ¡no me hagas llorar que se me corre todo! Jejeje… Bueno, bueno. Pedro, llévate el último pan, va por la casa."
+   },
+   {
+    "p": 1,
+    "emocion": "conmoción suave",
+    "estilo": "Con una risa suave, conmovido.",
+    "texto": "Gracias, Hilda. Pero lo pago, eh. Dos soles con cincuenta. Que ese último pan sea bien comprado."
+   }
+  ],
+  "que_prueba": "Tres voces con edades distintas; precio y fecha; humor tierno entre lágrimas."
+ },
+ {
+  "id": "c008",
+  "idioma": "en",
+  "categoria": "tristeza",
+  "genero_texto": "workplace drama",
+  "titulo": "Thirty-one years",
+  "personajes": [
+   {
+    "nombre": "Maya",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Young woman, about 27, bright voice that wobbles when she gets emotional.",
+    "voz_lista": "vivian"
+   },
+   {
+    "nombre": "Tom",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Older man, about 64, warm gravelly voice, wistful and kind.",
+    "voz_lista": "uncle_fu"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "forced cheer",
+    "estilo": "Cheerful on the surface, a little shaky.",
+    "texto": "Hey, Tom. Is that the last box? It's already 4:45. I didn't think this day would actually come."
+   },
+   {
+    "p": 1,
+    "emocion": "wistful",
+    "estilo": "Warm, gravelly, wistful.",
+    "texto": "Thirty-one years, Maya. Thirty-one years of bad coffee and good people. Hmm… I thought I'd feel lighter."
+   },
+   {
+    "p": 0,
+    "emocion": "sadness",
+    "estilo": "Voice cracking, trying not to cry.",
+    "texto": "I'm… sorry. I told myself I wouldn't do this. It's just… you taught me everything. Where do I even… I'm going to miss you so much."
+   },
+   {
+    "p": 1,
+    "emocion": "tenderness",
+    "estilo": "Soft, tender, a small chuckle.",
+    "texto": "Oh, come here. You'll be fine. You're better than I ever was. And I'm only a phone call away. Sundays, 10 a.m., I'm calling."
+   },
+   {
+    "p": 0,
+    "emocion": "laugh through tears",
+    "estilo": "Laughing through tears.",
+    "texto": "Ha… okay. Okay. Sundays at ten. I'll hold you to it."
+   }
+  ],
+  "que_prueba": "English: voice breaking, cheer to tears, times and counts of years."
+ },
+ {
+  "id": "c009",
+  "idioma": "en",
+  "categoria": "tristeza",
+  "genero_texto": "family drama",
+  "titulo": "Two cups of tea",
+  "personajes": [
+   {
+    "nombre": "Elena",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Adult woman, about 40, quiet voice, tired, speaking softly as if not to wake anyone.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Claire",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Adult woman, about 43, sleepy at first, then warm and emotional.",
+    "voz_lista": "serena"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "quiet longing",
+    "estilo": "Quiet, a little tired, leaving a voicemail.",
+    "texto": "Hi, Claire, it's me. I know it's 3 a.m. over there, so don't pick up. I just… mmm. I found your old blue scarf today, and I sat down on the stairs."
+   },
+   {
+    "p": 1,
+    "emocion": "sleepy surprise",
+    "estilo": "Sleepy, then suddenly awake.",
+    "texto": "Elena? Wait, wait, I'm here. I saw your name. Are you okay? It's the 12th… oh. It's Mom's birthday week, isn't it?"
+   },
+   {
+    "p": 0,
+    "emocion": "sadness",
+    "estilo": "Voice breaking.",
+    "texto": "Yeah. I'm sorry. I'm being silly… it's been four years since you left and I still set out two cups sometimes."
+   },
+   {
+    "p": 1,
+    "emocion": "warmth",
+    "estilo": "Warm, thick with emotion.",
+    "texto": "You're not silly. I do it too, with the tea. Two cups, Ellie. I flew out in March and I still catch myself."
+   },
+   {
+    "p": 0,
+    "emocion": "wet laugh",
+    "estilo": "A wet little laugh.",
+    "texto": "We're hopeless, aren't we? Okay. Go back to sleep. I love you. I'll call on Sunday, at noon your time."
+   }
+  ],
+  "que_prueba": "English: interrupted voicemail turning into a live call; sleepy to emotional."
+ },
+ {
+  "id": "c010",
+  "idioma": "es",
+  "categoria": "ternura",
+  "genero_texto": "drama familiar",
+  "titulo": "Fotos de 1968",
+  "personajes": [
+   {
+    "nombre": "Don Tomás",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Hombre de unos 82 años, voz lenta y cariñosa, ríe bajito.",
+    "voz_lista": "uncle_fu"
+   },
+   {
+    "nombre": "Camila",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 20 años, voz suave y curiosa.",
+    "voz_lista": "serena"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "cariño",
+    "estilo": "Voz anciana, lenta, cariñosa.",
+    "texto": "Mira, mi niña, esta es tu abuela en 1968. Tenía 19 años y una trenza hasta aquí. Ay… qué guapa era, ¿no?"
+   },
+   {
+    "p": 1,
+    "emocion": "curiosidad",
+    "estilo": "Dulce, curiosa, voz suave.",
+    "texto": "Abuelito, ¡es igualita a mí! ¿Y ahí dónde estaban? ¿Eso es el malecón?"
+   },
+   {
+    "p": 0,
+    "emocion": "risa suave",
+    "estilo": "Riendo bajito.",
+    "texto": "Jejeje… sí, en Barranco. Me pidió matrimonio ella a mí, ¿sabes? Yo no me animaba… ay, qué tonto fui. Mmm, tardé 3 años."
+   },
+   {
+    "p": 1,
+    "emocion": "ternura",
+    "estilo": "Conmovida, voz tierna.",
+    "texto": "Qué lindo… Abuelito, ¿puedo guardar esta foto? La pondría en mi mesita, al lado de la lámpara."
+   },
+   {
+    "p": 0,
+    "emocion": "orgullo emocionado",
+    "estilo": "Emocionado, orgulloso.",
+    "texto": "Es tuya, mi vida. Pero con una condición: vienes el domingo a las 4 y me cuentas todo de tu universidad. ¿Trato?"
+   }
+  ],
+  "que_prueba": "Voz anciana lenta y risueña; año, edad y hora leídos en voz alta."
+ },
+ {
+  "id": "c011",
+  "idioma": "es",
+  "categoria": "ternura",
+  "genero_texto": "drama familiar",
+  "titulo": "La sopa de siempre",
+  "personajes": [
+   {
+    "nombre": "Elena",
+    "genero": "mujer",
+    "edad": "mayor",
+    "descripcion": "Mujer de unos 63 años, voz cariñosa, habla rápido de emoción.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Andrés",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Hombre de unos 28 años, voz tranquila y cansada, afectuoso.",
+    "voz_lista": "dylan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 1,
+    "emocion": "cansancio contento",
+    "estilo": "Cansado, contento, voz tranquila.",
+    "texto": "¡Mamá, ya llegué! Uf, el bus se demoró 9 horas desde Huancayo. Qué rico huele… ¿qué cocinaste?"
+   },
+   {
+    "p": 0,
+    "emocion": "emoción",
+    "estilo": "Emocionada, rápida, cariñosa.",
+    "texto": "¡Hijo! ¡Ven, ven, déjame verte! Ay, estás flaquito. Hice tu sopa de siempre, y un ají de gallina… ¿ya comiste algo? ¿Tienes frío? Ponte este chalecito."
+   },
+   {
+    "p": 1,
+    "emocion": "ternura",
+    "estilo": "Riendo, tierno.",
+    "texto": "Mamá, tengo 28 años… jaja. Pero sí, dame el chalecito. Y dame un abrazo, anda. Te extrañé más de lo que pensaba."
+   },
+   {
+    "p": 0,
+    "emocion": "felicidad quebrada",
+    "estilo": "Voz que se quiebra de felicidad, con pausas.",
+    "texto": "Ay… mi muchacho. Yo también. La casa estaba tan calladita. Bueno, siéntate ya, que se enfría. Primero la sopa, luego me cuentas todo."
+   }
+  ],
+  "que_prueba": "Madre que habla atropellado de cariño; preguntas encadenadas; cifras."
+ },
+ {
+  "id": "c012",
+  "idioma": "es",
+  "categoria": "ternura",
+  "genero_texto": "drama de pareja",
+  "titulo": "Cincuenta y dos años",
+  "personajes": [
+   {
+    "nombre": "Don Celso",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Hombre de unos 78 años, voz temblorosa y dulce, bromista.",
+    "voz_lista": "uncle_fu"
+   },
+   {
+    "nombre": "Doña Rufina",
+    "genero": "mujer",
+    "edad": "anciana",
+    "descripcion": "Mujer de unos 76 años, voz suave, risa de campanita.",
+    "voz_lista": "ono_anna"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "dulzura",
+    "estilo": "Voz anciana, temblorosa y dulce.",
+    "texto": "Rufina, hoy 12 de mayo cumplimos cincuenta y dos años. Te traje unas florcitas, no son muchas… son 6, las que me alcanzaron."
+   },
+   {
+    "p": 1,
+    "emocion": "sorpresa tierna",
+    "estilo": "Sorprendida, ternura, risa baja.",
+    "texto": "Ay, viejo tonto… ¿gastaste en flores? Jijiji. Están lindas. ¿Sabes que me gustan más que si fueran 60?"
+   },
+   {
+    "p": 0,
+    "emocion": "broma",
+    "estilo": "Bromeando suavemente.",
+    "texto": "Pues claro, porque te las traje yo. Mmm… ¿te acuerdas del día que nos casamos? Se nos acabó la gaseosa a la mitad."
+   },
+   {
+    "p": 1,
+    "emocion": "risa y suspiro",
+    "estilo": "Riendo y suspirando.",
+    "texto": "¡Jajaja! Y tu mamá con cara de susto… Ay, qué tiempos. Dame la mano, Celso. Así… así nomás. Contigo me sobra todo."
+   }
+  ],
+  "que_prueba": "Dos voces ancianas, risas bajitas, fechas y cifras."
+ },
+ {
+  "id": "c013",
+  "idioma": "es",
+  "categoria": "ternura",
+  "genero_texto": "drama familiar",
+  "titulo": "El birrete torcido",
+  "personajes": [
+   {
+    "nombre": "Raúl",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 52 años, voz gruesa y emocionada, orgulloso.",
+    "voz_lista": "eric"
+   },
+   {
+    "nombre": "Daniela",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 23 años, voz clara, rápida cuando está nerviosa.",
+    "voz_lista": "vivian"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "orgullo",
+    "estilo": "Orgulloso, voz gruesa y emocionada.",
+    "texto": "Daniela… hija… ¿ya te vi con la toga? Casi no te reconozco. Hoy, 15 de diciembre, por fin lo lograste."
+   },
+   {
+    "p": 1,
+    "emocion": "nervios felices",
+    "estilo": "Nerviosa y feliz, rápida.",
+    "texto": "¡Papá! ¿Se me ve bien el birrete? ¿No está chueco? Ay, estoy temblando… ¿y mamá? ¿Ya llegó?"
+   },
+   {
+    "p": 0,
+    "emocion": "ternura",
+    "estilo": "Riendo bajito, ternura.",
+    "texto": "Tranquila, tranquila, estás perfecta. Mamá viene con tu tía, están buscando sitio. Escúchame un momento, ¿sí?"
+   },
+   {
+    "p": 1,
+    "emocion": "atención",
+    "estilo": "Más suave, atenta.",
+    "texto": "Dime, papá."
+   },
+   {
+    "p": 0,
+    "emocion": "emoción",
+    "estilo": "Voz quebrada, sincera.",
+    "texto": "Cuando eras chiquita y yo trabajaba hasta las 10 de la noche, siempre me esperabas despierta. Hoy yo soy el que no se quiere ir de tu lado. Estoy muy orgulloso de ti."
+   },
+   {
+    "p": 1,
+    "emocion": "llanto feliz",
+    "estilo": "Llorando de alegría, risa.",
+    "texto": "¡Papá! Jaja… ¡me vas a hacer llorar y se me corre todo! Te quiero mucho. Ven, un abrazo. Rápido, antes que lleguen."
+   }
+  ],
+  "que_prueba": "Cambio de ritmo nervioso a pausado y emotivo; turno muy corto; fecha y hora."
+ },
+ {
+  "id": "c014",
+  "idioma": "es",
+  "categoria": "ternura",
+  "genero_texto": "drama familiar",
+  "titulo": "Receta de mazamorra",
+  "personajes": [
+   {
+    "nombre": "Abuela Nelly",
+    "genero": "mujer",
+    "edad": "anciana",
+    "descripcion": "Mujer de unos 78 años, voz cariñosa, algo sorda, habla fuerte por teléfono.",
+    "voz_lista": "ono_anna"
+   },
+   {
+    "nombre": "Mateo",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 24 años, voz alegre y afectuosa.",
+    "voz_lista": "aiden"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "cariño",
+    "estilo": "Voz anciana, cariñosa, algo sorda.",
+    "texto": "¿Aló? ¿Aló? ¿Mateíto, eres tú, mi amor? Habla más fuerte, hijito, que aquí en la cocina hay mucho ruido."
+   },
+   {
+    "p": 1,
+    "emocion": "alegría",
+    "estilo": "Alegre, hablando alto y claro.",
+    "texto": "¡Sí, abuelita, soy yo! ¡Te llamo para pedirte la receta de tu mazamorra morada! ¡Quiero prepararla para mi novia el domingo!"
+   },
+   {
+    "p": 0,
+    "emocion": "emoción",
+    "estilo": "Emocionada, ternura.",
+    "texto": "¡Ay, qué lindo! ¿Mi nieto cocinando? Anota, anota: una libra de maíz morado, un palo de canela, 4 clavos de olor… y mucho cariño, mi vida."
+   },
+   {
+    "p": 1,
+    "emocion": "risa afectuosa",
+    "estilo": "Riendo, afectuoso.",
+    "texto": "¿Y cuánto cariño exacto? ¿Una tacita o dos? Jajaja. Abuelita, me encanta oírte. Voy a pasar a verte el martes 8, ¿sí?"
+   },
+   {
+    "p": 0,
+    "emocion": "felicidad",
+    "estilo": "Voz temblorosa de contenta.",
+    "texto": "Aquí te espero con la olla calentita. Cuídate, corazón. Ay, qué feliz me has puesto hoy."
+   }
+  ],
+  "que_prueba": "Habla de teléfono a volumen alto con una abuela; lista de ingredientes con números."
+ },
+ {
+  "id": "c015",
+  "idioma": "es",
+  "categoria": "ternura",
+  "genero_texto": "drama familiar",
+  "titulo": "El celular de papá",
+  "personajes": [
+   {
+    "nombre": "Don Julio",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Hombre de unos 72 años, voz ronca, frustrado al inicio y luego tierno.",
+    "voz_lista": "uncle_fu"
+   },
+   {
+    "nombre": "Karen",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 40 años, voz paciente y cálida.",
+    "voz_lista": "serena"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "frustración",
+    "estilo": "Frustrado pero gentil, voz ronca.",
+    "texto": "Karen, hija, esta cosa no me deja… dice «contraseña incorrecta». Y yo puse la misma de siempre, 1-9-5-4. ¿Está malograda?"
+   },
+   {
+    "p": 1,
+    "emocion": "paciencia",
+    "estilo": "Paciente, sonriendo en la voz.",
+    "texto": "Papá, a ver, dame. Mmm… es que el teléfono te pidió 6 números, no 4. Mira, ponemos tu año de nacimiento y el 26. Listo."
+   },
+   {
+    "p": 0,
+    "emocion": "asombro",
+    "estilo": "Sorprendido, contento.",
+    "texto": "¡Ah, mira nomás! ¿Y para qué sirve ese botón de «videollamada»? ¿Es como la radio?"
+   },
+   {
+    "p": 1,
+    "emocion": "risa cariñosa",
+    "estilo": "Riendo con cariño.",
+    "texto": "Jajaja, no, papá. Es para verme la cara cuando te llamo. Así el domingo vemos a los nietos. Toca aquí… ¿ves? ¡Ahí estoy!"
+   },
+   {
+    "p": 0,
+    "emocion": "emoción",
+    "estilo": "Emocionado, voz suave.",
+    "texto": "Hija… ¡qué cosa más linda! Te veo igualita a tu madre. Ay… gracias por tener paciencia con este viejo."
+   },
+   {
+    "p": 1,
+    "emocion": "ternura",
+    "estilo": "Tierna, un poco emocionada.",
+    "texto": "Nunca tuve más paciencia que contigo, papá. Tú me enseñaste a andar en bicicleta, ¿recuerdas? Ahora es mi turno."
+   }
+  ],
+  "que_prueba": "Dígitos leídos uno a uno, comillas y guiones; frustración que se vuelve emoción."
+ },
+ {
+  "id": "c016",
+  "idioma": "es",
+  "categoria": "ternura",
+  "genero_texto": "drama familiar",
+  "titulo": "Tres kilos doscientos",
+  "personajes": [
+   {
+    "nombre": "Teresa",
+    "genero": "mujer",
+    "edad": "mayor",
+    "descripcion": "Mujer de unos 60 años, voz suave y temblorosa de emoción.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Paola",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 31 años, voz cansada, feliz y dulce.",
+    "voz_lista": "vivian"
+   },
+   {
+    "nombre": "Iván",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 33 años, voz baja, algo nervioso y orgulloso.",
+    "voz_lista": "ryan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "asombro tierno",
+    "estilo": "Susurrando de emoción, voz temblorosa.",
+    "texto": "Mírala… qué manitos tan chiquitas. Tres kilos doscientos, ¿no? Nació a las 3:40 de la madrugada y ya tiene tu nariz, Paola."
+   },
+   {
+    "p": 1,
+    "emocion": "cansancio feliz",
+    "estilo": "Cansada, feliz, voz suave.",
+    "texto": "Mamá… mmm, ¿te das cuenta? Hace nada yo era la bebé en tus brazos. Ahora tú eres abuela. Me da una cosa…"
+   },
+   {
+    "p": 2,
+    "emocion": "nervios",
+    "estilo": "Voz baja, algo nervioso.",
+    "texto": "Perdón por interrumpir… Teresa, ¿quiere cargarla otra vez? Yo todavía tengo miedo de que se me caiga. Jajaja, miren cómo me tiemblan las manos."
+   },
+   {
+    "p": 0,
+    "emocion": "ternura",
+    "estilo": "Riendo, tierna.",
+    "texto": "Tranquilo, Iván, a todos nos tiemblan al principio. Ven, hijo, así: una mano acá, otra acá. ¿Ves? Lo estás haciendo muy bien."
+   },
+   {
+    "p": 1,
+    "emocion": "emoción",
+    "estilo": "Conmovida.",
+    "texto": "Los quiero tanto a los dos… A los tres, perdón. ¡A los tres! Jaja."
+   }
+  ],
+  "que_prueba": "Tres voces; susurro de asombro y ternura; medidas y hora."
+ },
+ {
+  "id": "c017",
+  "idioma": "en",
+  "categoria": "ternura",
+  "genero_texto": "family drama",
+  "titulo": "The hallway clock",
+  "personajes": [
+   {
+    "nombre": "Walt",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Elderly man, about 80, slow warm voice, a little hoarse.",
+    "voz_lista": "uncle_fu"
+   },
+   {
+    "nombre": "Emma",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Young woman, about 24, soft bright voice, easily moved.",
+    "voz_lista": "serena"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "warmth",
+    "estilo": "Slow, warm, a little hoarse.",
+    "texto": "Here, sweetheart. This clock sat in our hallway for 55 years. It never once told the wrong time. Well… maybe twice, but that was the cat."
+   },
+   {
+    "p": 1,
+    "emocion": "surprise",
+    "estilo": "Delighted, voice soft.",
+    "texto": "Grandpa, I can't take this. It's… it's yours. Grandma wound it every Sunday, remember?"
+   },
+   {
+    "p": 0,
+    "emocion": "tenderness",
+    "estilo": "Chuckling, tender.",
+    "texto": "And now you will, every Sunday at six. Hmm. It'll remind you to call your old grandpa. Deal?"
+   },
+   {
+    "p": 1,
+    "emocion": "emotion",
+    "estilo": "Emotional, half laughing.",
+    "texto": "Deal. Oh, I'm going to cry right in your doorway. Come here. I love you more than all the clocks in the world."
+   }
+  ],
+  "que_prueba": "English: elderly gravelly voice, gentle jokes, numbers and hours."
+ },
+ {
+  "id": "c018",
+  "idioma": "en",
+  "categoria": "ternura",
+  "genero_texto": "family drama",
+  "titulo": "Seven-ten bus",
+  "personajes": [
+   {
+    "nombre": "Linda",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Adult woman, about 50, bright voice trying hard, wobbles with emotion.",
+    "voz_lista": "ono_anna"
+   },
+   {
+    "nombre": "Jake",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Young man, about 18, calm amused voice, affectionate.",
+    "voz_lista": "aiden"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "forced brightness",
+    "estilo": "Bright voice, trying hard, slightly wobbly.",
+    "texto": "Okay, I packed sandwiches, two sweaters, and 40 dollars in the front pocket. Don't tell your father about the forty."
+   },
+   {
+    "p": 1,
+    "emocion": "amusement",
+    "estilo": "Amused, warm.",
+    "texto": "Mom, I'm only going three hours away. The bus leaves at 7:10, and I'll text you when I get there."
+   },
+   {
+    "p": 0,
+    "emocion": "vulnerability",
+    "estilo": "Voice wavering.",
+    "texto": "Three hours. Right. It's just… yesterday you were learning to tie your shoes, and I… mmm. Sorry. I'm being ridiculous."
+   },
+   {
+    "p": 1,
+    "emocion": "tenderness",
+    "estilo": "Softly, gently, a little choked.",
+    "texto": "You're not. Hey… I'm going to miss your terrible singing in the kitchen. I'll call every Sunday, I promise."
+   },
+   {
+    "p": 0,
+    "emocion": "laughing tearful",
+    "estilo": "Laughing, tearful.",
+    "texto": "My singing is not terrible! Go on. Go. Wait… one more hug."
+   }
+  ],
+  "que_prueba": "English: mom's trembling cheer, 'forty' vs '40', hours."
+ },
+ {
+  "id": "c019",
+  "idioma": "es",
+  "categoria": "nervios",
+  "genero_texto": "drama cotidiano",
+  "titulo": "Antes del examen de admisión",
+  "personajes": [
+   {
+    "nombre": "Luis",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 18 años, voz aguda y rápida cuando está nervioso.",
+    "voz_lista": "dylan"
+   },
+   {
+    "nombre": "Ana",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 18 años, voz calmada y firme, amiga paciente.",
+    "voz_lista": "vivian"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "pánico",
+    "estilo": "Nervioso, tartamudeando, rápido.",
+    "texto": "A-Ana, ¿y si me quedo en blanco? Son 100 preguntas en 3 horas y yo… y-yo no me acuerdo ni de la fórmula de… ¿cuál era? ¿Era pi por r al cuadrado?"
+   },
+   {
+    "p": 1,
+    "emocion": "calma",
+    "estilo": "Calmada, firme.",
+    "texto": "Luis, respira. Ese es el área del círculo, y sí, es pi por r al cuadrado. ¿Ves? Te la sabes. Son las 7:30, entramos a las 8."
+   },
+   {
+    "p": 0,
+    "emocion": "agitación",
+    "estilo": "Aún agitado, voz aguda.",
+    "texto": "¿Y si se me olvida mi DNI? ¿Y si… no, espera, lo tengo, aquí está, aquí está. ¡Uf! Mmm… me sudan las manos."
+   },
+   {
+    "p": 1,
+    "emocion": "ánimo",
+    "estilo": "Riendo suave, animándolo.",
+    "texto": "Jaja, ya, tranquilo. Mira, hagamos esto: inhalas contando hasta 4… exhalas hasta 6. Conmigo. Uno… dos…"
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Más calmado, un suspiro largo.",
+    "texto": "Ahhh… gracias, Ana. Ya, ya. Sí puedo, ¿verdad? Sí puedo."
+   }
+  ],
+  "que_prueba": "Tartamudeo por nervios, cuenta regresiva de respiración, siglas y cifras."
+ },
+ {
+  "id": "c020",
+  "idioma": "es",
+  "categoria": "nervios",
+  "genero_texto": "drama laboral",
+  "titulo": "Entrevista a las 10:30",
+  "personajes": [
+   {
+    "nombre": "Valentina",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 30 años, voz rápida y baja por los nervios.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Ricardo",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 32 años, voz tranquila y cálida, su pareja.",
+    "voz_lista": "eric"
+   },
+   {
+    "nombre": "Señora Ortiz",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 45 años, voz formal pero amable, de recursos humanos.",
+    "voz_lista": "sohee"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "ansiedad",
+    "estilo": "Susurrando nerviosa, voz rápida.",
+    "texto": "Ricardo, ¿se me nota el temblor? La entrevista es a las 10:30 y son las 10:10. ¿Y si me preguntan por qué dejé mi trabajo anterior?"
+   },
+   {
+    "p": 1,
+    "emocion": "calma",
+    "estilo": "Tranquilo, pausado.",
+    "texto": "Di la verdad, amor: buscabas crecer. Y se te nota la preparación. Mírame. Respira. Tú sola conseguiste esta cita."
+   },
+   {
+    "p": 2,
+    "emocion": "formalidad amable",
+    "estilo": "Formal pero amable, voz clara.",
+    "texto": "Buenos días, ¿señorita Valentina Ríos? Pase por favor, la espero en la sala dos."
+   },
+   {
+    "p": 0,
+    "emocion": "nervios",
+    "estilo": "Tartamudeando un poco, luego firme.",
+    "texto": "S-sí, buenos días. G-gracias. Mmm… permiso. Ya… ya voy."
+   },
+   {
+    "p": 1,
+    "emocion": "ánimo",
+    "estilo": "En un susurro cariñoso.",
+    "texto": "Tú puedes. Aquí te espero."
+   }
+  ],
+  "que_prueba": "Tres voces; susurro, formalidad y tartamudeo en un mismo diálogo."
+ },
+ {
+  "id": "c021",
+  "idioma": "es",
+  "categoria": "nervios",
+  "genero_texto": "drama familiar",
+  "titulo": "El discurso del padrino",
+  "personajes": [
+   {
+    "nombre": "Esteban",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 34 años, voz tensa, se le traba la lengua por los nervios.",
+    "voz_lista": "ryan"
+   },
+   {
+    "nombre": "Tía Carmen",
+    "genero": "mujer",
+    "edad": "mayor",
+    "descripcion": "Mujer de unos 62 años, voz maternal, relajada y sabia.",
+    "voz_lista": "sohee"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "tensión",
+    "estilo": "Tenso, voz entrecortada, hablando consigo mismo.",
+    "texto": "A ver… «Querido hermano, hoy…» no, no. «Queridos amigos…» ay, se me trabó la lengua. Son las 5:50 y no me sale."
+   },
+   {
+    "p": 1,
+    "emocion": "cariño",
+    "estilo": "Maternal, relajada, cariñosa.",
+    "texto": "Esteban, hijo, ¿qué haces escondido detrás del salón? Ven, siéntate. ¿Tienes el papelito?"
+   },
+   {
+    "p": 0,
+    "emocion": "preocupación",
+    "estilo": "Preocupado, rápido.",
+    "texto": "Sí, aquí… no, ¿dónde está? ¡Ay! Está en el bolsillo del saco. Tía, ¿y si todos se ríen de mí? ¿Y si lloro frente a 150 personas?"
+   },
+   {
+    "p": 1,
+    "emocion": "dulzura",
+    "estilo": "Dulce, sabia.",
+    "texto": "Si lloras, llorarán contigo, y eso es hermoso. Tu hermano no necesita un discurso perfecto. Necesita escucharte a ti."
+   },
+   {
+    "p": 0,
+    "emocion": "decisión",
+    "estilo": "Respirando hondo, resuelto.",
+    "texto": "Tienes razón… Ya, ya. Lo voy a decir con el corazón. Gracias, tía. Mmm… deséame suerte."
+   },
+   {
+    "p": 1,
+    "emocion": "sonrisa",
+    "estilo": "Sonriendo.",
+    "texto": "Suerte, mi cielo. Ahora ve, que ya se escucha la música."
+   }
+  ],
+  "que_prueba": "Monólogo interior con comillas y cortes; nervios a decisión; cifras."
+ },
+ {
+  "id": "c022",
+  "idioma": "es",
+  "categoria": "nervios",
+  "genero_texto": "drama universitario",
+  "titulo": "Nos toca a las 9:15",
+  "personajes": [
+   {
+    "nombre": "Fabiola",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 21 años, voz aguda y rápida por los nervios.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Gabriel",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 22 años, voz suave y bromista, calmado.",
+    "voz_lista": "aiden"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "pánico",
+    "estilo": "Nerviosa, rápida, voz aguda.",
+    "texto": "¿Gabriel? ¡Gabriel! Nos toca a las 9:15 y yo… y-yo olvidé mi parte de la diapositiva cuatro. ¿Qué era? ¿Los resultados o la metodología?"
+   },
+   {
+    "p": 1,
+    "emocion": "calma",
+    "estilo": "Calmado, bromista, voz suave.",
+    "texto": "Los resultados, Fabi. El 78 % de aprobación, ¿ves? Está en tus tarjetitas. Tranquila, yo empiezo y tú entras después."
+   },
+   {
+    "p": 0,
+    "emocion": "alivio nervioso",
+    "estilo": "Aliviada pero temblando.",
+    "texto": "Uf… ya, sí. 78 %. Setenta y ocho por ciento. Me sudan las manos, ¿y si tartamudeo frente al profesor?"
+   },
+   {
+    "p": 1,
+    "emocion": "ánimo",
+    "estilo": "Animado, amable.",
+    "texto": "Entonces tartamudeas y sigues. Nadie lo nota, de verdad. Nos toca en 5 minutos. Vamos a hacerlo."
+   },
+   {
+    "p": 0,
+    "emocion": "decisión",
+    "estilo": "Respirando, decidida.",
+    "texto": "Vamos. Uno… dos… tres. Vamos."
+   }
+  ],
+  "que_prueba": "Porcentaje (78 %) dicho de dos formas; ritmo rápido que se calma."
+ },
+ {
+  "id": "c023",
+  "idioma": "es",
+  "categoria": "nervios",
+  "genero_texto": "drama cotidiano",
+  "titulo": "Mi tercer intento de manejo",
+  "personajes": [
+   {
+    "nombre": "Roberto",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 38 años, voz tensa, respira fuerte, tartamudea.",
+    "voz_lista": "eric"
+   },
+   {
+    "nombre": "Marisol",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 40 años, voz profesional pero amable, examinadora.",
+    "voz_lista": "serena"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "nervios",
+    "estilo": "Nervioso, voz tensa, respirando fuerte.",
+    "texto": "Buenos días, señora… este… m-me llamo Roberto Paredes. Es mi tercer intento. Las otras dos veces me jalaron en el estacionamiento."
+   },
+   {
+    "p": 1,
+    "emocion": "amabilidad",
+    "estilo": "Profesional pero amable.",
+    "texto": "Tranquilo, señor Paredes. Vamos paso a paso. Primero ajuste el espejo, el cinturón… perfecto. Cuando esté listo, arranque."
+   },
+   {
+    "p": 0,
+    "emocion": "concentración",
+    "estilo": "Concentrado, tartamudeando.",
+    "texto": "S-sí… ya… ¿pongo la direccional? Sí, sí. Ay, no, esa fue la luz del limpiaparabrisas. Perdón, perdón…"
+   },
+   {
+    "p": 1,
+    "emocion": "humor suave",
+    "estilo": "Con una sonrisita, tranquilizando.",
+    "texto": "No pasa nada, no es el fin del mundo. Siga recto… muy bien. Ahora el estacionamiento, con calma."
+   },
+   {
+    "p": 0,
+    "emocion": "esperanza",
+    "estilo": "Aliviado, voz esperanzada.",
+    "texto": "¿Ya? ¿Ya estacioné? ¡Estacioné bien! ¿Aprobé? Dígame la verdad, ¿aprobé?"
+   },
+   {
+    "p": 1,
+    "emocion": "alegría",
+    "estilo": "Sonriendo.",
+    "texto": "Felicidades, señor Paredes. Aprobado con 18 sobre 20."
+   }
+  ],
+  "que_prueba": "Instrucciones paso a paso; tartamudeo; nota final 18 sobre 20."
+ },
+ {
+  "id": "c024",
+  "idioma": "es",
+  "categoria": "nervios",
+  "genero_texto": "drama laboral",
+  "titulo": "El gráfico que no abre",
+  "personajes": [
+   {
+    "nombre": "Natalia",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 29 años, voz baja y ansiosa, se acelera.",
+    "voz_lista": "vivian"
+   },
+   {
+    "nombre": "Ernesto",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 36 años, voz tranquila y cálida.",
+    "voz_lista": "dylan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "ansiedad",
+    "estilo": "Cuchicheando, ansiosa.",
+    "texto": "Ernesto, el gerente llega a las 2:00 y mi gráfico no abre. ¿Y si no sale? Me pasé tres noches con este informe, y-yo no quiero quedar mal."
+   },
+   {
+    "p": 1,
+    "emocion": "calma",
+    "estilo": "Tranquilo, resolviendo.",
+    "texto": "A ver, déjame ver… es el archivo, sí. Lo guardaste en otra versión. Mira, aquí. Ya abrió. Fíjate: ventas de octubre, 124 mil soles."
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Aliviada, risa nerviosa.",
+    "texto": "Ay, gracias, gracias. Perdón por la alarma. Mmm… es que siempre pienso en lo peor. Me tiemblan las rodillas."
+   },
+   {
+    "p": 1,
+    "emocion": "cercanía",
+    "estilo": "Cálido.",
+    "texto": "A mí también me temblaban en mi primera vez. Habla lento, mira a los ojos y si te trabas, tomas agua. Funciona."
+   },
+   {
+    "p": 0,
+    "emocion": "decisión",
+    "estilo": "Respirando hondo, sonriendo.",
+    "texto": "Tomar agua. Lento. Mirar a los ojos. Ya… ya. Vamos."
+   }
+  ],
+  "que_prueba": "Cuchicheo ansioso, cifra «124 mil soles», consejos en lista."
+ },
+ {
+  "id": "c025",
+  "idioma": "en",
+  "categoria": "nervios",
+  "genero_texto": "workplace drama",
+  "titulo": "Nine-thirty interview",
+  "personajes": [
+   {
+    "nombre": "Hannah",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Young woman, about 26, jittery voice that steadies as she goes.",
+    "voz_lista": "vivian"
+   },
+   {
+    "nombre": "Mr. Cole",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Man in his 40s, calm, friendly, professional voice.",
+    "voz_lista": "eric"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "panic",
+    "estilo": "Whispering to herself, jittery.",
+    "texto": "Okay, okay. Nine-thirty. Breathe. «Hi, I'm Hannah, and I'm… and I'm…» Ugh, what's my own last name? Hannah… Hannah Pierce. Pierce. Right."
+   },
+   {
+    "p": 1,
+    "emocion": "friendliness",
+    "estilo": "Friendly, calm, professional.",
+    "texto": "Hannah Pierce? Hi, I'm Michael Cole. Come on in. Can I get you some water?"
+   },
+   {
+    "p": 0,
+    "emocion": "stammer",
+    "estilo": "Stammering, then recovering.",
+    "texto": "Oh! Y-yes, thank you. Sorry, I'm a little… I've never done one of these for a job I actually want."
+   },
+   {
+    "p": 1,
+    "emocion": "warm amusement",
+    "estilo": "Warmly amused.",
+    "texto": "Then you're in good company. Let's start easy. Tell me about the last project you were proud of."
+   },
+   {
+    "p": 0,
+    "emocion": "settling",
+    "estilo": "Settling, voice steadier.",
+    "texto": "Sure. Um, yes. Last spring we cut delivery times from 5 days to 2. And honestly… that was the best month of my year."
+   }
+  ],
+  "que_prueba": "English: self-talk with quotes, stammer, steady voice emerging."
+ },
+ {
+  "id": "c026",
+  "idioma": "en",
+  "categoria": "nervios",
+  "genero_texto": "family drama",
+  "titulo": "The toast at 7:30",
+  "personajes": [
+   {
+    "nombre": "Megan",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Adult woman, about 32, pacing, whispers panicky, then resolute.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Frank",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Older man, about 65, deep slow voice, reassuring.",
+    "voz_lista": "uncle_fu"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "panic",
+    "estilo": "Pacing, whispering, panicky.",
+    "texto": "Dad, I wrote it three times and now the cards are all out of order. It's 7:15 and I'm on at 7:30. What if I cry in the middle of it?"
+   },
+   {
+    "p": 1,
+    "emocion": "reassurance",
+    "estilo": "Reassuring, deep and slow.",
+    "texto": "Then you cry, Meg. I've been crying since the ceremony, and nobody's thrown me out yet. Give me those cards."
+   },
+   {
+    "p": 0,
+    "emocion": "shaky laugh",
+    "estilo": "Shaky laugh.",
+    "texto": "Ha… okay. Order, order. «Rose, when we were little you ate all my…» oh no. I forgot the funny part, there was a funny part."
+   },
+   {
+    "p": 1,
+    "emocion": "encouragement",
+    "estilo": "Gentle, encouraging.",
+    "texto": "You'll remember it when you're up there. Just talk to Rose, not to the crowd. Go on, sweetheart. That's your cue."
+   },
+   {
+    "p": 0,
+    "emocion": "resolve",
+    "estilo": "Taking a breath, resolute.",
+    "texto": "Right. Talk to Rose. Okay. Here goes nothing… wish me luck."
+   }
+  ],
+  "que_prueba": "English: panicked whisper, read-aloud card with quotes, ellipsis hesitation."
+ },
+ {
+  "id": "c027",
+  "idioma": "es",
+  "categoria": "susurro",
+  "genero_texto": "comedia suave",
+  "titulo": "Psst, en la biblioteca",
+  "personajes": [
+   {
+    "nombre": "Julia",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 20 años, voz suave, cuchichea con risa contenida.",
+    "voz_lista": "vivian"
+   },
+   {
+    "nombre": "Pablo",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 21 años, voz baja y divertida.",
+    "voz_lista": "aiden"
+   },
+   {
+    "nombre": "Señora Ofelia",
+    "genero": "mujer",
+    "edad": "mayor",
+    "descripcion": "Bibliotecaria de unos 62 años, voz seria pero amable, susurro firme.",
+    "voz_lista": "ono_anna"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "susurro urgente",
+    "estilo": "Susurrando, cuchicheo suave.",
+    "texto": "Psst… Pablo… ¿encontraste el libro? Estaba en el estante 3, sección C. Dicen que solo quedan dos copias."
+   },
+   {
+    "p": 1,
+    "emocion": "susurro divertido",
+    "estilo": "Cuchicheando, divertido.",
+    "texto": "Sí, aquí está. Pero mira el precio de la fotocopia… 0.20 por página. Son 85 páginas. Mmm, hagamos cuentas más tarde."
+   },
+   {
+    "p": 2,
+    "emocion": "firmeza amable",
+    "estilo": "Susurro firme, seria pero amable.",
+    "texto": "Shhh… por favor, jóvenes. La sala de lectura cierra a las 8 en punto y hay personas estudiando."
+   },
+   {
+    "p": 0,
+    "emocion": "vergüenza",
+    "estilo": "Susurro apenado, risita contenida.",
+    "texto": "Perdón, señora, perdón… ya no hablamos. Je… se enojó. Vamos al pasillo, Pablo."
+   },
+   {
+    "p": 1,
+    "emocion": "risa contenida",
+    "estilo": "Susurrando, aguantando la risa.",
+    "texto": "Jajá… pst… siempre nos descubren. Ven, rápido, antes que nos saquen."
+   }
+  ],
+  "que_prueba": "Susurro sostenido con «shhh» y «pst»; tres voces; precio decimal y números de estante."
+ },
+ {
+  "id": "c028",
+  "idioma": "es",
+  "categoria": "susurro",
+  "genero_texto": "comedia familiar",
+  "titulo": "Sorpresa para mamá",
+  "personajes": [
+   {
+    "nombre": "Rosa",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 40 años, voz que susurra con urgencia y emoción.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Marcos",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 42 años, voz grave que susurra en broma.",
+    "voz_lista": "eric"
+   },
+   {
+    "nombre": "Tía Lupe",
+    "genero": "mujer",
+    "edad": "mayor",
+    "descripcion": "Mujer de unos 64 años, voz cantarina y pícara.",
+    "voz_lista": "sohee"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "urgencia",
+    "estilo": "Susurro urgente, emocionada.",
+    "texto": "Marcos, ¡baja la voz! Mamá llega a las 6 en punto y todavía no hemos inflado los globos. ¡Cumple 70 hoy, 9 de diciembre!"
+   },
+   {
+    "p": 1,
+    "emocion": "broma",
+    "estilo": "Susurro bromista.",
+    "texto": "¡Estoy susurrando! Tú eres la que hablaba fuerte. ¿Dónde pongo la torta? ¿En la cocina? Huele a vainilla desde aquí."
+   },
+   {
+    "p": 2,
+    "emocion": "picardía",
+    "estilo": "Cuchicheando, con picardía.",
+    "texto": "Chicos… ¡ya viene! La vi doblando la esquina con la vecina. ¡Apaguen la luz! ¡Todos escondidos detrás del sillón!"
+   },
+   {
+    "p": 0,
+    "emocion": "pánico divertido",
+    "estilo": "Susurro, pánico divertido.",
+    "texto": "¡Ay, ay, ay! ¿Dónde están los fósforos? Tía, no te rías, que se nos escucha. Shhh…"
+   },
+   {
+    "p": 1,
+    "emocion": "suspenso",
+    "estilo": "Susurro, conteniendo la risa.",
+    "texto": "A la cuenta de tres… uno… dos…"
+   },
+   {
+    "p": 2,
+    "emocion": "alegría",
+    "estilo": "Grito alegre, volumen alto.",
+    "texto": "¡Sorpresaaa! ¡Feliz cumpleaños, hermana!"
+   }
+  ],
+  "que_prueba": "Contraste susurro a grito; cuenta regresiva; edad y fecha."
+ },
+ {
+  "id": "c029",
+  "idioma": "es",
+  "categoria": "susurro",
+  "genero_texto": "ternura cotidiana",
+  "titulo": "Ya se durmió",
+  "personajes": [
+   {
+    "nombre": "Carolina",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Mujer de unos 29 años, voz muy suave, agotada y tierna.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Julián",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 31 años, voz baja, cansado, bromea susurrando.",
+    "voz_lista": "ryan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 1,
+    "emocion": "cansancio",
+    "estilo": "Susurrando, cansado, suave.",
+    "texto": "¿Ya se durmió? Son las 11:40 y juro que oí que el reloj hacía tic-tac más fuerte que nunca."
+   },
+   {
+    "p": 0,
+    "emocion": "ternura",
+    "estilo": "Susurro lento, agotada y tierna.",
+    "texto": "Shhh… sí, por fin. Mírala, con el puñito apretado. Tardó casi 2 horas… pst, no pises ahí, que cruje el piso."
+   },
+   {
+    "p": 1,
+    "emocion": "torpeza divertida",
+    "estilo": "Susurro de puntillas, bromeando.",
+    "texto": "Me quito las medias, ¿te parece? Mmm… ¡ay! Tropecé con el peluche. No pasó nada, no pasó nada. Sigue durmiendo."
+   },
+   {
+    "p": 0,
+    "emocion": "risa ahogada",
+    "estilo": "Susurro sofocado, risa contenida.",
+    "texto": "Jijiji… eres un desastre. Ven, dame la mano y salimos despacio. Uno, dos… y apagamos la lamparita."
+   },
+   {
+    "p": 1,
+    "emocion": "ternura",
+    "estilo": "Susurro tierno.",
+    "texto": "Buenas noches, princesita. Mañana a las 6:30 volvemos a empezar."
+   }
+  ],
+  "que_prueba": "Susurro sostenido en toda la escena; risa ahogada; hora y tiempo."
+ },
+ {
+  "id": "c030",
+  "idioma": "es",
+  "categoria": "susurro",
+  "genero_texto": "secreto entre amigos",
+  "titulo": "Me aceptaron en la beca",
+  "personajes": [
+   {
+    "nombre": "Silvia",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 22 años, voz cómplice, susurra con emoción.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Fernando",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 23 años, voz cálida y leal, susurra con sorpresa.",
+    "voz_lista": "dylan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "emoción secreta",
+    "estilo": "Susurro cómplice, emocionada.",
+    "texto": "Fer, acércate… Te voy a decir algo, pero es un secreto, ¿ya? Me aceptaron en la beca. ¡La de Chile! Me llegó el correo a las 6 de la mañana."
+   },
+   {
+    "p": 1,
+    "emocion": "sorpresa",
+    "estilo": "Susurro emocionado, sorprendido.",
+    "texto": "¡¿Qué?! Perdón… ¿qué? ¡Silvi, qué increíble! Shhh, sí, sí, silencio. ¿Y tu mamá ya sabe?"
+   },
+   {
+    "p": 0,
+    "emocion": "preocupación",
+    "estilo": "Susurro preocupado, tímido.",
+    "texto": "No… quiero decírselo yo, el 20, en su cumpleaños. Pero tengo un nudo en la garganta. Si me voy, la voy a dejar sola, mmm…"
+   },
+   {
+    "p": 1,
+    "emocion": "cariño serio",
+    "estilo": "Susurro cálido, serio.",
+    "texto": "Silvia, ella va a estar feliz y orgullosa. Y tú… a ti te va a ir muy bien. Mis labios están sellados, te lo juro."
+   },
+   {
+    "p": 0,
+    "emocion": "gratitud",
+    "estilo": "Susurro agradecido, sonriendo.",
+    "texto": "Gracias. De verdad. Mmm… bueno, voy a clase. Nos vemos a las 3."
+   }
+  ],
+  "que_prueba": "Susurro con signos ¡¿?! combinados; emoción contenida; hora y fecha."
+ },
+ {
+  "id": "c031",
+  "idioma": "es",
+  "categoria": "susurro",
+  "genero_texto": "escena de recital",
+  "titulo": "Número siete",
+  "personajes": [
+   {
+    "nombre": "Gloria",
+    "genero": "mujer",
+    "edad": "anciana",
+    "descripcion": "Mujer de unos 70 años, voz suave de abuela, susurra emocionada.",
+    "voz_lista": "ono_anna"
+   },
+   {
+    "nombre": "Eduardo",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Hombre de unos 74 años, voz grave, algo distraído, susurra torpe.",
+    "voz_lista": "uncle_fu"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "emoción",
+    "estilo": "Susurro emocionado, anciana.",
+    "texto": "Eduardo, Eduardo… ¿es la que sigue? Mira el programa: número 7, una pieza de piano, 6:40. ¡Es nuestra Lucía!"
+   },
+   {
+    "p": 1,
+    "emocion": "distracción",
+    "estilo": "Susurro grave, torpe.",
+    "texto": "Sí, sí, ya la vi. Ay, qué grande se ve con ese vestido azul. ¿Dónde puse mis lentes? Se me perdieron en el bolsillo…"
+   },
+   {
+    "p": 0,
+    "emocion": "regaño cariñoso",
+    "estilo": "Susurro divertido, regañando.",
+    "texto": "Los tienes en la cabeza, viejo. Shhh, que ya empieza… ay, mira cómo le tiemblan las manos. Pobrecita."
+   },
+   {
+    "p": 1,
+    "emocion": "conmoción",
+    "estilo": "Susurro conmovido.",
+    "texto": "Va a tocar bonito, ya verás. Nadie toca como ella… mmm, ni yo con el silbato. Shhh… escucha."
+   }
+  ],
+  "que_prueba": "Dos voces ancianas susurrando en un recital; números del programa."
+ },
+ {
+  "id": "c032",
+  "idioma": "es",
+  "categoria": "susurro",
+  "genero_texto": "comedia cotidiana",
+  "titulo": "El pan de la una y cuarto",
+  "personajes": [
+   {
+    "nombre": "Brenda",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 24 años, voz traviesa, susurra con risa.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Nicolás",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 26 años, voz adormilada, susurra divertido.",
+    "voz_lista": "dylan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "picardía",
+    "estilo": "Susurro travieso.",
+    "texto": "Nico… psst… ¿estás despierto? Es la 1:15. Hay pan con queso en la refri, pero no hagas ruido, que papá duerme ahí al lado."
+   },
+   {
+    "p": 1,
+    "emocion": "somnolencia",
+    "estilo": "Susurro adormilado.",
+    "texto": "Mmm… dame un minuto. ¿Y el queso? ¿El fresco? ¡Ay, la puerta de la refri hace un ruido horrible! Shhh…"
+   },
+   {
+    "p": 0,
+    "emocion": "risa ahogada",
+    "estilo": "Susurro de risa ahogada.",
+    "texto": "Te dije que despacio. Jiji… ya, ya, quédate quieto. ¿Escuchaste eso? ¿Pasos?"
+   },
+   {
+    "p": 1,
+    "emocion": "tensión divertida",
+    "estilo": "Susurro tenso, divertido.",
+    "texto": "Mmm… no. Es la cañería. Pero por si acaso, comamos agachados. ¿Cuántos panes hay? Tres. Uno, dos… ¡dos para mí!"
+   },
+   {
+    "p": 0,
+    "emocion": "indignación",
+    "estilo": "Susurro indignado.",
+    "texto": "¡Ni hablar! Dos para mí, que yo los encontré. Shhh… trato: dos y uno, y mañana limpiamos todo."
+   }
+  ],
+  "que_prueba": "Susurro con risa y «jiji»; conteo; hora «1:15»."
+ },
+ {
+  "id": "c033",
+  "idioma": "es",
+  "categoria": "susurro",
+  "genero_texto": "comedia escolar",
+  "titulo": "La tarea del jueves",
+  "personajes": [
+   {
+    "nombre": "Rocío",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 19 años, voz apurada, susurra preocupada.",
+    "voz_lista": "vivian"
+   },
+   {
+    "nombre": "Iván",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 20 años, voz burlona, susurra con risa.",
+    "voz_lista": "ryan"
+   },
+   {
+    "nombre": "Profesor Salas",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 48 años, voz firme y amable, habla con volumen normal.",
+    "voz_lista": "eric"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "preocupación",
+    "estilo": "Susurro apurado, preocupada.",
+    "texto": "Iván… psst… ¿para cuándo era la tarea? ¿Era para el jueves 10 o para el lunes? No anoté nada."
+   },
+   {
+    "p": 1,
+    "emocion": "burla",
+    "estilo": "Susurro burlón.",
+    "texto": "Era para el jueves 10, Rocío. Ya sé, ya sé, te lo dije tres veces. Shhh, que el profe nos mira."
+   },
+   {
+    "p": 2,
+    "emocion": "firmeza amable",
+    "estilo": "Voz normal, firme y amable.",
+    "texto": "¿Hay algo que quieran compartir con toda la clase, señorita Rocío?"
+   },
+   {
+    "p": 0,
+    "emocion": "vergüenza",
+    "estilo": "Voz apenada, rápida, titubeando.",
+    "texto": "N-no, profesor, nada, perdón… solo… preguntaba la página."
+   },
+   {
+    "p": 1,
+    "emocion": "risa contenida",
+    "estilo": "Susurro, con risa mal contenida.",
+    "texto": "Jajá… «la página»… pst, qué excusa más mala. Cuando salgamos, te invito un jugo."
+   }
+  ],
+  "que_prueba": "Cambio brusco de susurro a voz normal con tres voces."
+ },
+ {
+  "id": "c034",
+  "idioma": "en",
+  "categoria": "susurro",
+  "genero_texto": "tender domestic scene",
+  "titulo": "Floor creaks",
+  "personajes": [
+   {
+    "nombre": "Anna",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Adult woman, about 33, very soft voice, tired and tender.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Sam",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Adult man, about 35, low voice, tired, jokes in a whisper.",
+    "voz_lista": "dylan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 1,
+    "emocion": "exhaustion",
+    "estilo": "Whispering, exhausted.",
+    "texto": "Is she down? It's 10:40 and I just heard the floor creak. Was that me?"
+   },
+   {
+    "p": 0,
+    "emocion": "tenderness",
+    "estilo": "Whispering, tender and tired.",
+    "texto": "Shh… yes, finally. Look at her little fist. It took an hour and a half and four verses of the song about the moon."
+   },
+   {
+    "p": 1,
+    "emocion": "suppressed laugh",
+    "estilo": "Whisper, trying not to laugh.",
+    "texto": "Sorry, sorry, I stepped on the squeaky toy. Don't wake up, don't wake up… okay. She's fine. We're fine."
+   },
+   {
+    "p": 0,
+    "emocion": "soft laugh",
+    "estilo": "Whisper, soft laugh.",
+    "texto": "You're a disaster, you know that? Come on, tiptoe. Lights off. Goodnight, little one. We start again at six-thirty."
+   }
+  ],
+  "que_prueba": "English: sustained whisper, squeaky toy comedy, hours."
+ },
+ {
+  "id": "c035",
+  "idioma": "es",
+  "categoria": "consuelo",
+  "genero_texto": "drama de amistad",
+  "titulo": "Una caja y un abrazo",
+  "personajes": [
+   {
+    "nombre": "Lorena",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 45 años, voz rota por el llanto, luego más tranquila.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Pilar",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 44 años, voz suave, firme y cálida.",
+    "voz_lista": "vivian"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "llanto",
+    "estilo": "Voz rota, llorosa.",
+    "texto": "Me botaron, Pili… hoy, a las 4. Quince años en esa empresa y me dieron una caja y un abrazo. Una caja, ¿puedes creerlo?"
+   },
+   {
+    "p": 1,
+    "emocion": "compasión",
+    "estilo": "Suave, comprensiva.",
+    "texto": "Ay, Lore… ven. Ven aquí. Lo siento tanto. Llora todo lo que necesites, no hay prisa. Yo estoy aquí."
+   },
+   {
+    "p": 0,
+    "emocion": "angustia",
+    "estilo": "Sollozando, con pausas.",
+    "texto": "No sé qué voy a hacer… y-yo tengo la cuota de la casa, el 5 de cada mes… mmm, ¿y si no encuentro nada?"
+   },
+   {
+    "p": 1,
+    "emocion": "firmeza cálida",
+    "estilo": "Firme y cálida.",
+    "texto": "Vas a encontrar. Eres la persona más organizada que conozco. Mañana nos sentamos juntas con un café y armamos tu CV. Hoy solo respira."
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Risa pequeña, aliviada.",
+    "texto": "Jajá… ay, qué bueno que me contestaste. Gracias. Te quiero, Pili."
+   }
+  ],
+  "que_prueba": "Sollozo con pausas; consuelo firme; fechas y cifras."
+ },
+ {
+  "id": "c036",
+  "idioma": "es",
+  "categoria": "consuelo",
+  "genero_texto": "drama universitario",
+  "titulo": "Nueve sobre veinte",
+  "personajes": [
+   {
+    "nombre": "Gonzalo",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 20 años, voz plana y abatida, se frustra.",
+    "voz_lista": "dylan"
+   },
+   {
+    "nombre": "Diana",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 20 años, voz empática y dulce.",
+    "voz_lista": "sohee"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "abatimiento",
+    "estilo": "Abatido, voz baja y plana.",
+    "texto": "Saqué 9. Nueve, Diana. Estudié dos semanas, me levanté a las 5 todos los días… y saqué nueve."
+   },
+   {
+    "p": 1,
+    "emocion": "empatía",
+    "estilo": "Empática, dulce.",
+    "texto": "Uf, Gonzalo… lo siento mucho. Sé cuánto te esforzaste. Pero un examen no dice quién eres, ¿me escuchas?"
+   },
+   {
+    "p": 0,
+    "emocion": "frustración",
+    "estilo": "Frustrado, voz que sube.",
+    "texto": "Es que… ¡no es justo! Mis papás me van a… no sé ni cómo decirles. Ay, perdón. Me estoy desquitando contigo."
+   },
+   {
+    "p": 1,
+    "emocion": "paciencia",
+    "estilo": "Paciente, sonriendo con la voz.",
+    "texto": "Desquítate lo que quieras, para eso están los amigos. Y hay recuperación el 21. Tienes 15 días. Yo te ayudo con los ejercicios."
+   },
+   {
+    "p": 0,
+    "emocion": "agradecimiento",
+    "estilo": "Más tranquilo, agradecido.",
+    "texto": "¿De verdad lo harías? Gracias… mmm. Ya me siento un poquito mejor. ¿Vamos por un jugo?"
+   }
+  ],
+  "que_prueba": "Voz plana que sube a frustración y baja a gratitud; notas y días."
+ },
+ {
+  "id": "c037",
+  "idioma": "es",
+  "categoria": "consuelo",
+  "genero_texto": "drama de pareja",
+  "titulo": "El vuelo que se canceló",
+  "personajes": [
+   {
+    "nombre": "Elisa",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 46 años, voz triste y decepcionada, se anima poco a poco.",
+    "voz_lista": "ono_anna"
+   },
+   {
+    "nombre": "Rafael",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 48 años, voz tranquila, dulce y con humor.",
+    "voz_lista": "ryan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "decepción",
+    "estilo": "Voz triste, decepcionada.",
+    "texto": "Cancelaron el vuelo, Rafa. El de las 6:10 a Cusco. Ya habíamos pagado todo, el hotel, el tren… 1,850 soles, ¿puedes creerlo?"
+   },
+   {
+    "p": 1,
+    "emocion": "consuelo",
+    "estilo": "Tranquilo, abrazándola con la voz.",
+    "texto": "Ven, no te pongas así. Sé que te hacía mucha ilusión. Mira, llamé a la agencia: nos reprograman para el 3 de enero, sin costo."
+   },
+   {
+    "p": 0,
+    "emocion": "pena",
+    "estilo": "Sorbiendo la nariz, aún triste.",
+    "texto": "¿De verdad? Ay… es que yo ya había soñado con ese viaje, Rafa. Hasta empaqué mi abrigo rojo."
+   },
+   {
+    "p": 1,
+    "emocion": "dulzura con humor",
+    "estilo": "Con dulzura y humor.",
+    "texto": "Y nos va a esperar, el abrigo y la montaña. Mientras tanto, mañana te invito a cenar a ese restaurante que te gusta. ¿Trato?"
+   },
+   {
+    "p": 0,
+    "emocion": "sonrisa",
+    "estilo": "Sonriendo, voz más ligera.",
+    "texto": "Trato. Y pides tú el postre, para que me alcance a mí. Jaja… gracias, mi amor."
+   }
+  ],
+  "que_prueba": "Decepción que se aligera; hora, cifra y fecha."
+ },
+ {
+  "id": "c038",
+  "idioma": "es",
+  "categoria": "consuelo",
+  "genero_texto": "drama de amistad",
+  "titulo": "Hola, hermano",
+  "personajes": [
+   {
+    "nombre": "Armando",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 55 años, voz ronca y dolida, terco.",
+    "voz_lista": "eric"
+   },
+   {
+    "nombre": "Víctor",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Hombre de unos 68 años, voz grave, paciente, con humor de viejo amigo.",
+    "voz_lista": "uncle_fu"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "dolor",
+    "estilo": "Voz ronca, dolida.",
+    "texto": "No me habla desde el 2 de octubre, Víctor. Mi propio hermano. Por una tontería de un préstamo que ni era tan grande."
+   },
+   {
+    "p": 1,
+    "emocion": "paciencia",
+    "estilo": "Voz grave, paciente.",
+    "texto": "Los hermanos pelean y vuelven, Armando. Tú lo sabes, lo hemos visto muchas veces. ¿Y si lo llamas tú primero?"
+   },
+   {
+    "p": 0,
+    "emocion": "terquedad",
+    "estilo": "Terco, luego se ablanda.",
+    "texto": "¿Yo? Si él fue el que… mmm. No. Bueno… quizá. Ay, es que me duele el orgullo, Víctor."
+   },
+   {
+    "p": 1,
+    "emocion": "calidez",
+    "estilo": "Con calidez, un poco de humor.",
+    "texto": "El orgullo no abriga en las fiestas de fin de año. Llámalo. Dile solo «hola, hermano». Con eso basta."
+   },
+   {
+    "p": 0,
+    "emocion": "aceptación",
+    "estilo": "Suspirando, aceptando.",
+    "texto": "«Hola, hermano». Ya. Mañana, a las 7 de la noche, lo llamo. Gracias por escucharme, viejo amigo."
+   }
+  ],
+  "que_prueba": "Dos voces masculinas graves; terquedad que cede; cita entre comillas."
+ },
+ {
+  "id": "c039",
+  "idioma": "es",
+  "categoria": "consuelo",
+  "genero_texto": "drama laboral",
+  "titulo": "El vale sin anotar",
+  "personajes": [
+   {
+    "nombre": "Sandra",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 24 años, voz quebrada, avergonzada, luego aliviada.",
+    "voz_lista": "vivian"
+   },
+   {
+    "nombre": "Don Walter",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Hombre de unos 62 años, voz ronca y paternal, tranquilo.",
+    "voz_lista": "uncle_fu"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "vergüenza",
+    "estilo": "Voz quebrada, avergonzada.",
+    "texto": "Don Walter, me equivoqué en el cuadre de caja. Faltan 500 soles y no sé… no sé dónde. Me quiero ir a mi casa."
+   },
+   {
+    "p": 1,
+    "emocion": "paternal",
+    "estilo": "Paternal, tranquilo, voz ronca.",
+    "texto": "A ver, hija, calma. Eso pasa. A mí me pasó el primer año y fueron 800. Respira. ¿Revisaste los vales de las 3 de la tarde?"
+   },
+   {
+    "p": 0,
+    "emocion": "esperanza",
+    "estilo": "Sorbiendo, un poco de esperanza.",
+    "texto": "No… no los he revisado. Mmm… ¿usted cree que…? Ay, ahí está. Un vale de 500 sin anotar. ¡Aquí está!"
+   },
+   {
+    "p": 1,
+    "emocion": "risa tierna",
+    "estilo": "Riendo con ternura.",
+    "texto": "¿Ves? Y ya no necesitas irte a tu casa. Todos nos equivocamos. Lo importante es que lo revisaste. Anda, anota y tómate un cafecito."
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Aliviada, voz agradecida.",
+    "texto": "Gracias, Don Walter. Qué susto… ya me siento mucho mejor."
+   }
+  ],
+  "que_prueba": "Voz que pasa de vergüenza a hallazgo súbito y alivio; cifras en soles."
+ },
+ {
+  "id": "c040",
+  "idioma": "es",
+  "categoria": "consuelo",
+  "genero_texto": "comedia tierna",
+  "titulo": "Cuarenta años, cuarenta velitas",
+  "personajes": [
+   {
+    "nombre": "Marcela",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 40 años, voz baja, intenta bromear pero se le nota la tristeza.",
+    "voz_lista": "ono_anna"
+   },
+   {
+    "nombre": "Beto",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 41 años, voz cálida, alegre y sincero.",
+    "voz_lista": "dylan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "tristeza",
+    "estilo": "Triste, voz baja, intenta bromear.",
+    "texto": "Hoy cumplo 40 y nadie me llamó, Beto. Bueno… tú sí. Pero mi familia, mis amigas… nada. Ya sé, qué tontería lloriquear por un cumpleaños."
+   },
+   {
+    "p": 1,
+    "emocion": "calidez",
+    "estilo": "Cálido, sincero.",
+    "texto": "No es tontería. Es normal sentirse así. Escucha, ¿puedes asomarte a la puerta? Estoy abajo con algo, llevo diez minutos esperando."
+   },
+   {
+    "p": 0,
+    "emocion": "sorpresa",
+    "estilo": "Sorprendida, curiosa.",
+    "texto": "¿Abajo? ¿Beto, qué hiciste? Espera… ¡voy! Mmm, me estoy secando la cara… ya bajo."
+   },
+   {
+    "p": 1,
+    "emocion": "alegría",
+    "estilo": "Alegre, sonriendo.",
+    "texto": "¡Sorpresa! Una torta de lúcuma, 40 velitas… bueno, un 4 y un 0, que no cabían. Feliz cumpleaños, Marcela."
+   },
+   {
+    "p": 0,
+    "emocion": "llanto feliz",
+    "estilo": "Llorando y riendo.",
+    "texto": "¡Ay, Beto! Jajaja… eres el mejor amigo del mundo. Gracias, gracias… ¡ya no lloro, ya no lloro!"
+   }
+  ],
+  "que_prueba": "De tristeza a sorpresa y llanto feliz; edad y cifras; frases cortadas."
+ },
+ {
+  "id": "c041",
+  "idioma": "en",
+  "categoria": "consuelo",
+  "genero_texto": "friendship drama",
+  "titulo": "Ten seconds on stage",
+  "personajes": [
+   {
+    "nombre": "Chloe",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Young woman, about 22, voice choked, crying, bitter then soft.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Ben",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Young man, about 24, gentle patient voice, kind.",
+    "voz_lista": "aiden"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "shame",
+    "estilo": "Choked, quiet.",
+    "texto": "I froze, Ben. I stood up there for ten whole seconds and I couldn't remember a single word. Ten seconds. They looked at me like… like I was a stranger."
+   },
+   {
+    "p": 1,
+    "emocion": "gentleness",
+    "estilo": "Gentle, patient.",
+    "texto": "Hey, hey. Come here. That sounds awful, and I'm sorry. But you know what? I've heard you sing that song a hundred times and it's gorgeous."
+   },
+   {
+    "p": 0,
+    "emocion": "despair",
+    "estilo": "Crying, bitter.",
+    "texto": "That doesn't matter if I can't do it when it counts! I've worked for months. It's over, they only hold auditions twice a year."
+   },
+   {
+    "p": 1,
+    "emocion": "steadiness",
+    "estilo": "Warm, steady.",
+    "texto": "The next one's in June. That's six months. You could do it in your sleep by then. Tonight, let me buy you a hot chocolate."
+   },
+   {
+    "p": 0,
+    "emocion": "small laugh",
+    "estilo": "Small laugh, sniffling.",
+    "texto": "With marshmallows?"
+   },
+   {
+    "p": 1,
+    "emocion": "warm smile",
+    "estilo": "Smiling.",
+    "texto": "With all the marshmallows. Come on."
+   }
+  ],
+  "que_prueba": "English: crying bitterness softened by a tiny laugh; one-line turn."
+ },
+ {
+  "id": "c042",
+  "idioma": "en",
+  "categoria": "consuelo",
+  "genero_texto": "neighborly drama",
+  "titulo": "Ginger cake",
+  "personajes": [
+   {
+    "nombre": "Leo",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Young man, about 28, flat tired voice that cracks, then eases.",
+    "voz_lista": "aiden"
+   },
+   {
+    "nombre": "Mrs. Hart",
+    "genero": "mujer",
+    "edad": "anciana",
+    "descripcion": "Elderly woman, about 72, gentle maternal voice with a soft chuckle.",
+    "voz_lista": "ono_anna"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "flatness",
+    "estilo": "Flat, tired voice.",
+    "texto": "We're closing on the 31st, Mrs. Hart. Two years of work, and the lease just… I told myself I was fine. I'm not fine."
+   },
+   {
+    "p": 1,
+    "emocion": "compassion",
+    "estilo": "Gentle, older, maternal.",
+    "texto": "Oh, sweetheart. Come sit down. Of course you're not fine. You put your whole heart in that little shop. That doesn't just vanish."
+   },
+   {
+    "p": 0,
+    "emocion": "cracking",
+    "estilo": "Voice cracking.",
+    "texto": "Everyone keeps saying «you'll bounce back.» Hmm. But right now I just… I don't feel like bouncing."
+   },
+   {
+    "p": 1,
+    "emocion": "wisdom",
+    "estilo": "Soft, wise, little chuckle.",
+    "texto": "Then don't bounce. Just sit. I've got tea and a ginger cake. And in a few weeks, we'll talk about what comes next."
+   },
+   {
+    "p": 0,
+    "emocion": "gratitude",
+    "estilo": "Slow breath, grateful, small smile.",
+    "texto": "Ginger cake. Thank you. That actually sounds perfect."
+   }
+  ],
+  "que_prueba": "English: flat grief, cracking voice, quoted phrase, gentle older voice."
+ },
+ {
+  "id": "c043",
+  "idioma": "es",
+  "categoria": "miedo_leve",
+  "genero_texto": "comedia nocturna",
+  "titulo": "Fue Michi",
+  "personajes": [
+   {
+    "nombre": "Lucía",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 35 años, voz asustada que susurra, luego aliviada.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Mario",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 38 años, voz adormilada, luego alerta y divertido.",
+    "voz_lista": "eric"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "susto",
+    "estilo": "Susurro asustado, voz tensa.",
+    "texto": "Mario… Mario, despierta. Escuché un ruido en la cocina. Como si algo se hubiera caído. Son las 2:20."
+   },
+   {
+    "p": 1,
+    "emocion": "alerta",
+    "estilo": "Adormilado, luego alerta, bajo.",
+    "texto": "Mmm… ¿qué? ¿Un ruido? Quédate aquí. Voy con la linterna. Despacio… no hagas ruido."
+   },
+   {
+    "p": 0,
+    "emocion": "ansiedad",
+    "estilo": "Susurro, ansiosa.",
+    "texto": "¡Ten cuidado! Si ves a alguien llama a… ¿Mario? ¿Mario? ¿Qué pasa?"
+   },
+   {
+    "p": 1,
+    "emocion": "risa",
+    "estilo": "Voz lejana, empezando a reír.",
+    "texto": "¡Jajá! Ven, ven a ver. Es Michi. Tiró el plato de la repisa y se quedó mirándome como si nada."
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Alivio, risa nerviosa.",
+    "texto": "Ay… casi me salta el corazón. ¡Michi, travieso! Me temblaban las piernas. Uf… ya, volvamos a dormir."
+   }
+  ],
+  "que_prueba": "Susurro nocturno que pasa a risa de alivio; hora «2:20»; voz lejana."
+ },
+ {
+  "id": "c044",
+  "idioma": "es",
+  "categoria": "miedo_leve",
+  "genero_texto": "comedia de aventura",
+  "titulo": "Cuatro por ciento de batería",
+  "personajes": [
+   {
+    "nombre": "Gabriela",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 23 años, voz aguda y rápida cuando se preocupa.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Lucas",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 24 años, voz tensa que intenta sonar tranquila.",
+    "voz_lista": "aiden"
+   },
+   {
+    "nombre": "Señor de la tienda",
+    "genero": "hombre",
+    "edad": "anciano",
+    "descripcion": "Hombre de unos 68 años, voz amable, lenta y tranquila.",
+    "voz_lista": "uncle_fu"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "preocupación",
+    "estilo": "Preocupada, rápida.",
+    "texto": "Lucas, ¿seguro que era por aquí? Estas calles no las reconozco. Son las 8:50 y el último bus pasa a las 9:30."
+   },
+   {
+    "p": 1,
+    "emocion": "tensión",
+    "estilo": "Intentando calmarla, tenso.",
+    "texto": "Sí, sí, es por aquí… creo. Mmm, déjame ver el mapa… ¡ay, no! Me queda 4 % de batería."
+   },
+   {
+    "p": 0,
+    "emocion": "susto",
+    "estilo": "Voz aguda, nerviosa.",
+    "texto": "¿Cuatro por ciento? ¡Lucas! Ay, ya, ya, calma. Pregunta a ese señor de la esquina, el que cierra la tienda."
+   },
+   {
+    "p": 1,
+    "emocion": "cortesía apurada",
+    "estilo": "Educado y apurado.",
+    "texto": "Buenas noches, señor, disculpe, ¿por dónde queda la parada del bus a Surco?"
+   },
+   {
+    "p": 2,
+    "emocion": "amabilidad",
+    "estilo": "Amable, tranquilo, lento.",
+    "texto": "Dos cuadras derecho y a la izquierda, joven. Tienen tiempo, el bus pasa cada 15 minutos hasta las 10."
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Aliviada, con risa.",
+    "texto": "Uf, gracias, señor. ¡Lucas, la próxima vez cargas el celular desde las 5! Ay… qué susto."
+   }
+  ],
+  "que_prueba": "Tres voces; porcentaje, horas y direcciones; susto cotidiano."
+ },
+ {
+  "id": "c045",
+  "idioma": "es",
+  "categoria": "miedo_leve",
+  "genero_texto": "drama de barrio",
+  "titulo": "Apagón en las escaleras",
+  "personajes": [
+   {
+    "nombre": "Doña Marta",
+    "genero": "mujer",
+    "edad": "anciana",
+    "descripcion": "Mujer de unos 72 años, voz temblorosa al principio, luego risueña.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Joaquín",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 30 años, voz calmada, amable y bromista.",
+    "voz_lista": "ryan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "miedo",
+    "estilo": "Voz temblorosa, asustada.",
+    "texto": "¿Joaquín? ¿Joaquín, eres tú? Se fue la luz de todo el edificio y yo estoy aquí en las escaleras. No veo nada, hijo."
+   },
+   {
+    "p": 1,
+    "emocion": "calma",
+    "estilo": "Tranquilizador, voz calmada.",
+    "texto": "Sí, soy yo, señora Marta. Quédese quieta, ya le alumbro con el celular. Mire, ahí viene la luz. ¿Me ve?"
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Aliviada, suspiro.",
+    "texto": "Sí, sí… ay, gracias. Pensé que me iba a caer. A mi edad ya no confío en mis piernas."
+   },
+   {
+    "p": 1,
+    "emocion": "humor amable",
+    "estilo": "Amable, bromista.",
+    "texto": "Agárrese de mi brazo. Son solo siete escalones más. Y mire el lado bueno, hoy vemos las estrellas desde la azotea. Dicen que vuelve la luz a las 10."
+   },
+   {
+    "p": 0,
+    "emocion": "risa",
+    "estilo": "Risita, tranquila.",
+    "texto": "Jejeje… eres un buen muchacho. Cuando llegue la luz, te llevo un pedazo de keke. Hice uno de naranja."
+   }
+  ],
+  "que_prueba": "Voz anciana temblorosa que se relaja; conteo de escalones; hora."
+ },
+ {
+  "id": "c046",
+  "idioma": "es",
+  "categoria": "miedo_leve",
+  "genero_texto": "drama de viaje",
+  "titulo": "La aguja en rojo",
+  "personajes": [
+   {
+    "nombre": "Patricia",
+    "genero": "mujer",
+    "edad": "adulta",
+    "descripcion": "Mujer de unos 40 años, voz baja y preocupada, luego aliviada.",
+    "voz_lista": "serena"
+   },
+   {
+    "nombre": "Gustavo",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 43 años, voz tensa que se esfuerza por estar calmo.",
+    "voz_lista": "ryan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "preocupación",
+    "estilo": "Preocupada, voz baja.",
+    "texto": "Gustavo… la aguja está en rojo, ¿no? Estamos en medio de la carretera y no hay señal. Ya son las 7:40 y casi no pasan carros."
+   },
+   {
+    "p": 1,
+    "emocion": "culpa tensa",
+    "estilo": "Tenso, tratando de ser calmado.",
+    "texto": "Lo sé, lo sé. Me olvidé de echar en el grifo de Cañete. Qué tonto, mmm… A ver, no te preocupes, 4 kilómetros más y hay un pueblito."
+   },
+   {
+    "p": 0,
+    "emocion": "susto",
+    "estilo": "Más asustada, nerviosa.",
+    "texto": "¿Cuatro kilómetros? ¿A pie? ¡Está oscuro! ¿Y si… y si no hay nadie?"
+   },
+   {
+    "p": 1,
+    "emocion": "esperanza",
+    "estilo": "Gritando de esperanza, voz que cambia.",
+    "texto": "¡Mira! ¡Luces! Ahí, un camión. ¡Hola! ¡Eh! ¡Aquí! ¡Por favor!"
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Aliviada, con risa nerviosa.",
+    "texto": "¡Gracias! Ay, Gustavo, la próxima vez llenamos el tanque. Me dio un susto… ya, ya, respiro."
+   }
+  ],
+  "que_prueba": "Grito de esperanza en medio de voz baja; hora y distancia; susto leve."
+ },
+ {
+  "id": "c047",
+  "idioma": "es",
+  "categoria": "miedo_leve",
+  "genero_texto": "comedia nocturna",
+  "titulo": "Toc, toc en la ventana",
+  "personajes": [
+   {
+    "nombre": "Valeria",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 27 años, voz asustada que susurra por teléfono.",
+    "voz_lista": "ono_anna"
+   },
+   {
+    "nombre": "Sebastián",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 29 años, voz somnolienta, calmado y firme.",
+    "voz_lista": "dylan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "susto",
+    "estilo": "Susurro asustado, por teléfono.",
+    "texto": "Sebas… ¿estás despierto? Escucho algo que golpea la ventana de mi cuarto. Toc, toc, toc… son las 11:30 y vivo sola."
+   },
+   {
+    "p": 1,
+    "emocion": "calma",
+    "estilo": "Tranquilo, somnoliento.",
+    "texto": "A ver, calma, prima. ¿Qué tan fuerte? ¿Cada cuánto? ¿Ahora se escucha?"
+   },
+   {
+    "p": 0,
+    "emocion": "tensión",
+    "estilo": "Susurro tenso.",
+    "texto": "Ahora no… ¡sí! Ahí, otra vez. Mmm, me da miedo mirar. ¿Y si es alguien?"
+   },
+   {
+    "p": 1,
+    "emocion": "firmeza",
+    "estilo": "Con calma y firmeza.",
+    "texto": "Prende la luz y acércate de lado. Respira. Mira por la esquina de la cortina, sin abrirla."
+   },
+   {
+    "p": 0,
+    "emocion": "alivio",
+    "estilo": "Aliviada, risa tímida.",
+    "texto": "Es… es la rama del limonero. El viento la mueve. Ay, qué boba… Perdón por despertarte."
+   },
+   {
+    "p": 1,
+    "emocion": "cariño",
+    "estilo": "Riendo, afectuoso.",
+    "texto": "No eres boba. Mañana la podamos entre los dos. Duerme tranquila, prima."
+   }
+  ],
+  "que_prueba": "Llamada telefónica con susurro y onomatopeya «toc, toc»; susto leve a risa."
+ },
+ {
+  "id": "c048",
+  "idioma": "es",
+  "categoria": "miedo_leve",
+  "genero_texto": "drama de barrio",
+  "titulo": "Canela no aparece",
+  "personajes": [
+   {
+    "nombre": "Doña Ana",
+    "genero": "mujer",
+    "edad": "mayor",
+    "descripcion": "Mujer de unos 65 años, voz temblorosa, llama a su gata con cariño.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Diego",
+    "genero": "hombre",
+    "edad": "joven",
+    "descripcion": "Joven de unos 25 años, voz amable y tranquilizadora, vecino.",
+    "voz_lista": "aiden"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "preocupación",
+    "estilo": "Voz temblorosa, llamando.",
+    "texto": "¡Canela! ¡Canelita! Diego, hijo, no aparece desde las 6 de la tarde. Siempre vuelve a la hora de comer… ay, ¿y si se salió a la avenida?"
+   },
+   {
+    "p": 1,
+    "emocion": "calma",
+    "estilo": "Amable, tranquilizador.",
+    "texto": "Doña Ana, los gatos conocen su zona. Yo busco por la azotea y usted mira abajo, ¿le parece? Lleve este paquetito de comida, así la llama."
+   },
+   {
+    "p": 0,
+    "emocion": "esperanza",
+    "estilo": "Llamando suave, esperanzada.",
+    "texto": "Pss, pss, pss… ¡Canela! Mi amor, ven… mmm, ¿qué es ese ruidito? ¿Maullando? ¡Diego!"
+   },
+   {
+    "p": 1,
+    "emocion": "alegría",
+    "estilo": "Desde lejos, riendo.",
+    "texto": "¡Aquí está, doña Ana! Estaba dormida detrás del tanque de agua. ¡Y muy tranquila, la señorita!"
+   },
+   {
+    "p": 0,
+    "emocion": "llanto de alivio",
+    "estilo": "Llorando de alivio, riendo.",
+    "texto": "¡Ay, mi niña! Me tuviste con el corazón en la mano… ven, ven, pícara. Gracias, Diego. Mañana te llevo arroz con leche."
+   }
+  ],
+  "que_prueba": "Llamada suave a una mascota («pss, pss»); voz lejana; alivio y llanto."
+ },
+ {
+  "id": "c049",
+  "idioma": "es",
+  "categoria": "miedo_leve",
+  "genero_texto": "comedia de aventura",
+  "titulo": "El teleférico se detuvo",
+  "personajes": [
+   {
+    "nombre": "Fiorella",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Joven de unos 26 años, voz aguda, respira rápido por el miedo a las alturas.",
+    "voz_lista": "ono_anna"
+   },
+   {
+    "nombre": "Hugo",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Hombre de unos 34 años, voz grave, pausada y tierna, bromista.",
+    "voz_lista": "eric"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "miedo",
+    "estilo": "Voz aguda, asustada, aguantando la respiración.",
+    "texto": "Hugo… ¿por qué se detuvo? Estamos a mucha altura… no me gusta, no me gusta nada. ¿Y si se queda así toda la tarde?"
+   },
+   {
+    "p": 1,
+    "emocion": "calma",
+    "estilo": "Calmo, voz grave, pausada.",
+    "texto": "Es normal, Fio. Lo anunciaron: paran dos minutos para que suban los de atrás. Mira el valle, qué bonito. Respira conmigo."
+   },
+   {
+    "p": 0,
+    "emocion": "temblor",
+    "estilo": "Respirando temblorosa.",
+    "texto": "Uno… dos… mmm… no miro hacia abajo… no miro. Cuéntame algo, lo que sea. Algo para distraerme."
+   },
+   {
+    "p": 1,
+    "emocion": "humor",
+    "estilo": "Divertido, tierno.",
+    "texto": "¿Te conté que a los 12 años me caí de mi bici frente a toda la escuela? Me quedé encima de la bici, con la bici encima de mí. Jaja."
+   },
+   {
+    "p": 0,
+    "emocion": "risa y alivio",
+    "estilo": "Empieza a reír, la tensión baja.",
+    "texto": "Jajaja… ¡no puede ser! Ay… ¡mira, se mueve! Se está moviendo otra vez. Uf. Qué susto."
+   }
+  ],
+  "que_prueba": "Respiración con cuenta, miedo que se rompe en risa; años y minutos."
+ },
+ {
+  "id": "c050",
+  "idioma": "en",
+  "categoria": "miedo_leve",
+  "genero_texto": "hiking adventure",
+  "titulo": "The fallen tree twice",
+  "personajes": [
+   {
+    "nombre": "Jess",
+    "genero": "mujer",
+    "edad": "joven",
+    "descripcion": "Young woman, about 27, worried voice, breath quick, then relieved.",
+    "voz_lista": "sohee"
+   },
+   {
+    "nombre": "Dan",
+    "genero": "hombre",
+    "edad": "adulto",
+    "descripcion": "Man, about 30, tense voice trying to stay calm, then happy.",
+    "voz_lista": "dylan"
+   }
+  ],
+  "turnos": [
+   {
+    "p": 0,
+    "emocion": "worry",
+    "estilo": "Worried, breath quick.",
+    "texto": "Dan, we passed that same fallen tree twenty minutes ago, didn't we? It's 4:50 and the sun sets at 5:45. I don't like this."
+   },
+   {
+    "p": 1,
+    "emocion": "tension",
+    "estilo": "Tense, trying to stay calm.",
+    "texto": "Mmm… yeah, I think we missed the turn at the fork. It's okay. We backtrack. We've got water and the phone flashlight."
+   },
+   {
+    "p": 0,
+    "emocion": "near tears",
+    "estilo": "Strained, near tears.",
+    "texto": "Sorry, I know I'm overreacting. It's just… I keep imagining the worst. What if we can't find the path?"
+   },
+   {
+    "p": 1,
+    "emocion": "discovery",
+    "estilo": "Relieved, discovering.",
+    "texto": "Wait. Look! A pile of stones, right there. That's a trail marker. And that sign says «Overlook, 0.8 miles.» We were 300 yards off."
+   },
+   {
+    "p": 0,
+    "emocion": "relief laugh",
+    "estilo": "Laughing, relieved.",
+    "texto": "Ha! Okay. Okay, that was a silly scare. Let's move before it gets dark. And next time, you carry the paper map."
+   }
+  ],
+  "que_prueba": "English: worry building then relief; decimals (0.8) and times."
+ }
+]

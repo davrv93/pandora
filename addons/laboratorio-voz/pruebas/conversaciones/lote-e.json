@@ -1,0 +1,3456 @@
+[
+  {
+    "id": "e001",
+    "idioma": "es",
+    "categoria": "tienda",
+    "genero_texto": "compra cotidiana",
+    "titulo": "Dos kilos y medio de papa",
+    "personajes": [
+      {
+        "nombre": "Rosa Quispe",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Mujer de unos 68 años, voz suave y pausada, algo temblorosa, cariñosa.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Julio Ramos",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz media, pausada y paciente.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "amabilidad",
+        "estilo": "Amable y pausada, saludando.",
+        "texto": "Buenos días, joven. ¿A cuánto está el kilo de papa amarilla?"
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, informando precios con claridad.",
+        "texto": "Buenos días, señora. La amarilla, a S/ 4,50 el kilo. Y la blanca, a S/ 2,80."
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudando, pensando en voz alta.",
+        "texto": "Mmm... Deme 2 kilos y medio de la blanca, y 3/4 de kilo de tomate, por favor."
+      },
+      {
+        "p": 1,
+        "emocion": "diligencia",
+        "estilo": "Rápido y servicial.",
+        "texto": "¡Al toque! Son S/ 7,00 de papa y S/ 3,75 de tomate. Total: S/ 10,75."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, subiendo el tono.",
+        "texto": "¿Cómo? ¿Diez con setenta y cinco? ¡Qué barato! Aquí tiene S/ 20, joven."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, despidiéndose.",
+        "texto": "Su vuelto: S/ 9,25. ¡Gracias, señora, que le vaya bien!"
+      }
+    ],
+    "que_prueba": "Cantidades (2 kilos y medio, 3/4), precios con coma decimal (S/ 10,75) y alternancia ¿? / ¡!"
+  },
+  {
+    "id": "e002",
+    "idioma": "es",
+    "categoria": "farmacia",
+    "genero_texto": "consulta en el mostrador",
+    "titulo": "Protector solar para la playa",
+    "personajes": [
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Patricia Ríos",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz firme y profesional, dicción muy clara.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "ilusión",
+        "estilo": "Ilusionada, hablando rápido.",
+        "texto": "Buenas tardes. ¿Tienen protector solar con FPS 50? Mañana viajo a la playa."
+      },
+      {
+        "p": 1,
+        "emocion": "profesionalismo",
+        "estilo": "Clara y profesional.",
+        "texto": "Sí, tenemos dos: uno de 120 ml a S/ 45,90 y otro de 60 ml a S/ 28."
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudando, pensando.",
+        "texto": "Mmm... ¿cuál rinde más? Es para 4 días."
+      },
+      {
+        "p": 1,
+        "emocion": "seguridad",
+        "estilo": "Segura, recomendando.",
+        "texto": "El de 120 ml, sin duda. Recuerde volver a aplicarlo cada 2 horas."
+      },
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasmada, pidiendo más.",
+        "texto": "¡Perfecto! Deme también una caja de curitas y un alcohol en gel de 250 ml."
+      },
+      {
+        "p": 1,
+        "emocion": "eficiencia",
+        "estilo": "Rápida, sumando.",
+        "texto": "Curitas, S/ 6,50; alcohol, S/ 8,90. Total: S/ 61,30. ¿Boleta o factura?"
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, agradecida.",
+        "texto": "Boleta, con mi DNI: 71 234 567. ¡Gracias, Dra. Ríos!"
+      }
+    ],
+    "que_prueba": "Unidades (120 ml, FPS 50, 250 ml), S/ 61,30, DNI y el título Dra."
+  },
+  {
+    "id": "e003",
+    "idioma": "es",
+    "categoria": "taxi",
+    "genero_texto": "trayecto en taxi",
+    "titulo": "Tarifa hasta Los Álamos",
+    "personajes": [
+      {
+        "nombre": "Renzo Gil",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 27 años, voz clara y amable, ritmo moderado.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Julio Ramos",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz media, pausada y paciente.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cortesía",
+        "estilo": "Cortés, relajado.",
+        "texto": "Buenas tardes. ¿Me lleva a Av. Los Álamos 1250, por favor? Cerca del grifo."
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, informando.",
+        "texto": "Claro, joven. Son unos 20 minutos con tráfico. La tarifa es S/ 18."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, negociando.",
+        "texto": "¿S/ 18? Mmm... ayer me cobraron S/ 15 por el mismo tramo. ¿Se puede S/ 15?"
+      },
+      {
+        "p": 1,
+        "emocion": "diversión",
+        "estilo": "Divertido, medio en broma.",
+        "texto": "Con este tráfico no sale, joven. Hagamos S/ 16,50 y le regalo un caramelo."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, cerrando el trato.",
+        "texto": "¡Ja! Trato hecho: S/ 16,50. Pero déjeme en la esquina con el Jr. Las Magnolias."
+      },
+      {
+        "p": 1,
+        "emocion": "atención",
+        "estilo": "Atento, preguntando.",
+        "texto": "Listo. ¿Quiere que ponga música?"
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudando, apenado.",
+        "texto": "No, gracias. Una consulta: ¿acepta transferencia? Solo tengo S/ 10 en efectivo."
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, dictando su número.",
+        "texto": "Sí, claro. Mi número es 912 345 678. ¡No hay problema!"
+      }
+    ],
+    "que_prueba": "Regateo de tarifa (S/ 16,50), dirección con Av./Jr., teléfono con espacios y diálogo corto de ida y vuelta"
+  },
+  {
+    "id": "e004",
+    "idioma": "es",
+    "categoria": "familia",
+    "genero_texto": "planificación familiar",
+    "titulo": "Ají de gallina para doce",
+    "personajes": [
+      {
+        "nombre": "Marisol Vega",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 52 años, voz grave y suave, maternal, algo cansada.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Diego Luna",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 22 años, voz juvenil y enérgica, siempre apurado.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Rosa Quispe",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Mujer de unos 68 años, voz suave y pausada, algo temblorosa, cariñosa.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasmada, de madre a madre.",
+        "texto": "Mamá, el domingo 13 de diciembre es el almuerzo en casa. Seremos 12. ¿Qué cocinamos?"
+      },
+      {
+        "p": 2,
+        "emocion": "ternura",
+        "estilo": "Tierna, pausada.",
+        "texto": "¡Ají de gallina, hijita! Con 3 kilos de pollo, 2 kilos y medio de arroz y 1 kilo de papa amarilla."
+      },
+      {
+        "p": 1,
+        "emocion": "curiosidad",
+        "estilo": "Curioso, juvenil.",
+        "texto": "Abuela, ¿y el postre? ¿Hacemos arroz con leche? Cuesta como S/ 25 con todo."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, calculando.",
+        "texto": "¡Buena idea, hijo! Con S/ 250 alcanza para todo. Yo compro las bebidas."
+      },
+      {
+        "p": 2,
+        "emocion": "diversión",
+        "estilo": "Divertida, picarona.",
+        "texto": "Y ustedes, a la 1:30 p. m. en punto, ¿eh? No como la vez pasada."
+      },
+      {
+        "p": 1,
+        "emocion": "promesa",
+        "estilo": "Prometiendo, riendo.",
+        "texto": "¡Ja, ja! Prometido, abuela. Llego a la 1:00 p. m. y ayudo con el arroz."
+      },
+      {
+        "p": 0,
+        "emocion": "satisfacción",
+        "estilo": "Satisfecha, resumiendo.",
+        "texto": "Perfecto. Entonces: ají de gallina, arroz con leche, ¡y todos puntuales!"
+      }
+    ],
+    "que_prueba": "Menú con cantidades (3 kilos, 2 kilos y medio), fecha, hora 1:30 p. m. y tres generaciones"
+  },
+  {
+    "id": "e005",
+    "idioma": "es",
+    "categoria": "oficina",
+    "genero_texto": "reunión de trabajo",
+    "titulo": "La reunión del lunes 14 de diciembre",
+    "personajes": [
+      {
+        "nombre": "Patricia Ríos",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz firme y profesional, dicción muy clara.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Marco Vidal",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "formalidad",
+        "estilo": "Formal, clara.",
+        "texto": "Buenos días a todos. La reunión del lunes 14 de diciembre es a las 9:00 a. m., en la sala del 4.º piso."
+      },
+      {
+        "p": 1,
+        "emocion": "duda",
+        "estilo": "Dudando, con respeto.",
+        "texto": "Dra. Ríos, ¿no era a las 9:30? En mi calendario sale así."
+      },
+      {
+        "p": 0,
+        "emocion": "firmeza",
+        "estilo": "Firme, paciente.",
+        "texto": "Se adelantó media hora. Revisen el email que envié a las 7:45 a. m. y la presentación en jmd-learn.online/informes."
+      },
+      {
+        "p": 2,
+        "emocion": "confusión",
+        "estilo": "Confundida, preguntando.",
+        "texto": "Disculpe, ese enlace no abre... ¿es jmd-learn.online/informes o /informe?"
+      },
+      {
+        "p": 0,
+        "emocion": "paciencia",
+        "estilo": "Paciente, corrigiendo.",
+        "texto": "Con «s» al final: informes. Ya lo corregí en el correo."
+      },
+      {
+        "p": 2,
+        "emocion": "alivio",
+        "estilo": "Aliviada, alegre.",
+        "texto": "¡Ahora sí abre! Gracias."
+      },
+      {
+        "p": 1,
+        "emocion": "resolución",
+        "estilo": "Resuelto, confirmando.",
+        "texto": "Entonces: lunes, 9:00 a. m., 4.º piso. Anotado."
+      }
+    ],
+    "que_prueba": "Dirección web con ruta (jmd-learn.online/informes), horas, fecha y ordinal 4.º"
+  },
+  {
+    "id": "e006",
+    "idioma": "es",
+    "categoria": "llamada",
+    "genero_texto": "llamada con mala señal",
+    "titulo": "¿Aló? ¿Me escuchas?",
+    "personajes": [
+      {
+        "nombre": "Marco Vidal",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Lucía Paredes",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y segura, ritmo medio.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "urgencia",
+        "estilo": "Gritando un poco, con interferencia.",
+        "texto": "¿Aló? ¿Aló? ¿Me escuchas, Lucía? Estoy en el paradero y... ¿aló?"
+      },
+      {
+        "p": 1,
+        "emocion": "confusión",
+        "estilo": "Confundida, alzando la voz.",
+        "texto": "Se corta... ¿me escuchas tú? Solo oigo «paradero»... y nada más."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, hablando despacio.",
+        "texto": "¡Ahora sí! Te decía que llego a las 7:45 p. m. Hay un tráfico terrible en la Av. Los Álamos."
+      },
+      {
+        "p": 1,
+        "emocion": "duda",
+        "estilo": "Dudosa, casi gritando.",
+        "texto": "¿A las 7:15? ¿O a las 7:45? No te entiendo, ¡hay mucha estática!"
+      },
+      {
+        "p": 0,
+        "emocion": "énfasis",
+        "estilo": "Enfático, separando cada sílaba.",
+        "texto": "¡Siete... y cuaren-ta... y cinco! ¡Siete y cuarenta y cinco!"
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviada, riendo.",
+        "texto": "¡Ahora sí! Siete y cuarenta y cinco. Te espero con la cena."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, despidiéndose.",
+        "texto": "¡Gracias! ¡Nos vemos allá!"
+      }
+    ],
+    "que_prueba": "Texto entrecortado con puntos suspensivos, repetición de aló, cifras confundibles 7:15 y 7:45"
+  },
+  {
+    "id": "e007",
+    "idioma": "es",
+    "categoria": "tienda",
+    "genero_texto": "pedido por teléfono",
+    "titulo": "Delivery de la bodega",
+    "personajes": [
+      {
+        "nombre": "Lucía Paredes",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y segura, ritmo medio.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Fernando Mejía",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 36 años, voz cordial y entusiasta.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "prisa",
+        "estilo": "Rápida, un poco apurada.",
+        "texto": "Hola, buenas tardes. ¿Hacen delivery? Necesito arroz, aceite y una docena de huevos para hoy."
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial y profesional.",
+        "texto": "Claro, señora. El delivery cuesta S/ 3,50. ¿Me da su dirección, por favor?"
+      },
+      {
+        "p": 0,
+        "emocion": "claridad",
+        "estilo": "Pausada, marcando cada dato.",
+        "texto": "Av. Los Álamos 1250, dpto. 302, 3.er piso. Toque el timbre dos veces, por favor."
+      },
+      {
+        "p": 1,
+        "emocion": "atención",
+        "estilo": "Atento, pidiendo un dato más.",
+        "texto": "Perfecto. ¿Y un teléfono de contacto, por favor?"
+      },
+      {
+        "p": 0,
+        "emocion": "precisión",
+        "estilo": "Lenta, dígito por dígito.",
+        "texto": "Sí: 987 654 321. Repito: nueve, ocho, siete, seis, cinco, cuatro, tres, dos, uno."
+      },
+      {
+        "p": 1,
+        "emocion": "eficiencia",
+        "estilo": "Rápido, resumiendo el pedido.",
+        "texto": "Listo. El total es S/ 38,90 con el delivery. Llega entre las 4:15 y las 4:45 p. m."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviada y agradecida.",
+        "texto": "¡Chévere, muchas gracias! Aquí estaré esperando."
+      }
+    ],
+    "que_prueba": "Dirección con abreviaturas (Av., dpto., 3.er), teléfono dígito a dígito, horas con a. m./p. m. y la palabra delivery"
+  },
+  {
+    "id": "e008",
+    "idioma": "es",
+    "categoria": "farmacia",
+    "genero_texto": "consulta en el mostrador",
+    "titulo": "Pastillas para la garganta",
+    "personajes": [
+      {
+        "nombre": "Hugo Cárdenas",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz profunda y seria, formal.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Lucía Paredes",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y segura, ritmo medio.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "formalidad",
+        "estilo": "Formal, algo ronco.",
+        "texto": "Buenas tardes, Dra. Paredes. ¿Tiene pastillas para la garganta, de miel y limón?"
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, informando.",
+        "texto": "Sí, Sr. Cárdenas. Hay cajas de 24 unidades a S/ 12,50 y de 12 a S/ 7."
+      },
+      {
+        "p": 0,
+        "emocion": "confusión",
+        "estilo": "Confuso, preguntando.",
+        "texto": "Deme la de 24. ¿Y eso del jarabe? ¿Necesito receta?"
+      },
+      {
+        "p": 1,
+        "emocion": "prudencia",
+        "estilo": "Prudente, explicando con calma.",
+        "texto": "Para el jarabe conviene consultar a un médico. Si la molestia sigue más de 3 días, vaya a su centro de salud."
+      },
+      {
+        "p": 0,
+        "emocion": "gratitud",
+        "estilo": "Agradecido, más tranquilo.",
+        "texto": "Entiendo. ¡Gracias por la franqueza! ¿Cuánto sería entonces?"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, concreta.",
+        "texto": "Solo S/ 12,50. ¿Desea bolsa? Cuesta S/ 0,10."
+      },
+      {
+        "p": 0,
+        "emocion": "cortesía",
+        "estilo": "Cortés, cerrando.",
+        "texto": "No, gracias. Aquí tiene S/ 20."
+      }
+    ],
+    "que_prueba": "Títulos Dra. y Sr., cifras con unidades y precios (S/ 12,50; S/ 0,10), consejo formal sin tecnicismos"
+  },
+  {
+    "id": "e009",
+    "idioma": "es",
+    "categoria": "taxi",
+    "genero_texto": "trayecto en taxi",
+    "titulo": "Al aeropuerto antes de las 8:45 a. m.",
+    "personajes": [
+      {
+        "nombre": "Lucía Paredes",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y segura, ritmo medio.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Marco Vidal",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "prisa",
+        "estilo": "Apurada, ansiosa.",
+        "texto": "Buenos días. Al aeropuerto, por favor: salida internacional. Mi vuelo es a las 10:20 a. m."
+      },
+      {
+        "p": 1,
+        "emocion": "calma",
+        "estilo": "Calmado, tranquilizando.",
+        "texto": "Buenos días, señora. Con 45 minutos de camino llegamos a las 8:45 a. m. ¿Le parece?"
+      },
+      {
+        "p": 0,
+        "emocion": "ansiedad",
+        "estilo": "Ansiosa, hablando rápido.",
+        "texto": "¡Uf! ¿No es muy justo? Me dijeron que debo llegar 3 horas antes."
+      },
+      {
+        "p": 1,
+        "emocion": "seguridad",
+        "estilo": "Seguro, firme.",
+        "texto": "Tranquila, tomaré la vía rápida. La tarifa es S/ 55, peajes incluidos."
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudando, regateando.",
+        "texto": "¿S/ 55? Ayer pagué S/ 45 desde el mismo barrio. ¿Hay algún descuento?"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, cediendo.",
+        "texto": "S/ 50 y no se hable más. ¡Que tenga buen viaje!"
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviada, agradecida.",
+        "texto": "¡Gracias! Me ayuda un montón. Aquí tiene los S/ 50."
+      }
+    ],
+    "que_prueba": "Horas con a. m., tarifa S/ 55 y S/ 50, ansiedad frente a calma y preguntas encadenadas"
+  },
+  {
+    "id": "e010",
+    "idioma": "es",
+    "categoria": "familia",
+    "genero_texto": "planificación familiar",
+    "titulo": "Quién lleva qué",
+    "personajes": [
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Fernando Mejía",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 36 años, voz cordial y entusiasta.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Aurelio Castro",
+        "genero": "hombre",
+        "edad": "adulto mayor",
+        "descripcion": "Hombre de unos 70 años, voz grave y ronca, pausado y amable.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "organización",
+        "estilo": "Organizada, rápida.",
+        "texto": "A ver, ¿quién lleva qué? Yo llevo la ensalada y 2 litros de chicha morada."
+      },
+      {
+        "p": 1,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasta, cordial.",
+        "texto": "Yo llevo los vasos y 3 botellas de agua de 2,5 litros. ¿Y tú, papá?"
+      },
+      {
+        "p": 2,
+        "emocion": "orgullo",
+        "estilo": "Orgulloso, lento.",
+        "texto": "Yo llevo la torta de 1 kilo y 3/4, que somos muchos."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, riendo.",
+        "texto": "¡Papá, qué exagerado! Pero bueno... ¡1 kilo y 3/4 alcanza para 14!"
+      },
+      {
+        "p": 1,
+        "emocion": "preocupación",
+        "estilo": "Preocupado, recordando.",
+        "texto": "¿Y el pan? Faltaría el pan. Son 20 panes a S/ 0,30; sale S/ 6."
+      },
+      {
+        "p": 2,
+        "emocion": "seguridad",
+        "estilo": "Seguro, tranquilo.",
+        "texto": "Yo me encargo del pan, en la panadería de la esquina. Les aviso por email al terminar."
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo a carcajadas.",
+        "texto": "¿Por email, papá? ¡Si ni sabes abrirlo! Mejor un mensaje de voz."
+      }
+    ],
+    "que_prueba": "Tres voces, decimales en litros (2,5), fracciones (1 kilo y 3/4), precios pequeños (S/ 0,30)"
+  },
+  {
+    "id": "e011",
+    "idioma": "es",
+    "categoria": "oficina",
+    "genero_texto": "plazo de entrega",
+    "titulo": "El informe de ventas",
+    "personajes": [
+      {
+        "nombre": "Hugo Cárdenas",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz profunda y seria, formal.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Ximena Salas",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 28 años, voz dulce y ligera, risueña.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "seriedad",
+        "estilo": "Serio, directo.",
+        "texto": "Srta. Salas, el informe de ventas debe estar listo el lunes 14 de diciembre antes de las 5:30 p. m. ¿Podrá?"
+      },
+      {
+        "p": 1,
+        "emocion": "nerviosismo",
+        "estilo": "Nerviosa, hablando rápido.",
+        "texto": "Sr. Cárdenas, me faltan las tablas de S/ 12 500 y S/ 8 750 de dos sucursales... ¿puedo entregarlo el martes 15 a las 9:00 a. m.?"
+      },
+      {
+        "p": 0,
+        "emocion": "exigencia",
+        "estilo": "Exigente, frunciendo el ceño.",
+        "texto": "El lunes es la fecha límite, pero... ¿por qué faltan datos?"
+      },
+      {
+        "p": 1,
+        "emocion": "explicación",
+        "estilo": "Explicando, más tranquila.",
+        "texto": "Porque el sistema de la sucursal 2 estuvo caído. Ya me enviaron los datos por email, a ventas@mitienda.pe."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, aceptando.",
+        "texto": "Entonces sí. Entregue a las 9:00 a. m. del martes, pero con un resumen de 1 página."
+      },
+      {
+        "p": 1,
+        "emocion": "gratitud",
+        "estilo": "Agradecida, aliviada.",
+        "texto": "¡Gracias, jefe! Se lo mando a primera hora."
+      }
+    ],
+    "que_prueba": "Cifras grandes con espacio (S/ 12 500, S/ 8 750), abreviatura Srta., plazos y estrés que se relaja"
+  },
+  {
+    "id": "e012",
+    "idioma": "es",
+    "categoria": "llamada",
+    "genero_texto": "llamada con mala señal",
+    "titulo": "La abuela no oye bien",
+    "personajes": [
+      {
+        "nombre": "Rosa Quispe",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Mujer de unos 68 años, voz suave y pausada, algo temblorosa, cariñosa.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "confusión",
+        "estilo": "Confusa, voz temblorosa, muy alta.",
+        "texto": "¿Aló? ¿Camila? ¿Eres tú, hijita? ¡No te oigo bien!"
+      },
+      {
+        "p": 1,
+        "emocion": "prisa",
+        "estilo": "Hablando fuerte, con ruido de fondo.",
+        "texto": "¡Abuela! Estoy en el metro... ¿me escuchas? Te llamo del 987 654 321."
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudando, alzando la voz.",
+        "texto": "¿Qué número? ¿Del 987... qué? Habla más fuerte, hija."
+      },
+      {
+        "p": 1,
+        "emocion": "énfasis",
+        "estilo": "Enfática, marcando cada número.",
+        "texto": "¡Nueve, ocho, siete, seis, cinco, cuatro, tres, dos, uno! ¡Pero no me llames, yo te llamo!"
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Tierna, resignada.",
+        "texto": "Ay, bueno, bueno. ¿Vienes el domingo 13 al almuerzo? Será a la 1:00 p. m."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, gritando de cariño.",
+        "texto": "¡Sí, abuela! Llevo la torta de 3/4... ¡tres cuartos de kilo! ¿Me escuchas?"
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Contenta, aliviada.",
+        "texto": "Sí, sí, te escucho: una torta de tres cuartos. ¡Qué rica!"
+      }
+    ],
+    "que_prueba": "Teléfono dígito a dígito, hablar fuerte con interferencia, 3/4 dicho de dos formas y fecha del domingo 13"
+  },
+  {
+    "id": "e013",
+    "idioma": "es",
+    "categoria": "tienda",
+    "genero_texto": "compra con factura",
+    "titulo": "Factura con RUC",
+    "personajes": [
+      {
+        "nombre": "Hugo Cárdenas",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz profunda y seria, formal.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Ximena Salas",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 28 años, voz dulce y ligera, risueña.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, atendiendo al cliente.",
+        "texto": "Buenas tardes, Sr. Cárdenas. Son 3 sacos de cemento y 2 galones de pintura: S/ 120 en total. ¿Boleta o factura?"
+      },
+      {
+        "p": 0,
+        "emocion": "formalidad",
+        "estilo": "Formal, serio, dictando.",
+        "texto": "Factura, por favor. Mi RUC es 20123456789, a nombre de Constructora Los Pinos S. A. C."
+      },
+      {
+        "p": 1,
+        "emocion": "confusión",
+        "estilo": "Confundida, pidiendo repetir.",
+        "texto": "Disculpe, ¿me repite el RUC? Se me cortó el final... ¿termina en 8 o en 9?"
+      },
+      {
+        "p": 0,
+        "emocion": "paciencia",
+        "estilo": "Paciente, dictando lento.",
+        "texto": "Termina en 89: dos, cero, uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviada, con una sonrisa.",
+        "texto": "¡Ahora sí! Le enviamos la factura a su email. ¿Es compras@lospinos.pe?"
+      },
+      {
+        "p": 0,
+        "emocion": "cortesía",
+        "estilo": "Cortés, confirmando.",
+        "texto": "Correcto, todo en minúsculas y sin guiones. Gracias, señorita."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, despidiéndose.",
+        "texto": "Listo, Sr. Cárdenas: S/ 120,00. ¡Que tenga un buen día!"
+      }
+    ],
+    "que_prueba": "RUC de 11 dígitos, siglas S. A. C., Sr., email con punto y arroba, S/ 120"
+  },
+  {
+    "id": "e014",
+    "idioma": "es",
+    "categoria": "farmacia",
+    "genero_texto": "consulta en el mostrador",
+    "titulo": "La pastilla de la tele",
+    "personajes": [
+      {
+        "nombre": "Elena Bravo",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Mujer de unos 72 años, voz aguda y pausada, amable y algo olvidadiza.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "confusión",
+        "estilo": "Confusa, olvidadiza, voz suave.",
+        "texto": "Hijita, ¿tienes esa pastilla para el dolor de cabeza? No me acuerdo del nombre..."
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, paciente.",
+        "texto": "Claro, señora. ¿Paracetamol de 500 mg? Viene en caja de 10 tabletas a S/ 3,50."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviada, alegre.",
+        "texto": "¡Eso mismo! Dame dos cajas, por favor. ¿Cuánto pago?"
+      },
+      {
+        "p": 1,
+        "emocion": "prudencia",
+        "estilo": "Clara, aconsejando con cuidado.",
+        "texto": "Serían S/ 7,00. Recuerde leer el prospecto y, si sigue el dolor, consultar con su médico."
+      },
+      {
+        "p": 0,
+        "emocion": "cariño",
+        "estilo": "Cariñosa, agradecida.",
+        "texto": "Sí, hijita, así haré. ¡Ay, qué buena eres! Tengo un billete de S/ 10."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, despidiendo.",
+        "texto": "¡Claro! Su vuelto: S/ 3,00. ¡Que se mejore, señora Elena!"
+      }
+    ],
+    "que_prueba": "Dosis con unidades (500 mg), precios S/ 3,50 y S/ 7,00, texto simple de una persona mayor"
+  },
+  {
+    "id": "e015",
+    "idioma": "es",
+    "categoria": "taxi",
+    "genero_texto": "trayecto en taxi",
+    "titulo": "Despacito, por favor",
+    "personajes": [
+      {
+        "nombre": "Rosa Quispe",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Mujer de unos 68 años, voz suave y pausada, algo temblorosa, cariñosa.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Diego Luna",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 22 años, voz juvenil y enérgica, siempre apurado.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "amabilidad",
+        "estilo": "Amable, voz suave y lenta.",
+        "texto": "Joven, buenas tardes. Voy al consultorio de la Dra. Mendoza, Calle Los Cedros 118, 2.º piso. Y despacito, por favor."
+      },
+      {
+        "p": 1,
+        "emocion": "respeto",
+        "estilo": "Respetuoso, atento.",
+        "texto": "Sí, señora. ¡Con mucho cuidado! ¿Quiere que le suba la ventana?"
+      },
+      {
+        "p": 0,
+        "emocion": "cariño",
+        "estilo": "Cariñosa, tranquila.",
+        "texto": "No, hijo, así está bien. ¿Cuánto cobra?"
+      },
+      {
+        "p": 1,
+        "emocion": "honestidad",
+        "estilo": "Honesto, explicando.",
+        "texto": "Son S/ 12, señora. Pero si prefiere, ponemos el taxímetro: hasta aquí marca S/ 9,80."
+      },
+      {
+        "p": 0,
+        "emocion": "decisión",
+        "estilo": "Decidida, sin dudar.",
+        "texto": "Pónlo, pónlo. Prefiero pagar lo justo."
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, ofreciendo ayuda.",
+        "texto": "Listo. ¿Quiere que la espere? La traigo de vuelta por S/ 8."
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudando, con ternura.",
+        "texto": "¡Qué amable! Pero no sé a qué hora termino... ¿puedo llamarte? ¿Cuál es tu número?"
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, dictando.",
+        "texto": "Anote: 998 877 665. Y me llamo Diego. ¡La espero!"
+      }
+    ],
+    "que_prueba": "Ordinal 2.º piso, abreviaturas Dra., precios S/ 9,80, trato respetuoso entre un joven y una persona mayor"
+  },
+  {
+    "id": "e016",
+    "idioma": "es",
+    "categoria": "familia",
+    "genero_texto": "invitación por correo",
+    "titulo": "Las invitaciones del almuerzo",
+    "personajes": [
+      {
+        "nombre": "Lucía Paredes",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y segura, ritmo medio.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Marco Vidal",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "urgencia",
+        "estilo": "Apurada, insistente.",
+        "texto": "Marco, ¿ya enviaste las invitaciones por email? El almuerzo es el domingo 20 de diciembre, a la 1:00 p. m."
+      },
+      {
+        "p": 1,
+        "emocion": "duda",
+        "estilo": "Dudando, algo distraído.",
+        "texto": "Todavía no. ¿A qué dirección mando la de tío Julio? ¿Es tio.julio@mitienda.pe?"
+      },
+      {
+        "p": 0,
+        "emocion": "precisión",
+        "estilo": "Precisa, corrigiendo.",
+        "texto": "No, es tio.julio@mitienda.com.pe, con .com antes del .pe. Cuidado con eso."
+      },
+      {
+        "p": 1,
+        "emocion": "comprensión",
+        "estilo": "Comprendiendo, anotando.",
+        "texto": "Ahh, con .com.pe. Gracias. ¿Y la dirección de la casa? ¿La pongo completa?"
+      },
+      {
+        "p": 0,
+        "emocion": "claridad",
+        "estilo": "Clara, dictando.",
+        "texto": "Sí: Av. Los Álamos 1250, dpto. 302, 3.er piso. Y que traigan su DNI para entrar al condominio."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, medio incrédulo.",
+        "texto": "¿DNI? ¿Para un almuerzo? ¡Qué formalidad!"
+      },
+      {
+        "p": 0,
+        "emocion": "diversión",
+        "estilo": "Divertida, riendo.",
+        "texto": "¡Ja, ja! Es la regla del edificio, no la mía. ¡Pon un aviso grande!"
+      }
+    ],
+    "que_prueba": "Email con subdominios (.com.pe), dirección con dpto. y 3.er, DNI y hora 1:00 p. m."
+  },
+  {
+    "id": "e017",
+    "idioma": "es",
+    "categoria": "oficina",
+    "genero_texto": "corrección de un error",
+    "titulo": "El correo equivocado",
+    "personajes": [
+      {
+        "nombre": "Fernando Mejía",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 36 años, voz cordial y entusiasta.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Lucía Paredes",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y segura, ritmo medio.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "alarma",
+        "estilo": "Alarmado, rápido.",
+        "texto": "Lucía, ¡mandé el presupuesto a ventas@mitienda.com en lugar de ventas@mitienda.pe!"
+      },
+      {
+        "p": 1,
+        "emocion": "calma",
+        "estilo": "Calmada, tranquilizadora.",
+        "texto": "¿Con .com? Tranquilo, probablemente esa dirección no existe. ¿Qué incluía el email?"
+      },
+      {
+        "p": 0,
+        "emocion": "preocupación",
+        "estilo": "Preocupado, atropellando palabras.",
+        "texto": "Una cotización de S/ 14 750 con IGV y los datos de nuestro RUC: 20456789123."
+      },
+      {
+        "p": 1,
+        "emocion": "practicidad",
+        "estilo": "Práctica, ordenando pasos.",
+        "texto": "Mmm... No es grave. Reenvíalo a la dirección correcta y avisa al cliente."
+      },
+      {
+        "p": 0,
+        "emocion": "angustia",
+        "estilo": "Angustiado, mirando el reloj.",
+        "texto": "¡Pero el cliente es el Sr. Vargas, y espera a las 3:00 p. m.!"
+      },
+      {
+        "p": 1,
+        "emocion": "diversión",
+        "estilo": "Divertida, bajando el ritmo.",
+        "texto": "¿Ves? Todavía son las 11:20 a. m. Tienes casi 4 horas. Respira."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, riendo.",
+        "texto": "Tienes razón. Envío corregido... ¡y ahora sí con .pe!"
+      }
+    ],
+    "que_prueba": "Emails parecidos (.com vs .pe), cifra S/ 14 750, RUC y hora 11:20 a. m."
+  },
+  {
+    "id": "e018",
+    "idioma": "es",
+    "categoria": "llamada",
+    "genero_texto": "llamada de reparto",
+    "titulo": "El repartidor no encuentra el número",
+    "personajes": [
+      {
+        "nombre": "Iván Soto",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz algo nasal, bromista.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Lucía Paredes",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y segura, ritmo medio.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "impaciencia",
+        "estilo": "Hablando rápido, con ruido de moto.",
+        "texto": "¿Aló? ¿Señora Lucía? Soy el del delivery, estoy afuera... pero no veo el número. ¿Es el 1250 o el 1205?"
+      },
+      {
+        "p": 1,
+        "emocion": "énfasis",
+        "estilo": "Alzando la voz, entrecortada.",
+        "texto": "¡Aló! Se corta... Es Av. Los Álamos 1250, dpto. 302, 3.er piso. ¡Uno, dos, cinco, cero!"
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, hablando más lento.",
+        "texto": "¿Uno, dos, cinco, cero? ¡Ah, ya veo! El edificio azul. ¿Toco el timbre del 302?"
+      },
+      {
+        "p": 1,
+        "emocion": "practicidad",
+        "estilo": "Práctica, preguntando.",
+        "texto": "Sí, el 302. ¿Cuánto debo pagar? Eran S/ 38,90 más el envío, ¿verdad?"
+      },
+      {
+        "p": 0,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, informando.",
+        "texto": "Con el envío son S/ 42,40. ¿Tiene sencillo de S/ 50?"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, agradecida.",
+        "texto": "Sí, tengo. Bajo en 2 minutos. ¡Gracias por la paciencia!"
+      },
+      {
+        "p": 0,
+        "emocion": "cortesía",
+        "estilo": "Cortés, despidiéndose.",
+        "texto": "No hay de qué. Aquí la espero."
+      }
+    ],
+    "que_prueba": "Números parecidos (1250 vs 1205), dirección completa, S/ 42,40 y habla entrecortada por llamada"
+  },
+  {
+    "id": "e019",
+    "idioma": "es",
+    "categoria": "tienda",
+    "genero_texto": "regateo en el mercado",
+    "titulo": "Palta y limón en el mercado",
+    "personajes": [
+      {
+        "nombre": "Aurelio Castro",
+        "genero": "hombre",
+        "edad": "adulto mayor",
+        "descripcion": "Hombre de unos 70 años, voz grave y ronca, pausado y amable.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Renzo Gil",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 27 años, voz clara y amable, ritmo moderado.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "entusiasmo",
+        "estilo": "Animado, saludando.",
+        "texto": "Buenos días, don Aurelio. ¿A cuánto está la palta fuerte?"
+      },
+      {
+        "p": 0,
+        "emocion": "amabilidad",
+        "estilo": "Amable, voz ronca y calmada.",
+        "texto": "A S/ 12 el kilo, joven, pero para usted, dos kilos por S/ 22. ¡Mire qué bonitas!"
+      },
+      {
+        "p": 1,
+        "emocion": "picardía",
+        "estilo": "Pícaro, negociando con respeto.",
+        "texto": "¿Y si llevo 3 kilos y medio de palta y 1/2 kilo de limón? ¿Me hace un precio, caserito?"
+      },
+      {
+        "p": 0,
+        "emocion": "cálculo",
+        "estilo": "Pensativo, contando en voz alta.",
+        "texto": "Mmm... Palta, S/ 38,50; limón, S/ 3. Redondeamos en S/ 40, ¿qué le parece?"
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, cerrando el trato.",
+        "texto": "¡Bacán! Trato hecho. Aquí tiene S/ 50."
+      },
+      {
+        "p": 0,
+        "emocion": "gratitud",
+        "estilo": "Agradecido, despidiéndose.",
+        "texto": "Su vuelto: S/ 10. ¡Vuelva pronto, joven!"
+      }
+    ],
+    "que_prueba": "Precios con decimales (S/ 38,50), fracciones (1/2), «3 kilos y medio» y expresiones peruanas (caserito, bacán)"
+  },
+  {
+    "id": "e020",
+    "idioma": "es",
+    "categoria": "farmacia",
+    "genero_texto": "pedido con delivery",
+    "titulo": "Pañales y el envío gratis",
+    "personajes": [
+      {
+        "nombre": "Fernando Mejía",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 36 años, voz cordial y entusiasta.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Ximena Salas",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 28 años, voz dulce y ligera, risueña.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "prisa",
+        "estilo": "Apurado, hablando rápido.",
+        "texto": "Buenas. Necesito pañales talla M, paquete de 40, y una crema para bebé. ¿Se puede por delivery?"
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, informando.",
+        "texto": "Sí, Sr. Mejía. Pañales, S/ 54,90; crema, S/ 12. El delivery es gratis desde S/ 70."
+      },
+      {
+        "p": 0,
+        "emocion": "preocupación",
+        "estilo": "Preocupado, calculando.",
+        "texto": "¡Uf! Entonces me faltan S/ 3,10. ¿Qué más me recomienda?"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, sugiriendo.",
+        "texto": "Con un paquete de toallitas húmedas de S/ 6,50 llega a S/ 73,40 y el envío sale gratis."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, dictando.",
+        "texto": "¡Genial! Agregue las toallitas. Mi dirección es Jr. Las Magnolias 340, dpto. 5B."
+      },
+      {
+        "p": 1,
+        "emocion": "eficiencia",
+        "estilo": "Eficiente, confirmando.",
+        "texto": "Anotado. Llegará mañana entre las 9:00 y las 11:00 a. m. Le enviamos la boleta a su email."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, agradecido.",
+        "texto": "¡Perfecto! Mi email es fer.mejia@mitienda.pe. ¡Mil gracias!"
+      }
+    ],
+    "que_prueba": "Sumas con decimales (S/ 54,90; S/ 73,40), dirección con Jr. y 5B, rango de horas y email con punto"
+  },
+  {
+    "id": "e021",
+    "idioma": "es",
+    "categoria": "taxi",
+    "genero_texto": "trayecto en taxi",
+    "titulo": "Dos paradas y un taxímetro",
+    "personajes": [
+      {
+        "nombre": "Marisol Vega",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 52 años, voz grave y suave, maternal, algo cansada.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Hugo Cárdenas",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz profunda y seria, formal.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Iván Soto",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz algo nasal, bromista.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "prisa",
+        "estilo": "Cansada, algo apurada.",
+        "texto": "Buenas noches. A la Av. Los Álamos 1250 y luego al Jr. Las Magnolias 340. ¿Se pueden dos paradas? Son las 10:30 p. m."
+      },
+      {
+        "p": 1,
+        "emocion": "formalidad",
+        "estilo": "Formal, directo.",
+        "texto": "Marisol, yo bajo primero, en Los Álamos. Tú sigues. ¿Cuánto sería, joven?"
+      },
+      {
+        "p": 2,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, bromista.",
+        "texto": "Dos paradas son S/ 28 en total. Si se dividen, S/ 14 cada uno."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, protestando suave.",
+        "texto": "¿S/ 28? ¡Uy! Pero está bien, es de noche. ¿Podemos pagar mitad y mitad?"
+      },
+      {
+        "p": 1,
+        "emocion": "cortesía",
+        "estilo": "Cortés, sacando dinero.",
+        "texto": "Claro. Yo pago S/ 14 aquí, en la primera parada."
+      },
+      {
+        "p": 2,
+        "emocion": "honestidad",
+        "estilo": "Honesto, divertido.",
+        "texto": "Perfecto. Les pongo el taxímetro para que vean que es justo."
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo, agradecida.",
+        "texto": "¡Ja, ja! ¡Qué honesto! Gracias, joven."
+      }
+    ],
+    "que_prueba": "Tres voces, dos direcciones, hora 10:30 p. m., S/ 28 y S/ 14 y la palabra taxímetro"
+  },
+  {
+    "id": "e022",
+    "idioma": "es",
+    "categoria": "familia",
+    "genero_texto": "indicaciones de llegada",
+    "titulo": "La casa de la abuela",
+    "personajes": [
+      {
+        "nombre": "Elena Bravo",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Mujer de unos 72 años, voz aguda y pausada, amable y algo olvidadiza.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Renzo Gil",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 27 años, voz clara y amable, ritmo moderado.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Ximena Salas",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 28 años, voz dulce y ligera, risueña.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "claridad",
+        "estilo": "Clara, lenta, algo mandona.",
+        "texto": "Hijos, anoten bien: la casa es Jr. Las Magnolias 340, 2.º piso. El timbre dice «Bravo». No toquen el del 1.er piso."
+      },
+      {
+        "p": 1,
+        "emocion": "duda",
+        "estilo": "Dudando, preguntando.",
+        "texto": "Abuela, ¿es Magnolias 340 o 304? Me suena que es 304."
+      },
+      {
+        "p": 0,
+        "emocion": "confusión",
+        "estilo": "Confundida, pensativa.",
+        "texto": "Mmm... déjame pensar... ¡340! Está al lado de la bodega de don Julio."
+      },
+      {
+        "p": 2,
+        "emocion": "diversión",
+        "estilo": "Divertida, bromeando.",
+        "texto": "Abuela, ¿y a qué hora llegamos? ¿A las 12:30 p. m.?"
+      },
+      {
+        "p": 0,
+        "emocion": "firmeza",
+        "estilo": "Firme, cariñosa.",
+        "texto": "A las 12:00 en punto, que el arroz no espera. Y avisen a su tío Hugo, que no contesta el teléfono."
+      },
+      {
+        "p": 1,
+        "emocion": "practicidad",
+        "estilo": "Práctico, marcando.",
+        "texto": "Yo lo llamo: 955 123 456. ¡A ver si contesta!"
+      },
+      {
+        "p": 2,
+        "emocion": "alivio",
+        "estilo": "Aliviada, riendo.",
+        "texto": "¡Contestó! Dice que llega a las 12:15 y que trae el postre."
+      }
+    ],
+    "que_prueba": "Números parecidos (340 vs 304), ordinales 2.º y 1.er, comillas «», teléfono y tres voces"
+  },
+  {
+    "id": "e023",
+    "idioma": "es",
+    "categoria": "oficina",
+    "genero_texto": "videollamada",
+    "titulo": "Código para la videollamada",
+    "personajes": [
+      {
+        "nombre": "Renzo Gil",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 27 años, voz clara y amable, ritmo moderado.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Patricia Ríos",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz firme y profesional, dicción muy clara.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudando, respetuoso.",
+        "texto": "Dra. Ríos, ¿cómo entro a la videollamada de mañana? No me llegó el enlace."
+      },
+      {
+        "p": 1,
+        "emocion": "claridad",
+        "estilo": "Clara, dictando.",
+        "texto": "Entra a jmd-learn.online/sala y escribe el código A-4821. Es a las 8:15 a. m., en punto."
+      },
+      {
+        "p": 0,
+        "emocion": "confusión",
+        "estilo": "Confundido, repitiendo.",
+        "texto": "¿A-4821, con guion, o es A4821?"
+      },
+      {
+        "p": 1,
+        "emocion": "paciencia",
+        "estilo": "Paciente, letra por letra.",
+        "texto": "Con guion: A, guion, cuatro, ocho, dos, uno. Y revisa que tu Wi-Fi no se caiga."
+      },
+      {
+        "p": 0,
+        "emocion": "preocupación",
+        "estilo": "Preocupado, pensando.",
+        "texto": "Mi Wi-Fi a veces falla en el 2.º piso... ¿puedo conectarme desde la sala del 4.º?"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, resolviendo.",
+        "texto": "¡Claro! Reserva la sala 4B. ¡Y llega 10 minutos antes!"
+      }
+    ],
+    "que_prueba": "Enlace con ruta, código con guion (A-4821), Wi-Fi y ordinales 2.º y 4.º"
+  },
+  {
+    "id": "e024",
+    "idioma": "es",
+    "categoria": "llamada",
+    "genero_texto": "soporte técnico",
+    "titulo": "Wi-Fi caído desde las 6:30 a. m.",
+    "personajes": [
+      {
+        "nombre": "Hugo Cárdenas",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz profunda y seria, formal.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Ximena Salas",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 28 años, voz dulce y ligera, risueña.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, de call center.",
+        "texto": "Soporte técnico, buenas tardes. ¿En qué puedo ayudarle?"
+      },
+      {
+        "p": 0,
+        "emocion": "fastidio",
+        "estilo": "Fastidiado, hablando fuerte.",
+        "texto": "Buenas. Mi Wi-Fi no funciona desde las 6:30 a. m. ¿Aló? ¿Me escucha?"
+      },
+      {
+        "p": 1,
+        "emocion": "confusión",
+        "estilo": "Confundida, pidiendo repetir.",
+        "texto": "Lo escucho entrecortado, señor. ¿Puede repetir? ¿Su número de cliente?"
+      },
+      {
+        "p": 0,
+        "emocion": "precisión",
+        "estilo": "Dictando, separando cada número.",
+        "texto": "Es el 4, 5, 8, 2, 0, 1... ¿aló?... y mi email es hugo@lospinos.pe."
+      },
+      {
+        "p": 1,
+        "emocion": "claridad",
+        "estilo": "Clara, dando instrucciones.",
+        "texto": "Anoto: 458201. Por favor, apague el router por 2 minutos y vuelva a encenderlo."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, sorprendido.",
+        "texto": "Ya lo apagué... ahora lo enciendo... ¡hay luz verde! ¡Qué alivio!"
+      },
+      {
+        "p": 1,
+        "emocion": "cortesía",
+        "estilo": "Cortés, cerrando.",
+        "texto": "Perfecto. Le envío el ticket por email: N.º 2026-0045. ¡Que tenga un buen día!"
+      }
+    ],
+    "que_prueba": "Siglas y números dictados (458201), Wi-Fi y router, ticket N.º 2026-0045 y email"
+  },
+  {
+    "id": "e025",
+    "idioma": "es",
+    "categoria": "tienda",
+    "genero_texto": "papelería",
+    "titulo": "Copias y anillados",
+    "personajes": [
+      {
+        "nombre": "Marisol Vega",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 52 años, voz grave y suave, maternal, algo cansada.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Iván Soto",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz algo nasal, bromista.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Diego Luna",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 22 años, voz juvenil y enérgica, siempre apurado.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "prisa",
+        "estilo": "Apurada, hablando rápido.",
+        "texto": "Buenas. Necesito imprimir 25 copias a color y anillar 3 informes. ¿Cuánto sale?"
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, calculando.",
+        "texto": "Cada copia a color es S/ 0,50 y el anillado, S/ 4. En total, S/ 24,50."
+      },
+      {
+        "p": 2,
+        "emocion": "urgencia",
+        "estilo": "Juvenil, interrumpiendo con prisa.",
+        "texto": "Mamá, ¿y mi práctica de la universidad? Son 12 hojas en blanco y negro, a S/ 0,10 cada una."
+      },
+      {
+        "p": 0,
+        "emocion": "diversión",
+        "estilo": "Divertida, con un suspiro.",
+        "texto": "¡Ay, hijo, casi se me olvida! ¿Se puede enviar el archivo por email?"
+      },
+      {
+        "p": 1,
+        "emocion": "claridad",
+        "estilo": "Claro, dando instrucciones.",
+        "texto": "Claro: impresiones@mitienda.pe. Pongan en el asunto su nombre y la hora de recojo."
+      },
+      {
+        "p": 2,
+        "emocion": "alivio",
+        "estilo": "Aliviado, rápido.",
+        "texto": "Perfecto, lo mando ahora. Pasamos a recogerlo a las 6:30 p. m."
+      },
+      {
+        "p": 1,
+        "emocion": "cortesía",
+        "estilo": "Cortés, resumiendo el total.",
+        "texto": "Todo en orden: S/ 25,70 en total. ¡Los espero a las 6:30 p. m.!"
+      }
+    ],
+    "que_prueba": "Tres voces, decimales (S/ 0,10; S/ 25,70), email con arroba y hora 6:30 p. m."
+  },
+  {
+    "id": "e026",
+    "idioma": "es",
+    "categoria": "farmacia",
+    "genero_texto": "oferta en la caja",
+    "titulo": "Pasta dental 2 x 1",
+    "personajes": [
+      {
+        "nombre": "Marisol Vega",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 52 años, voz grave y suave, maternal, algo cansada.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Diego Luna",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 22 años, voz juvenil y enérgica, siempre apurado.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Patricia Ríos",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz firme y profesional, dicción muy clara.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasmada, hablando rápido.",
+        "texto": "Diego, mira: pasta dental 2 x 1, hasta el lunes 14 de diciembre. ¡Llevemos cuatro!"
+      },
+      {
+        "p": 1,
+        "emocion": "confusión",
+        "estilo": "Confundido, dudando.",
+        "texto": "Mamá, ¿2 x 1 significa que pagas una y te llevas dos? Entonces solo pagaríamos dos, ¿no?"
+      },
+      {
+        "p": 2,
+        "emocion": "claridad",
+        "estilo": "Clara, explicando con paciencia.",
+        "texto": "Así es, joven. Cada pasta cuesta S/ 7,80; llevando 4, paga solo 2: S/ 15,60."
+      },
+      {
+        "p": 0,
+        "emocion": "diversión",
+        "estilo": "Divertida, riendo.",
+        "texto": "¡Ja, ja! ¡Qué bacán! Y los cepillos, ¿tienen oferta también?"
+      },
+      {
+        "p": 2,
+        "emocion": "amabilidad",
+        "estilo": "Amable, informando.",
+        "texto": "Cepillos suaves, 3 por S/ 10. Y con la tarjeta de puntos hay 5 % de descuento."
+      },
+      {
+        "p": 1,
+        "emocion": "preocupación",
+        "estilo": "Preocupado, buscando en la billetera.",
+        "texto": "Mamá, la tarjeta está en la billetera... ¡ah, no la traje!"
+      },
+      {
+        "p": 2,
+        "emocion": "tranquilidad",
+        "estilo": "Tranquila, ofreciendo ayuda.",
+        "texto": "No hay problema: con su DNI la buscamos en el sistema."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviada, agradecida.",
+        "texto": "¡Gracias, Dra.! Aquí tiene mi DNI: 40 123 456."
+      }
+    ],
+    "que_prueba": "Notación 2 x 1, porcentaje (5 %), fecha, S/ 15,60 y tres voces con cambio de ánimo"
+  },
+  {
+    "id": "e027",
+    "idioma": "es",
+    "categoria": "taxi",
+    "genero_texto": "trayecto en taxi",
+    "titulo": "Derecha, no izquierda",
+    "personajes": [
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Marco Vidal",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y tranquila, algo cansado.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "claridad",
+        "estilo": "Clara, dando indicaciones.",
+        "texto": "Buenas. Voy a Jr. Las Magnolias 340. Siga derecho hasta el 2.º semáforo y ahí gire a la izquierda."
+      },
+      {
+        "p": 1,
+        "emocion": "confusión",
+        "estilo": "Confundido, mirando el GPS.",
+        "texto": "¿Izquierda en el 2.º semáforo? Mi GPS dice derecha, señorita... ¿cuál es?"
+      },
+      {
+        "p": 0,
+        "emocion": "vergüenza",
+        "estilo": "Avergonzada, corrigiéndose.",
+        "texto": "¡Ay, perdón! Es derecha. Siga 3 cuadras y, pasando la farmacia, a mano izquierda."
+      },
+      {
+        "p": 1,
+        "emocion": "preocupación",
+        "estilo": "Preocupado, preguntando.",
+        "texto": "Entendido, derecha. ¿Hay un puente cerca? Se ve cerrado."
+      },
+      {
+        "p": 0,
+        "emocion": "precisión",
+        "estilo": "Precisa, informando.",
+        "texto": "Sí, el puente de la Av. Los Álamos está en obras hasta el lunes 21 de diciembre. Mejor por el Jr. San Martín."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviado, agradecido.",
+        "texto": "¡Menos mal que me avisa! Tomo el jirón. La tarifa son S/ 14, ¿está bien?"
+      },
+      {
+        "p": 0,
+        "emocion": "amabilidad",
+        "estilo": "Amable, cerrando.",
+        "texto": "Sí, muy bien. ¡Gracias por la paciencia!"
+      }
+    ],
+    "que_prueba": "Ordinal 2.º, izquierda y derecha, fecha lunes 21 de diciembre, direcciones con Jr./Av."
+  },
+  {
+    "id": "e028",
+    "idioma": "es",
+    "categoria": "familia",
+    "genero_texto": "sorpresa familiar",
+    "titulo": "El cumpleaños de la abuela",
+    "personajes": [
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Diego Luna",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 22 años, voz juvenil y enérgica, siempre apurado.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Marisol Vega",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 52 años, voz grave y suave, maternal, algo cansada.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "susurro",
+        "estilo": "Susurrando, emocionada.",
+        "texto": "Shhh... la abuela cumple 75 años el martes 22 de diciembre. ¡Hay que preparar la sorpresa!"
+      },
+      {
+        "p": 1,
+        "emocion": "curiosidad",
+        "estilo": "Curioso, rápido.",
+        "texto": "¿La torta? ¿Dónde la encargamos? ¿Con cuánto presupuesto?"
+      },
+      {
+        "p": 2,
+        "emocion": "organización",
+        "estilo": "Organizada, maternal.",
+        "texto": "S/ 120 para la torta, S/ 80 para globos y adornos. En total, S/ 200 entre los tres."
+      },
+      {
+        "p": 0,
+        "emocion": "cálculo",
+        "estilo": "Calculando en voz alta.",
+        "texto": "¡Eso es S/ 66,67 cada uno! Hagamos S/ 70 y sobra."
+      },
+      {
+        "p": 1,
+        "emocion": "preocupación",
+        "estilo": "Preocupado, riendo.",
+        "texto": "Yo pongo S/ 70. Y avisen por mensaje... no, ¡por llamada, que la abuela revisa mi correo!"
+      },
+      {
+        "p": 2,
+        "emocion": "diversión",
+        "estilo": "Divertida, bajando la voz.",
+        "texto": "¡Ja, ja! Tienes razón. Lo coordinamos solo por llamada."
+      },
+      {
+        "p": 0,
+        "emocion": "emoción",
+        "estilo": "Emocionada, susurrando.",
+        "texto": "Perfecto. Hora: 7:30 p. m., martes 22. ¡Nadie dice nada!"
+      }
+    ],
+    "que_prueba": "Susurros, cifras (S/ 66,67), fecha con día de la semana, edad y tono de complicidad"
+  },
+  {
+    "id": "e029",
+    "idioma": "es",
+    "categoria": "oficina",
+    "genero_texto": "negociación de presupuesto",
+    "titulo": "Catorce mil setecientos cincuenta",
+    "personajes": [
+      {
+        "nombre": "Hugo Cárdenas",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz profunda y seria, formal.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Fernando Mejía",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 36 años, voz cordial y entusiasta.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "formalidad",
+        "estilo": "Formal, ordenado.",
+        "texto": "Sr. Cárdenas, el presupuesto es S/ 12 500 más IGV del 18 %: total, S/ 14 750."
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudoso, pidiendo precisión.",
+        "texto": "¿S/ 14 750,00 exactos? Repítame el cálculo, por favor."
+      },
+      {
+        "p": 2,
+        "emocion": "seguridad",
+        "estilo": "Segura, rápida.",
+        "texto": "Exacto: 12 500 por 1,18 da 14 750. Ya lo verifiqué dos veces."
+      },
+      {
+        "p": 1,
+        "emocion": "cortesía",
+        "estilo": "Cortés, proponiendo.",
+        "texto": "Y el pago: 50 % al firmar y 50 % a los 30 días."
+      },
+      {
+        "p": 0,
+        "emocion": "firmeza",
+        "estilo": "Firme, negociando.",
+        "texto": "Prefiero 3/4 al firmar y 1/4 a la entrega."
+      },
+      {
+        "p": 2,
+        "emocion": "alivio",
+        "estilo": "Aliviada, resolutiva.",
+        "texto": "¡Hecho! Les enviaré el contrato corregido a ventas@mitienda.pe antes de las 6:00 p. m."
+      }
+    ],
+    "que_prueba": "Porcentajes (18 %, 50 %), fracciones (3/4, 1/4), S/ 14 750,00 y un cálculo con decimales (1,18)"
+  },
+  {
+    "id": "e030",
+    "idioma": "es",
+    "categoria": "llamada",
+    "genero_texto": "reserva por teléfono",
+    "titulo": "Mesa para seis",
+    "personajes": [
+      {
+        "nombre": "Patricia Ríos",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz firme y profesional, dicción muy clara.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Renzo Gil",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 27 años, voz clara y amable, ritmo moderado.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, profesional.",
+        "texto": "Restaurante Los Cedros, buenas tardes."
+      },
+      {
+        "p": 0,
+        "emocion": "prisa",
+        "estilo": "Hablando fuerte, con mala señal.",
+        "texto": "Buenas tardes. Quisiera reservar una mesa para 6 personas, el domingo 20 de diciembre, a la 1:00 p. m. ¿Aló? ¿Me escucha?"
+      },
+      {
+        "p": 1,
+        "emocion": "confusión",
+        "estilo": "Confundido, pidiendo confirmar.",
+        "texto": "Se corta... ¿para cuántas personas? ¿Para 6 o para 16?"
+      },
+      {
+        "p": 0,
+        "emocion": "énfasis",
+        "estilo": "Enfática, deletreando.",
+        "texto": "¡Para seis! S-E-I-S. A nombre de Patricia Ríos."
+      },
+      {
+        "p": 1,
+        "emocion": "eficiencia",
+        "estilo": "Eficiente, repitiendo.",
+        "texto": "¡Perfecto! Domingo 20, 1:00 p. m., mesa para 6. ¿Un número de contacto?"
+      },
+      {
+        "p": 0,
+        "emocion": "claridad",
+        "estilo": "Clara, dictando.",
+        "texto": "987 654 321. Y mi email es reservas@mitienda.pe, si necesitan confirmar."
+      },
+      {
+        "p": 1,
+        "emocion": "cortesía",
+        "estilo": "Cortés, despidiéndose.",
+        "texto": "Anotado. ¡Los esperamos, Sra. Ríos!"
+      }
+    ],
+    "que_prueba": "Cifras que se confunden (6 y 16), deletreo S-E-I-S, teléfono, email y fecha"
+  },
+  {
+    "id": "e031",
+    "idioma": "es",
+    "categoria": "tienda",
+    "genero_texto": "encargo de panadería",
+    "titulo": "Torta tres leches para el domingo",
+    "personajes": [
+      {
+        "nombre": "Elena Bravo",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Mujer de unos 72 años, voz aguda y pausada, amable y algo olvidadiza.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Renzo Gil",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 27 años, voz clara y amable, ritmo moderado.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "amabilidad",
+        "estilo": "Amable, pausada.",
+        "texto": "Buenas tardes, joven. Quisiera encargar una torta tres leches para el domingo 13 de diciembre."
+      },
+      {
+        "p": 1,
+        "emocion": "cortesía",
+        "estilo": "Cortés y profesional.",
+        "texto": "Con gusto, señora. ¿Para cuántas personas?"
+      },
+      {
+        "p": 0,
+        "emocion": "cálculo",
+        "estilo": "Pensativa, haciendo cuentas.",
+        "texto": "Para 15, más o menos. Y también 25 panes franceses a S/ 0,30 cada uno."
+      },
+      {
+        "p": 1,
+        "emocion": "eficiencia",
+        "estilo": "Eficiente, dictando el total.",
+        "texto": "La torta de 15 porciones cuesta S/ 85 y los panes, S/ 7,50. Total: S/ 92,50. ¿A nombre de quién?"
+      },
+      {
+        "p": 0,
+        "emocion": "precisión",
+        "estilo": "Clara, dictando su nombre.",
+        "texto": "A nombre de la Sra. Elena Bravo. ¿Puedo recogerla a las 11:30 a. m.?"
+      },
+      {
+        "p": 1,
+        "emocion": "seriedad",
+        "estilo": "Serio, pidiendo requisitos.",
+        "texto": "Sí, señora. Necesito un adelanto de S/ 40 y su DNI."
+      },
+      {
+        "p": 0,
+        "emocion": "confusión",
+        "estilo": "Confusa, buscando el documento.",
+        "texto": "¿Mi DNI? Ay, déjeme buscar... ¡aquí está! Es el 08 765 432."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, despidiéndose.",
+        "texto": "Gracias, Sra. Bravo. Su pedido queda anotado. ¡Hasta el domingo!"
+      }
+    ],
+    "que_prueba": "Fecha con día y mes, DNI con espacios, horas, S/ 92,50 y abreviatura Sra."
+  },
+  {
+    "id": "e032",
+    "idioma": "es",
+    "categoria": "farmacia",
+    "genero_texto": "compra para el negocio",
+    "titulo": "Botiquín para la bodega",
+    "personajes": [
+      {
+        "nombre": "Aurelio Castro",
+        "genero": "hombre",
+        "edad": "adulto mayor",
+        "descripcion": "Hombre de unos 70 años, voz grave y ronca, pausado y amable.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "amabilidad",
+        "estilo": "Amable, lento, voz ronca.",
+        "texto": "Buenos días, señorita. Necesito armar un botiquín para mi bodega: gasa, algodón, alcohol y una venda elástica de 3 pulgadas."
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, enumerando.",
+        "texto": "Claro, don Aurelio. Alcohol de 1 litro, S/ 14; algodón de 100 g, S/ 5,50; gasas, S/ 8; venda, S/ 7,20."
+      },
+      {
+        "p": 0,
+        "emocion": "cansancio",
+        "estilo": "Cansado, con humor suave.",
+        "texto": "¿Cuánto es todo? Mis ojos ya no leen bien los precios, hija."
+      },
+      {
+        "p": 1,
+        "emocion": "eficiencia",
+        "estilo": "Rápida y clara.",
+        "texto": "Son S/ 34,70, don Aurelio. ¿Boleta o factura?"
+      },
+      {
+        "p": 0,
+        "emocion": "seriedad",
+        "estilo": "Serio, dictando despacio.",
+        "texto": "Factura, que es para el negocio. Mi RUC es 10123456781."
+      },
+      {
+        "p": 1,
+        "emocion": "cortesía",
+        "estilo": "Cortés, pidiendo el nombre.",
+        "texto": "Gracias. ¿Y el nombre completo? ¿Aurelio Castro Medina?"
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, halagando.",
+        "texto": "Así es. ¡Qué buena memoria tienes, hija!"
+      }
+    ],
+    "que_prueba": "Lista de productos con unidades (1 litro, 100 g, 3 pulgadas), RUC de 11 dígitos y suma S/ 34,70"
+  },
+  {
+    "id": "e033",
+    "idioma": "es",
+    "categoria": "taxi",
+    "genero_texto": "trayecto en taxi",
+    "titulo": "El billete de S/ 100",
+    "personajes": [
+      {
+        "nombre": "Ximena Salas",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 28 años, voz dulce y ligera, risueña.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Aurelio Castro",
+        "genero": "hombre",
+        "edad": "adulto mayor",
+        "descripcion": "Hombre de unos 70 años, voz grave y ronca, pausado y amable.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "vergüenza",
+        "estilo": "Apenada, voz baja.",
+        "texto": "Buenas tardes... don, solo tengo un billete de S/ 100. ¿Tiene sencillo?"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo, amable, voz ronca.",
+        "texto": "¡Jajá! Uy, hija, a esta hora no tengo ni S/ 50. A ver, revisa si tienes monedas."
+      },
+      {
+        "p": 0,
+        "emocion": "esperanza",
+        "estilo": "Esperanzada, buscando.",
+        "texto": "Déjeme ver... S/ 5, S/ 2 y... ¡S/ 1,50! Son S/ 8,50."
+      },
+      {
+        "p": 1,
+        "emocion": "practicidad",
+        "estilo": "Práctico, proponiendo.",
+        "texto": "La carrera es de S/ 12. Pasamos por la bodega y cambias el billete, ¿te parece?"
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviada, agradecida.",
+        "texto": "¡Qué amable, don! Hay una bodega en la esquina de Av. Los Álamos con Jr. Las Magnolias."
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, con calidez.",
+        "texto": "Bacán, vamos entonces. Y no te preocupes, hija, que pasa a cualquiera."
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, aliviada del todo.",
+        "texto": "¡Gracias, don! Es usted muy bueno."
+      }
+    ],
+    "que_prueba": "Cifras de dinero en varias formas (S/ 100, S/ 1,50, S/ 8,50), vergüenza que pasa a alivio"
+  },
+  {
+    "id": "e034",
+    "idioma": "es",
+    "categoria": "familia",
+    "genero_texto": "colecta familiar",
+    "titulo": "Treinta y cinco soles cada uno",
+    "personajes": [
+      {
+        "nombre": "Iván Soto",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz algo nasal, bromista.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Ximena Salas",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 28 años, voz dulce y ligera, risueña.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "organización",
+        "estilo": "Organizado, rápido.",
+        "texto": "Ximena, el almuerzo del domingo cuesta S/ 210 en total. Entre los 6 hermanos serían S/ 35 cada uno."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, curiosa.",
+        "texto": "¿S/ 35? Pensé que eran S/ 30. ¿Qué incluye?"
+      },
+      {
+        "p": 0,
+        "emocion": "explicación",
+        "estilo": "Explicando con paciencia.",
+        "texto": "Pollo a la brasa para 12, ensalada, bebidas y el delivery de S/ 8. Y la torta, que es 1/3 del total."
+      },
+      {
+        "p": 1,
+        "emocion": "comprensión",
+        "estilo": "Comprendiendo, alegre.",
+        "texto": "¡Ahh, con la torta! ¿Y tía Rosa paga también?"
+      },
+      {
+        "p": 0,
+        "emocion": "practicidad",
+        "estilo": "Práctico, informando.",
+        "texto": "No, ella invita las bebidas. Yo pago al proveedor: pedidos@mitienda.pe."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Alegre, enviando.",
+        "texto": "Te envío mis S/ 35 ahora. ¿Te llegó? ¡Mira... listo!"
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, contento.",
+        "texto": "¡Llegó! Gracias, hermana. Solo faltan cuatro."
+      }
+    ],
+    "que_prueba": "Reparto de dinero (S/ 210, S/ 35, 1/3) y email para pedidos con arroba"
+  },
+  {
+    "id": "e035",
+    "idioma": "es",
+    "categoria": "oficina",
+    "genero_texto": "firma de contrato",
+    "titulo": "Datos para el contrato",
+    "personajes": [
+      {
+        "nombre": "Julio Ramos",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz media, pausada y paciente.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Lucía Paredes",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y segura, ritmo medio.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, profesional.",
+        "texto": "Buenos días, Sr. Ramos. Pase, por favor. ¿Trajo su DNI y el RUC de la empresa?"
+      },
+      {
+        "p": 0,
+        "emocion": "formalidad",
+        "estilo": "Formal, dictando.",
+        "texto": "Sí, doctora: DNI 12 345 678 y RUC 20456789123, a nombre de Ramos e Hijos S. A. C."
+      },
+      {
+        "p": 1,
+        "emocion": "precisión",
+        "estilo": "Precisa, confirmando.",
+        "texto": "Gracias. ¿Y el domicilio fiscal? ¿Calle Los Cedros 118, oficina 202?"
+      },
+      {
+        "p": 0,
+        "emocion": "corrección",
+        "estilo": "Corrigiendo, apenado.",
+        "texto": "No, no: Av. Los Álamos 1250, 3.er piso, oficina 302. Me confundí de local."
+      },
+      {
+        "p": 1,
+        "emocion": "comprensión",
+        "estilo": "Comprensiva, corrigiendo.",
+        "texto": "¡Ah, claro! Corrijo. Firmamos aquí, aquí y aquí..."
+      },
+      {
+        "p": 0,
+        "emocion": "duda",
+        "estilo": "Dudando, preguntando.",
+        "texto": "¿Son tres firmas? ¿Y la fecha? ¿Pongo lunes 14 de diciembre o 14/12?"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, concluyendo.",
+        "texto": "Ponga la fecha completa: 14 de diciembre de 2026. ¡Muchas gracias!"
+      }
+    ],
+    "que_prueba": "DNI y RUC, siglas S. A. C., direcciones parecidas, fecha en dos formatos (14/12)"
+  },
+  {
+    "id": "e036",
+    "idioma": "es",
+    "categoria": "llamada",
+    "genero_texto": "llamada con mala señal",
+    "titulo": "Pasando por el túnel",
+    "personajes": [
+      {
+        "nombre": "Julio Ramos",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz media, pausada y paciente.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Marisol Vega",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 52 años, voz grave y suave, maternal, algo cansada.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "urgencia",
+        "estilo": "Hablando fuerte, con cortes.",
+        "texto": "¿Aló? ¿Mari? Estoy pasando por el túnel... ¿aló?... ¡se corta!"
+      },
+      {
+        "p": 1,
+        "emocion": "preocupación",
+        "estilo": "Preocupada, alzando la voz.",
+        "texto": "¿Julio? ¡Casi no te oigo! ¿Dónde estás? ¿Ya recogiste a los chicos?"
+      },
+      {
+        "p": 0,
+        "emocion": "calma",
+        "estilo": "Calmado, intentando hablar claro.",
+        "texto": "Sí, los recogí a las 5:30... estamos en camino... llegamos en 25 minutos."
+      },
+      {
+        "p": 1,
+        "emocion": "duda",
+        "estilo": "Dudando, casi gritando.",
+        "texto": "¿En 25 o en 45? ¡Habla despacio!"
+      },
+      {
+        "p": 0,
+        "emocion": "énfasis",
+        "estilo": "Enfático, partiendo la cifra.",
+        "texto": "¡Veinti-cinco! Dos, cinco. Pasaremos por la farmacia a comprar alcohol."
+      },
+      {
+        "p": 1,
+        "emocion": "practicidad",
+        "estilo": "Práctica, apurada.",
+        "texto": "Bien, trae alcohol de 1 litro y... ¿me escuchas?... ¡y pan!"
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, riendo.",
+        "texto": "¡Alcohol y pan! ¡Anotado! Nos vemos."
+      }
+    ],
+    "que_prueba": "Cortes de señal con puntos suspensivos, cifras 25 contra 45, hora 5:30 y guion para partir sílabas"
+  },
+  {
+    "id": "e037",
+    "idioma": "es",
+    "categoria": "tienda",
+    "genero_texto": "café y Wi-Fi",
+    "titulo": "La clave del Wi-Fi",
+    "personajes": [
+      {
+        "nombre": "Diego Luna",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 22 años, voz juvenil y enérgica, siempre apurado.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Patricia Ríos",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz firme y profesional, dicción muy clara.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "prisa",
+        "estilo": "Apurado, hablando rápido.",
+        "texto": "Buenas tardes. ¿Tienen Wi-Fi? Necesito enviar un email urgente."
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, dictando con calma.",
+        "texto": "Sí, joven. La red es CafeLuna y la clave es luna_2026, todo en minúsculas."
+      },
+      {
+        "p": 0,
+        "emocion": "confusión",
+        "estilo": "Confundido, preguntando.",
+        "texto": "¿Con guion bajo o con guion medio? ¿Es luna-2026?"
+      },
+      {
+        "p": 1,
+        "emocion": "paciencia",
+        "estilo": "Paciente, letra por letra.",
+        "texto": "Guion bajo: luna, guion bajo, dos, cero, dos, seis."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, pidiendo su orden.",
+        "texto": "¡Ya conecté! Un café americano y un sándwich de pollo, por favor. ¿Cuánto es?"
+      },
+      {
+        "p": 1,
+        "emocion": "eficiencia",
+        "estilo": "Rápida y clara.",
+        "texto": "Café, S/ 6,50, y sándwich, S/ 9,90: son S/ 16,40. ¿Paga con tarjeta o en efectivo?"
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, agradecido.",
+        "texto": "Efectivo. Aquí tiene S/ 20... ¡y mi email salió! ¡Qué alivio!"
+      }
+    ],
+    "que_prueba": "Clave con guion bajo y números (luna_2026), la palabra Wi-Fi y precios S/ 16,40"
+  },
+  {
+    "id": "e038",
+    "idioma": "es",
+    "categoria": "farmacia",
+    "genero_texto": "compra de un termómetro",
+    "titulo": "El termómetro que marcaba 41 °C",
+    "personajes": [
+      {
+        "nombre": "Julio Ramos",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz media, pausada y paciente.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Lucía Paredes",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y segura, ritmo medio.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "fastidio",
+        "estilo": "Fastidiado pero cordial.",
+        "texto": "Buenas. Se me malogró el termómetro. ¿Tiene uno digital, de los de pilas?"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, informando.",
+        "texto": "Sí, Sr. Ramos. Este cuesta S/ 25 e incluye 2 pilas AAA."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, medio en broma.",
+        "texto": "¿Y cómo sé que está bien? La última vez marcaba 41 °C... ¡y yo estaba perfecto!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo, tranquilizadora.",
+        "texto": "¡Ja, ja! Probablemente era la pila. En una persona sana debería marcar unos 36,5 °C. Pruébelo aquí mismo."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, riendo.",
+        "texto": "Veamos... 36,6 °C. ¡Qué alivio, estoy vivo!"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, sugiriendo.",
+        "texto": "Perfecto. Llévese también pilas de repuesto: 4 por S/ 6."
+      },
+      {
+        "p": 0,
+        "emocion": "gratitud",
+        "estilo": "Agradecido, ya decidido.",
+        "texto": "Deme dos paquetes. ¡Qué atenta, doctora!"
+      }
+    ],
+    "que_prueba": "Temperaturas con °C y coma decimal (36,5 °C), siglas AAA y cambio de preocupación a risa"
+  },
+  {
+    "id": "e039",
+    "idioma": "es",
+    "categoria": "taxi",
+    "genero_texto": "recojo de pasajera",
+    "titulo": "Frente al grifo",
+    "personajes": [
+      {
+        "nombre": "Patricia Ríos",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz firme y profesional, dicción muy clara.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Fernando Mejía",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 36 años, voz cordial y entusiasta.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "impaciencia",
+        "estilo": "Impaciente, hablando por teléfono.",
+        "texto": "Aló, buenas tardes. ¿Usted es el conductor? Estoy en la esquina de Jr. Las Magnolias con Av. Los Álamos, frente al grifo."
+      },
+      {
+        "p": 1,
+        "emocion": "confusión",
+        "estilo": "Confundido, buscando.",
+        "texto": "Sí, señora. Veo un grifo, pero no la veo a usted. ¿De qué color es su abrigo?"
+      },
+      {
+        "p": 0,
+        "emocion": "precisión",
+        "estilo": "Paciente, describiendo.",
+        "texto": "Azul marino, con una maleta roja. Estoy bajo el letrero que dice «Farmacia 24 horas»."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviado, entusiasta.",
+        "texto": "¡Ya la veo! Cruce con cuidado, que viene un bus. Llego en 20 segundos."
+      },
+      {
+        "p": 0,
+        "emocion": "diversión",
+        "estilo": "Divertida, riendo.",
+        "texto": "¡Ja, ja! Sí, lo veo. ¡Qué bacán que llegó rápido!"
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, preguntando.",
+        "texto": "¿Al aeropuerto o a casa, señora?"
+      },
+      {
+        "p": 0,
+        "emocion": "claridad",
+        "estilo": "Clara, dictando la dirección.",
+        "texto": "A casa: Calle Los Cedros 118, dpto. 4C, 4.º piso. Son S/ 20, ¿verdad?"
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, confirmando.",
+        "texto": "Sí, S/ 20 con el equipaje incluido. ¡Suba, por favor!"
+      }
+    ],
+    "que_prueba": "Descripción de ubicación, comillas «», dirección con 4C y 4.º, y llamada de recojo"
+  },
+  {
+    "id": "e040",
+    "idioma": "es",
+    "categoria": "familia",
+    "genero_texto": "imprevisto familiar",
+    "titulo": "Lluvia y catorce invitados",
+    "personajes": [
+      {
+        "nombre": "Hugo Cárdenas",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz profunda y seria, formal.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Patricia Ríos",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz firme y profesional, dicción muy clara.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "preocupación",
+        "estilo": "Preocupada, hablando rápido.",
+        "texto": "Hugo, está lloviendo fuerte. ¿Cancelamos el almuerzo en el jardín? Habían confirmado 14 personas."
+      },
+      {
+        "p": 0,
+        "emocion": "firmeza",
+        "estilo": "Firme, calmado.",
+        "texto": "No podemos cancelar a última hora, Patricia. Mejor lo pasamos adentro, en la sala y el comedor."
+      },
+      {
+        "p": 1,
+        "emocion": "incredulidad",
+        "estilo": "Incrédula, subiendo el tono.",
+        "texto": "¿Adentro? Son 14 personas, ¡no caben! Y la mesa es de 3/4 del tamaño que necesitamos."
+      },
+      {
+        "p": 0,
+        "emocion": "ingenio",
+        "estilo": "Ingenioso, pensando en voz alta.",
+        "texto": "Entonces armamos dos mesas y listo. ¿Pedimos el pollo a la brasa por delivery?"
+      },
+      {
+        "p": 1,
+        "emocion": "diversión",
+        "estilo": "Divertida, ya sin enojo.",
+        "texto": "¡Ja, ja! Dos mesas, dos manteles... ¡y una sola fuente de ensalada!"
+      },
+      {
+        "p": 0,
+        "emocion": "resolución",
+        "estilo": "Resuelto, llamando.",
+        "texto": "Llamo ahora: 987 123 456. ¿Pedimos 4 pollos o 5?"
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviada, riendo.",
+        "texto": "Mejor 5. Y que lleguen antes de las 12:45 p. m."
+      }
+    ],
+    "que_prueba": "Preocupación que baja a risa, cifra 3/4, teléfono 987 123 456, horas con p. m."
+  },
+  {
+    "id": "e041",
+    "idioma": "es",
+    "categoria": "oficina",
+    "genero_texto": "problema en la oficina",
+    "titulo": "La impresora con error 5B",
+    "personajes": [
+      {
+        "nombre": "Diego Luna",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Hombre de unos 22 años, voz juvenil y enérgica, siempre apurado.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Marisol Vega",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 52 años, voz grave y suave, maternal, algo cansada.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "frustración",
+        "estilo": "Frustrado, rápido.",
+        "texto": "Marisol, la impresora no imprime: dice «Error 5B, bandeja 2». ¿Qué hago?"
+      },
+      {
+        "p": 1,
+        "emocion": "calma",
+        "estilo": "Calmada, maternal.",
+        "texto": "Abre la bandeja y revisa si hay papel atascado. ¿Cuántas hojas ibas a imprimir?"
+      },
+      {
+        "p": 0,
+        "emocion": "urgencia",
+        "estilo": "Urgido, mirando el reloj.",
+        "texto": "250 hojas, y es 3/4 del informe. Tengo reunión a las 10:30 a. m."
+      },
+      {
+        "p": 1,
+        "emocion": "practicidad",
+        "estilo": "Práctica, ofreciendo ayuda.",
+        "texto": "Si no sale, llama a soporte: soporte@mitienda.pe o al 954 321 876."
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Aliviado, riendo.",
+        "texto": "¡Espera, ya salió! Era una hoja doblada. ¡Qué alivio!"
+      },
+      {
+        "p": 1,
+        "emocion": "diversión",
+        "estilo": "Divertida, bromeando.",
+        "texto": "¡Ja, ja! Siempre es una hoja. Imprime y corre."
+      }
+    ],
+    "que_prueba": "Código de error 5B entre comillas, 3/4, teléfono, email y frustración que pasa a risa"
+  },
+  {
+    "id": "e042",
+    "idioma": "es",
+    "categoria": "llamada",
+    "genero_texto": "número equivocado",
+    "titulo": "¿Hablo con la Sra. Teresa?",
+    "personajes": [
+      {
+        "nombre": "Aurelio Castro",
+        "genero": "hombre",
+        "edad": "adulto mayor",
+        "descripcion": "Hombre de unos 70 años, voz grave y ronca, pausado y amable.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cortesía",
+        "estilo": "Cortés, voz ronca, algo formal.",
+        "texto": "¿Aló? ¿Hablo con la Sra. Teresa? Le llamo por el pedido de S/ 85."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, amable.",
+        "texto": "¿Aló? No, señor, se equivocó de número. Aquí no vive ninguna Teresa."
+      },
+      {
+        "p": 0,
+        "emocion": "confusión",
+        "estilo": "Confundido, mirando el papel.",
+        "texto": "¿No es el 954 321 876? ¡Qué raro!"
+      },
+      {
+        "p": 1,
+        "emocion": "claridad",
+        "estilo": "Clara, amable.",
+        "texto": "Casi: este es el 954 321 867. Los dos últimos números están al revés."
+      },
+      {
+        "p": 0,
+        "emocion": "diversión",
+        "estilo": "Divertido, avergonzado.",
+        "texto": "¡Ja, ja! ¡Qué torpe soy! Perdone la molestia, señorita."
+      },
+      {
+        "p": 1,
+        "emocion": "amabilidad",
+        "estilo": "Amable, despidiéndose.",
+        "texto": "No hay problema. ¡Que encuentre a la Sra. Teresa, y que tenga buen día!"
+      },
+      {
+        "p": 0,
+        "emocion": "gratitud",
+        "estilo": "Agradecido, cálido.",
+        "texto": "Gracias, hija. ¡Igualmente!"
+      }
+    ],
+    "que_prueba": "Teléfonos casi iguales (876 contra 867), abreviatura Sra., S/ 85 y tono de equivocación amable"
+  },
+  {
+    "id": "e043",
+    "idioma": "es",
+    "categoria": "tienda",
+    "genero_texto": "cola en la verdulería",
+    "titulo": "¿Quién estaba primero?",
+    "personajes": [
+      {
+        "nombre": "Rosa Quispe",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Mujer de unos 68 años, voz suave y pausada, algo temblorosa, cariñosa.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Iván Soto",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz algo nasal, bromista.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "amabilidad",
+        "estilo": "Amable y pausada.",
+        "texto": "Joven, deme 1 kilo y 1/4 de zanahoria y una docena de limones, por favor."
+      },
+      {
+        "p": 1,
+        "emocion": "cortesía",
+        "estilo": "Educada, un poco tímida.",
+        "texto": "Disculpe, señora... creo que yo estaba primero en la cola."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, suave.",
+        "texto": "¿Ah, sí? ¡Perdón, hija! No te vi. Pasa tú, pasa."
+      },
+      {
+        "p": 1,
+        "emocion": "diversión",
+        "estilo": "Divertida, agradecida.",
+        "texto": "No se preocupe, abuela. ¡Qué amable! Joven, ¿me da 2 kilos de tomate a S/ 3,20 y un atado de culantro a S/ 1?"
+      },
+      {
+        "p": 2,
+        "emocion": "diligencia",
+        "estilo": "Rápido, servicial.",
+        "texto": "Enseguida, señorita. Son S/ 7,40. ¿Y a usted, señora, qué le pongo?"
+      },
+      {
+        "p": 0,
+        "emocion": "precisión",
+        "estilo": "Clara, repitiendo el pedido.",
+        "texto": "Lo que pedí: 1 kilo y 1/4 de zanahoria a S/ 2,80, y 12 limones a S/ 4 la docena."
+      },
+      {
+        "p": 2,
+        "emocion": "alegría",
+        "estilo": "Alegre, cerrando.",
+        "texto": "Total: S/ 7,50. ¡Gracias por la paciencia, señoras!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo, despidiéndose.",
+        "texto": "¡Ja, ja! ¡Gracias a usted! Hasta luego."
+      }
+    ],
+    "que_prueba": "Tres voces en cola, 1 kilo y 1/4, S/ 3,20 y S/ 7,40, cambios de turno y tono de disculpa"
+  },
+  {
+    "id": "e044",
+    "idioma": "en",
+    "categoria": "farmacia",
+    "genero_texto": "pharmacy counter",
+    "titulo": "Sunscreen and bandages",
+    "personajes": [
+      {
+        "nombre": "Mr. Harris",
+        "genero": "hombre",
+        "edad": "adulto mayor",
+        "descripcion": "Man of about 68, gravelly calm voice.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Dana Lopez",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman of about 33, clear professional voice.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "politeness",
+        "estilo": "Polite, a bit hoarse.",
+        "texto": "Excuse me, miss. Do you have sunscreen, SPF 50? I am visiting from out of town."
+      },
+      {
+        "p": 1,
+        "emocion": "friendliness",
+        "estilo": "Friendly, helpful.",
+        "texto": "Yes, sir! We have a 120 ml bottle for S/ 45.90, and a travel size for S/ 18."
+      },
+      {
+        "p": 0,
+        "emocion": "embarrassment",
+        "estilo": "Embarrassed, chuckling.",
+        "texto": "Hmm... and bandages? I tripped on the curb outside. Just a scratch, nothing serious!"
+      },
+      {
+        "p": 1,
+        "emocion": "concern",
+        "estilo": "Concerned, kind.",
+        "texto": "Oh, I am sorry! A box of 20 bandages is S/ 6.50. I would also suggest a small bottle of antiseptic, S/ 12."
+      },
+      {
+        "p": 0,
+        "emocion": "curiosity",
+        "estilo": "Curious, counting on his fingers.",
+        "texto": "Sold! How much altogether? And could you email me the receipt at harris@correo.pe?"
+      },
+      {
+        "p": 1,
+        "emocion": "efficiency",
+        "estilo": "Brisk and clear.",
+        "texto": "Total: S/ 64.40. Of course, sir, the receipt goes to harris@correo.pe right away. Take care of that knee!"
+      }
+    ],
+    "que_prueba": "English prices with decimal points (S/ 64.40), units (120 ml, SPF 50) and an email address"
+  },
+  {
+    "id": "e045",
+    "idioma": "en",
+    "categoria": "taxi",
+    "genero_texto": "taxi ride",
+    "titulo": "A fare for Los Álamos",
+    "personajes": [
+      {
+        "nombre": "Emily Carter",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her late 30s, warm clear voice, brisk pace.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Tom Bennett",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man of about 42, friendly deep voice.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "friendliness",
+        "estilo": "Friendly, a little rushed.",
+        "texto": "Hi there! Could you take me to Av. Los Álamos 1250, apt. 302? The 3rd floor, please."
+      },
+      {
+        "p": 1,
+        "emocion": "professionalism",
+        "estilo": "Professional, easygoing.",
+        "texto": "Sure thing. About 25 minutes. The fare is S/ 28, is that okay?"
+      },
+      {
+        "p": 0,
+        "emocion": "surprise",
+        "estilo": "Surprised, bargaining.",
+        "texto": "S/ 28? A friend told me S/ 22. Could we meet in the middle?"
+      },
+      {
+        "p": 1,
+        "emocion": "amusement",
+        "estilo": "Amused, laughing.",
+        "texto": "Ha! All right, S/ 25, and I will throw in a bottle of water."
+      },
+      {
+        "p": 0,
+        "emocion": "worry",
+        "estilo": "Worried, checking her bag.",
+        "texto": "Deal! Oh, and do you take cards? Otherwise I need an ATM. It is 7:45 p.m., the lines must be long."
+      },
+      {
+        "p": 1,
+        "emocion": "helpfulness",
+        "estilo": "Helpful, dictating.",
+        "texto": "Cash or transfer, ma’am. My number is 987 654 321, and my email is tom@taxiseguro.pe if you want a receipt."
+      }
+    ],
+    "que_prueba": "English with Spanish street names (Av. Los Álamos), S/ 28 and S/ 25, ordinal 3rd, phone digits, 7:45 p.m."
+  },
+  {
+    "id": "e046",
+    "idioma": "es",
+    "categoria": "familia",
+    "genero_texto": "preparación de cocina",
+    "titulo": "La lista del ceviche",
+    "personajes": [
+      {
+        "nombre": "Aurelio Castro",
+        "genero": "hombre",
+        "edad": "adulto mayor",
+        "descripcion": "Hombre de unos 70 años, voz grave y ronca, pausado y amable.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "amabilidad",
+        "estilo": "Amable, lento, voz ronca.",
+        "texto": "Hija, para el ceviche del domingo necesito 1 kilo y 1/4 de pescado fresco, 12 limones y 1/2 cebolla roja."
+      },
+      {
+        "p": 1,
+        "emocion": "cordialidad",
+        "estilo": "Cordial, anotando.",
+        "texto": "Abuelo, ¿y el ají limo? En el mercado está a S/ 1,50 cada uno. Compramos 2."
+      },
+      {
+        "p": 0,
+        "emocion": "seriedad",
+        "estilo": "Serio, aconsejando.",
+        "texto": "Eso, 2 ajíes. Y el pescado tiene que estar fresco, con los ojos brillantes."
+      },
+      {
+        "p": 1,
+        "emocion": "duda",
+        "estilo": "Dudando, revisando el precio.",
+        "texto": "¿Cuánto cuesta el kilo? Me dijeron S/ 28 en la pescadería de la Av. Los Álamos 1250."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, contento.",
+        "texto": "¿S/ 28? ¡Barato! Entonces el kilo y cuarto son S/ 35."
+      },
+      {
+        "p": 1,
+        "emocion": "eficiencia",
+        "estilo": "Eficiente, sumando.",
+        "texto": "Perfecto. Con limones y ajíes: S/ 35 + S/ 6 + S/ 3 = S/ 44. ¡Voy al toque!"
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Alegre, cariñoso.",
+        "texto": "¡Bacán, hija! ¡Gracias!"
+      }
+    ],
+    "que_prueba": "Fracciones (1 kilo y 1/4, 1/2), suma con signos (S/ 35 + S/ 6 + S/ 3 = S/ 44) y términos peruanos"
+  },
+  {
+    "id": "e047",
+    "idioma": "es",
+    "categoria": "oficina",
+    "genero_texto": "cierre del mes",
+    "titulo": "Facturas pendientes",
+    "personajes": [
+      {
+        "nombre": "Hugo Cárdenas",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz profunda y seria, formal.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Iván Soto",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz algo nasal, bromista.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Camila Torres",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 24 años, voz clara y animada, habla rápido.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "seriedad",
+        "estilo": "Serio, informando.",
+        "texto": "Cierre del mes: faltan las facturas F001-0458 y F001-0459. Deben registrarse ante SUNAT antes del lunes 21 de diciembre."
+      },
+      {
+        "p": 1,
+        "emocion": "cuidado",
+        "estilo": "Cuidadoso, revisando.",
+        "texto": "La 0458 ya está registrada. La 0459 tiene un error en el RUC del cliente: 20123456789 contra 20123456798."
+      },
+      {
+        "p": 2,
+        "emocion": "resolución",
+        "estilo": "Resuelta, rápida.",
+        "texto": "Revisé: el correcto es 20123456798. Lo corrijo y la reenvío al email del cliente."
+      },
+      {
+        "p": 0,
+        "emocion": "exigencia",
+        "estilo": "Exigente, preguntando.",
+        "texto": "¿Y el monto? Debe ser S/ 3 540,50."
+      },
+      {
+        "p": 2,
+        "emocion": "seguridad",
+        "estilo": "Segura, confirmando.",
+        "texto": "Sí, S/ 3 540,50, con IGV incluido."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Aliviado, con un suspiro.",
+        "texto": "Entonces queda todo en regla. ¡Qué alivio, tantos números!"
+      },
+      {
+        "p": 0,
+        "emocion": "amabilidad",
+        "estilo": "Amable, despidiéndose.",
+        "texto": "Ahora sí: ¡a descansar! Nos vemos el lunes a las 8:00 a. m."
+      }
+    ],
+    "que_prueba": "Códigos con guion (F001-0458), RUC casi iguales, S/ 3 540,50, SUNAT y fecha"
+  },
+  {
+    "id": "e048",
+    "idioma": "en",
+    "categoria": "llamada",
+    "genero_texto": "phone call with bad signal",
+    "titulo": "Breaking up in the elevator",
+    "personajes": [
+      {
+        "nombre": "Tom Bennett",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man of about 42, friendly deep voice.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Grace Miller",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Woman of about 70, soft slow voice, kindly.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "urgency",
+        "estilo": "Loud, a bit tense, with static.",
+        "texto": "Hello? Hello? Grace, can you hear me? I am in the elevator... Hello?"
+      },
+      {
+        "p": 1,
+        "emocion": "confusion",
+        "estilo": "Puzzled, raising her voice.",
+        "texto": "Tom? You’re breaking up! I only heard \"elevator\" and... something about 3:30."
+      },
+      {
+        "p": 0,
+        "emocion": "emphasis",
+        "estilo": "Emphatic, spelling it out.",
+        "texto": "Yes! I will be there at 3:30 p.m.! Three... thirty! Did you get that?"
+      },
+      {
+        "p": 1,
+        "emocion": "doubt",
+        "estilo": "Doubtful, slowly.",
+        "texto": "Three-thirty! Got it. Did you say Av. Los Álamos 1250, or 1205?"
+      },
+      {
+        "p": 0,
+        "emocion": "emphasis",
+        "estilo": "Emphatic, digit by digit.",
+        "texto": "1250! One, two, five, zero! Apartment 302, third floor!"
+      },
+      {
+        "p": 1,
+        "emocion": "warmth",
+        "estilo": "Warm, relieved.",
+        "texto": "Perfect. I will put the kettle on... Hello? Tom?"
+      },
+      {
+        "p": 0,
+        "emocion": "relief",
+        "estilo": "Relieved, cheerful.",
+        "texto": "Sorry, the call dropped! I am out of the elevator now. Can you hear me? What a relief!"
+      }
+    ],
+    "que_prueba": "English with static, ellipses, 3:30 p.m., 1250 vs 1205 and digits spelled out"
+  },
+  {
+    "id": "e049",
+    "idioma": "en",
+    "categoria": "tienda",
+    "genero_texto": "everyday shopping",
+    "titulo": "The corner shop",
+    "personajes": [
+      {
+        "nombre": "Grace Miller",
+        "genero": "mujer",
+        "edad": "adulta mayor",
+        "descripcion": "Woman of about 70, soft slow voice, kindly.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Tom Bennett",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man of about 42, friendly deep voice.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "politeness",
+        "estilo": "Polite and warm, unhurried.",
+        "texto": "Good morning! Could I have 3/4 of a pound of cheese and two loaves of bread, please?"
+      },
+      {
+        "p": 1,
+        "emocion": "friendliness",
+        "estilo": "Friendly, quick.",
+        "texto": "Of course! That comes to S/ 18.50. Would you like a bag? It is S/ 0.20 extra."
+      },
+      {
+        "p": 0,
+        "emocion": "confusion",
+        "estilo": "Puzzled, squinting at the label.",
+        "texto": "No, thanks, I brought my own. Oh, wait... is this milk from Sunday? The label says 14/12."
+      },
+      {
+        "p": 1,
+        "emocion": "amusement",
+        "estilo": "Amused, laughing a little.",
+        "texto": "Ha! That is the expiry date, ma’am: December 14th, next Monday. It is perfectly fresh."
+      },
+      {
+        "p": 0,
+        "emocion": "relief",
+        "estilo": "Relieved, cheerful.",
+        "texto": "Oh, what a relief! Then I will take two cartons. Do you take cards?"
+      },
+      {
+        "p": 1,
+        "emocion": "helpfulness",
+        "estilo": "Helpful, clear.",
+        "texto": "Cards, cash, or a transfer to ventas@cornershop.pe. Whatever is easiest!"
+      }
+    ],
+    "que_prueba": "English with S/ prices (S/ 18.50), fractions (3/4), a date as 14/12 and an email address"
+  },
+  {
+    "id": "e050",
+    "idioma": "en",
+    "categoria": "oficina",
+    "genero_texto": "team meeting",
+    "titulo": "Moved to 2:30 p.m.",
+    "personajes": [
+      {
+        "nombre": "Dana Lopez",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman of about 33, clear professional voice.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Jake Foster",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Young man of about 25, upbeat, speaks fast.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Mr. Harris",
+        "genero": "hombre",
+        "edad": "adulto mayor",
+        "descripcion": "Man of about 68, gravelly calm voice.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "professionalism",
+        "estilo": "Professional, clear.",
+        "texto": "Good morning, everyone. The meeting has moved from 10:00 a.m. to 2:30 p.m., Monday, December 14th, in room 4B on the 3rd floor."
+      },
+      {
+        "p": 1,
+        "emocion": "confusion",
+        "estilo": "Confused, a bit rushed.",
+        "texto": "Sorry, did you say 2:30 or 12:30? The email from ventas@mitienda.pe says 2:30 p.m., but my calendar says 12:30."
+      },
+      {
+        "p": 0,
+        "emocion": "patience",
+        "estilo": "Patient, explaining.",
+        "texto": "It is 2:30 p.m. Your calendar did not update. Please check jmd-learn.online/calendar."
+      },
+      {
+        "p": 2,
+        "emocion": "relief",
+        "estilo": "Relieved, gravelly and calm.",
+        "texto": "Ah, good. I thought I would miss lunch! Will the report be ready? The deadline is Wednesday, December 16th, is it not?"
+      },
+      {
+        "p": 0,
+        "emocion": "firmness",
+        "estilo": "Firm, kind.",
+        "texto": "Yes, Wednesday at 5:30 p.m. No extensions, Mr. Harris."
+      },
+      {
+        "p": 2,
+        "emocion": "amusement",
+        "estilo": "Amused, chuckling.",
+        "texto": "Ha! Understood. Then I will bring the coffee."
+      }
+    ],
+    "que_prueba": "English times (2:30 p.m.), ordinal dates (December 14th), room 4B, a web address and an email"
+  }
+]

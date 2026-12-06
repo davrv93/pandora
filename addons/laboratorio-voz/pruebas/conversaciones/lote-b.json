@@ -1,0 +1,3271 @@
+[
+  {
+    "id": "b001",
+    "idioma": "es",
+    "categoria": "alegria",
+    "genero_texto": "comedia cotidiana",
+    "titulo": "Aprobó el examen de manejo",
+    "personajes": [
+      {
+        "nombre": "Rosa",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz clara y cálida, se le acelera el habla cuando se emociona.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Hugo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 42 años, voz media y amable, siempre bromea.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "curiosidad",
+        "estilo": "Curioso, pregunta con interés.",
+        "texto": "¿Y bien? ¿Qué te dijeron en el examen de manejo?"
+      },
+      {
+        "p": 0,
+        "emocion": "suspenso",
+        "estilo": "Susurrando, haciendo pausa dramática, y luego estalla de alegría.",
+        "texto": "Mmm… espera, espera… ¡Aprobé! ¡Aprobé, Hugo! ¡Con 18 sobre 20, jajaja!"
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Muy sorprendido, voz más aguda.",
+        "texto": "¿¡En serio!? ¡Pero si el lunes decías que ibas a atropellar el cono!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo entre palabras, divertida.",
+        "texto": "Jajaja… ¡y casi lo atropello! Pero el examinador solo dijo: «Señora, bue-jejeje-buen pulso». ¡Buen pulso!"
+      },
+      {
+        "p": 1,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasmado, voz fuerte.",
+        "texto": "¡Esto se celebra! Te invito un helado, a S/ 8,50 cada uno. ¡Dos bolas!"
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Más suave y emocionada, casi con la voz quebrada de alegría.",
+        "texto": "Gracias, Hugo. A las 7:40 de la mañana estaba temblando… y ahora, ja, ja, casi lloro de felicidad."
+      }
+    ],
+    "que_prueba": "Alternancia curiosidad-suspenso-risa-ternura; risa dentro de una palabra; cifras 18 sobre 20, S/ 8,50 y hora 7:40."
+  },
+  {
+    "id": "b002",
+    "idioma": "es",
+    "categoria": "alegria",
+    "genero_texto": "drama alegre",
+    "titulo": "Llegó la carta de la beca",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 20 años, voz aguda y vivaz, habla muy rápido cuando está feliz.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Doña Gladys",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 65 años, voz suave y pausada, afectuosa.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Don Elías",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 68 años, voz grave y cascada, bromista.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "nerviosismo",
+        "estilo": "Nerviosa, voz temblorosa, rápido.",
+        "texto": "Mamá, papá, llegó el sobre. Lo abro… lo abro… ¡ay, no puedo!"
+      },
+      {
+        "p": 2,
+        "emocion": "humor",
+        "estilo": "Calmado y burlón, pausado.",
+        "texto": "Ábrelo, hija, que no muerde. Solo cobra S/ 2 de timbre."
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Gritando de alegría, muy rápido, voz quebrada.",
+        "texto": "¡¡Me dieron la beca!! ¡Cien por ciento, mamá, cien por ciento! ¡Jajaja, no lo creo!"
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Voz suave, emocionada, con una risa corta al final.",
+        "texto": "Ay, mi niña… ven, ven acá. Cuatro años de estudiar de noche, y mira… ¡jajaja, ahora me toca llorar a mí!"
+      },
+      {
+        "p": 2,
+        "emocion": "orgullo",
+        "estilo": "Orgulloso, voz firme y cálida.",
+        "texto": "Esa es mi nieta. Hoy comemos pollo a la brasa, ¡que el sábado 14 es la presentación y hay que ir con fuerza!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo y llorando a la vez.",
+        "texto": "Ja, ja, ja… ¡sí, abuelito! ¡Con papas, con ensalada y con todo!"
+      }
+    ],
+    "que_prueba": "Tres voces mixtas con edades distintas; paso de nervios a gritos de alegría y llanto; porcentaje y fecha."
+  },
+  {
+    "id": "b003",
+    "idioma": "en",
+    "categoria": "alegria",
+    "genero_texto": "feel-good",
+    "titulo": "Her first sold painting",
+    "personajes": [
+      {
+        "nombre": "Nora",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her late 30s, warm bright voice, speaks quickly when she is thrilled.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Ben",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 40s, relaxed friendly voice, gently teasing.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "curiosity",
+        "estilo": "Curious, casual, leaning in.",
+        "texto": "You're glowing. Did something happen at the gallery this morning?"
+      },
+      {
+        "p": 0,
+        "emocion": "joy",
+        "estilo": "Bubbly, fast, breathless.",
+        "texto": "Ben! Somebody bought my painting! The blue harbor one! For $450! Hahaha, I had to sit down!"
+      },
+      {
+        "p": 1,
+        "emocion": "surprise",
+        "estilo": "Amazed, voice rising.",
+        "texto": "Four hundred and fifty? For the one you almost threw away last spring?"
+      },
+      {
+        "p": 0,
+        "emocion": "laughing",
+        "estilo": "Laughing through the words.",
+        "texto": "Yes! I was ha-hahaha-hauling it to the trash can, and you stopped me! Remember?"
+      },
+      {
+        "p": 1,
+        "emocion": "teasing",
+        "estilo": "Playful, proud, a little smug.",
+        "texto": "Of course I remember. I'm basically your agent now. Ten percent, please. Ha!"
+      },
+      {
+        "p": 0,
+        "emocion": "touched",
+        "estilo": "Soft, sincere, warm.",
+        "texto": "You get lunch. Twelve-thirty, my treat. And… thank you, really."
+      }
+    ],
+    "que_prueba": "English joy with mid-word laughter, dollar amounts, time 12:30; emotion arc curiosity to joy to touched."
+  },
+  {
+    "id": "b004",
+    "idioma": "es",
+    "categoria": "alegria",
+    "genero_texto": "comedia familiar",
+    "titulo": "El pollito que ya camina",
+    "personajes": [
+      {
+        "nombre": "Marisol",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 34 años, voz dulce, algo aguda cuando se emociona.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Mateo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Muchacho de unos 19 años, voz juvenil y animada.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Abuelo Tito",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 70 años, voz ronca y lenta, cariñoso.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Voz suave, enternecida.",
+        "texto": "Miren, miren al pollito nuevo. ¡Ya camina solito por el patio!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Animado, riendo.",
+        "texto": "¡Jajaja! ¡Se tropieza con su propia sombra! Pío, pío, ¡ven acá, campeón!"
+      },
+      {
+        "p": 2,
+        "emocion": "humor",
+        "estilo": "Pausado y gracioso.",
+        "texto": "Ese le va a ganar a todos. Lo vendo en S/ 15 cuando sea gallo… si es que no me lo comen ustedes de cariño."
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riéndose, sin aire.",
+        "texto": "Ja, ja, ja… ¡papá, no lo digas así, que Mateo lo adopta ya!"
+      },
+      {
+        "p": 1,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasta, rápido.",
+        "texto": "¡Lo adopto! Se llamará Turbo. Turbo Gutiérrez. ¡Ya tiene apellido, jejeje!"
+      },
+      {
+        "p": 2,
+        "emocion": "calidez",
+        "estilo": "Cálido, lento, con una risita al final.",
+        "texto": "Está bien, Turbo… pero a las 6:30 de la tarde lo metes al corral. Jeje."
+      }
+    ],
+    "que_prueba": "Tres voces con edades distintas; risas variadas (jajaja, ja ja ja, jejeje); cifras S/ 15 y hora 6:30."
+  },
+  {
+    "id": "b005",
+    "idioma": "es",
+    "categoria": "alegria",
+    "genero_texto": "drama alegre",
+    "titulo": "Se encontró la perrita",
+    "personajes": [
+      {
+        "nombre": "Lucero",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz firme y cálida, cansada pero feliz.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Percy",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 45 años, voz grave y pausada, serio pero tierno.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "ansiedad",
+        "estilo": "Voz tensa, respirando rápido, al teléfono.",
+        "texto": "Percy, ¿ya la viste? Han pasado tres días desde que Canela se escapó…"
+      },
+      {
+        "p": 1,
+        "emocion": "incredulidad",
+        "estilo": "Pausado, no se atreve a creerlo.",
+        "texto": "Lucero… espera. Hay una perrita color miel frente a la puerta. ¿Canela? ¿Canela, eres tú?"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Gritando de felicidad, voz quebrada.",
+        "texto": "¿¡Es ella!? ¡Dime que es ella! ¡Jaaa! ¡Voy corriendo, llego en diez minutos!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo con ternura, voz entrecortada.",
+        "texto": "Es ella… está lamiéndome la mano y sacudiendo la cola… ja, ja, ¡está embarrada de pies a cabeza!"
+      },
+      {
+        "p": 0,
+        "emocion": "alivio",
+        "estilo": "Suspirando, sonriente.",
+        "texto": "Qué alivio… hoy, jueves 3, queda como el mejor día del mes. Le compro un hueso de S/ 12."
+      },
+      {
+        "p": 1,
+        "emocion": "calidez",
+        "estilo": "Cálido y tranquilo.",
+        "texto": "Y yo la baño. Pero primero, un abrazo grupal, ¿sí? ¡Jajaja!"
+      }
+    ],
+    "que_prueba": "Paso de ansiedad a alegría desbordada; interjección «¡Jaaa!»; fecha y precio; puntos suspensivos de duda."
+  },
+  {
+    "id": "b006",
+    "idioma": "es",
+    "categoria": "alegria",
+    "genero_texto": "comedia cotidiana",
+    "titulo": "Primer sueldo",
+    "personajes": [
+      {
+        "nombre": "Jimena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 23 años, voz clara y animada, un poco tímida.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Don Wilmer",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz profunda y paternal.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "emocion",
+        "estilo": "Emocionada, voz temblorosa.",
+        "texto": "Papá, hoy me depositaron mi primer sueldo. S/ 1.350,00. ¡Mi primer sueldo de verdad!"
+      },
+      {
+        "p": 1,
+        "emocion": "orgullo",
+        "estilo": "Orgulloso, lento, voz grave.",
+        "texto": "Mil trescientos cincuenta soles… ¡Qué hija tan trabajadora! ¿Y qué vas a hacer con tanta plata?"
+      },
+      {
+        "p": 0,
+        "emocion": "picardia",
+        "estilo": "Pícara, riendo bajito.",
+        "texto": "Primero, jejeje, comprarte los lentes nuevos que tanto necesitas. ¡Y segundo, una torta enorme!"
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, voz más alta.",
+        "texto": "¿A mí? ¡Pero si tú has trabajado para ti! No, no, no, hija…"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Firme y feliz, riendo.",
+        "texto": "¡Sí, papá! ¡Ja, ja, ja! Me lo pagaste todo estos años, ahora me toca a mí."
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Voz suave, casi emocionado.",
+        "texto": "Está bien. Pero la torta la elijo yo, ¡de lúcuma!"
+      }
+    ],
+    "que_prueba": "Cifra grande S/ 1.350,00 con separador de miles; risa pícara «jejeje»; paso de orgullo a ternura."
+  },
+  {
+    "id": "b007",
+    "idioma": "es",
+    "categoria": "alegria",
+    "genero_texto": "comedia cotidiana",
+    "titulo": "Mercado en fiesta",
+    "personajes": [
+      {
+        "nombre": "Nelly",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 62 años, voz fuerte de vendedora, expresiva y risueña.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Joaquín",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 36 años, voz amable y algo bromista.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Ximena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 25 años, voz alegre y rápida.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "energia",
+        "estilo": "Fuerte, pregonando, ritmo rápido.",
+        "texto": "¡Mango, mango dulce! ¡Tres por S/ 5! ¡Lleve, joven, que hoy amanecí feliz!"
+      },
+      {
+        "p": 1,
+        "emocion": "curiosidad",
+        "estilo": "Curioso y juguetón.",
+        "texto": "Doña Nelly, ¿y por qué tanta felicidad? ¿Se ganó la lotería?"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo a carcajadas.",
+        "texto": "¡Jajaja! No, hijo, mejor: ¡mi nieta nació esta madrugada, a las 4:15! Tres kilos doscientos."
+      },
+      {
+        "p": 2,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida y contenta, voz aguda.",
+        "texto": "¡No me diga! ¡Felicidades, doña Nelly! ¡Ay, qué lindo! ¡Le compro todos los mangos!"
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Bromista.",
+        "texto": "Yo también quiero todos, ¡pero con descuento de abuela feliz, eh! Ja, ja."
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Generosa, riendo.",
+        "texto": "¡Para ustedes, el kilo a S/ 3,50! ¡Y regalo la sonrisa, jejeje!"
+      }
+    ],
+    "que_prueba": "Pregón de mercado con ritmo rápido; muchos números y precios; tres voces; risas de distinto tipo."
+  },
+  {
+    "id": "b008",
+    "idioma": "en",
+    "categoria": "alegria",
+    "genero_texto": "feel-good",
+    "titulo": "The first snow in the mountains",
+    "personajes": [
+      {
+        "nombre": "Priya",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Young woman around 24, lively clear voice, speaks fast when excited.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Walt",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Older man around 68, gravelly slow voice, kind and funny.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "wonder",
+        "estilo": "Awed, soft, then louder.",
+        "texto": "Walt, look out the window! It's snowing! It's actually snowing!"
+      },
+      {
+        "p": 1,
+        "emocion": "amused",
+        "estilo": "Slow, amused, chuckling.",
+        "texto": "Well, I'll be. At 7:05 in the morning, no less. Ho, ho, ho, it's a good day."
+      },
+      {
+        "p": 0,
+        "emocion": "joy",
+        "estilo": "Excited, fast, laughing.",
+        "texto": "I've never seen real snow! Can we go out? Please? Hahaha, I'll even carry the shovel!"
+      },
+      {
+        "p": 1,
+        "emocion": "teasing",
+        "estilo": "Playful, deadpan.",
+        "texto": "You'll carry the shovel, and the hot chocolate, and my hat. Deal?"
+      },
+      {
+        "p": 0,
+        "emocion": "laughing",
+        "estilo": "Laughing helplessly.",
+        "texto": "Deal! Ha, ha, ha! I'll bring two marshmallows each… no, ha, four!"
+      },
+      {
+        "p": 1,
+        "emocion": "warmth",
+        "estilo": "Warm, low voice, a smile in it.",
+        "texto": "That's the spirit, kid. Twenty-three winters up here, and it never gets old."
+      }
+    ],
+    "que_prueba": "English wonder to laughter with long vowels; time 7:05; ho-ho and ha-ha laughs; old/young contrast."
+  },
+  {
+    "id": "b009",
+    "idioma": "es",
+    "categoria": "alegria",
+    "genero_texto": "comedia cotidiana",
+    "titulo": "Arreglaron el ascensor",
+    "personajes": [
+      {
+        "nombre": "Fabiola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz clara y expresiva.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 50 años, voz gruesa y calmada, dramático por diversión.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Sra. Olga",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 72 años, voz suave y temblorosa pero alegre.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Voz dramática, exagerando el alivio.",
+        "texto": "¡Milagro, milagro! Tras once días de escaleras, el ascensor volvió a funcionar. ¡Piso 7, ahí vamos!"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Aguda y contenta, riendo.",
+        "texto": "¡Jajaja! ¡Don Renzo, parecía que llegaba usted a la cima del Everest!"
+      },
+      {
+        "p": 2,
+        "emocion": "gratitud",
+        "estilo": "Suave y feliz, con voz temblorosa.",
+        "texto": "Ay, qué alegría, hijos… mis rodillas lo agradecen. Ya no tendré que bajar con la bolsa de pan."
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Bromista, fingiendo seriedad.",
+        "texto": "Pasajeros, atención: el ascensor admite 6 personas… o 4, si una es mi cuñado. ¡Jejeje!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Carcajadas.",
+        "texto": "¡Ja, ja, ja, jaaa! ¡Ya no puedo más! ¡Pobre su cuñado!"
+      },
+      {
+        "p": 2,
+        "emocion": "ternura",
+        "estilo": "Muy dulce.",
+        "texto": "Los invito a tomar café a las cinco, en mi departamento. Llevo galletas de anís."
+      }
+    ],
+    "que_prueba": "Tres voces; humor suave; risas largas y entrecortadas; números como 7, 6, 4, hora 'las cinco'."
+  },
+  {
+    "id": "b010",
+    "idioma": "es",
+    "categoria": "risa",
+    "genero_texto": "comedia cotidiana",
+    "titulo": "La torta que se cayó",
+    "personajes": [
+      {
+        "nombre": "Gladys",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 50 años, voz expresiva, narra con gestos y pausas.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Percy",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 52 años, voz grave, se ríe con facilidad.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "narrativa",
+        "estilo": "Narrando con suspenso y picardía.",
+        "texto": "Te cuento lo que pasó en el cumpleaños de mi sobrina. Llevaba la torta de tres pisos, S/ 120, por las escaleras…"
+      },
+      {
+        "p": 1,
+        "emocion": "expectativa",
+        "estilo": "Curioso, aguantando la risa.",
+        "texto": "¿Y? ¿Y? No me digas que…"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Entre risas, casi sin poder hablar.",
+        "texto": "¡Resbalé! Y la torta… ¡jajaja! ¡la torta se deslizó sola, como esquiadora, hasta la sala!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Carcajada fuerte, voz aguda.",
+        "texto": "¡Jaaaa, ja, ja, ja! ¿Sola? ¿Sin que nadie la empujara? ¡Ay, no puedo!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riéndose y jadeando.",
+        "texto": "Y mi sobrina dijo: «¡Tía, otra vez, otra vez!». ¡Jejeje! Todos aplaudieron."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Recuperando el aliento, aún riendo.",
+        "texto": "Ay… me duele la barriga. Menos mal que no pasó nada, hahaha… ¡qué anécdota!"
+      }
+    ],
+    "que_prueba": "Cuento humorístico con suspenso; carcajadas escalonadas; risa entre palabras; precio S/ 120."
+  },
+  {
+    "id": "b011",
+    "idioma": "es",
+    "categoria": "risa",
+    "genero_texto": "comedia de enredos",
+    "titulo": "La videollamada con el filtro",
+    "personajes": [
+      {
+        "nombre": "Ximena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 26 años, voz alegre y chispeante.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Joaquín",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 28 años, voz ligera y burlona.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Jefe Armando",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 50 años, voz seria y formal, que se ríe de golpe.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riéndose, contando algo.",
+        "texto": "Ximena, ¡no te lo vas a creer! Ayer en la reunión de las 9:00 todos vimos al jefe con orejas de gato."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Voz aguda, incrédula.",
+        "texto": "¿¡Orejas de gato!? ¿Y él qué hizo?"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Casi sin aire.",
+        "texto": "¡Nada! Seguía hablando serio sobre el presupuesto de S/ 48.000, con orejitas y bigotes. Ja, ja, ja, ja."
+      },
+      {
+        "p": 2,
+        "emocion": "seriedad",
+        "estilo": "Serio, formal, un poco avergonzado.",
+        "texto": "Ejem. Les informo que ese filtro lo activó mi hija. Y que… pff… ¡jajaja! ¡No me di cuenta durante veinte minutos!"
+      },
+      {
+        "p": 0,
+        "emocion": "carcajada",
+        "estilo": "Carcajadas contagiosas.",
+        "texto": "¡Ay, jefe! ¡Jajaja! ¡Con razón nadie podía mirar la pantalla!"
+      },
+      {
+        "p": 2,
+        "emocion": "humor",
+        "estilo": "Recuperando el tono serio con humor.",
+        "texto": "Muy bien. La próxima reunión es el martes, a las 8:30. Sin orejas. Aunque… ¿me quedaban bien?"
+      }
+    ],
+    "que_prueba": "Tres voces; contraste serio-risa en el jefe; risas variadas; cifra S/ 48.000 y horas 9:00 y 8:30."
+  },
+  {
+    "id": "b012",
+    "idioma": "en",
+    "categoria": "risa",
+    "genero_texto": "funny story",
+    "titulo": "The wrong cake",
+    "personajes": [
+      {
+        "nombre": "Grace",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman about 45, expressive warm voice, storyteller.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Tom",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man about 47, deep voice, laughs easily.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "storytelling",
+        "estilo": "Dramatic, building suspense.",
+        "texto": "So I walk into the party at 6:30 holding a huge cake, and everybody goes completely quiet…"
+      },
+      {
+        "p": 1,
+        "emocion": "curious",
+        "estilo": "Curious, leaning in.",
+        "texto": "Why? What was written on it?"
+      },
+      {
+        "p": 0,
+        "emocion": "laughing",
+        "estilo": "Laughing, can barely speak.",
+        "texto": "It said, ha, hahaha, «Happy Retirement, Gerald». And the party was for a baby! A two-year-old named Ollie!"
+      },
+      {
+        "p": 1,
+        "emocion": "howling",
+        "estilo": "Loud laughter, wheezing.",
+        "texto": "No! Hahahaha! Ha! Gerald and Ollie! Oh, I can't breathe!"
+      },
+      {
+        "p": 0,
+        "emocion": "amused",
+        "estilo": "Amused, wiping tears.",
+        "texto": "Ollie's dad said, «We all hope he doesn't retire before he learns to walk.» Heh, heh, heh."
+      },
+      {
+        "p": 1,
+        "emocion": "warm",
+        "estilo": "Warm, still chuckling.",
+        "texto": "Best twenty-five dollars you ever spent, I bet. Hmm, hee-hee, I need water."
+      }
+    ],
+    "que_prueba": "English storytelling with escalating laughter; varied laugh spellings (hahaha, heh heh, hee-hee); time 6:30; $25."
+  },
+  {
+    "id": "b013",
+    "idioma": "es",
+    "categoria": "risa",
+    "genero_texto": "comedia cotidiana",
+    "titulo": "La vecina y el loro",
+    "personajes": [
+      {
+        "nombre": "Doña Nelly",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 66 años, voz aguda y vivaz, cuenta todo con detalles.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Don Elías",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 70 años, voz ronca, ríe con tos de gusto.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "narrativa",
+        "estilo": "Rápida, con chisme gracioso.",
+        "texto": "Elías, ¿sabes qué hace mi loro, Pepe? ¡Imita el timbre! Ayer a las 5:20 de la mañana: ding-dong, ding-dong."
+      },
+      {
+        "p": 1,
+        "emocion": "curiosidad",
+        "estilo": "Interesado, voz ronca.",
+        "texto": "¿Y tú qué hiciste?"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo con fuerza.",
+        "texto": "¡Bajé corriendo en bata! Abro… ¡y no había nadie! ¡Jajaja! ¡Era Pepe, desde su jaula, diciendo «¿Quién es?»!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Carcajada y tos de risa.",
+        "texto": "¡Ja, ja, ja, jua, jua! Cof, cof… ¡Ese loro vale más de S/ 300, comadre!"
+      },
+      {
+        "p": 0,
+        "emocion": "orgullo",
+        "estilo": "Orgullosa, todavía riendo.",
+        "texto": "¡Vale oro! Ahora también imita al panadero: «¡Pan caliente, pan caliente!» ¡Jejeje!"
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Bromista, lento.",
+        "texto": "Pues a ver si te trae pan de verdad, así no madrugas tanto."
+      }
+    ],
+    "que_prueba": "Dos voces mayores; risas con tos; onomatopeyas ding-dong; cifras 5:20 y S/ 300."
+  },
+  {
+    "id": "b014",
+    "idioma": "es",
+    "categoria": "risa",
+    "genero_texto": "humor entre amigos",
+    "titulo": "El zapato en la entrevista",
+    "personajes": [
+      {
+        "nombre": "Mateo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Muchacho de unos 24 años, voz animada y expresiva.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 23 años, voz clara y risueña.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "narrativa",
+        "estilo": "Ritmo rápido, con ganas de contar.",
+        "texto": "Camila, escucha mi desgracia. Voy a la entrevista a las 10:15, todo elegante, y entro con un zapato negro y otro marrón."
+      },
+      {
+        "p": 1,
+        "emocion": "incredulidad",
+        "estilo": "Incrédula, reteniendo la risa.",
+        "texto": "¿Cómo que uno de cada color? ¿Y nadie te avisó?"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riéndose de sí mismo.",
+        "texto": "¡Nadie! Hasta que la gerente miró abajo y dijo: «Qué estilo tan… audaz». ¡Jajajaja!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Carcajada aguda.",
+        "texto": "¡Jaaaa! ¡Audaz! ¡Ay, Mateo! ¿Y te dieron el puesto?"
+      },
+      {
+        "p": 0,
+        "emocion": "orgullo",
+        "estilo": "Fingiendo orgullo, riendo.",
+        "texto": "¡Sí! Dijo que alguien con tanta seguridad merece S/ 2.800 al mes. ¡Jejeje!"
+      },
+      {
+        "p": 1,
+        "emocion": "asombro",
+        "estilo": "Asombrada y riendo.",
+        "texto": "¡No es cierto! ¿Seguridad? ¡Si tú ni te diste cuenta! ¡Ja, ja, ja!"
+      }
+    ],
+    "que_prueba": "Humor autoirónico; risas variadas; sorpresa e incredulidad; cifras 10:15 y S/ 2.800."
+  },
+  {
+    "id": "b015",
+    "idioma": "es",
+    "categoria": "risa",
+    "genero_texto": "comedia familiar",
+    "titulo": "El abuelo y el baile",
+    "personajes": [
+      {
+        "nombre": "Marisol",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 35 años, voz dulce, ríe con facilidad.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Abuelo Tito",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 72 años, voz ronca y lenta, juguetón.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Lucas",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Adolescente de unos 17 años, voz juvenil.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 2,
+        "emocion": "emocion",
+        "estilo": "Gritando animado.",
+        "texto": "¡Abuelo, mira! ¡Esto se llama «el robot»! Brazos así, así, y piernas así."
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Lento, desafiante y gracioso.",
+        "texto": "Eso no es nada, nieto. En 1974 yo bailaba tres canciones seguidas sin sudar. Mira, mira…"
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Voz aguda, entre risa y susto.",
+        "texto": "¡Papá, cuidado con la cadera! Jaja… ¡Ay, no, no, no, jajaja!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo con dificultad.",
+        "texto": "¡Crack! ¡Jua, jua, jua! No fue la cadera, fue la silla. ¡Estoy bien!"
+      },
+      {
+        "p": 2,
+        "emocion": "carcajada",
+        "estilo": "Carcajadas fuertes.",
+        "texto": "¡Jajajaja! ¡Abuelo, eso es viral! ¡Grabo, grabo!"
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Riendo y limpiándose una lágrima.",
+        "texto": "Ay… qué linda familia. Les preparo té a las cinco. Y nada de bailes hasta nuevo aviso, ¿ya?"
+      }
+    ],
+    "que_prueba": "Tres generaciones; risas con onomatopeyas «crack»; interrupciones; año 1974 y hora."
+  },
+  {
+    "id": "b016",
+    "idioma": "en",
+    "categoria": "risa",
+    "genero_texto": "funny story",
+    "titulo": "The talking GPS",
+    "personajes": [
+      {
+        "nombre": "Maya",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Young woman about 26, bright quick voice.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Dan",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Young man about 28, easygoing voice, teasing.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Grandpa Joe",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Older man about 72, slow rough voice, dry humor.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "narration",
+        "estilo": "Quick and funny, storytelling.",
+        "texto": "Joe's GPS told us to turn left into a lake. At 8:40 at night. «Turn left now.» Splash!"
+      },
+      {
+        "p": 2,
+        "emocion": "deadpan",
+        "estilo": "Slow, dry, serious.",
+        "texto": "I did say the lady sounded confident. I did not say she was right."
+      },
+      {
+        "p": 0,
+        "emocion": "laughing",
+        "estilo": "Laughing with high pitch.",
+        "texto": "Ha, hahaha! Grandpa, you drove a quarter mile before you noticed the water!"
+      },
+      {
+        "p": 1,
+        "emocion": "howling",
+        "estilo": "Loud laughter, gasping.",
+        "texto": "He stopped when the wipers started swimming! Ha! Ha ha ha! And he said «Interesting»!"
+      },
+      {
+        "p": 2,
+        "emocion": "amused",
+        "estilo": "Slow, amused, chuckling.",
+        "texto": "Heh. It was, in fact, interesting. And cheap, too. The tow cost only $60."
+      },
+      {
+        "p": 0,
+        "emocion": "warm",
+        "estilo": "Warm, still giggling.",
+        "texto": "Hee-hee… Grandpa, you're the best. Next time, we take the paper map."
+      }
+    ],
+    "que_prueba": "English multi-speaker comedy; deadpan against laughter; varied laugh forms; time 8:40, $60."
+  },
+  {
+    "id": "b017",
+    "idioma": "es",
+    "categoria": "risa",
+    "genero_texto": "comedia de oficina",
+    "titulo": "El pastel del cumpleaños sorpresa",
+    "personajes": [
+      {
+        "nombre": "Fabiola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 44 años, voz segura y expresiva.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz suave, algo distraído.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "complicidad",
+        "estilo": "En voz baja, conspirando.",
+        "texto": "Shh, Renzo. Cuando el jefe entre, todos gritamos «¡sorpresa!». La vela es una, de S/ 2."
+      },
+      {
+        "p": 1,
+        "emocion": "nervios",
+        "estilo": "Susurrando, nervioso.",
+        "texto": "Entendido. Pero ¿y si entra el de limpieza en vez del jefe?"
+      },
+      {
+        "p": 0,
+        "emocion": "alarma",
+        "estilo": "Rápida, entre risas.",
+        "texto": "¡Ahí viene! ¡Todos! ¡Sorpresa! ¡Ja… ay, no, es el de limpieza!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Risa contagiosa, voz quebrada.",
+        "texto": "¡Jajaja! ¡Y se asustó tanto que dejó caer el balde! ¡Pobre!"
+      },
+      {
+        "p": 0,
+        "emocion": "carcajada",
+        "estilo": "Carcajadas largas.",
+        "texto": "¡Jaaa, ja, ja, ja! Y él dijo: «Feliz cumpleaños… ¿a quién?»"
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Aun riendo, amable.",
+        "texto": "Le damos la primera rebanada, entonces. A las 3:00, cuando llegue el jefe de verdad, repetimos. ¡Jejeje!"
+      }
+    ],
+    "que_prueba": "Susurro que estalla en risa; cambios rápidos de volumen; interrupción con «ay, no»; hora 3:00."
+  },
+  {
+    "id": "b018",
+    "idioma": "es",
+    "categoria": "risa",
+    "genero_texto": "humor entre amigos",
+    "titulo": "El chiste malo",
+    "personajes": [
+      {
+        "nombre": "Jimena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 22 años, voz alegre y juguetona.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Mateo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 24 años, voz profunda y relajada.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Ximena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 23 años, voz tranquila con humor seco.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "expectativa",
+        "estilo": "Anunciando con aire de gracia.",
+        "texto": "Les cuento el mejor chiste de mi vida: ¿qué hace una abeja en el gimnasio? ¡Zum-ba!"
+      },
+      {
+        "p": 0,
+        "emocion": "burla",
+        "estilo": "Fingiendo decepción, entre risitas.",
+        "texto": "Ay, Mateo… pff… jajaja… ¡qué malo! ¡Malísimo!"
+      },
+      {
+        "p": 2,
+        "emocion": "seca",
+        "estilo": "Humor seco, sin reír al principio.",
+        "texto": "Cero de veinte. Aunque… ¡jiji!… me salió una risa por lo malo que fue."
+      },
+      {
+        "p": 1,
+        "emocion": "orgullo",
+        "estilo": "Fingiendo triunfo.",
+        "texto": "¡Lo sabía! ¡Gané! ¡Jajaja! Hoy invitan ustedes la gaseosa, S/ 4,50 cada una."
+      },
+      {
+        "p": 0,
+        "emocion": "carcajada",
+        "estilo": "Carcajada fuerte.",
+        "texto": "¡Ja, ja, ja! ¡Trato hecho! ¡Pero tú cuentas el próximo, y que sea mejor!"
+      },
+      {
+        "p": 2,
+        "emocion": "complicidad",
+        "estilo": "Cómplice, divertida.",
+        "texto": "Nos vemos el viernes… no, el domingo a las 4:00 pm, en la plaza, ¿ya?"
+      }
+    ],
+    "que_prueba": "Chiste malo y reacciones; risa sofocada, «jiji»; guion «Zum-ba»; precio S/ 4,50 y hora."
+  },
+  {
+    "id": "b019",
+    "idioma": "es",
+    "categoria": "jovial",
+    "genero_texto": "humor entre amigos",
+    "titulo": "Quién paga el almuerzo",
+    "personajes": [
+      {
+        "nombre": "Percy",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 38 años, voz media, bromista y competitivo.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Lucero",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 36 años, voz clara y rápida, muy ingeniosa.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "reto",
+        "estilo": "Retador, sonriendo.",
+        "texto": "Lucero, apostemos: quien llegue último al restaurante paga el almuerzo. El menú cuesta S/ 18."
+      },
+      {
+        "p": 1,
+        "emocion": "picardia",
+        "estilo": "Pícara, riendo bajito.",
+        "texto": "Jejeje, ¿y si ya estoy en la puerta? Mira hacia atrás, Percy."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Fingiendo drama.",
+        "texto": "¿¡Qué!? ¡Pero si salimos juntos de la oficina a la 1:00! ¡Eso es trampa!"
+      },
+      {
+        "p": 1,
+        "emocion": "burla",
+        "estilo": "Burlona, divertida.",
+        "texto": "Tomé el atajo del parque. Ja, ja, ja. ¡Se llama estrategia!"
+      },
+      {
+        "p": 0,
+        "emocion": "resignacion",
+        "estilo": "Resignado, con humor.",
+        "texto": "Está bien, está bien… pago yo. Pero tú pides el postre, ¡y es S/ 6 más! ¿Trato?"
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Riendo, generosa.",
+        "texto": "¡Trato! Pero no te pongas serio, ¡que la venganza se sirve con ají! Jajaja."
+      }
+    ],
+    "que_prueba": "Apuesta entre amigos con retos y burlas; risas pícaras; interrogantes y exclamaciones; precios S/ 18 y S/ 6."
+  },
+  {
+    "id": "b020",
+    "idioma": "es",
+    "categoria": "jovial",
+    "genero_texto": "humor entre amigos",
+    "titulo": "El apodo",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 21 años, voz viva y juguetona.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Mateo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 22 años, voz suave y bromista.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Jimena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 21 años, voz calmada y sarcástica.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "burla",
+        "estilo": "Juguetona, riendo.",
+        "texto": "¡Hola, «Mateo, el Rápido»! ¿Cuánto te demoraste hoy en llegar? ¿Cuarenta minutos?"
+      },
+      {
+        "p": 1,
+        "emocion": "defensa",
+        "estilo": "Fingiendo ofensa.",
+        "texto": "¡Fueron treinta y cinco! Y había tráfico en toda la avenida, jejeje."
+      },
+      {
+        "p": 2,
+        "emocion": "sarcasmo",
+        "estilo": "Sarcástica, pausada.",
+        "texto": "Treinta y cinco, claro. Y los lunes a las 6:00 llegas «volando», ¿no? ¡Jaja!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riéndose de sí mismo.",
+        "texto": "Okey, okey… me rindo. ¡Ja, ja! Pero «el Rápido» me gusta. ¡Quiero que me llamen así en el equipo!"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Entusiasmada.",
+        "texto": "¡Hecho! Y a Jimena la llamamos «la Reina del Sarcasmo». ¡Aplausos!"
+      },
+      {
+        "p": 2,
+        "emocion": "complicidad",
+        "estilo": "Divertida, tono seco.",
+        "texto": "Acepto. Pero cada título cuesta una galleta, S/ 1,50 la unidad. ¡Sí, sí, jiji!"
+      }
+    ],
+    "que_prueba": "Apodos y bromas; sarcasmo contra entusiasmo; risas variadas «jejeje, ja ja, jiji»; cifras 6:00 y S/ 1,50."
+  },
+  {
+    "id": "b021",
+    "idioma": "en",
+    "categoria": "jovial",
+    "genero_texto": "playful banter",
+    "titulo": "Who is the better cook",
+    "personajes": [
+      {
+        "nombre": "Tom",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man about 35, confident playful voice, deep.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Priya",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman about 33, quick sharp wit, laughs a lot.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "boasting",
+        "estilo": "Playful, boastful.",
+        "texto": "My pancakes won the office contest. Fourteen votes. Fourteen!"
+      },
+      {
+        "p": 1,
+        "emocion": "teasing",
+        "estilo": "Teasing, light, smiling.",
+        "texto": "Tom, there were fifteen people. And one of them was you. Hahaha!"
+      },
+      {
+        "p": 0,
+        "emocion": "mock offense",
+        "estilo": "Mock outraged, laughing.",
+        "texto": "That's slander! Ha! I'll have you know my pancakes are fluffy and perfect and… a little burnt on the edges."
+      },
+      {
+        "p": 1,
+        "emocion": "laughing",
+        "estilo": "Laughing loudly.",
+        "texto": "Ha, ha, ha! «A little»! Last Sunday the smoke alarm sang for you!"
+      },
+      {
+        "p": 0,
+        "emocion": "playful",
+        "estilo": "Playful, challenging.",
+        "texto": "Fine. Rematch. Saturday, 9:00 a.m., my place. Loser buys the groceries, about $30."
+      },
+      {
+        "p": 1,
+        "emocion": "confident",
+        "estilo": "Smug, laughing.",
+        "texto": "You're on. Bring an apron, and a fire extinguisher. Hee-hee!"
+      }
+    ],
+    "que_prueba": "English friendly banter; mock outrage; laughter inside quoted words; number 14/15, $30, 9:00 a.m."
+  },
+  {
+    "id": "b022",
+    "idioma": "es",
+    "categoria": "jovial",
+    "genero_texto": "humor entre amigos",
+    "titulo": "La apuesta del partido",
+    "personajes": [
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz fuerte y alegre.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Don Wilmer",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 60 años, voz grave y calmada, muy pícaro.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Fabiola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz firme y bromista.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "confianza",
+        "estilo": "Confiado, voz fuerte.",
+        "texto": "¡Mi equipo gana hoy, 2 a 0! ¡Apuesto un cevichito, S/ 28!"
+      },
+      {
+        "p": 1,
+        "emocion": "picardia",
+        "estilo": "Pausado, divertido.",
+        "texto": "Jeje, hijo, yo ya vi ganar y perder más partidos que tú pelos en la cabeza. Acepto."
+      },
+      {
+        "p": 2,
+        "emocion": "burla",
+        "estilo": "Burlona, entre risas.",
+        "texto": "¡Ja, ja! ¡Don Wilmer! ¡Ese golpe fue bajo! Renzo, todavía tienes pelo… ¡unos cuatro, pero tienes!"
+      },
+      {
+        "p": 0,
+        "emocion": "indignacion",
+        "estilo": "Fingiendo indignación.",
+        "texto": "¿Cuatro? ¡Son cuarenta, Fabiola, cuarenta! ¡Y bien peinados!"
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Tranquilo, con una risita.",
+        "texto": "Cuarenta o cuatro, el cebiche se paga el martes. Y al perdedor le toca lavar los platos."
+      },
+      {
+        "p": 2,
+        "emocion": "risa",
+        "estilo": "Riendo a carcajadas.",
+        "texto": "¡Jajajaja! ¡Esto sí es una apuesta seria! ¡Que empiece el partido!"
+      }
+    ],
+    "que_prueba": "Tres voces en apuesta amistosa; burla y réplica; números 2 a 0, S/ 28, 4 vs 40; risas que interrumpen."
+  },
+  {
+    "id": "b023",
+    "idioma": "es",
+    "categoria": "jovial",
+    "genero_texto": "humor entre amigos",
+    "titulo": "El tiempo en el mapa",
+    "personajes": [
+      {
+        "nombre": "Gladys",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 48 años, voz cálida y expresiva.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Joaquín",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 50 años, voz grave, serio con chispa de humor.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "orgullo",
+        "estilo": "Orgullosa, divertida.",
+        "texto": "Joaquín, esta vez sí navego yo. Dime: ¿cuántos kilómetros faltan para llegar a Huaral?"
+      },
+      {
+        "p": 1,
+        "emocion": "duda",
+        "estilo": "Dudoso, con humor.",
+        "texto": "Ocho… o ochenta. Depende de si seguimos tu mapa o el de verdad."
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo, voz aguda.",
+        "texto": "¡Jajaja! ¡Qué malo eres! Son 82 kilómetros, y llegamos a las 12:40."
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Entusiasmado.",
+        "texto": "¡Entonces hay tiempo para parar! ¿Quieres un churro, S/ 3? ¡Yo invito!"
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Fingiendo asombro.",
+        "texto": "¿Don Joaquín invitando? ¡Esto hay que anotarlo en el calendario! ¡Ja!"
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Riendo.",
+        "texto": "Anótalo. Pero con lápiz, que cambia de opinión. ¡Jejeje!"
+      }
+    ],
+    "que_prueba": "Humor de viaje entre amigos; números 82 km, 12:40, S/ 3; risa en medio de frases."
+  },
+  {
+    "id": "b024",
+    "idioma": "en",
+    "categoria": "jovial",
+    "genero_texto": "playful banter",
+    "titulo": "The gym challenge",
+    "personajes": [
+      {
+        "nombre": "Dan",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Young man about 27, energetic playful voice.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Maya",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Young woman about 26, bright quick voice, competitive.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Ben",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man about 45, calm deep voice, dry humor.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "challenge",
+        "estilo": "Energetic, pumped.",
+        "texto": "Maya, I bet I can do twenty push-ups without stopping. Twenty!"
+      },
+      {
+        "p": 1,
+        "emocion": "teasing",
+        "estilo": "Teasing, laughing.",
+        "texto": "Hahaha, Dan, last week you stopped at six. And lay on the floor for a minute."
+      },
+      {
+        "p": 2,
+        "emocion": "dry",
+        "estilo": "Dry, calm.",
+        "texto": "Seven. I counted. It was a very peaceful floor."
+      },
+      {
+        "p": 0,
+        "emocion": "mock offense",
+        "estilo": "Mock-offended, laughing.",
+        "texto": "Ben! Betrayal! Ha! Okay… watch me… one, two, three… ooh, my arm…"
+      },
+      {
+        "p": 1,
+        "emocion": "laughing",
+        "estilo": "Laughing hard, breathless.",
+        "texto": "Ha, ha, ha! He's at nine and shaking like a leaf! Come on, champion!"
+      },
+      {
+        "p": 2,
+        "emocion": "warm",
+        "estilo": "Warm, encouraging, amused.",
+        "texto": "Eleven is good enough. Smoothies at 5:30. My treat, $7 each."
+      }
+    ],
+    "que_prueba": "English three-way banter; counting numbers; dry vs lively; laughs mid-sentence."
+  },
+  {
+    "id": "b025",
+    "idioma": "es",
+    "categoria": "jovial",
+    "genero_texto": "humor entre amigos",
+    "titulo": "Las cartas del domingo",
+    "personajes": [
+      {
+        "nombre": "Nelly",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 63 años, voz risueña y rápida.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Elías",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 67 años, voz ronca y calmada, muy pícaro.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Marisol",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz amable, árbitra del juego.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "picardia",
+        "estilo": "Calmado y socarrón.",
+        "texto": "Nelly, te voy a ganar tres partidas seguidas. Y no tengo piedad."
+      },
+      {
+        "p": 0,
+        "emocion": "desafio",
+        "estilo": "Rápida y juguetona.",
+        "texto": "¡Ja! Eso dijiste el domingo pasado, y terminaste pagando los S/ 5 de la apuesta. ¡Jajaja!"
+      },
+      {
+        "p": 2,
+        "emocion": "mediadora",
+        "estilo": "Amable, riendo.",
+        "texto": "Calma, calma, que son las 4:10 y todavía no empezamos. Repartiré yo las cartas."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, voz algo aguda.",
+        "texto": "¡Marisol! ¿Qué es eso? ¡Me diste puros doses! ¡Esto es un complot!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Carcajadas.",
+        "texto": "¡Jajaja, jaaa! ¡El complot de los doses! ¡No puedo más!"
+      },
+      {
+        "p": 2,
+        "emocion": "alegria",
+        "estilo": "Divertida, aplaudiendo.",
+        "texto": "¡Jeje! Las cartas no mienten, don Elías. Perdón… ¡las cartas bromean!"
+      }
+    ],
+    "que_prueba": "Tres voces; juego de cartas; picardía y risas; interrupciones; cifras 4:10 y S/ 5."
+  },
+  {
+    "id": "b026",
+    "idioma": "es",
+    "categoria": "jovial",
+    "genero_texto": "humor entre amigos",
+    "titulo": "El estacionamiento",
+    "personajes": [
+      {
+        "nombre": "Lucía",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 42 años, voz cálida y clara, juguetona.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Percy",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 44 años, voz grave, bromista.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "triunfo",
+        "estilo": "Triunfante, brillante.",
+        "texto": "¡Encontré estacionamiento a las 9:55, justo frente a la puerta! ¿Quién es la reina del estacionamiento?"
+      },
+      {
+        "p": 1,
+        "emocion": "burla",
+        "estilo": "Burlón, juguetón.",
+        "texto": "La reina acaba de dejar el carro medio subido en la vereda. ¡Jajaja! ¡Mira!"
+      },
+      {
+        "p": 0,
+        "emocion": "indignacion",
+        "estilo": "Falsa indignación y luego risa.",
+        "texto": "¿Qué? Ay, no. Ja… es solo… una llanta. Bueno, dos. Jijiji."
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo a carcajadas.",
+        "texto": "¡Ja, ja, ja! La multa es de S/ 40, ¿lo sabías?"
+      },
+      {
+        "p": 0,
+        "emocion": "picardia",
+        "estilo": "Rápida, alegre.",
+        "texto": "¡Entonces es el estacionamiento más caro de la ciudad! ¡Rápido, muévelo antes de que llegue el inspector!"
+      },
+      {
+        "p": 1,
+        "emocion": "calidez",
+        "estilo": "Cálido y divertido.",
+        "texto": "Tranquila. Yo manejo, tú te ríes. ¿Trato? ¡Ja!"
+      }
+    ],
+    "que_prueba": "Bromas entre amigos; risas escritas como jajaja, jijiji, ja ja ja; hora 9:55 y S/ 40."
+  },
+  {
+    "id": "b027",
+    "idioma": "es",
+    "categoria": "celebracion",
+    "genero_texto": "fiesta familiar",
+    "titulo": "Cumpleaños número cincuenta",
+    "personajes": [
+      {
+        "nombre": "Rosa",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 50 años, voz cálida y emocionada.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Hugo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 52 años, voz grave, alegre.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 20 años, voz aguda y rápida.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 2,
+        "emocion": "entusiasmo",
+        "estilo": "Gritando de felicidad.",
+        "texto": "¡Sorpresa, mamá! ¡Cincuenta años! ¡Feliz cumpleaños!"
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, voz temblorosa.",
+        "texto": "¿¡Qué!? ¿Ustedes organizaron esto? ¡Si hasta están todas mis amigas! ¡Jajaja!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Alegre, hablando fuerte.",
+        "texto": "Y la torta ya está pagada: S/ 180. ¡La más grande de la pastelería!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo y emocionada.",
+        "texto": "¡Ay, Hugo, qué locura! ¡Jejeje! Siento que me están temblando las piernas."
+      },
+      {
+        "p": 2,
+        "emocion": "ternura",
+        "estilo": "Tierna, voz suave.",
+        "texto": "Es que te lo mereces, mami. Cada día, desde que éramos chicos, ¡tú nos cuidas!"
+      },
+      {
+        "p": 0,
+        "emocion": "gratitud",
+        "estilo": "Emocionada, con la voz quebrada.",
+        "texto": "Los quiero muchísimo. A ver, apaguemos la vela… ¡y pidamos un deseo! ¡Jajaja!"
+      }
+    ],
+    "que_prueba": "Celebración con emoción creciente; risas mezcladas con voz quebrada; número 50, S/ 180."
+  },
+  {
+    "id": "b028",
+    "idioma": "es",
+    "categoria": "celebracion",
+    "genero_texto": "buenas noticias",
+    "titulo": "Se compraron la casa",
+    "personajes": [
+      {
+        "nombre": "Jimena",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 32 años, voz clara y vibrante.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 35 años, voz serena y amable.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "expectativa",
+        "estilo": "Voz contenida, suspenso.",
+        "texto": "Jimena… ¿ya te llegó el correo del banco?"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Gritando y riendo.",
+        "texto": "¡Sí! ¡Aprobaron el crédito! ¡Nos dan los S/ 210.000! ¡Jaaa!"
+      },
+      {
+        "p": 1,
+        "emocion": "incredulidad",
+        "estilo": "Incrédulo, voz baja.",
+        "texto": "Léelo otra vez… ¿doscientos diez mil? ¿Y la entrega es el 15 de marzo?"
+      },
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasmada, muy rápida.",
+        "texto": "¡Sí, quince de marzo! ¡Tendremos jardín, y yo pintaré la sala de verde menta!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo, emocionado.",
+        "texto": "Jajaja, ¡de verde menta! ¡Y yo haré un asado cada domingo! ¡Ja, ja, ja!"
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Con la voz suave y quebrada.",
+        "texto": "Después de tantos años… gracias por no rendirte. ¡Vamos a celebrar!"
+      }
+    ],
+    "que_prueba": "Cifras grandes S/ 210.000 y fecha 15 de marzo; paso de suspenso a grito de alegría y ternura."
+  },
+  {
+    "id": "b029",
+    "idioma": "es",
+    "categoria": "celebracion",
+    "genero_texto": "buenas noticias",
+    "titulo": "El equipo ganó el torneo",
+    "personajes": [
+      {
+        "nombre": "Mateo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 20 años, voz energética.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Lucas",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 19 años, voz grave y medio ronca de gritar.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Ximena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 21 años, voz aguda y apasionada, la entrenadora del equipo.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "euforia",
+        "estilo": "Gritando.",
+        "texto": "¡Ganamos! ¡Ganamos 3 a 2 en el último minuto! ¡Ja, ja, jaaa!"
+      },
+      {
+        "p": 1,
+        "emocion": "incredulidad",
+        "estilo": "Ronco, sin aire.",
+        "texto": "¿¡De verdad!? Yo ni miraba… tenía los ojos tapados… ¡Mateo, dime que no es una broma!"
+      },
+      {
+        "p": 2,
+        "emocion": "orgullo",
+        "estilo": "Aguda, emocionada.",
+        "texto": "No es broma, chicos. ¡Son campeones! ¡Del torneo del barrio, con trofeo y todo!"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Riendo, saltando.",
+        "texto": "¡Y el premio son S/ 500 para el uniforme nuevo! ¡Jejeje!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo ronco.",
+        "texto": "Ja, ja… ¡yo quiero la camiseta azul! ¡La que trae bordado el 10!"
+      },
+      {
+        "p": 2,
+        "emocion": "ternura",
+        "estilo": "Más suave, orgullosa.",
+        "texto": "Lo lograron entrenando a las 6:00 de la mañana, con frío. Los felicito de corazón."
+      }
+    ],
+    "que_prueba": "Euforia deportiva con voz ronca; gritos y risas; marcador 3 a 2, S/ 500, hora 6:00."
+  },
+  {
+    "id": "b030",
+    "idioma": "en",
+    "categoria": "celebracion",
+    "genero_texto": "good news",
+    "titulo": "Baby on the way",
+    "personajes": [
+      {
+        "nombre": "Grace",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman about 34, warm voice, sparkling when happy.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Ben",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man about 36, calm deep voice, shy.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Grandma Ruth",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Older woman about 70, soft shaky voice, loving.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "excitement",
+        "estilo": "Bubbling, a little shaky.",
+        "texto": "Mom, Ben, sit down. I have news. In March… we're having a baby!"
+      },
+      {
+        "p": 2,
+        "emocion": "shock",
+        "estilo": "Gasping, then crying with joy.",
+        "texto": "Oh! Oh, my goodness! A baby? Oh, honey! Hahaha, I'm crying already!"
+      },
+      {
+        "p": 1,
+        "emocion": "overwhelmed",
+        "estilo": "Overwhelmed, shy, smiling.",
+        "texto": "I… I'm going to be a dad. Hahaha! I keep saying it out loud to see if it's real."
+      },
+      {
+        "p": 0,
+        "emocion": "joy",
+        "estilo": "Laughing, warm.",
+        "texto": "It's real! The doctor said the due date is March 14. We'll need a crib, a stroller, about $600 of everything!"
+      },
+      {
+        "p": 2,
+        "emocion": "tender",
+        "estilo": "Soft, loving.",
+        "texto": "Then I'll knit the blanket. Pale yellow, with a tiny ribbon. Ho-ho, I'd better start tonight."
+      },
+      {
+        "p": 1,
+        "emocion": "celebration",
+        "estilo": "Happy, firm voice.",
+        "texto": "Dinner on me. Six o'clock, the little Italian place. We toast with sparkling juice!"
+      }
+    ],
+    "que_prueba": "English emotional peak; overwhelmed laughter; gasps; date March 14; $600; time six o'clock."
+  },
+  {
+    "id": "b031",
+    "idioma": "es",
+    "categoria": "celebracion",
+    "genero_texto": "fiesta de barrio",
+    "titulo": "La inauguración del negocio",
+    "personajes": [
+      {
+        "nombre": "Fabiola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz firme y feliz.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Don Wilmer",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 62 años, voz grave, orgulloso.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Joaquín",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 34 años, voz simpática y animada.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "emocion",
+        "estilo": "Voz emocionada, discurso.",
+        "texto": "Amigos, vecinos: hoy, 8 de diciembre, abrimos la panadería «El Trigal». ¡Gracias por venir!"
+      },
+      {
+        "p": 2,
+        "emocion": "alegria",
+        "estilo": "Animado, aplaudiendo.",
+        "texto": "¡Bravo! ¡Y todo el pan está a S/ 0,30 hasta las 10 de la noche! ¡Corran, corran!"
+      },
+      {
+        "p": 1,
+        "emocion": "orgullo",
+        "estilo": "Orgulloso y lento.",
+        "texto": "Hija, hace diez años soñabas con esto. Mira ahora… ¡qué cola tan larga!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Entre risas.",
+        "texto": "¡Jajaja! ¡Papá, hay sesenta personas! ¡No sé si alcanzará el horno!"
+      },
+      {
+        "p": 2,
+        "emocion": "humor",
+        "estilo": "Jovial, alzando la voz.",
+        "texto": "¡Yo ayudo! Paso la bandeja, ¡pero me pagan en pan caliente! Jejeje."
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Cariñoso, emocionado.",
+        "texto": "Esto sí es una fiesta. Brindemos con chicha, ¡y que sea el primer día de muchos!"
+      }
+    ],
+    "que_prueba": "Discurso de inauguración y ambiente de fiesta; cifras: fecha 8 de diciembre, S/ 0,30, 60 personas."
+  },
+  {
+    "id": "b032",
+    "idioma": "es",
+    "categoria": "celebracion",
+    "genero_texto": "buenas noticias",
+    "titulo": "Se recibió de enfermera",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 24 años, voz temblorosa de felicidad.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Doña Gladys",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 66 años, voz suave y orgullosa.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Percy",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 45 años, voz grave, tío bromista.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Gritando de felicidad, llorando.",
+        "texto": "¡Mamá! ¡Me titulé! ¡Ya soy enfermera titulada! ¡Jajaja, no puedo parar de llorar!"
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Voz suave, con lágrimas.",
+        "texto": "Mi niña… cinco años de estudiar y trabajar. Qué orgullo, hija. Qué orgullo tan grande."
+      },
+      {
+        "p": 2,
+        "emocion": "humor",
+        "estilo": "Voz fuerte y bromista.",
+        "texto": "¡Y yo que pensaba que me ibas a poner inyecciones hoy mismo! ¡Ja, ja, ja!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo entre lágrimas.",
+        "texto": "¡Tío! ¡Solo si te portas mal! ¡Jejeje! Pero primero, la foto con la toga."
+      },
+      {
+        "p": 1,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasmada.",
+        "texto": "Ya reservé la mesa para doce, a las 2:30, en el restaurante de la esquina. ¡Hoy se come bien!"
+      },
+      {
+        "p": 2,
+        "emocion": "calidez",
+        "estilo": "Cálido, sincero.",
+        "texto": "Y yo pago el postre: S/ 90 en total. Un brindis por la mejor enfermera de la familia."
+      }
+    ],
+    "que_prueba": "Llanto de felicidad mezclado con risa; tres voces; fecha y cifras: 5 años, 12 personas, 2:30, S/ 90."
+  },
+  {
+    "id": "b033",
+    "idioma": "es",
+    "categoria": "celebracion",
+    "genero_texto": "buenas noticias",
+    "titulo": "Ascenso en la oficina",
+    "personajes": [
+      {
+        "nombre": "Jimena",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 37 años, voz clara y segura, luminosa.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave y solidaria.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "curiosidad",
+        "estilo": "Curioso, animado.",
+        "texto": "Jimena, llevas toda la mañana sonriendo. ¿Salió bien la reunión?"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Emocionada, rápida.",
+        "texto": "¡Me ascendieron! Jefa de equipo desde el 1 de julio. ¡Y con un aumento de S/ 800 al mes!"
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Contento, voz alta.",
+        "texto": "¿¡Ochocientos!? ¡Jaaa! ¡Qué buena noticia! ¡Sabía que te lo darían!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo, un poco mareada de alegría.",
+        "texto": "Casi digo «gracias, lo voy a pensar». ¡Jajaja! ¿Quién se lo piensa?"
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Divertido, cálido.",
+        "texto": "¡Jejeje! Solo tú. Bueno, almuerzo a las 12:15. Invito yo, y sin discutir, jefa."
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Suave y sincera.",
+        "texto": "Gracias, Renzo. Sin tu ayuda con el presupuesto, no lo habría logrado."
+      }
+    ],
+    "que_prueba": "Celebración con risa mezclada de sorpresa; fecha 1 de julio, S/ 800, hora 12:15."
+  },
+  {
+    "id": "b034",
+    "idioma": "es",
+    "categoria": "celebracion",
+    "genero_texto": "fiesta familiar",
+    "titulo": "Aniversario de bodas",
+    "personajes": [
+      {
+        "nombre": "Doña Nelly",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 68 años, voz dulce y juguetona.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Don Elías",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 70 años, voz grave y pausada, romántico.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Marisol",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz amable, hija de la pareja.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 2,
+        "emocion": "emocion",
+        "estilo": "Voz alzada, brindando.",
+        "texto": "¡Mamá, papá! ¡Cincuenta años de casados! ¡Un aplauso para ellos!"
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Lento, emocionado.",
+        "texto": "Cincuenta años, Nelly… ¿te acuerdas del baile aquel, el 12 de junio de 1976?"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo suave.",
+        "texto": "Claro que sí. Me pisaste los pies tantas veces que me quedé cojeando tres semanas. ¡Jajaja!"
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Fingiendo seriedad.",
+        "texto": "Pero te casaste conmigo, ¿no? Eso demuestra que lo hice a propósito. Jejeje."
+      },
+      {
+        "p": 2,
+        "emocion": "alegria",
+        "estilo": "Aplaudiendo, riendo.",
+        "texto": "¡Jajaja! ¡Qué par! Les tengo un regalo: un viaje a Cusco, por S/ 2.400 los dos."
+      },
+      {
+        "p": 0,
+        "emocion": "gratitud",
+        "estilo": "Emocionada, voz suave.",
+        "texto": "Ay, hija… ¡Gracias! Ya sabía yo que el mejor regalo es una familia que ríe."
+      }
+    ],
+    "que_prueba": "Pareja mayor con ternura y humor; fechas 12 de junio de 1976; S/ 2.400; risas suaves."
+  },
+  {
+    "id": "b035",
+    "idioma": "es",
+    "categoria": "sorpresa",
+    "genero_texto": "comedia cotidiana",
+    "titulo": "La visita inesperada",
+    "personajes": [
+      {
+        "nombre": "Lucero",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 42 años, voz clara y expresiva.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Hugo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 44 años, voz grave y tranquila.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "rutina",
+        "estilo": "Distraída, hablando mientras cocina.",
+        "texto": "Hugo, ¿puedes abrir? Tocaron el timbre. Deben ser las 7:30, el señor del gas."
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Voz bajando, sorprendido.",
+        "texto": "Lucero… no es el del gas. Es… ¡es tu hermano Julián! ¡Desde Arequipa!"
+      },
+      {
+        "p": 0,
+        "emocion": "incredulidad",
+        "estilo": "Incrédula, con voz aguda.",
+        "texto": "¿¡Qué!? ¿Julián? ¡Si me dijo que llegaba en abril! ¡Jajaja, no lo puedo creer!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Entusiasmado.",
+        "texto": "¡Con maleta y todo! Dice que adelantó el vuelo, y trae queso de cuatro tipos, S/ 60 en total."
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo, corriendo.",
+        "texto": "¡Jaaa! ¡Voy, voy! ¡Ay, estoy con harina hasta en el pelo, jejeje!"
+      },
+      {
+        "p": 1,
+        "emocion": "calidez",
+        "estilo": "Cálido, bromista.",
+        "texto": "Así te quiere más. ¡Vamos a poner otro plato en la mesa!"
+      }
+    ],
+    "que_prueba": "Sorpresa que cambia el tono de rutina a euforia; risas y sorpresa; hora 7:30; S/ 60."
+  },
+  {
+    "id": "b036",
+    "idioma": "es",
+    "categoria": "sorpresa",
+    "genero_texto": "comedia de enredos",
+    "titulo": "El regalo equivocado",
+    "personajes": [
+      {
+        "nombre": "Jimena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 25 años, voz alegre, un poco despistada.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Mateo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 27 años, voz relajada, ingenioso.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "curiosidad",
+        "estilo": "Curiosa, rápida.",
+        "texto": "Mateo, abrí tu regalo de cumpleaños y es… ¡una colección de calcetines de patitos! ¿Son 12 pares?"
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, voz aguda.",
+        "texto": "¿¡Patitos!? ¡No, no, no! ¡Eso era para mi sobrino, de 3 años! Entonces… ¿dónde está el reloj que te compré?"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo.",
+        "texto": "¡Jajaja! ¡Me llegó el de tu sobrino y a tu sobrino le tocó mi reloj!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Carcajada.",
+        "texto": "¡Ja, ja, ja, jaaa! ¡Nuestra tienda se confundió con las bolsas!"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Divertida, voz cálida.",
+        "texto": "Bueno, me quedo con los patitos. ¡Son muy cómodos y felices! Los estreno hoy mismo."
+      },
+      {
+        "p": 1,
+        "emocion": "complicidad",
+        "estilo": "Cómplice, riendo.",
+        "texto": "Y yo con el reloj, a ver cómo le explico a mi sobrino. ¡Ay, hermano, jejeje!"
+      }
+    ],
+    "que_prueba": "Cadena de sorpresas cómicas; carcajadas escalonadas; números 12 pares, 3 años."
+  },
+  {
+    "id": "b037",
+    "idioma": "en",
+    "categoria": "sorpresa",
+    "genero_texto": "surprise party",
+    "titulo": "The surprise at the door",
+    "personajes": [
+      {
+        "nombre": "Priya",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman about 39, clear expressive voice.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Dan",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man about 40, easygoing voice, loves jokes.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Grandpa Joe",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Older man about 75, slow rough voice, warm.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "calm",
+        "estilo": "Casual, relaxed.",
+        "texto": "Dan, can you get the door? It's only 8 p.m., probably the neighbor asking for sugar again."
+      },
+      {
+        "p": 1,
+        "emocion": "shock",
+        "estilo": "Voice jumping up, laughing.",
+        "texto": "Grandpa Joe? You're supposed to be in Florida! Hahaha! Priya, come quick!"
+      },
+      {
+        "p": 0,
+        "emocion": "surprise",
+        "estilo": "Gasping, high pitch.",
+        "texto": "Joe? Oh my goodness! You flew all this way? Hahaha, and you didn't say a word!"
+      },
+      {
+        "p": 2,
+        "emocion": "amused",
+        "estilo": "Slow, amused.",
+        "texto": "Wanted to see your faces. Heh, heh. Worth every penny of the $280 ticket."
+      },
+      {
+        "p": 0,
+        "emocion": "joy",
+        "estilo": "Crying and laughing.",
+        "texto": "Ha, ha! Come in, come in. I'll put on the kettle. Oh, this is the best surprise of the year!"
+      },
+      {
+        "p": 1,
+        "emocion": "warmth",
+        "estilo": "Warm, relaxed.",
+        "texto": "Welcome home, Grandpa. Careful with the dog, he's about to lick you to death. Hahaha!"
+      }
+    ],
+    "que_prueba": "English surprise with gasps and laughs; three voices; time 8 p.m., $280."
+  },
+  {
+    "id": "b038",
+    "idioma": "es",
+    "categoria": "sorpresa",
+    "genero_texto": "buenas noticias",
+    "titulo": "Premio en el sorteo del colegio",
+    "personajes": [
+      {
+        "nombre": "Marisol",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz suave, algo tímida.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz gruesa, amable.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Mateo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Niño de unos 16 años, voz juvenil.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "anuncio",
+        "estilo": "Voz de locutor, solemne.",
+        "texto": "Y el ganador de la canasta del colegio, con el boleto número 0472… ¡es la familia Quispe!"
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Voz baja, atónita.",
+        "texto": "¿Cómo? ¿Nosotros? Mateo, revisa el boleto… ¿es el 0472?"
+      },
+      {
+        "p": 2,
+        "emocion": "emocion",
+        "estilo": "Gritando.",
+        "texto": "¡Sí, mamá! ¡Es el 0472! ¡Ganamos! ¡Jajaja! ¡La canasta vale S/ 350!"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Riendo entre lágrimas.",
+        "texto": "¡No lo puedo creer! ¡Jajaja! Si el boleto me costó solo S/ 2."
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Bromista.",
+        "texto": "Entonces fue la inversión del año. ¡Ja, ja! Mateo, ve a recoger el premio, ¡antes de que se arrepientan!"
+      },
+      {
+        "p": 2,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasmado.",
+        "texto": "¡Voy corriendo! ¡Jejeje! Y compartimos todo, ¿verdad, mamá?"
+      }
+    ],
+    "que_prueba": "Anuncio solemne y reacción explosiva; número de boleto 0472; precios S/ 350 y S/ 2; tres voces."
+  },
+  {
+    "id": "b039",
+    "idioma": "es",
+    "categoria": "sorpresa",
+    "genero_texto": "comedia cotidiana",
+    "titulo": "La caja misteriosa",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 23 años, voz curiosa y chispeante.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Don Wilmer",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 62 años, voz grave, bromista.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "curiosidad",
+        "estilo": "Curiosa, voz baja.",
+        "texto": "Tío, llegó una caja enorme a tu nombre. Pesa como 20 kilos. ¿La abrimos?"
+      },
+      {
+        "p": 1,
+        "emocion": "sospecha",
+        "estilo": "Pausado, desconfiado, divertido.",
+        "texto": "Mmm… yo no pedí nada. Bueno, ábrela despacito."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Voz subiendo.",
+        "texto": "¡Tío! ¡Es una guitarra! ¡Con una nota que dice «Para el mejor cantante del barrio»!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo, voz grave.",
+        "texto": "Jajaja, ¡eso solo lo diría mi cuñada! Seguro la compró en S/ 600 y me quiere como grupo musical."
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Entusiasmada.",
+        "texto": "¡Toca, toca! ¡Ja, ja! Yo canto el coro."
+      }
+    ],
+    "que_prueba": "Pocas líneas, fuerte arco de sorpresa; sospecha a risa; cifras 20 kilos y S/ 600."
+  },
+  {
+    "id": "b040",
+    "idioma": "en",
+    "categoria": "sorpresa",
+    "genero_texto": "funny surprise",
+    "titulo": "The surprise graduation",
+    "personajes": [
+      {
+        "nombre": "Grace",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman about 50, warm voice, proud mother.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Ben",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Young man about 22, deep calm voice, shy.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "curiosity",
+        "estilo": "Curious, teasing.",
+        "texto": "Ben, why are you wearing your best shirt on a Tuesday? It's only 10 a.m.?"
+      },
+      {
+        "p": 1,
+        "emocion": "nervous",
+        "estilo": "Nervous, quiet.",
+        "texto": "Um, Mom… I have something to show you. Close your eyes."
+      },
+      {
+        "p": 0,
+        "emocion": "surprise",
+        "estilo": "Gasping, voice rising.",
+        "texto": "Oh! A diploma! You graduated? But your ceremony is next month!"
+      },
+      {
+        "p": 1,
+        "emocion": "laughing",
+        "estilo": "Laughing, shy.",
+        "texto": "They moved it up, ha. I wanted to tell you in person. Four years of late nights, and now… it's done."
+      },
+      {
+        "p": 0,
+        "emocion": "joy",
+        "estilo": "Crying, laughing.",
+        "texto": "Hahaha, oh, my boy! Come here! I'm so proud I could burst!"
+      },
+      {
+        "p": 1,
+        "emocion": "tender",
+        "estilo": "Soft, touched.",
+        "texto": "Thanks, Mom. The first dinner is on me. Let's say 7:00 tonight, my treat, about $45."
+      }
+    ],
+    "que_prueba": "English surprise to joy to tenderness; shy voice and gasp; time 10 a.m. and 7:00; $45."
+  },
+  {
+    "id": "b041",
+    "idioma": "es",
+    "categoria": "sorpresa",
+    "genero_texto": "comedia cotidiana",
+    "titulo": "Cuánto cuesta el mango",
+    "personajes": [
+      {
+        "nombre": "Fabiola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 46 años, voz firme y simpática.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Joaquín",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 35 años, voz amable, vendedor.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "curiosidad",
+        "estilo": "Curiosa, amable.",
+        "texto": "Buenos días, joven. ¿A cómo está el kilo de mango?"
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Pregonando, animado.",
+        "texto": "¡A S/ 2,50 el kilo, señora! Pero hoy tengo oferta: cuatro kilos por S/ 8."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, voz alta.",
+        "texto": "¿¡Ocho soles!? ¡Pero eso es casi regalado! ¿Seguro que no está podrido?"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo, ofendido en broma.",
+        "texto": "¡Jajaja! ¡Señora, jamás! Los cosechamos hoy a las 5:00, mire qué colores. ¡Pruebe uno!"
+      },
+      {
+        "p": 0,
+        "emocion": "deleite",
+        "estilo": "Saboreando, encantada.",
+        "texto": "Mmm… ¡Está riquísimo! ¡Ja, ja! Me llevo cuatro, y esos que están al fondo también."
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Contento, riendo.",
+        "texto": "¡Trato hecho! ¡Y le regalo uno más por ser tan buena clienta!"
+      }
+    ],
+    "que_prueba": "Escena de mercado; sorpresa por el precio; deleite al probar; precios y cantidades."
+  },
+  {
+    "id": "b042",
+    "idioma": "es",
+    "categoria": "sorpresa",
+    "genero_texto": "sorpresa familiar",
+    "titulo": "La abuela viajera",
+    "personajes": [
+      {
+        "nombre": "Doña Nelly",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 70 años, voz dulce y firme, traviesa.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Lucas",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 18 años, voz alegre y rápida.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Ximena",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz clara, hija de Nelly.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "travesura",
+        "estilo": "Traviesa, anunciando.",
+        "texto": "Familia, tengo noticias: el 3 de marzo me voy a Cusco… ¡en parapente!"
+      },
+      {
+        "p": 2,
+        "emocion": "shock",
+        "estilo": "Sorprendida, voz aguda.",
+        "texto": "¿¡Mamá!? ¿En parapente? ¡Ni lo pienses, que tienes 70 años!"
+      },
+      {
+        "p": 1,
+        "emocion": "asombro",
+        "estilo": "Asombrado, riendo.",
+        "texto": "¡Abuela! ¡Qué valiente! ¿Y cuánto cuesta eso?"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo con orgullo.",
+        "texto": "Solo S/ 280 el salto, hijito. ¡Ja, ja, ja! Y ya hasta pagué el seguro."
+      },
+      {
+        "p": 2,
+        "emocion": "resignación",
+        "estilo": "Entre risa y suspiro.",
+        "texto": "Ay, mamá… jajaja… ¡si tú eres la que nos da miedo a nosotros!"
+      },
+      {
+        "p": 1,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasmado.",
+        "texto": "¡Yo me voy contigo, abuela! ¡Ja, jaaa! Pero yo sí con casco, ¡ehh!"
+      }
+    ],
+    "que_prueba": "Sorpresa que va del susto a la risa; tres generaciones; fecha 3 de marzo y precio S/ 280."
+  },
+  {
+    "id": "b043",
+    "idioma": "es",
+    "categoria": "entusiasmo",
+    "genero_texto": "planes de viaje",
+    "titulo": "Viaje a Paracas",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 24 años, voz vivaz y rápida.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Mateo",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 26 años, voz animada y bromista.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Rápida, emocionada.",
+        "texto": "¡Mateo! ¡Ya tengo los pasajes a Paracas! Salimos el domingo 21 a las 8:00 de la mañana, ¡con sol y todo!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Animado.",
+        "texto": "¡Genial! ¿Cuánto cuesta cada uno? ¿Y el hotel?"
+      },
+      {
+        "p": 0,
+        "emocion": "orgullo",
+        "estilo": "Orgullosa, riendo.",
+        "texto": "Pasaje S/ 45 ida y vuelta, hotel S/ 120 la noche, ¡por los dos! ¡Jajaja, soy una genio de las ofertas!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo, bromeando.",
+        "texto": "¡Jejeje! ¡Ya te veo dando de comer a los lobos marinos, con tu sombrero de paja!"
+      },
+      {
+        "p": 0,
+        "emocion": "curiosidad",
+        "estilo": "Curiosa, juguetona.",
+        "texto": "¿Y tú qué vas a hacer? ¿Dormir en la arena como cangrejo?"
+      },
+      {
+        "p": 1,
+        "emocion": "entusiasmo",
+        "estilo": "Casi gritando.",
+        "texto": "¡Voy a bucear! ¡Ja, ja! ¡Y a comer pescado frito hasta quedar redondo! ¡Ya quiero que sea domingo!"
+      }
+    ],
+    "que_prueba": "Planes de viaje con entusiasmo creciente; fechas, hora 8:00 pm y precios; risas variadas."
+  },
+  {
+    "id": "b044",
+    "idioma": "es",
+    "categoria": "entusiasmo",
+    "genero_texto": "emprendimiento",
+    "titulo": "El primer puesto de feria",
+    "personajes": [
+      {
+        "nombre": "Fabiola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 41 años, voz clara y animada.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Don Elías",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 69 años, voz ronca, orgulloso y cálido.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Rápida, vibrante.",
+        "texto": "¡Papá, me aceptaron en la feria de artesanías! Es el domingo 14, de 9 de la mañana a 5 de la tarde. ¡El puesto cuesta solo S/ 40!"
+      },
+      {
+        "p": 1,
+        "emocion": "orgullo",
+        "estilo": "Lento, orgulloso.",
+        "texto": "¡Bravo, hija! Entonces tus tejidos van a salir al mundo. ¿Cuántos llevas?"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Riendo, feliz.",
+        "texto": "Treinta y cinco bufandas y doce chullos. ¡Jajaja! ¡Los hice todos en tres meses!"
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Bromista, voz grave.",
+        "texto": "Yo compro la primera, ¡con descuento familiar! Jejeje. ¿Cuánto vale cada una?"
+      },
+      {
+        "p": 0,
+        "emocion": "picardia",
+        "estilo": "Pícara.",
+        "texto": "S/ 35, papá, ¡pero a ti te la dejo en S/ 34,50! ¡Ja, ja!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Riendo fuerte.",
+        "texto": "¡Jaaa, ja, ja! ¡Qué generosa! Entonces serás una empresaria de verdad."
+      }
+    ],
+    "que_prueba": "Entusiasmo con planes comerciales; cifras y precios; picardía y carcajada; fecha y horarios."
+  },
+  {
+    "id": "b045",
+    "idioma": "es",
+    "categoria": "entusiasmo",
+    "genero_texto": "excursión",
+    "titulo": "Subida a la montaña",
+    "personajes": [
+      {
+        "nombre": "Jimena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 27 años, voz firme y deportista.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 38 años, voz grave, algo bromista.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Lucas",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Joven de unos 20 años, voz juvenil, ansioso.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Voz fuerte, ritmo vivo.",
+        "texto": "¡Equipo! El lunes salimos a las 5:00 a. m. a la laguna. Son 12 kilómetros y 4.200 metros de altura."
+      },
+      {
+        "p": 2,
+        "emocion": "nervios",
+        "estilo": "Nervioso, rápido.",
+        "texto": "¿Cuatro mil doscientos? ¿Y si me falta el aire? ¿Llevo coca, chocolate, linterna…?"
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Tranquilo, bromista.",
+        "texto": "Lleva todo, Lucas. Y también una tienda de campaña… jejeje… para dormir si no llegas."
+      },
+      {
+        "p": 2,
+        "emocion": "risa",
+        "estilo": "Riendo con nervios.",
+        "texto": "¡Ja, ja, ja! ¡Qué malo! Pero tienes razón… ¡voy a llegar!"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Entusiasta, firme.",
+        "texto": "¡Así se habla! El guía cobra S/ 90 por persona, ¡y el paisaje es gratis!"
+      },
+      {
+        "p": 1,
+        "emocion": "orgullo",
+        "estilo": "Tranquilo y animado.",
+        "texto": "Esto va a ser épico. ¡A la una, a las dos y a las tres: arriba! ¡Jajaja!"
+      }
+    ],
+    "que_prueba": "Planes de excursión; altura y distancias; nerviosismo vs entusiasmo; tres voces; S/ 90."
+  },
+  {
+    "id": "b046",
+    "idioma": "en",
+    "categoria": "entusiasmo",
+    "genero_texto": "travel plans",
+    "titulo": "Road trip planning",
+    "personajes": [
+      {
+        "nombre": "Maya",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Young woman about 25, lively quick voice.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Dan",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Young man about 27, energetic voice, jokes a lot.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Grandma Ruth",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Older woman about 68, bright and humorous voice.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "excited",
+        "estilo": "Fast, bubbling.",
+        "texto": "Okay, road trip! We leave June 5th at 7:30 a.m., and we'll be at the coast by noon!"
+      },
+      {
+        "p": 1,
+        "emocion": "playful",
+        "estilo": "Quick, funny.",
+        "texto": "I'll bring snacks. Chips, cookies, fruit. About $38 worth. And a pillow for Grandma."
+      },
+      {
+        "p": 2,
+        "emocion": "amused",
+        "estilo": "Warm, laughing.",
+        "texto": "A pillow? Hahaha! I'll bring my knitting and my sense of adventure. I'm not that old, Dan!"
+      },
+      {
+        "p": 0,
+        "emocion": "laughing",
+        "estilo": "Laughing hard.",
+        "texto": "Ha, ha, ha! Grandma, you're the youngest of us all!"
+      },
+      {
+        "p": 1,
+        "emocion": "curious",
+        "estilo": "Curious, happy.",
+        "texto": "Wait, who's driving? Maya, you drive like a snail. A cute snail, but a snail."
+      },
+      {
+        "p": 2,
+        "emocion": "enthusiasm",
+        "estilo": "Bright, determined.",
+        "texto": "I'll drive! Oh, hee-hee, I haven't driven in ten years. This is going to be a story!"
+      }
+    ],
+    "que_prueba": "English plans with laughs; dates, times, $38; three voices; humor at different ages."
+  },
+  {
+    "id": "b047",
+    "idioma": "es",
+    "categoria": "entusiasmo",
+    "genero_texto": "tecnología cotidiana",
+    "titulo": "El primer robot aspiradora",
+    "personajes": [
+      {
+        "nombre": "Gladys",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 48 años, voz cálida y entusiasta.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Hugo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 50 años, voz grave, escéptico pero curioso.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Rápida, emocionada.",
+        "texto": "¡Hugo! ¡Mira lo que compré! ¡Un robot aspiradora que limpia solo! Estaba a S/ 450, y le hicieron 20 % de descuento."
+      },
+      {
+        "p": 1,
+        "emocion": "escepticismo",
+        "estilo": "Dudoso, grave.",
+        "texto": "¿Un robotcito? ¿Y no se va a caer por las escaleras? ¿Y si se come los cables?"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo, rápida.",
+        "texto": "¡Jajaja! ¡No, tontito! Mira, lo enciendo… ¡ya se mueve! ¡Ay, qué lindo, miren cómo va!"
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, sonriendo.",
+        "texto": "¡Vaya! ¡Es rápido! ¡Y silencioso! ¿Cómo se llama?"
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Divertida.",
+        "texto": "Le pondremos «Pancho». ¡Ja, ja, ja! Pancho el Limpio. ¡Mira, ya se metió debajo del sofá!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Carcajadas.",
+        "texto": "¡Jajaja! ¡Y salió con una media! ¡Pancho, qué ladrón! ¡Ja, ja!"
+      }
+    ],
+    "que_prueba": "Entusiasmo y escepticismo; descuento 20 %, S/ 450; risa corta y larga; nombre propio."
+  },
+  {
+    "id": "b048",
+    "idioma": "es",
+    "categoria": "entusiasmo",
+    "genero_texto": "planes de estudio",
+    "titulo": "Curso de cocina",
+    "personajes": [
+      {
+        "nombre": "Ximena",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Joven de unos 28 años, voz clara y animada.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Joaquín",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 33 años, voz profunda y tranquila.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Nelly",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 64 años, voz risueña, experimentada en cocina.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Rápida, emocionada.",
+        "texto": "¡Me inscribí en el curso de cocina criolla! Empieza el martes 9, de 7:00 a 9:00 de la noche. ¡Son S/ 300 por seis clases!"
+      },
+      {
+        "p": 1,
+        "emocion": "interés",
+        "estilo": "Curioso, tranquilo.",
+        "texto": "¿Y qué van a cocinar? ¿Cebiche, lomo saltado, ají de gallina?"
+      },
+      {
+        "p": 2,
+        "emocion": "orgullo",
+        "estilo": "Orgullosa, riendo.",
+        "texto": "Todo eso, hijita, y también el arroz con leche. Yo ya estoy anotada, ¡jajaja!"
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendida, alegre.",
+        "texto": "¿¡En serio, doña Nelly!? ¡Entonces la profesora será usted!"
+      },
+      {
+        "p": 2,
+        "emocion": "humor",
+        "estilo": "Divertida.",
+        "texto": "Jejeje, ¡nada de eso! Seré la que prueba todo. ¡Es el mejor puesto!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Riendo suave.",
+        "texto": "Ja, ja, ja. Yo también me anoto. Pero llevo mi propio delantal, ¡y mi propia cuchara!"
+      }
+    ],
+    "que_prueba": "Entusiasmo por un curso; tres voces; fecha y hora; precios; risas variadas."
+  },
+  {
+    "id": "b049",
+    "idioma": "es",
+    "categoria": "entusiasmo",
+    "genero_texto": "planes familiares",
+    "titulo": "Sembrando el huerto",
+    "personajes": [
+      {
+        "nombre": "Marisol",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 39 años, voz cálida y luminosa.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Abuelo Tito",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 71 años, voz ronca, paciente.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Lucas",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Adolescente de unos 15 años, voz juvenil, curioso.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Animada, voz alegre.",
+        "texto": "¡Vamos a sembrar el huerto! Tomates, lechugas y culantro. El domingo a las 9:00, antes de que caliente el sol."
+      },
+      {
+        "p": 2,
+        "emocion": "curiosidad",
+        "estilo": "Curioso, rápido.",
+        "texto": "¿Y cuánto demoran en crecer los tomates, abuelo? ¿Una semana?"
+      },
+      {
+        "p": 1,
+        "emocion": "humor",
+        "estilo": "Pausado, divertido.",
+        "texto": "Jejeje, nieto, ¡más bien tres meses! Pero valen la espera. El primero lo comes con sal."
+      },
+      {
+        "p": 2,
+        "emocion": "sorpresa",
+        "estilo": "Sorprendido, risueño.",
+        "texto": "¿Tres meses? ¡Jajaja! Pensé que crecían como en los videojuegos."
+      },
+      {
+        "p": 0,
+        "emocion": "alegria",
+        "estilo": "Riendo, animada.",
+        "texto": "¡Ja, ja! Compré semillas por S/ 12 y tres macetas grandes. ¡Vamos a tener ensalada propia!"
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Cálido, lento.",
+        "texto": "Y cuando crezcan, les daré la mejor lección: paciencia, agua y cariño."
+      }
+    ],
+    "que_prueba": "Entusiasmo familiar; tiempos; risas variadas; cifras S/ 12 y 3 meses; tres edades."
+  },
+  {
+    "id": "b050",
+    "idioma": "es",
+    "categoria": "entusiasmo",
+    "genero_texto": "aventura de fin de semana",
+    "titulo": "Pesca en el río",
+    "personajes": [
+      {
+        "nombre": "Renzo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 46 años, voz grave y feliz.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Fabiola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 44 años, voz firme y juguetona.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Voz fuerte, ritmo vivo.",
+        "texto": "¡Fabiola! ¡Este domingo vamos al río a pescar! Salimos a las 5:30, y llevo todo: cañas, carnada y una mesita."
+      },
+      {
+        "p": 1,
+        "emocion": "duda",
+        "estilo": "Escéptica, divertida.",
+        "texto": "¿Y si no pica nada? Hace un año volvimos con las manos vacías y una sola trucha de 15 centímetros."
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo.",
+        "texto": "¡Jajaja! ¡La trucha enana! ¡Pero la comimos con arroz y ensalada! ¡Estaba riquísima!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Carcajada.",
+        "texto": "¡Ja, ja, ja, jaaa! ¡Y tú dijiste que era un pez gigante! ¡Con foto y todo!"
+      },
+      {
+        "p": 0,
+        "emocion": "entusiasmo",
+        "estilo": "Entusiasmado.",
+        "texto": "Este año será distinto. El permiso cuesta S/ 15 y el guía nos asegura mínimo tres truchas."
+      },
+      {
+        "p": 1,
+        "emocion": "alegria",
+        "estilo": "Alegre, decidida.",
+        "texto": "Entonces voy. Pero yo llevo la sartén, ¡y la sal! ¡Jejeje! Y si no pica, comemos queso."
+      }
+    ],
+    "que_prueba": "Entusiasmo y humor; hora 5:30; 15 cm; S/ 15; risas escalonadas; broma recurrente."
+  }
+]

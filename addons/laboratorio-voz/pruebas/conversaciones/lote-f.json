@@ -1,0 +1,3354 @@
+[
+  {
+    "id": "f001",
+    "idioma": "es",
+    "categoria": "cuento",
+    "genero_texto": "fábula tierna",
+    "titulo": "La tortuga y la luciérnaga",
+    "personajes": [
+      {
+        "nombre": "Narradora",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz suave y envolvente de cuentacuentos, pausada y misteriosa y tranquilizadora.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Don Casimiro",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Tortuga anciana, hombre de unos 70 años, voz grave, lenta y cálida.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Luciérnaga",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer joven de unos 22 años, voz aguda y chispeante, algo tímida.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "misterio suave",
+        "estilo": "Narración lenta y envolvente, bajando la voz en los puntos suspensivos.",
+        "texto": "Había una vez, en un río que casi nunca dormía… una tortuga muuuy vieja llamada Don Casimiro. Y cada noche, ¡tic, tic, tic!, una lucecita llegaba a visitarlo."
+      },
+      {
+        "p": 2,
+        "emocion": "entusiasmo",
+        "estilo": "Alegre, rápida, casi sin respirar.",
+        "texto": "¡Don Casimiro, Don Casimiro! ¡Hoy encendí mi luz más fuerte… mire, mire! ¿Se ve desde allá arriba, desde la orilla de las piedras?"
+      },
+      {
+        "p": 1,
+        "emocion": "solemnidad",
+        "estilo": "Solemne, muy lento, con pausas largas.",
+        "texto": "Hmmm… se ve, pequeña, se ve. Pero dime… ¿para quién brillas tanto, si todos duermen?"
+      },
+      {
+        "p": 2,
+        "emocion": "timidez",
+        "estilo": "Bajito, dudando, con voz quebrada.",
+        "texto": "Es que… es que me da pena apagarme. ¿Y si alguien me necesita… y yo no estoy?"
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Tierna, casi susurrando.",
+        "texto": "Entonces la tortuga sonrió despacito, como sonríen las piedras cuando el agua las acaricia. Y le dijo algo que la luciérnaga guardó para siempre."
+      },
+      {
+        "p": 1,
+        "emocion": "calidez",
+        "estilo": "Cálido, pausado, como quien confía un secreto.",
+        "texto": "Descansar… no es desaparecer, pequeña. Hasta las estrellas… parpadean."
+      }
+    ],
+    "que_prueba": "Narración con pausas largas, susurro tierno y contraste entre voz anciana lenta y voz joven rápida."
+  },
+  {
+    "id": "f002",
+    "idioma": "es",
+    "categoria": "cuento",
+    "genero_texto": "fábula con humor",
+    "titulo": "El burro que quería cantar",
+    "personajes": [
+      {
+        "nombre": "Narrador",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz de cuentacuentos, cálida y juguetona.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Burrito Tadeo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Burro soñador, hombre de unos 30 años, voz algo nasal, ilusionada y desafinada a propósito.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Doña Grilla",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Grilla maestra de canto, mujer de unos 50 años, voz fina, estricta pero amable.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "juguetón",
+        "estilo": "Narración animada, como quien anuncia un gran evento.",
+        "texto": "En el prado de los trébol-dorados vivía Tadeo, un burro con un sueño enorme: ¡cantar en la gran fiesta de la luna llena!"
+      },
+      {
+        "p": 1,
+        "emocion": "ilusión",
+        "estilo": "Emocionado, subiendo el tono, estirando las vocales.",
+        "texto": "¡Doña Grilla, escúcheme! ¡Iiiiiaaa… iiiiaaaa! ¿Verdad que suena como una ópera? ¡Digaaa que sí!"
+      },
+      {
+        "p": 2,
+        "emocion": "diplomacia burlona",
+        "estilo": "Fina, controlando la risa, con un suspiro.",
+        "texto": "Mmm… suena… ¡muy potente, querido! Potente como un trueno… en una cocina… Pero respiremos juntos, ¿sí? Uno, dos, tres…"
+      },
+      {
+        "p": 1,
+        "emocion": "esfuerzo",
+        "estilo": "Concentrado, con aire entrecortado.",
+        "texto": "Fffff… ¡pum, pum! Mi pecho hace ¡pum, pum! Allá voy: ¡laaaa… la la laaa!"
+      },
+      {
+        "p": 2,
+        "emocion": "sorpresa",
+        "estilo": "Maravillada, en voz baja.",
+        "texto": "¡Tadeo! ¡Ese sí! ¡Ese salió afinadito, afinadito! ¿Lo sentiste en la panza?"
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Cierre dulce, sonriendo en la voz.",
+        "texto": "Y esa noche, bajo la luna redonda, el burro cantó… y hasta los grillos aplaudieron con las patitas. ¡Tric, tric, tric!"
+      }
+    ],
+    "que_prueba": "Voz deliberadamente desafinada y exagerada, vocales estiradas, onomatopeyas y cambio de tono hacia el final tierno."
+  },
+  {
+    "id": "f003",
+    "idioma": "es",
+    "categoria": "cuento",
+    "genero_texto": "cuento de montaña",
+    "titulo": "La niña y el eco",
+    "personajes": [
+      {
+        "nombre": "Narradora",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz serena y clara de narradora.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Inés",
+        "genero": "mujer",
+        "edad": "niña",
+        "descripcion": "Niña de unos 8 años, voz aguda, curiosa y valiente; personaje del cuento descrito por la narradora.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "El Eco",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Voz profunda y misteriosa de la montaña, suave y lejana, nunca amenazante.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "misterio suave",
+        "estilo": "Susurrada, con asombro.",
+        "texto": "Arriba, donde las nubes se enredan en los pinos, vivía una voz que nadie había visto jamás… y una niña llamada Inés decidió saludarla."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Gritando con ganas, de niña curiosa.",
+        "texto": "¡Holaaaaa! ¿Hay alguien aaaahí?"
+      },
+      {
+        "p": 2,
+        "emocion": "eco lejano",
+        "estilo": "Lento, lejano, repitiendo con reverberación suave.",
+        "texto": "…ahíííí… ahíííí… ahíííí…"
+      },
+      {
+        "p": 1,
+        "emocion": "emoción",
+        "estilo": "Riendo, maravillada, rápida.",
+        "texto": "¡Jajaja! ¡Me contestó! ¡Oye, tú! ¿Cómo te llamaaaas?"
+      },
+      {
+        "p": 2,
+        "emocion": "dulzura grave",
+        "estilo": "Grave y amable, con cariño.",
+        "texto": "…llamaaaas… llamaaaas… Yo soy lo que tú me prestas, pequeña. Si me das ternura… te devuelvo ternura."
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Cálida, cerrando el cuento.",
+        "texto": "Desde ese día, Inés le grita cosas bonitas a la montaña. Y la montaña, ¡cómo no!, se las devuelve todas."
+      }
+    ],
+    "que_prueba": "Efecto de eco con vocales estiradas y repeticiones, voz de niña descrita por narradora frente a voz grave lejana."
+  },
+  {
+    "id": "f004",
+    "idioma": "es",
+    "categoria": "cuento",
+    "genero_texto": "fábula de sabiduría",
+    "titulo": "El zorro y el reloj de arena",
+    "personajes": [
+      {
+        "nombre": "Narrador",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 50 años, voz profunda y pausada de narrador de fábulas.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Zorro Aurelio",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Zorro presumido, hombre de unos 35 años, voz rápida y burlona.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Búha Odalys",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Búha sabia, mujer de unos 65 años, voz pausada y serena, con un toque de humor.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "solemnidad",
+        "estilo": "Solemne, como quien abre un libro antiguo.",
+        "texto": "Cuentan que en el bosque de los helechos, el zorro Aurelio nunca tenía tiempo para nada. ¡Ni para saludar!"
+      },
+      {
+        "p": 1,
+        "emocion": "prisa burlona",
+        "estilo": "Rapidísimo, mirando a todos lados.",
+        "texto": "¡Ay, ay, ay! ¡Llego tarde, tarde, tardísimo! ¡Permiso, permiso, que mi agenda de hojas secas no espera!"
+      },
+      {
+        "p": 2,
+        "emocion": "calma sabia",
+        "estilo": "Muy lenta, divertida, sin levantar la voz.",
+        "texto": "Aurelio… siéntate un momentito. Mira este reloj de arena. Cada granito que cae… ya no vuelve a subir."
+      },
+      {
+        "p": 1,
+        "emocion": "impaciencia",
+        "estilo": "Resoplando, quejándose.",
+        "texto": "¡Pero qué lento cae! ¡Sssss…! ¡Tic, tac, tic, tac! ¿No hay un modelo más rápido?"
+      },
+      {
+        "p": 2,
+        "emocion": "ternura",
+        "estilo": "Cálida, con una media sonrisa.",
+        "texto": "El tiempo, querido zorro, no se apura… se disfruta. Mira: ahora cae el granito en que me escuchaste."
+      },
+      {
+        "p": 1,
+        "emocion": "asombro",
+        "estilo": "Bajo, sorprendido, ya sin prisa.",
+        "texto": "Vaya… es cierto. Cayó… y yo lo vi. Quédate otro ratito, Odalys. Sin reloj."
+      }
+    ],
+    "que_prueba": "Contraste de ritmo entre un personaje rapidísimo y otro muy lento; cambio de prisa a calma."
+  },
+  {
+    "id": "f005",
+    "idioma": "es",
+    "categoria": "cuento",
+    "genero_texto": "cuento en familia",
+    "titulo": "El cuento de la rana saltarina",
+    "personajes": [
+      {
+        "nombre": "Abuelo Ernesto",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 72 años, voz ronca y cálida, gran contador de cuentos.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Mateo",
+        "genero": "hombre",
+        "edad": "niño",
+        "descripcion": "Nieto de unos 7 años, voz aguda, curiosa y algo dormilona.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Abuela Carmen",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 70 años, voz dulce y firme, interrumpe con cariño.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "misterio juguetón",
+        "estilo": "Bajando la voz como quien cuenta un secreto, con pausas.",
+        "texto": "Y entonces, Mateo… la ranita Pipa se paró al borde de la hoja gigante, respiró hondo y… ¡plaf! ¡Se tiró al charco!"
+      },
+      {
+        "p": 1,
+        "emocion": "curiosidad",
+        "estilo": "Voz de niño, ansioso, rápido.",
+        "texto": "¿Y no se mojó, abuelo? ¿Y no le dio frío? ¡Cuéntame, cuéntame!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo bajito, con voz ronca.",
+        "texto": "Jejeje… ¡claro que se mojó, hombre! Las ranas se mojan. Pero salió… con una sonrisa verde de oreja a oreja."
+      },
+      {
+        "p": 2,
+        "emocion": "ternura firme",
+        "estilo": "Dulce pero decidida, desde la puerta.",
+        "texto": "Ernesto, son las nueve… Mateo, a la cama, mi vida. La rana también tiene que dormir."
+      },
+      {
+        "p": 1,
+        "emocion": "suplica",
+        "estilo": "Quejándose medio dormido, estirando las palabras.",
+        "texto": "Peeero abueeela… ¡solo un poquitito más! ¿Sí? ¿Siiií?"
+      },
+      {
+        "p": 0,
+        "emocion": "calidez",
+        "estilo": "Susurrando, cerrando el cuento.",
+        "texto": "Mañana, campeón… mañana Pipa conocerá a la libélula. Buenas noches… ¡croac!"
+      }
+    ],
+    "que_prueba": "Escena familiar con nieto descrito en cuento, interrupciones, susurros y onomatopeyas."
+  },
+  {
+    "id": "f006",
+    "idioma": "es",
+    "categoria": "cuento",
+    "genero_texto": "cuento de pueblo",
+    "titulo": "El molino y el viento tímido",
+    "personajes": [
+      {
+        "nombre": "Narradora",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz clara y soñadora.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Rosa",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Molinera de unos 35 años, voz firme y simpática.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "El Viento",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Voz suave y juguetona, algo avergonzado, de unos 30 años.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "asombro suave",
+        "estilo": "Soñadora, abriendo la historia.",
+        "texto": "En lo alto de la colina, el molino de Rosa llevaba tres semanas… ¡quieto! Sus aspas parecían brazos cansados que no sabían bailar."
+      },
+      {
+        "p": 1,
+        "emocion": "frustración",
+        "estilo": "Hablando sola, resoplando, mirando al cielo.",
+        "texto": "¡Ay, ay, ay! ¿Dónde se habrá metido el viento? Sin él, no hay harina… ¡y sin harina no hay pan! ¡Vientooo!"
+      },
+      {
+        "p": 2,
+        "emocion": "timidez",
+        "estilo": "Muy suave, casi un soplido.",
+        "texto": "Shhh… aquí estoy, Rosa. Es que… me da vergüenza. La última vez que soplé fuerte, ¡pum!, se me voló tu sombrero."
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo de repente, aliviada.",
+        "texto": "¡Jajaja! ¿Eso es todo? ¡Pero si ese sombrero ya estaba cansado! Sopla, amigo, sopla con ganas… ¡y yo me agarro fuerte!"
+      },
+      {
+        "p": 2,
+        "emocion": "entusiasmo",
+        "estilo": "Creciendo, emocionado, con soplidos.",
+        "texto": "¿De verdad? ¡Entonces allá voy! ¡Fuuuuu… fuuuuuu… FUUUUUU!"
+      },
+      {
+        "p": 0,
+        "emocion": "alegría",
+        "estilo": "Cierre luminoso, con ritmo.",
+        "texto": "Y las aspas giraron, ¡ras, ras, ras!, y el molino cantó, y esa tarde olió a pan tibio en todo el valle."
+      }
+    ],
+    "que_prueba": "Soplidos, onomatopeyas y crescendo de energía; cambio de frustración a risa."
+  },
+  {
+    "id": "f007",
+    "idioma": "es",
+    "categoria": "cuento",
+    "genero_texto": "fábula divertida",
+    "titulo": "La jirafa que no cabía en la foto",
+    "personajes": [
+      {
+        "nombre": "Narrador",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 35 años, voz expresiva y divertida.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Zoe la jirafa",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Jirafa elegante de unos 30 años, voz alta y algo dramática.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Conejo Fabián",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Fotógrafo conejo de unos 45 años, voz nerviosa y rápida.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "humor",
+        "estilo": "Narración animada, con un guiño.",
+        "texto": "Zoe era la jirafa más elegante de la sabana. Pero un día quiso una foto con todos sus amigos… ¡y ahí empezó el lío!"
+      },
+      {
+        "p": 2,
+        "emocion": "agobio",
+        "estilo": "Rápido, nervioso, jadeando.",
+        "texto": "¡Un paso atrás, por favor! ¡No, no, ese paso no! ¡Zoe, tu cabeza sale cortada! ¡Pero si solo se ven tus rodillas!"
+      },
+      {
+        "p": 1,
+        "emocion": "dramatismo",
+        "estilo": "Muy teatral, llevándose la mano al pecho.",
+        "texto": "¡Ay, qué tragedia! ¡Siempre lo mismo! ¡O salgo yo, o sale el paisaje! ¿Por qué nací tan alta… tan, tan alta?"
+      },
+      {
+        "p": 2,
+        "emocion": "idea",
+        "estilo": "De pronto iluminado, rápido.",
+        "texto": "¡Espera! ¡Ya sé! Tú te agachas… yo me subo a la roca… y todos hacen: ¡cheeese! ¿Listos? ¡Uno, dos… clic!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Riendo, de puro gusto.",
+        "texto": "¡Jajaja! ¡Salí! ¡Salí completa! ¡Hasta se me ve la bufanda de lunares!"
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Cierre cálido.",
+        "texto": "Y desde entonces, esa foto cuelga en el árbol grande, donde todos —los altos y los bajitos— caben juntos."
+      }
+    ],
+    "que_prueba": "Ritmo muy rápido del fotógrafo, dramatismo exagerado y risas en un cuento humorístico."
+  },
+  {
+    "id": "f008",
+    "idioma": "en",
+    "categoria": "cuento",
+    "genero_texto": "gentle fable",
+    "titulo": "The Lantern Keeper's Owl",
+    "personajes": [
+      {
+        "nombre": "Narrator",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her 40s, soft warm storyteller voice, slow and dreamy.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Barnaby the owl",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Old wise owl, man in his 70s, deep slow voice with a kind chuckle.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Pip the mouse",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Young mouse, man in his 20s, quick and curious voice, easily excited.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "mystery",
+        "estilo": "Soft and dreamy, lingering on the ellipsis.",
+        "texto": "Long ago, at the edge of a sleepy village, an old owl kept the lantern on the hill… and every night, a very small mouse came to ask him one very big question."
+      },
+      {
+        "p": 2,
+        "emocion": "excited",
+        "estilo": "Fast, breathless, squeaky with excitement.",
+        "texto": "Mr. Barnaby, Mr. Barnaby! Why does the lantern glow? Is it magic? Is it a tiny sun? Is it… is it a sleeping star?"
+      },
+      {
+        "p": 1,
+        "emocion": "amused",
+        "estilo": "Slow chuckle, warm and teasing.",
+        "texto": "Heh, heh, heh… Little Pip. It glows because someone, somewhere, is still walking home in the dark."
+      },
+      {
+        "p": 2,
+        "emocion": "wonder",
+        "estilo": "Hushed, amazed, almost whispering.",
+        "texto": "Oh… so it's not for us. It's for… the ones who are lost?"
+      },
+      {
+        "p": 1,
+        "emocion": "solemn",
+        "estilo": "Solemn, gentle, with long pauses.",
+        "texto": "For the ones who are lost… and for the ones who look for them. Now, up you go, young mouse. Hold the ladder… tic, tac… steady."
+      },
+      {
+        "p": 0,
+        "emocion": "tender",
+        "estilo": "Soft and tender, closing the tale.",
+        "texto": "And so the mouse climbed, rung by rung, and lit the lantern for the very first time. And, far away, a traveler smiled."
+      }
+    ],
+    "que_prueba": "Hushed whispers, long pauses and a slow-versus-fast contrast between an old owl and an excited mouse."
+  },
+  {
+    "id": "f009",
+    "idioma": "en",
+    "categoria": "cuento",
+    "genero_texto": "playful fable",
+    "titulo": "The Clockmaker's Cat",
+    "personajes": [
+      {
+        "nombre": "Narrator",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 40s, cheerful bedtime-story voice with a wink.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Marigold the cat",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Cat with a posh, lazy voice, woman in her 30s, dry humor.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Mr. Whitlock",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Old clockmaker, man in his 70s, gravelly and cheerful, a bit forgetful.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "playful",
+        "estilo": "Bright and playful, like opening a picture book.",
+        "texto": "In a crooked little shop full of ticking and tocking lived Mr. Whitlock, a clockmaker… and Marigold, a cat who believed every clock belonged to her."
+      },
+      {
+        "p": 2,
+        "emocion": "puzzled",
+        "estilo": "Muttering, confused, shuffling around.",
+        "texto": "Hmm, hmm… where did I put the tiny brass gear? Marigold! Have you seen my gear? Tic, tic… it was right here!"
+      },
+      {
+        "p": 1,
+        "emocion": "smug",
+        "estilo": "Drawling, lazy, extremely pleased with herself.",
+        "texto": "Gear? Oh, darling, I haven't the faintest idea. Though it is quite warm under my cushion. Purrrr… funny, that."
+      },
+      {
+        "p": 2,
+        "emocion": "delighted",
+        "estilo": "Bursting into laughter, then wheezing.",
+        "texto": "Ha! Ha ha ha! There it is! And it's still ticking! Oh, you clever, clever, naughty creature!"
+      },
+      {
+        "p": 1,
+        "emocion": "dramatic",
+        "estilo": "Dramatic and offended, then sweetly sighing.",
+        "texto": "Naughty? I am a guardian of time! Besides… it was getting lonely. Everything in here ticks, and I wanted something to tick… for me."
+      },
+      {
+        "p": 0,
+        "emocion": "warm",
+        "estilo": "Warm, slowing down for the ending.",
+        "texto": "And from that day on, the little gear stayed under the cushion, ticking softly, ‘tic, tic, tic’, like a very small heart."
+      }
+    ],
+    "que_prueba": "Posh lazy cat voice versus a forgetful old man, laughter into wheezing, onomatopoeia and a tender ending."
+  },
+  {
+    "id": "f010",
+    "idioma": "es",
+    "categoria": "teatro",
+    "genero_texto": "drama de época",
+    "titulo": "La carta que llegó tarde",
+    "personajes": [
+      {
+        "nombre": "Elena",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz intensa y teatral, que pasa del dolor a la furia.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Gaspar",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 45 años, voz grave, jadeante, lleno de culpa.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "dramatismo",
+        "estilo": "Teatral, con la voz temblando, conteniendo el llanto.",
+        "texto": "¿Cuántos años, Gaspar? ¿Cuántos años ha estado esa carta en el fondo de tu maleta… mientras yo esperaba junto a la ventana?"
+      },
+      {
+        "p": 1,
+        "emocion": "culpa",
+        "estilo": "Entrecortado, jadeando, bajando la mirada.",
+        "texto": "Elena… yo… ¡te juro que la guardé para dártela en persona! Pero el tren, la lluvia, la duda… ¡y luego ya era demasiado tarde!"
+      },
+      {
+        "p": 0,
+        "emocion": "furia contenida",
+        "estilo": "Subiendo el volumen poco a poco, apretando los dientes.",
+        "texto": "¡Tarde! Esa palabra… la has dicho todos los días de mi vida. ¡Tarde, tarde, tarde! ¿Y el tiempo que me robaste? ¿Dónde lo guardas?"
+      },
+      {
+        "p": 1,
+        "emocion": "súplica",
+        "estilo": "Voz quebrada, casi un susurro.",
+        "texto": "No tengo cómo devolvértelo. Solo tengo esto: la carta. Ábrela… por favor. Ábrela y léela en voz alta."
+      },
+      {
+        "p": 0,
+        "emocion": "solemnidad",
+        "estilo": "Muy lenta, leyendo, con la voz que se ablanda.",
+        "texto": "«Querida Elena… si hoy me lees, es que el tiempo… nos perdonó.» … ¡Ah! Gaspar… esta letra es la tuya… y también mi destino."
+      },
+      {
+        "p": 1,
+        "emocion": "alivio",
+        "estilo": "Llorando y riendo a la vez, respirando hondo.",
+        "texto": "Entonces… ¿me perdonas? ¡Ay, Elena! Jamás dije cosa tan cierta en mi vida entera… ¡jamás!"
+      }
+    ],
+    "que_prueba": "Cambio extremo de emoción (dolor, furia, súplica, alivio), crescendo de volumen y lectura solemne."
+  },
+  {
+    "id": "f011",
+    "idioma": "es",
+    "categoria": "teatro",
+    "genero_texto": "teatro dentro del teatro",
+    "titulo": "El último ensayo",
+    "personajes": [
+      {
+        "nombre": "Director Aníbal",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 55 años, voz potente, exigente, perfeccionista.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Valeria",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Actriz de unos 33 años, voz clara, orgullosa y apasionada.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Tito",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Actor novato de unos 22 años, voz nerviosa y acelerada.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "exigencia",
+        "estilo": "Fuerte, golpeando cada palabra.",
+        "texto": "¡Corten, corten, cortennn! ¡Tito! ¡Tu entrada debe ser un relámpago, no un resfriado! ¡Otra vez, desde «¡Abran las puertas!»!"
+      },
+      {
+        "p": 2,
+        "emocion": "nerviosismo",
+        "estilo": "Muy rápido, tragando saliva.",
+        "texto": "Sí, sí, señor Aníbal… ¡Abran las puertas! ¡Abran… las puertas! ¿Mejor? Ay, es que las rodillas me hacen… tiriri, tiriri…"
+      },
+      {
+        "p": 1,
+        "emocion": "pasión",
+        "estilo": "Intensa, declamando con los brazos abiertos.",
+        "texto": "¡Respira, muchacho! Mira: «¡Abran las puertas, que el alba se ha retrasado y el pueblo entero espera su verdad!» ¿Lo ves? ¡Con fuego!"
+      },
+      {
+        "p": 0,
+        "emocion": "aprobación fingida",
+        "estilo": "Seco al inicio, y luego rendido.",
+        "texto": "Hmm… no estuvo mal, Valeria. Es más… ¡estuvo magnífico! Pero no se lo digas a nadie, que se me cae la fama."
+      },
+      {
+        "p": 2,
+        "emocion": "valentía",
+        "estilo": "Subiendo la voz, con temblor al inicio.",
+        "texto": "¡Abran las puertas, que el alba se ha retrasado…! ¡Y el pueblo entero espera… su verdad! ¿Qué tal? ¿Qué tal ahora?"
+      },
+      {
+        "p": 0,
+        "emocion": "orgullo",
+        "estilo": "Solemne, emocionado, casi sin voz.",
+        "texto": "…Eso, hijo. Eso es el teatro. Mañana, a las ocho, el telón se abre. ¡Y que tiemblen… de gusto!"
+      }
+    ],
+    "que_prueba": "Declamación teatral dentro de un diálogo, nervios acelerados frente a autoridad y cambio a voz emocionada."
+  },
+  {
+    "id": "f012",
+    "idioma": "es",
+    "categoria": "teatro",
+    "genero_texto": "escena romántica de despedida",
+    "titulo": "La despedida en el muelle",
+    "personajes": [
+      {
+        "nombre": "Marta",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz cálida y quebrada.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Tomás",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz grave, serena, que esconde emoción.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "contención",
+        "estilo": "Pausado, intentando sonar firme.",
+        "texto": "El barco zarpa al amanecer, Marta. Tengo que irme. Son solo dos años… dos inviernos, nada más."
+      },
+      {
+        "p": 0,
+        "emocion": "tristeza",
+        "estilo": "Voz quebrada, bajando hasta casi desaparecer.",
+        "texto": "Dos inviernos… ¡y yo que apenas sé coser mi propia nostalgia! ¿Y si el mar… te cambia? ¿Y si regresas… y ya no me conoces?"
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Cálido, cercano, como hablando al oído.",
+        "texto": "Te reconocería en cualquier puerto, entre mil rostros, por tu manera de decir mi nombre. Dilo… una vez más."
+      },
+      {
+        "p": 0,
+        "emocion": "emoción",
+        "estilo": "Con una risa temblorosa y lágrimas.",
+        "texto": "Tomás… Tomás. ¡Jajaja! ¡Ay, qué tonta! ¡Mira cómo lloro! ¡Pum, pum, pum! Así me late el corazón, ¿lo oyes?"
+      },
+      {
+        "p": 1,
+        "emocion": "solemnidad",
+        "estilo": "Solemne, lento, cerrando.",
+        "texto": "Lo oigo. Y lo llevaré conmigo, guardado, hasta que el barco vuelva… y tú me esperes con los brazos abiertos."
+      },
+      {
+        "p": 0,
+        "emocion": "esperanza",
+        "estilo": "Firme, con un hilo de esperanza.",
+        "texto": "Aquí estaré, en este muelle, con una luz encendida. ¡Vete, vete! ¡Y vuelve pronto!"
+      }
+    ],
+    "que_prueba": "Voz quebrada, risa entre lágrimas, pausas y despedida con onomatopeya cardíaca."
+  },
+  {
+    "id": "f013",
+    "idioma": "es",
+    "categoria": "teatro",
+    "genero_texto": "aventura marinera",
+    "titulo": "El tesoro del faro",
+    "personajes": [
+      {
+        "nombre": "Capitana Briseida",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz fuerte y mandona, con humor.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Marinero Bruno",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 30 años, voz rápida, asustadizo pero leal.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Farero Anselmo",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 75 años, voz rasposa y misteriosa, de farero.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "mando",
+        "estilo": "Fuerte, firme, como gritando sobre el viento.",
+        "texto": "¡Todos a cubierta! ¡El faro está ahí delante! ¡Bruno, el farol! ¡Y que nadie suelte la cuerda, o lo sueltan al mar de un soplido!"
+      },
+      {
+        "p": 1,
+        "emocion": "agitación",
+        "estilo": "Atropellado, sin aliento.",
+        "texto": "¡Sí, capitana, sí! ¡Aquí está el farol! ¡Pero hay una… hay una sombra en la torre! ¡Se mueve! ¡Y hace ¡tin, tin, tin!"
+      },
+      {
+        "p": 2,
+        "emocion": "misterio suave",
+        "estilo": "Rasposo, lento, desde lejos.",
+        "texto": "No es sombra, marinero… es mi bufanda. Soy Anselmo, el farero. Y guardo algo que lleva cien años esperándolos."
+      },
+      {
+        "p": 0,
+        "emocion": "asombro",
+        "estilo": "Bajando la voz, incrédula.",
+        "texto": "¿Cien años? Entonces… ¡el tesoro de los Alcázar existe! Abuelo farero, ¿dónde está? ¡Hable, por las anclas!"
+      },
+      {
+        "p": 2,
+        "emocion": "solemnidad",
+        "estilo": "Muy lento, saboreando cada palabra.",
+        "texto": "Está en la linterna. Un cofre lleno… de cartas. Cartas de marineros que nunca llegaron a enviarlas. Eso… es el tesoro."
+      },
+      {
+        "p": 1,
+        "emocion": "emoción",
+        "estilo": "Con la voz rota, conmovido.",
+        "texto": "¿Cartas? Ay, capitana… yo también escribí una a mi madre, hace seis lunas. ¡Permiso! ¡Quiero ponerla en el cofre!"
+      }
+    ],
+    "que_prueba": "Voces con volumen de tormenta, mando fuerte, agitación, misterio suave y emoción final."
+  },
+  {
+    "id": "f014",
+    "idioma": "es",
+    "categoria": "teatro",
+    "genero_texto": "cuento teatral",
+    "titulo": "La reina y el espejo",
+    "personajes": [
+      {
+        "nombre": "Reina Amaranta",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 50 años, voz majestuosa y orgullosa, que se ablanda.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "El Espejo",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Voz grave y serena de espejo parlante, misteriosa y amable, de unos 60 años.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Doncella Lía",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 22 años, voz tímida y clara.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "arrogancia",
+        "estilo": "Majestuosa, altiva, escandiendo cada palabra.",
+        "texto": "Espejo, espejo de plata y de bruma… ¡dime! ¿Quién gobierna con más gracia en todo este reino de torres y de rosas?"
+      },
+      {
+        "p": 1,
+        "emocion": "serenidad",
+        "estilo": "Grave, lento, sin ofender.",
+        "texto": "Majestad… hoy no os diré quién gobierna con gracia. Os diré quién ha dejado de sonreír."
+      },
+      {
+        "p": 0,
+        "emocion": "ira",
+        "estilo": "Subiendo con furia, indignada.",
+        "texto": "¿¡Cómo!? ¿¡Yo!? ¡Jamás! ¡Mi sonrisa ha deslumbrado a tres generaciones! ¡Lía! ¡Lía, ven acá, ahora mismo!"
+      },
+      {
+        "p": 2,
+        "emocion": "timidez",
+        "estilo": "Casi susurrando, con respeto.",
+        "texto": "Sí… ¿Majestad? Es que… hace una semana que Su Alteza no toma el té con las flores del jardín. Las flores… la extrañan."
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Bajando poco a poco la guardia.",
+        "texto": "¿Las flores…? ¡Pues claro! ¡Qué tonta he sido! Estaba tan ocupada mirándome… que dejé de mirar lo que me quería."
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Suave, casi cantado.",
+        "texto": "Ahora sí, Majestad… ahora sí brilláis. No en mi cristal, sino en lo que miráis con cariño."
+      }
+    ],
+    "que_prueba": "Voz majestuosa que se ablanda, ira repentina con ¿¡…!?, susurros de doncella y voz grave y amable."
+  },
+  {
+    "id": "f015",
+    "idioma": "es",
+    "categoria": "teatro",
+    "genero_texto": "drama familiar",
+    "titulo": "La herencia del abuelo",
+    "personajes": [
+      {
+        "nombre": "Rosa",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 50 años, voz firme y dolida.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Hugo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 48 años, voz tensa y orgullosa.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Lucía",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Nieta de unos 24 años, voz suave pero decidida.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "tensión",
+        "estilo": "Seco, cortante.",
+        "texto": "La casa es mía, Rosa. El abuelo me lo dijo: «Hugo, tú cuidarás la casa». ¡Con estas mismas palabras!"
+      },
+      {
+        "p": 0,
+        "emocion": "indignación",
+        "estilo": "Subiendo la voz, interrumpiendo.",
+        "texto": "¡A mí me dijo lo mismo! ¡A mí! Y a ti te dijo… ¡pero tú ni siquiera estabas! ¿Dónde estabas cuando él…? ¡Dímelo!"
+      },
+      {
+        "p": 1,
+        "emocion": "dolor",
+        "estilo": "Bajando de golpe, voz rota.",
+        "texto": "Estaba lejos… ¡lo sé! Lo sé, Rosa. Y cada día me lo reprocho. Pero no me lo restriegues, que… que me duele."
+      },
+      {
+        "p": 2,
+        "emocion": "calma",
+        "estilo": "Suave, firme, tomando la palabra.",
+        "texto": "Tíos… por favor. Miren esto. Lo encontré debajo del reloj del abuelo. Dice: «La casa no es de nadie… sino de quien la llene de risa»."
+      },
+      {
+        "p": 0,
+        "emocion": "asombro",
+        "estilo": "Bajito, con un hilo de risa.",
+        "texto": "Ese viejo… ¡ese viejo zorro! Siempre con sus acertijos. Jajaja… ay, qué falta me hace."
+      },
+      {
+        "p": 1,
+        "emocion": "reconciliación",
+        "estilo": "Cálido, con voz temblorosa.",
+        "texto": "Entonces… ¡llenémosla! Domingo, a las dos. Todos. Con arroz, con música… ¡y con ruido, mucho ruido!"
+      }
+    ],
+    "que_prueba": "Discusión que sube de volumen, voz que se rompe, nieta como mediadora y cierre de reconciliación con risa suave."
+  },
+  {
+    "id": "f016",
+    "idioma": "en",
+    "categoria": "teatro",
+    "genero_texto": "stage drama",
+    "titulo": "The Storm Before the Premiere",
+    "personajes": [
+      {
+        "nombre": "Isabelle",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Actress in her 40s, voice rich, dramatic and a little hoarse.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Victor",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Theater director in his 50s, deep voice, anxious but caring.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "anxious",
+        "estilo": "Fast, clipped, pacing.",
+        "texto": "Ten minutes, Isabelle! Ten minutes until curtain! And the thunder machine has just gone ‘pffft’! What do we do?"
+      },
+      {
+        "p": 0,
+        "emocion": "dramatic",
+        "estilo": "Grand and theatrical, with trembling breath.",
+        "texto": "Then we thunder ourselves! Victor, listen: I shall not let a broken machine silence the last act of my life! Not tonight!"
+      },
+      {
+        "p": 1,
+        "emocion": "doubt",
+        "estilo": "Quiet, worried, hesitating.",
+        "texto": "Your voice… it's cracking. Are you sure you can, uh… do the scream? The big one?"
+      },
+      {
+        "p": 0,
+        "emocion": "defiant",
+        "estilo": "Rising with defiance, then bursting into laughter.",
+        "texto": "Cracking? My dear, this voice has survived forty years of bad reviews! Ha! Ha ha! Watch me: ‘Nooooo… not the lighthouse!’"
+      },
+      {
+        "p": 1,
+        "emocion": "awe",
+        "estilo": "Hushed, moved, almost breathless.",
+        "texto": "…Wow. The hair on my arms… Isabelle, that was perfect. Go. Go, before I cry on the lighting cue."
+      },
+      {
+        "p": 0,
+        "emocion": "solemn",
+        "estilo": "Solemn, slow, closing the scene.",
+        "texto": "Then lift the curtain, Victor. Tonight, the storm… is ours."
+      }
+    ],
+    "que_prueba": "Theatrical declamation with a cracking voice, laughter mid-line and quick-to-slow pacing in English."
+  },
+  {
+    "id": "f017",
+    "idioma": "en",
+    "categoria": "teatro",
+    "genero_texto": "quiet drama",
+    "titulo": "The Letter at the Station",
+    "personajes": [
+      {
+        "nombre": "Clara",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her 30s, voice tender and trembling, determined.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Daniel",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 30s, voice warm, tired, a little ashamed.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Stationmaster Hale",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Man in his 60s, kind, raspy voice, announces the trains.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 2,
+        "emocion": "formal",
+        "estilo": "Booming announcer voice, drawn out.",
+        "texto": "Attention, please! The nine o'clock train to Harlow will be departing in five minutes! Fiiive minutes, ladies and gentlemen!"
+      },
+      {
+        "p": 0,
+        "emocion": "urgent",
+        "estilo": "Breathless, running, calling out.",
+        "texto": "Daniel! Daniel, wait! I ran all the way here, look at me, I'm… I'm out of breath! Don't get on that train!"
+      },
+      {
+        "p": 1,
+        "emocion": "guilt",
+        "estilo": "Low, hesitant, avoiding her eyes.",
+        "texto": "Clara… I wrote you a letter. I didn't have the courage to hand it over. I was going to leave it with the stationmaster."
+      },
+      {
+        "p": 0,
+        "emocion": "bittersweet",
+        "estilo": "Tender, with a soft laugh that breaks.",
+        "texto": "A letter! Ha… after ten years, a letter. Well, read it to me, Daniel. Out loud. Here, under the clock. Tick… tock."
+      },
+      {
+        "p": 1,
+        "emocion": "emotional",
+        "estilo": "Slow, trembling, then steadier.",
+        "texto": "‘Dear Clara… I was wrong to leave, and I'd be wrong to stay silent. If you'll let me… I'd like to come home.’"
+      },
+      {
+        "p": 0,
+        "emocion": "joy",
+        "estilo": "Tearful and laughing, breathless.",
+        "texto": "Oh, you foolish, foolish man. You never needed a letter. You only needed to say it… and I'd have said yes. Yes. Yes!"
+      }
+    ],
+    "que_prueba": "Announcer voice contrasted with a breathless, tearful couple; reading aloud inside the scene, in English."
+  },
+  {
+    "id": "f018",
+    "idioma": "es",
+    "categoria": "comedia",
+    "genero_texto": "sketch de oficina doméstica",
+    "titulo": "La sorpresa que no fue sorpresa",
+    "personajes": [
+      {
+        "nombre": "Camila",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 32 años, voz alegre y acelerada, mala para guardar secretos.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Iván",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 34 años, voz relajada y burlona.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Tía Gladys",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 60 años, voz fuerte y despistada, ríe a carcajadas.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "susurro nervioso",
+        "estilo": "Susurrando muy rápido, mirando a los lados.",
+        "texto": "¡Shhh, shhh! Que ya viene Iván. Todos escondidos detrás del sofá. En cuanto abra la puerta… ¡gritamos «sorpresa»! ¿Entendido, tía?"
+      },
+      {
+        "p": 2,
+        "emocion": "despiste",
+        "estilo": "Muy fuerte, sin enterarse de que debe susurrar.",
+        "texto": "¿¡Qué dices, mi vida!? ¿¡Que nos escondemos detrás del sofá!? ¡Pero si mi sillón es más cómodo, hija! ¡Jajaja!"
+      },
+      {
+        "p": 1,
+        "emocion": "sospecha burlona",
+        "estilo": "Entrando, con voz divertida y calmada.",
+        "texto": "Hola… ¿por qué hay veinte zapatos asomando detrás del sofá? Y… tía Gladys, tu bolso hace «bip, bip». Es la alarma de tu pastilla."
+      },
+      {
+        "p": 0,
+        "emocion": "desesperación",
+        "estilo": "Gritando, resignada, estirando las vocales.",
+        "texto": "¡Nooooo! ¡Arruinaron la sorpresa! ¡Todo el año planeando! ¡Y ahora salen todos con los zapatos…!"
+      },
+      {
+        "p": 2,
+        "emocion": "carcajada",
+        "estilo": "Riendo a carcajadas, atragantada.",
+        "texto": "¡Jajajaja! ¡Ay, ay, ay! Pero si yo solo quería… ¡jajaja!… ¡sentarme! ¡Feliz cumpleaños, sobrino! ¡Ja… ja… ja!"
+      },
+      {
+        "p": 1,
+        "emocion": "ternura risueña",
+        "estilo": "Sonriendo, bajito, riendo.",
+        "texto": "Fue la mejor sorpresa del mundo. Aunque… ¿quién se llevó mi pastel? Porque desde el sofá… ¡huele a chocolate, jajaja!"
+      }
+    ],
+    "que_prueba": "Susurros apresurados contra voz fuerte, ironía, gritos de desesperación y risa contagiosa con remate."
+  },
+  {
+    "id": "f019",
+    "idioma": "es",
+    "categoria": "comedia",
+    "genero_texto": "sketch tecnológico",
+    "titulo": "El GPS que tenía opiniones",
+    "personajes": [
+      {
+        "nombre": "Ramiro",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 45 años, voz grave, terco y orgulloso, nunca pregunta.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Sonia",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 42 años, voz práctica y burlona, copiloto.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "La Voz del Mapa",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Voz de asistente de navegación, mujer de unos 30 años, pausada y sarcástica con elegancia.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "burla",
+        "estilo": "Divertida, con retintín.",
+        "texto": "Ramiro, ya van tres vueltas a la misma rotonda. Esa vaca de cartón nos saluda por tercera vez. ¡Muuu!"
+      },
+      {
+        "p": 0,
+        "emocion": "orgullo",
+        "estilo": "Seguro, alzando la barbilla.",
+        "texto": "No estamos perdidos, Sonia. Estamos… explorando. Es una ruta panorámica. Confía en mi instinto, que nunca falla."
+      },
+      {
+        "p": 2,
+        "emocion": "sarcasmo elegante",
+        "estilo": "Muy calmada, con pausa sarcástica y sílabas marcadas.",
+        "texto": "En doscientos metros… gire a la derecha. Otra vez. Aunque, como quedó claro, usted prefiere… la izquierda. «Ding… dong.» Recalculando… su dignidad."
+      },
+      {
+        "p": 0,
+        "emocion": "indignación",
+        "estilo": "Subiendo el volumen, ofendido.",
+        "texto": "¿¡Mi dignidad!? ¡Esta máquina me está faltando el respeto! ¡Apágala, Sonia! ¡O la tiro por la ventanilla!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Riendo con ganas, casi sin aire.",
+        "texto": "¡Jajaja! ¡Ay, no puedo! ¿Sabes qué, mi amor? Hasta la máquina te conoce mejor que tu instinto. ¡Jajaja!"
+      },
+      {
+        "p": 2,
+        "emocion": "dulzura fingida",
+        "estilo": "Dulce y exageradamente cortés.",
+        "texto": "Ha llegado a su destino… hace veinte minutos. Pero no se preocupe: yo esperé. Siempre espero."
+      }
+    ],
+    "que_prueba": "Sarcasmo calmado de una voz de asistente frente a un hombre indignado, risa de la copiloto y remate de humor seco."
+  },
+  {
+    "id": "f020",
+    "idioma": "es",
+    "categoria": "comedia",
+    "genero_texto": "sketch de cocina",
+    "titulo": "La receta de la abuela",
+    "personajes": [
+      {
+        "nombre": "Abuela Pura",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 75 años, voz ronca, rápida y dominante en la cocina.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Nico",
+        "genero": "hombre",
+        "edad": "joven",
+        "descripcion": "Nieto de unos 24 años, voz tranquila y torpe en la cocina.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Papá Gonzalo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 50 años, voz fuerte, curioso, probando todo.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "orden",
+        "estilo": "Mandona, rapidísima, con cariño.",
+        "texto": "¡Nico, escúchame! Una pizca de sal. UNA. Una pizca es esto… así, con dos deditos. ¡No es una cucharada! ¡Una pizquita!"
+      },
+      {
+        "p": 1,
+        "emocion": "pánico suave",
+        "estilo": "Muy bajito, confundido, tragando saliva.",
+        "texto": "Eh… abuela… creo que ya cayó… como cuatro. O cinco. El salero… hizo ¡pssssh! Y se vació."
+      },
+      {
+        "p": 0,
+        "emocion": "dramatismo",
+        "estilo": "Gritando, llevándose las manos a la cabeza.",
+        "texto": "¡¿El salero entero?! ¡Ay, mi sopa! ¡Mi sopa de los domingos! ¡Treinta años sin una gota de sal de más, Nico!"
+      },
+      {
+        "p": 2,
+        "emocion": "ingenuidad",
+        "estilo": "Entrando, probando, con la boca llena.",
+        "texto": "¡Hmmm! ¿Qué sopa es esta? ¡Salada, salada…! ¡Está riquísima! ¡Parece el mar! ¡Glup, glup, glup!"
+      },
+      {
+        "p": 0,
+        "emocion": "estupor",
+        "estilo": "Quedando muda y luego, riendo.",
+        "texto": "¡Gonzalo! ¡Si hasta te gusta el mar! ¡Jajaja! Bueno… entonces la bautizamos: «sopa de marinero». ¡Y a la mesa!"
+      },
+      {
+        "p": 1,
+        "emocion": "alivio risueño",
+        "estilo": "Soltando el aire, riendo.",
+        "texto": "Ufff… ¡jajaja! Gracias, papá. Pero abuela… la próxima vez, ¿me das el salero con dos deditos nomás?"
+      }
+    ],
+    "que_prueba": "Ritmo muy rápido de una abuela, pánico susurrado, gritos de comedia y risa de familia; remate con humor ingenuo."
+  },
+  {
+    "id": "f021",
+    "idioma": "es",
+    "categoria": "comedia",
+    "genero_texto": "sketch de vendedor",
+    "titulo": "El vendedor de paraguas en el desierto",
+    "personajes": [
+      {
+        "nombre": "Don Casio",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Vendedor de unos 50 años, voz gritona y entusiasta de feria.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Señora Pilar",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz seca, práctica, con humor negro suave.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "pregón",
+        "estilo": "Gritando como pregonero de mercado, alargando las sílabas.",
+        "texto": "¡Paraguas, paraguaaaas! ¡Los mejores paraguas de la región! ¡Pásele, pásele, que se acaban! ¡Dos por uno!"
+      },
+      {
+        "p": 1,
+        "emocion": "incredulidad",
+        "estilo": "Seca, bajando la voz, con una ceja levantada.",
+        "texto": "Disculpe, caballero… estamos en el desierto. Aquí no llueve hace ocho meses. ¿Para qué quiero yo un paraguas?"
+      },
+      {
+        "p": 0,
+        "emocion": "ingenio",
+        "estilo": "Muy seguro, como quien tiene el as bajo la manga.",
+        "texto": "¡Para el sol, señora! ¡Para el sooool! ¡Sombra portátil, ecológica, con funda! ¡Y si llueve, ¡pum!, se abre solito!"
+      },
+      {
+        "p": 1,
+        "emocion": "duda burlona",
+        "estilo": "Entre dientes, divertida.",
+        "texto": "Ajá. ¿Y si no llueve? Porque aquí, lo único que cae… es la hora de comer, y todavía no llega."
+      },
+      {
+        "p": 0,
+        "emocion": "desesperación cómica",
+        "estilo": "Rápido, atropellado, subiendo el tono.",
+        "texto": "¡Entonces… entonces es un bastón! ¡Una sombrilla! ¡Un abanico gigante! ¡Es el producto del futuro, señora, se lo juro por mi bigote!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Riendo, a su pesar, con aplauso.",
+        "texto": "¡Jajaja! Está bien, está bien, me convenció el bigote. Deme dos. Uno para el sol… y otro, por si algún día… llueve."
+      }
+    ],
+    "que_prueba": "Pregón de vendedor con sílabas estiradas, ritmo rápido atropellado, réplica seca y risa final."
+  },
+  {
+    "id": "f022",
+    "idioma": "es",
+    "categoria": "comedia",
+    "genero_texto": "sketch de magia",
+    "titulo": "El mago sin conejo",
+    "personajes": [
+      {
+        "nombre": "Mago Dalmiro",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 50 años, voz teatral y grandilocuente, se pone nervioso.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Asistente Brenda",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 30 años, voz chispeante, bajita pero muy graciosa.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Presentador",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 40 años, voz de locutor de circo, vibrante.",
+        "voz_lista": "eric"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 2,
+        "emocion": "locución",
+        "estilo": "Voz grande de circo, vibrando y alargando.",
+        "texto": "¡Señoras y señores, damas y caballeros! ¡Con ustedes… el gran, el único, el incomparable… DALMIROOO!"
+      },
+      {
+        "p": 0,
+        "emocion": "grandilocuencia",
+        "estilo": "Teatral, con eco, extendiendo las manos.",
+        "texto": "¡Gracias, gracias! Y ahora, ante vuestros ojos asombrados… ¡un conejo blanco saldrá de esta chistera! ¡Abracadabra, pata de cabra!"
+      },
+      {
+        "p": 1,
+        "emocion": "susurro apurado",
+        "estilo": "Susurrando entre dientes, tensa.",
+        "texto": "Dalmiro… el conejo… no está. Se escapó esta mañana. Lo vi irse por el pasillo… con tu zanahoria."
+      },
+      {
+        "p": 0,
+        "emocion": "pánico disimulado",
+        "estilo": "Con la sonrisa congelada, voz aguda.",
+        "texto": "¡Jajaja…! ¡Ejem! ¡Es parte del número, queridos amigos! ¡El… el conejo invisible! ¡Observen cómo… no está!"
+      },
+      {
+        "p": 1,
+        "emocion": "improvisación",
+        "estilo": "Rápida, inventando sobre la marcha, con picardía.",
+        "texto": "¡Y ahora, el conejo invisible dirá… hola! ¡Hola, hola! ¡Pipip! ¡Pipip! ¡Ha dicho que quiere un aplauso!"
+      },
+      {
+        "p": 2,
+        "emocion": "carcajada",
+        "estilo": "Riendo a carcajadas, atragantado.",
+        "texto": "¡Jajajaja! ¡Aplausos para el conejo invisible! ¡El único artista que nunca se equivoca porque… jamás aparece! ¡Jajaja!"
+      }
+    ],
+    "que_prueba": "Voz de locutor de circo, grandilocuencia que se rompe en pánico disimulado, susurros apurados y risa."
+  },
+  {
+    "id": "f023",
+    "idioma": "es",
+    "categoria": "comedia",
+    "genero_texto": "sketch de trabajo",
+    "titulo": "La reunión que pudo ser un correo",
+    "personajes": [
+      {
+        "nombre": "Gerente Olga",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 50 años, voz seria y rápida, amante de las reuniones.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Fabio",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 38 años, voz cansada y sarcástica, bosteza.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Lupe",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 35 años, voz risueña, disimula la risa.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "solemnidad",
+        "estilo": "Formal, pausada, con un deje corporativo exagerado.",
+        "texto": "Buenos días a todos. Hoy nos reunimos… con motivo de… decidir si es necesario… reunirnos más a menudo."
+      },
+      {
+        "p": 1,
+        "emocion": "cansancio",
+        "estilo": "Arrastrando las sílabas, bostezando.",
+        "texto": "Hooooola… ¿entonces la reunión es para… hacer más reuniones? Qué eficiente… ¡aaaah! Perdón, el bostezo se me escapó."
+      },
+      {
+        "p": 2,
+        "emocion": "risa contenida",
+        "estilo": "Conteniendo la risa, voz entrecortada.",
+        "texto": "Pfff… perdón… es que… tic, tac, tic, tac… ¡el reloj lleva una hora sin avanzar! ¡Jajaja! ¡Pfff…! ¡Perdón, perdón!"
+      },
+      {
+        "p": 0,
+        "emocion": "ofensa",
+        "estilo": "Seca, ofendida, golpeando la mesa.",
+        "texto": "¡Un poco de seriedad, por favor! ¡Esto es una reunión de alto nivel! ¡Estamos en el punto uno… de veinte!"
+      },
+      {
+        "p": 1,
+        "emocion": "ironía",
+        "estilo": "Muy amable, soltando la ironía.",
+        "texto": "Gerente, tengo una propuesta: ¡un correo! Tres líneas. «Nos reuniremos menos.» Fin. Y todos nos vamos a… ¡almorzar!"
+      },
+      {
+        "p": 0,
+        "emocion": "derrota risueña",
+        "estilo": "Suspirando, y luego riendo a su pesar.",
+        "texto": "Hmmm… ¡jajaja! Está bien. Reunión cancelada. Pero mañana… a primera hora… ¡reunión para celebrar la cancelación!"
+      }
+    ],
+    "que_prueba": "Tono corporativo exagerado, bostezos, risa contenida, ironía y remate circular de humor."
+  },
+  {
+    "id": "f024",
+    "idioma": "es",
+    "categoria": "comedia",
+    "genero_texto": "sketch de mascota",
+    "titulo": "El loro que repetía todo",
+    "personajes": [
+      {
+        "nombre": "Doña Teresa",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 65 años, voz clara y simpática, algo sorda.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Loro Perico",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Voz chillona y burlona de loro, hombre de unos 30 años, imita y exagera.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Cartero Beto",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 28 años, voz educada pero nerviosa.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "cariño",
+        "estilo": "Amable, hablando fuerte porque no oye bien.",
+        "texto": "¡Perico, mi amor! ¡Dile buenos días al cartero! ¡Buenos días, cartero! ¡Bue-nos dí-as!"
+      },
+      {
+        "p": 1,
+        "emocion": "burla",
+        "estilo": "Chillón, imitando con exageración y sin pausa.",
+        "texto": "¡Cartero, cartero! ¡Ay, mi amor! ¡Ay, mi amooor! ¡Mi sopa de los domingos! ¡Cuac, cuac! ¡Pío, pío!"
+      },
+      {
+        "p": 2,
+        "emocion": "turbación",
+        "estilo": "Educado, riendo nervioso.",
+        "texto": "Eh… buenos días, señora. Aquí traigo su paquete. El loro… ejem… imita muy bien, ¿verdad? ¡Jejeje!"
+      },
+      {
+        "p": 1,
+        "emocion": "descaro",
+        "estilo": "Cantando, burlón, a todo pulmón.",
+        "texto": "¡Cartero guapo! ¡Cartero guapo! ¡Pásale, pásale, que el café está caliente! ¡Pasteles hay… muchos pasteles!"
+      },
+      {
+        "p": 0,
+        "emocion": "carcajada",
+        "estilo": "Riendo con ganas, tosiendo.",
+        "texto": "¡Jajajaja! ¡Ay, Perico, qué cosas dices! ¡Ese eres tú, pícaro! Beto, no le hagas caso, ¿quieres café?"
+      },
+      {
+        "p": 2,
+        "emocion": "rendición cómica",
+        "estilo": "Resignado, riendo.",
+        "texto": "Jejeje… está bien, señora. Un cafecito. Pero con este loro… ¡yo no me quedo solo, ni por un pastel!"
+      }
+    ],
+    "que_prueba": "Voz de loro chillona e imitativa, onomatopeyas, cambios rápidos de tono y risa entrecortada."
+  },
+  {
+    "id": "f025",
+    "idioma": "en",
+    "categoria": "comedia",
+    "genero_texto": "domestic sketch",
+    "titulo": "The Diet Starts Tomorrow",
+    "personajes": [
+      {
+        "nombre": "Marcus",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 40s, voice jolly and guilty, bad at saying no to snacks.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Dana",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her 40s, dry, quick-witted voice with a smirk.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "determined",
+        "estilo": "Loud, motivational, like a coach.",
+        "texto": "That's it, Dana! Today is the day! No more cookies, no more chips, no more midnight cheese. I'm a new man! A salad man!"
+      },
+      {
+        "p": 1,
+        "emocion": "dry",
+        "estilo": "Dry and amused, slowly.",
+        "texto": "Wonderful. So… what is that crinkly sound in your pocket? It sounds suspiciously like… ‘crrrk, crrrk’."
+      },
+      {
+        "p": 0,
+        "emocion": "caught",
+        "estilo": "Stammering, too fast, high-pitched.",
+        "texto": "That? Oh, that's… that's nothing. That's a… wrapper. An old wrapper. From last year. I was carrying it for… recycling!"
+      },
+      {
+        "p": 1,
+        "emocion": "mocking",
+        "estilo": "Mocking, sing-song, drawn out.",
+        "texto": "Last year's wrapper… with today's crumbs. And a little smear of chocolate… right… there. Ooooh, Marcus."
+      },
+      {
+        "p": 0,
+        "emocion": "dramatic",
+        "estilo": "Dramatic sigh, then a big surrender.",
+        "texto": "Fine! I confess! I'm weak! But hear me out: the diet starts tomorrow. Tomorrow I'm a monk. Today… I'm a very happy man."
+      },
+      {
+        "p": 1,
+        "emocion": "laughing",
+        "estilo": "Laughing out loud, breathless.",
+        "texto": "Ha ha ha! Tomorrow, he says! You've said that every day since March! Come on, you clown. Share the cookie."
+      }
+    ],
+    "que_prueba": "Rising dialogue pace, guilty stammering, mocking sing-song and a punchline ending in laughter in English."
+  },
+  {
+    "id": "f026",
+    "idioma": "en",
+    "categoria": "comedia",
+    "genero_texto": "travel sketch",
+    "titulo": "The Worst Tour Guide",
+    "personajes": [
+      {
+        "nombre": "Gordon",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 50s, overconfident guide voice, loud, wrong about everything.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Priya",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her 30s, polite tourist, voice clear and increasingly baffled.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Teddy",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 30s, tourist with a deadpan voice.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "boasting",
+        "estilo": "Booming, proud, sweeping gestures in his voice.",
+        "texto": "And on your left, ladies and gentlemen, the magnificent… statue of… of a very famous man. Very, very famous. Fabulous nose."
+      },
+      {
+        "p": 1,
+        "emocion": "puzzled",
+        "estilo": "Polite, curious, slightly confused.",
+        "texto": "Excuse me, sir… the plaque says it's a fountain. And there's no statue. Is that a… a bucket with a hat?"
+      },
+      {
+        "p": 0,
+        "emocion": "flustered",
+        "estilo": "Hurried and loud, covering the mistake.",
+        "texto": "A bucket! Yes, yes, an artistic bucket! Modern! The sculptor was… a bucket enthusiast. ‘Clang, clang’ is the sound of culture!"
+      },
+      {
+        "p": 2,
+        "emocion": "deadpan",
+        "estilo": "Flat, slow, perfectly dry.",
+        "texto": "Gordon. We've walked in a circle for forty minutes. That café, the one with the green door… I've seen it five times. I know its cat."
+      },
+      {
+        "p": 0,
+        "emocion": "defeated",
+        "estilo": "Quiet, then suddenly cheerful.",
+        "texto": "…It's possible. It's possible that I'm lost. But! Look at it this way: you've now seen the café from five different angles!"
+      },
+      {
+        "p": 1,
+        "emocion": "laughing",
+        "estilo": "Giggling uncontrollably, then breathless.",
+        "texto": "Hee hee hee! Oh, I can't! Okay, fine, Gordon, five stars for confidence. Minus four… for everything else!"
+      }
+    ],
+    "que_prueba": "Booming overconfident voice collapsing into a deadpan exchange, buckets and onomatopoeia, with laughter at the end."
+  },
+  {
+    "id": "f027",
+    "idioma": "es",
+    "categoria": "trabalenguas",
+    "genero_texto": "reto entre amigos",
+    "titulo": "El tapicero Teodoro",
+    "personajes": [
+      {
+        "nombre": "Valentina",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 30 años, voz juguetona y retadora.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Joaquín",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 32 años, voz segura que se enreda y se ríe.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Pilar",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 28 años, voz rápida y carcajeante.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "reto",
+        "estilo": "Retadora, marcando cada sílaba.",
+        "texto": "A ver, Joaquín, repite conmigo: «El tapicero Teodoro tiñó tres telas tan tersas, que tardó tres tardes en terminarlas». ¡Rapidito!"
+      },
+      {
+        "p": 1,
+        "emocion": "confianza",
+        "estilo": "Seguro, presumido, rápido.",
+        "texto": "¡Facilísimo! «El tapicero Teodoro tiñó… tres tejas… ¡telas! Tres telas… tan… ¡tersas, tersas, tersas!» ¡Uf! ¿Cómo salió?"
+      },
+      {
+        "p": 2,
+        "emocion": "carcajada",
+        "estilo": "Riendo a carcajadas, sin aire.",
+        "texto": "¡Jajajaja! ¡Dijiste «tejas»! ¡Jajaja! ¡Ay, no puedo! ¡Tres tejas tersas! ¡Un tejado de telas! ¡Jajaja!"
+      },
+      {
+        "p": 1,
+        "emocion": "vergüenza risueña",
+        "estilo": "Riendo, tapándose la cara, rápido.",
+        "texto": "¡Nooo! ¡Fue la lengua! ¡Se me trabó! ¡Otra vez, otra vez! «El tapicero Teodoro… tiñó… tres… tardes…» ¡Ay, ya me enredé!"
+      },
+      {
+        "p": 0,
+        "emocion": "burla cariñosa",
+        "estilo": "Cantarina, burlona.",
+        "texto": "Uy, uy, uy, campeón. Un, dos, tres… ¡tropiezo! Anda, anda, que ahora me toca a mí. ¡Cronometra, Pilar! Tic, tac, tic, tac…"
+      },
+      {
+        "p": 2,
+        "emocion": "alegría",
+        "estilo": "Animada, narrando como en una carrera.",
+        "texto": "¡Y arranca Valentina! ¡Tapicero, tapicero, tres telas, tersas! ¡Lo logró! ¡Aplausos! ¡Plas, plas, plas! ¡Jajaja!"
+      }
+    ],
+    "que_prueba": "Trabalenguas con tt y sílabas repetidas que se enredan, risa, cronómetro y narración tipo carrera."
+  },
+  {
+    "id": "f028",
+    "idioma": "es",
+    "categoria": "trabalenguas",
+    "genero_texto": "reto de la erre",
+    "titulo": "El ratón Ramiro",
+    "personajes": [
+      {
+        "nombre": "Rafael",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 36 años, voz grave y seria que se rompe de risa.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Rebeca",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 34 años, voz risueña y juguetona.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "reto",
+        "estilo": "Cantarina, retando con picardía.",
+        "texto": "Rafael, el desafío de hoy: «El ratón Ramiro rasca rápido el rincón rojo, y corre y se esconde tras el reloj ruidoso». ¡Tres veces sin respirar!"
+      },
+      {
+        "p": 0,
+        "emocion": "solemnidad",
+        "estilo": "Muy serio, con voz grave de locutor.",
+        "texto": "Acepto el reto con honor. «El ratón Ramiro… rasca… rápido… el rincón rrrrojo…». ¡Rrrr! Perdón, me quedé en la erre como una moto."
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Riendo, imitando el motor.",
+        "texto": "¡Jajaja! ¡Brrrrum, brrrrum! ¡Ya! ¡Nos fuimos a la carretera! ¡Ay, Rafael! ¡Otra vez, pero sin motor!"
+      },
+      {
+        "p": 0,
+        "emocion": "concentración",
+        "estilo": "Rápido, aguantando el aire, medio ahogado.",
+        "texto": "«El ratón Ramiro rasca rápido el rincón… ¡rojo! Y corre y se… se re… se rrrre-esconde… tras el reloj… rrruidoso». ¡Pfff! ¡Lo dije!"
+      },
+      {
+        "p": 1,
+        "emocion": "sorpresa",
+        "estilo": "Alzando la voz, aplaudiendo.",
+        "texto": "¡Casi, casi! Pero dijiste «se rrrre-esconde»… ¡con cuatro erres! ¡Jajaja! ¡Ese ratón ya tiene acento de tractor!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa contagiosa",
+        "estilo": "Riéndose con voz grave, sin aire.",
+        "texto": "Jajaja… ja… ay, me duele la lengua. Y el pecho. ¡Ramiro, perdóname! Mañana te prometo un queso… ¡sin erres!"
+      }
+    ],
+    "que_prueba": "Erres múltiples, onomatopeya de motor, voz seria que se rompe en risa y conteo de intentos."
+  },
+  {
+    "id": "f029",
+    "idioma": "es",
+    "categoria": "trabalenguas",
+    "genero_texto": "reto de sibilantes",
+    "titulo": "Los sesenta sabios",
+    "personajes": [
+      {
+        "nombre": "Susana",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz silbante, rápida y divertida.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Sebastián",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 45 años, voz profunda, se traba con las eses.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Sonia",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 25 años, voz alegre, hace de árbitro.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 2,
+        "emocion": "animación",
+        "estilo": "Voz de árbitro de concurso, animada.",
+        "texto": "¡Damas y caballeros, ronda tres! Susana contra Sebastián. Frase oficial: «Sesenta sabios sin sueño sacaron sábanas sosas del sótano sucio». ¡Y… ya!"
+      },
+      {
+        "p": 0,
+        "emocion": "velocidad",
+        "estilo": "Rapidísima, silbando las eses.",
+        "texto": "«Sesenta sabios sin sueño sacaron sábanas sosas del sótano… sucio». ¡Ssss! ¡Sin respirar! ¿Lo vieron? ¡Lo logré!"
+      },
+      {
+        "p": 1,
+        "emocion": "desafío",
+        "estilo": "Confiado, grave, sin prisa.",
+        "texto": "Ja, eso fue velocidad, no estilo. Mi turno: «Sesenta sabios… sin… seseo… sin sueño sa… ¡sasa!… ¡sacaron! sábanas… ¡suplantadas!» ¡No, ssss!"
+      },
+      {
+        "p": 2,
+        "emocion": "risa",
+        "estilo": "Riéndose, intentando mantener la seriedad.",
+        "texto": "¡Jajaja! ¡Sábanas suplantadas! ¡Eso no existe! ¡Falta, falta! ¡Pi-pi-pi! ¡Sebastián, suena como una olla a presión!"
+      },
+      {
+        "p": 1,
+        "emocion": "terquedad",
+        "estilo": "Con orgullo herido, subiendo la voz.",
+        "texto": "¡Pssss! ¡Una más! «Sesenta sabios sin sueño…» ¡Ssssss! ¡Mira, mira, es una culebra de eses! ¡Ssss!… ¡Jajaja, ya no puedo!"
+      },
+      {
+        "p": 0,
+        "emocion": "victoria",
+        "estilo": "Cantando, triunfal.",
+        "texto": "¡Gané, gané, gané! ¡Y el premio es… un helado de sandía! Para mí, para Sonia… y para el sabio que se enredó. ¡Jajaja!"
+      }
+    ],
+    "que_prueba": "Sibilantes repetidas, árbitro con voz de concurso, onomatopeyas y risa; la «ss» sostenida como culebra."
+  },
+  {
+    "id": "f030",
+    "idioma": "es",
+    "categoria": "trabalenguas",
+    "genero_texto": "reto de la che",
+    "titulo": "Chela y el chocolate",
+    "personajes": [
+      {
+        "nombre": "Chela",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 38 años, voz burbujeante y cariñosa.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Chucho",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 42 años, voz grave, bromista.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "reto",
+        "estilo": "Cantarina, marcando cada «ch».",
+        "texto": "A ver, Chucho: «Chela choca chocolate caliente, chilla chispas de choclo y chapotea con chancletas chiquititas». ¡Ahí va!"
+      },
+      {
+        "p": 1,
+        "emocion": "falso orgullo",
+        "estilo": "Fanfarrón, grave, con pausa.",
+        "texto": "¡Chuchería! «Chela choca… chocolate… caliente… y chilla chis… ¡chispas!… de choco… ¡choco-lates! ¡Chancletas!» ¡Chin, chin, chin!"
+      },
+      {
+        "p": 0,
+        "emocion": "carcajada",
+        "estilo": "Carcajada aguda, sin aire.",
+        "texto": "¡Jajaja! ¡Chin, chin, chin! ¡Estás brindando con el trabalenguas! ¡Ay, Chucho, chucho, chucho! ¡Como un tren! ¡Chu, chu!"
+      },
+      {
+        "p": 1,
+        "emocion": "fingida indignación",
+        "estilo": "Ofendido, exagerado.",
+        "texto": "¿Cómo que un tren? ¡Mi lengua es un instrumento fino! ¡Ahora tú! Pero con cuidado, que la última vez te salió «chancleta chilena»."
+      },
+      {
+        "p": 0,
+        "emocion": "concentración",
+        "estilo": "Despacio al principio, y luego acelerando.",
+        "texto": "Mmm… «Chela choca chocolate… caliente…, chilla chispas… de choclo… y chapotea… con… chancletas… chiquititas». ¡Ay, lo logré!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Aplaudiendo, riendo fuerte.",
+        "texto": "¡Bravo, bravo! ¡Plas, plas, plas! ¡Y premio para la campeona: una taza de chocolate caliente! ¡Pero ojo, que quema… chin, chin!"
+      }
+    ],
+    "que_prueba": "Sonido «ch» repetido, onomatopeyas de brindis y tren, aceleración progresiva y risa contagiosa."
+  },
+  {
+    "id": "f031",
+    "idioma": "es",
+    "categoria": "trabalenguas",
+    "genero_texto": "reto de la jota",
+    "titulo": "Juan y la jaula",
+    "personajes": [
+      {
+        "nombre": "Julián",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 30 años, voz ágil, nervioso y bromista.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Josefa",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 55 años, voz firme, burlona y simpática.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Jimena",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 24 años, voz clara y risueña.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "reto",
+        "estilo": "Firme, seca, con una sonrisa en la voz.",
+        "texto": "Julián, hijo, repite: «Juan juntó jugosas jícamas junto a la jaula, y jamás jugó con el juez de los jazmines». ¡Sin trampa!"
+      },
+      {
+        "p": 0,
+        "emocion": "nerviosismo",
+        "estilo": "Acelerado, tropezando.",
+        "texto": "«Juan juntó… jugosas… jícamas junto… a la… ¡jaula! y jamás… ¡ju, ju!… jugó con el… ¡juez! ¡Jazmines!» ¡Jaaa! ¡Jadeo, jadeo!"
+      },
+      {
+        "p": 2,
+        "emocion": "risa",
+        "estilo": "Riendo, intentando hablar.",
+        "texto": "¡Jajaja! ¡Jadeo, jadeo! ¡Suenas como un caballo después de una carrera! ¡Jijiji! ¡Ay, jajaja!"
+      },
+      {
+        "p": 1,
+        "emocion": "burla",
+        "estilo": "Burlona, de abuela traviesa.",
+        "texto": "Ay, mi Julián. Si me das tiempo hasta el jueves, quizás lo repitas sin jadear. ¡Mírame!: «Juan juntó jugosas jícamas…»"
+      },
+      {
+        "p": 1,
+        "emocion": "tropiezo",
+        "estilo": "Trabándose, parando de golpe.",
+        "texto": "«…junto a la jaula, y jamás jugó con el juez de los… de los… ¡juez de los jazmín-ez! ¡jazmines!» ¡Ay, caramba, se me juntó la lengua!"
+      },
+      {
+        "p": 0,
+        "emocion": "carcajada",
+        "estilo": "Riendo muy fuerte, con voz aguda.",
+        "texto": "¡Jajajaja! ¡Doña Josefa también se enredó! ¡La reina de los trabalenguas! ¡Jijiji! ¡Esto lo cuento en todo el barrio!"
+      }
+    ],
+    "que_prueba": "Jota repetida, voces jadeantes, un personaje mayor que también falla y risa en cadena."
+  },
+  {
+    "id": "f032",
+    "idioma": "es",
+    "categoria": "trabalenguas",
+    "genero_texto": "reto de la elle",
+    "titulo": "La llama lenta",
+    "personajes": [
+      {
+        "nombre": "Lola",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 33 años, voz clara y pausada, reta con calma.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Ulises",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 35 años, voz tranquila que se vuelve histérica de risa.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "calma",
+        "estilo": "Calmada, hablando despacio, casi hipnótica.",
+        "texto": "Ulises, respira y repite: «La llama lenta lame la lluvia, y la lluvia llena de luz la lengua de la loma». Despacito, ¿eh?"
+      },
+      {
+        "p": 1,
+        "emocion": "confianza",
+        "estilo": "Tranquilo, arrastrando las eles.",
+        "texto": "«La llama lenta… lame… la lluvia, y la… lluvia… llena de… luz… la len… la lengua de la… ¡loma!» ¡Lo dije! ¡Lo dije bien!"
+      },
+      {
+        "p": 0,
+        "emocion": "sorpresa",
+        "estilo": "Con voz de asombro y risa en la garganta.",
+        "texto": "Eh… casi. Dijiste «la lenga de la lomba». ¡Pfff! La lomba, la lomba… ¡jajaja! ¿Qué es una lomba?"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Riendo y respirando entrecortado.",
+        "texto": "¡Jajaja! ¡Una lomba! ¡Es un animal! Un animal muy… lento. ¡La lomba lenta lame la lluvia! ¡Jajaja! ¡Ay, no puedo más!"
+      },
+      {
+        "p": 0,
+        "emocion": "complicidad",
+        "estilo": "Cómplice, con voz cálida.",
+        "texto": "Anda, otra vez. Y esta vez, sin pensar. Como quien canta bajito en la ducha. «La llama lenta lame la lluvia…»"
+      },
+      {
+        "p": 1,
+        "emocion": "triunfo",
+        "estilo": "Entusiasmado, subiendo la voz.",
+        "texto": "«¡La llama lenta lame la lluvia, y la lluvia llena de luz la lengua de la loma!» ¡Sí! ¡Sí! ¡La lomba existe, y es una loma!"
+      }
+    ],
+    "que_prueba": "Eles y eles dobles con ritmo lento, un error inventado («lomba») y risa que cierra con triunfo."
+  },
+  {
+    "id": "f033",
+    "idioma": "es",
+    "categoria": "trabalenguas",
+    "genero_texto": "reto de la cu",
+    "titulo": "Quico y los quesos",
+    "personajes": [
+      {
+        "nombre": "Quico",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 37 años, voz juguetona, presume de dicción.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Maite",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 35 años, voz risueña, reta con malicia.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Don Quirino",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 68 años, voz ronca y paciente, hace de juez.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 2,
+        "emocion": "formalidad cómica",
+        "estilo": "Solemne como un juez, ronco.",
+        "texto": "¡Orden, orden! Comienza el gran reto. Frase: «Quico quiso cocinar quince quesos con coco, quedó quieto y cantó quejas al quinqué»."
+      },
+      {
+        "p": 0,
+        "emocion": "presunción",
+        "estilo": "Fanfarrón, mirando a Maite.",
+        "texto": "¡Pan comido! «Quico quiso cocinar… quince quesos con… ¡coco!, quedó quieto… y cantó… ¡quejas! al ¡quinqué!» ¡Sin un solo tropiezo!"
+      },
+      {
+        "p": 1,
+        "emocion": "malicia",
+        "estilo": "Burlona, cantarina.",
+        "texto": "Un momentito, Quico. Ahora… ¡a la velocidad doble! ¡Tic, tac, tic, tac! ¡Cuenta Don Quirino! ¡Uno, dos, tres, ya!"
+      },
+      {
+        "p": 0,
+        "emocion": "agitación",
+        "estilo": "Muy rápido, enredado.",
+        "texto": "«¡Quico quiso cocinar quince coquesos! ¡Quesos con coque!… ¡quecos con… quesos!» ¡Ay, ay, ay, el queso se me fue de la boca!"
+      },
+      {
+        "p": 2,
+        "emocion": "juicio",
+        "estilo": "Ronco y serio, con una risita.",
+        "texto": "Hmm… hmm… ¡Fallo del tribunal! El acusado, Quico, queda condenado a repetir «quinqué» diez veces… ¡con la boca llena de coco!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo a carcajadas, derrotado.",
+        "texto": "¡Jajajaja! ¡Está bien, está bien! Quinqué, quinqué, quin… ¡Ay, jajaja! ¡Maite, tú ganas, tú ganas! ¡Pero invito el queso!"
+      }
+    ],
+    "que_prueba": "Sonido qu/co/k en repetición, aceleración del ritmo, juez con voz ronca y risa que cierra."
+  },
+  {
+    "id": "f034",
+    "idioma": "en",
+    "categoria": "trabalenguas",
+    "genero_texto": "friendly challenge",
+    "titulo": "Brenda's Blue Brew",
+    "personajes": [
+      {
+        "nombre": "Brenda",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her 30s, bright and playful voice, loves challenges.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Colin",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 30s, deep and calm voice, gets tangled and laughs.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Maya",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her 20s, bubbly referee voice.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 2,
+        "emocion": "excited",
+        "estilo": "Announcer-style, bright and loud.",
+        "texto": "Ladies and gentlemen, round one! The sentence is: ‘Brisk Brenda brews bright blue berry broth in a bubbling brass bucket.’ Colin, you're up!"
+      },
+      {
+        "p": 1,
+        "emocion": "confident",
+        "estilo": "Calm and cocky, slow.",
+        "texto": "Easy. ‘Brisk Brenda brews… bright blue… berry… broth… in a… bubbling… brass… bucket.’ Ha! See? Smooth as butter."
+      },
+      {
+        "p": 0,
+        "emocion": "mocking",
+        "estilo": "Teasing, sing-song.",
+        "texto": "Smooth, he says! Now say it fast. Three times. No breaths. Maya, start the clock! Tick, tick, tick, tick…"
+      },
+      {
+        "p": 1,
+        "emocion": "tangled",
+        "estilo": "Very fast, tripping over every word.",
+        "texto": "‘Brisk Brenda brews… blisk blenda… brew… blue bubbling… brucket!’ No. ‘Brisk… Bress… Brenda’s buckets are… bubbly… bbbb!’"
+      },
+      {
+        "p": 2,
+        "emocion": "laughing",
+        "estilo": "Laughing out loud, wheezing.",
+        "texto": "Ha ha ha! Bubbly buckets! ‘Bbbb!’ Colin sounds like a boat engine! Ha! Oh, my sides! Penalty, penalty!"
+      },
+      {
+        "p": 1,
+        "emocion": "giving up",
+        "estilo": "Defeated, laughing, breathless.",
+        "texto": "Okay, okay, I surrender. Brenda is the queen of broth. But, uh, can somebody get me a glass of water? My tongue just… fell asleep."
+      }
+    ],
+    "que_prueba": "English B/br clusters at speed, mixed-up words, boat-engine onomatopoeia and shared laughter."
+  },
+  {
+    "id": "f035",
+    "idioma": "es",
+    "categoria": "poesia",
+    "genero_texto": "poema sobre la lluvia",
+    "titulo": "Versos de la lluvia",
+    "personajes": [
+      {
+        "nombre": "Isabel",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Poeta de unos 45 años, voz cálida, pausada y emotiva al recitar.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Andrés",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 50 años, voz grave y reflexiva, escucha y comenta.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "solemnidad",
+        "estilo": "Recitado lento, con pausas largas entre versos.",
+        "texto": "Escucha: «Cae la lluvia, gota a gota… sobre el techo de la tarde. Cada gota… una nota. Cada nota… un recuerdo que arde»."
+      },
+      {
+        "p": 1,
+        "emocion": "emoción contenida",
+        "estilo": "Grave, pausado, casi susurrando.",
+        "texto": "Isabel… «un recuerdo que arde». ¡Qué hermosa imagen! Casi puedo oír el tic, tic, tic… de la lluvia en la ventana de mi infancia."
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Suave, agradecida, sonriendo.",
+        "texto": "Gracias, Andrés. La escribí una noche de tormenta, con una taza de té y el gato dormido en mis rodillas… Todo olía a tierra mojada."
+      },
+      {
+        "p": 1,
+        "emocion": "curiosidad",
+        "estilo": "Subiendo apenas el tono, interesado.",
+        "texto": "Y dime… ¿por qué «arde»? ¿No es la lluvia lo contrario del fuego? ¿Qué quiso decir tu corazón con ese verso?"
+      },
+      {
+        "p": 0,
+        "emocion": "asombro suave",
+        "estilo": "Pausada, buscando las palabras.",
+        "texto": "Que hasta lo que apaga… también alumbra. La lluvia apaga la sed de la tierra… y enciende, sin querer, la memoria. ¿Ves? Todo se toca."
+      },
+      {
+        "p": 1,
+        "emocion": "admiración",
+        "estilo": "Lento, cálido, en voz baja.",
+        "texto": "Hmm… «Todo se toca». Eso sí es un verso. Léelo otra vez, por favor… esta vez con la ventana abierta."
+      }
+    ],
+    "que_prueba": "Recitado lento con pausas largas, tono reflexivo y comentario posterior en conversación natural."
+  },
+  {
+    "id": "f036",
+    "idioma": "es",
+    "categoria": "poesia",
+    "genero_texto": "poema al mar",
+    "titulo": "El mar de la abuela",
+    "personajes": [
+      {
+        "nombre": "Sofía",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Mujer de unos 26 años, voz clara y tímida al leer su poema.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Maestro Ismael",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 65 años, voz rica, grave y amable de profesor de literatura.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Pilar",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz alegre, amiga del taller.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 1,
+        "emocion": "calidez",
+        "estilo": "Cálido, animando.",
+        "texto": "Adelante, Sofía. Este círculo de poesía es un lugar seguro. Lee con tu voz, no con la voz que crees que debes tener."
+      },
+      {
+        "p": 0,
+        "emocion": "nerviosismo suave",
+        "estilo": "Voz temblorosa al principio, que se afirma.",
+        "texto": "Se llama «El mar de la abuela». «Mi abuela guardaba el mar en un frasco… y a veces, de noche… me dejaba oír el oleaje. Ssshhh… ssshhh…»"
+      },
+      {
+        "p": 2,
+        "emocion": "emoción",
+        "estilo": "Suspirando, conmovida.",
+        "texto": "Ay, Sofía… ¡«ssshhh, ssshhh»! Se me puso la piel de gallina. Y ese frasco… ¡qué imagen más tierna y más enorme!"
+      },
+      {
+        "p": 1,
+        "emocion": "solemnidad",
+        "estilo": "Pausado, de maestro, bajando el tono.",
+        "texto": "Fíjense: lo grande, contenido en lo pequeño. Eso es poesía. Dime, Sofía… ¿el frasco existía de verdad?"
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Con una sonrisa en la voz, ya tranquila.",
+        "texto": "Existía… era una botella de vidrio azul. Mi abuela decía que, si pegabas la oreja, el mar te contaba su día. Yo le creía… todavía le creo."
+      },
+      {
+        "p": 2,
+        "emocion": "alegría",
+        "estilo": "Animada, aplaudiendo.",
+        "texto": "¡Bravo, bravo, Sofía! ¡Plas, plas, plas! ¡Yo también le creo! Mañana traigo una botella… ¡y a ver si me cuenta algo!"
+      }
+    ],
+    "que_prueba": "Voz tímida que se afirma durante el recitado, sonidos «ssshhh» de oleaje y comentarios cálidos."
+  },
+  {
+    "id": "f037",
+    "idioma": "es",
+    "categoria": "poesia",
+    "genero_texto": "poema con humor",
+    "titulo": "Oda al café frío",
+    "personajes": [
+      {
+        "nombre": "Gonzalo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 38 años, voz dramática exagerada, amante del café.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Marisol",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 36 años, voz irónica y divertida.",
+        "voz_lista": "ono_anna"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "dramatismo",
+        "estilo": "Teatral, con la mano en el pecho, vibrando.",
+        "texto": "¡Oda al café frío! «Oh, taza de ayer, olvidada en la mesa, ¿por qué me abandonas con tu amarga tristeza… tibia, tibia, tibia?»"
+      },
+      {
+        "p": 1,
+        "emocion": "burla",
+        "estilo": "Aplaudiendo con ironía.",
+        "texto": "¡Bravo, bravo, qué desgarro! ¡Plas, plas! Gonzalo, es un café… no un amor perdido. Se calienta en el microondas. ¡Ding!"
+      },
+      {
+        "p": 0,
+        "emocion": "indignación",
+        "estilo": "Ofendido, subiendo el tono.",
+        "texto": "¡Sacrilegio! ¡Profanación! ¡Un café recalentado es un poema revisado por un abogado! ¡Pierde toda su alma, Marisol!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riendo con ganas.",
+        "texto": "¡Jajaja! ¡Un poema revisado por un abogado! ¡Eso sí es verso! Apúntalo. Ahora, léeme el final, el de la taza vacía."
+      },
+      {
+        "p": 0,
+        "emocion": "melancolía fingida",
+        "estilo": "Lento, suspirando, exagerado.",
+        "texto": "«Y al fin, taza mía, quedó tu fondo… marrón y callado, como un lunes sin nadie… ¡Glup! Fin.» Gracias, gracias, no se levanten."
+      },
+      {
+        "p": 1,
+        "emocion": "ternura risueña",
+        "estilo": "Cálida, entre risas.",
+        "texto": "Es lo más honesto que has escrito. Anda, te invito a un café… calientito. Y sin versos."
+      }
+    ],
+    "que_prueba": "Poema declamado con dramatismo exagerado y humor, contraste con la voz irónica y comentario en tono ligero."
+  },
+  {
+    "id": "f038",
+    "idioma": "es",
+    "categoria": "poesia",
+    "genero_texto": "poema nocturno",
+    "titulo": "La luna en el balcón",
+    "personajes": [
+      {
+        "nombre": "Renata",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 42 años, voz suave, nocturna y envolvente.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Matías",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 44 años, voz tranquila, tímido, escucha.",
+        "voz_lista": "dylan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "misterio suave",
+        "estilo": "Susurrando, casi cantando.",
+        "texto": "Mira por la ventana, Matías. Te leo: «La luna se sentó en mi balcón, con su vestido de plata… y no pidió permiso. Solo se quedó. Y el silencio… le sirvió té de estrellas»."
+      },
+      {
+        "p": 1,
+        "emocion": "asombro",
+        "estilo": "Bajo, sorprendido, pausado.",
+        "texto": "Qué bonito… «el silencio le sirvió té de estrellas». Nunca había pensado en el silencio como… como un anfitrión."
+      },
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Dulce, con una pequeña risa.",
+        "texto": "Es que a veces, cuando vivo sola, el silencio es el único que se queda. Y he aprendido a tratarlo como a un buen invitado."
+      },
+      {
+        "p": 1,
+        "emocion": "sinceridad",
+        "estilo": "Voz baja, sincera, sin prisa.",
+        "texto": "Yo… yo escribo también, ¿sabes? Pero nunca lo leo en voz alta. Me da pena. Mis versos suenan… como una puerta que chirría. ¡Cric!"
+      },
+      {
+        "p": 0,
+        "emocion": "ánimo",
+        "estilo": "Cálida, muy cercana.",
+        "texto": "Entonces léeme uno, ahora. Aquí, con la luna de testigo. Yo me quedo callada… como el silencio. ¡Lo prometo!"
+      },
+      {
+        "p": 1,
+        "emocion": "valentía",
+        "estilo": "Respirando hondo, temblando y luego firme.",
+        "texto": "Está bien… «Si el reloj se detuviera, yo te diría un secreto: que el tiempo, a tu lado, es solo… una manera de volver a casa»."
+      }
+    ],
+    "que_prueba": "Recitado susurrado, imágenes poéticas, vergüenza que se convierte en valentía y pausas naturales."
+  },
+  {
+    "id": "f039",
+    "idioma": "es",
+    "categoria": "poesia",
+    "genero_texto": "poema para niños",
+    "titulo": "La nube que perdió su sombra",
+    "personajes": [
+      {
+        "nombre": "Abuela Lidia",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 70 años, voz dulce, pausada y juguetona.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Nieta Emma",
+        "genero": "mujer",
+        "edad": "niña",
+        "descripcion": "Nieta de unos 9 años, voz aguda, curiosa y alegre.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Abuelo Tomás",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 72 años, voz ronca y bondadosa, bromea.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "ternura",
+        "estilo": "Dulce, lenta, como arrullando.",
+        "texto": "Escucha, Emma: «Una nube perdió su sombra… y la buscó por el cielo, por el campo y por la sombra del abuelo… que dormía… ¡zzz!… bajo el sombrero»."
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Con voz de niña, riéndose.",
+        "texto": "¡Jajaja! ¡Abuelo Tomás, te nombró en el poema! ¡Y roncabas! ¿Hacías «zzz» o «hrrr»? ¡Dime, dime!"
+      },
+      {
+        "p": 2,
+        "emocion": "gruñón cariñoso",
+        "estilo": "Fingiendo ofensa, con ronquera alegre.",
+        "texto": "¡Yo no ronco, mi niña! ¡Respiro con entusiasmo! ¡Hrrr-pff! ¡Hrrr-pff! ¡Ya ves, es música, es música!"
+      },
+      {
+        "p": 0,
+        "emocion": "complicidad",
+        "estilo": "Divertida, bajando la voz.",
+        "texto": "Emma, ¿y sabes cómo termina? «La nube encontró su sombra… cuando el sol salió a buscarla… porque sin sombra, la tarde… no sabe dónde descansar»."
+      },
+      {
+        "p": 1,
+        "emocion": "asombro",
+        "estilo": "Bajito, pensativa.",
+        "texto": "Abuela… entonces la sombra no es algo malo. Es… como un abrazo. Un abrazo de la tierra a la nube. ¿Verdad?"
+      },
+      {
+        "p": 0,
+        "emocion": "emoción",
+        "estilo": "Muy tierna, casi llorando de gusto.",
+        "texto": "Exactamente, mi cielo. Eso mismo. Y ahora, a lavarse las manos… que el pan con mantequilla ya está calentito. ¡Pum, pum, a la mesa!"
+      }
+    ],
+    "que_prueba": "Recitado dulce de arrullo, nieta como personaje familiar, onomatopeyas de ronquido y comentario poético."
+  },
+  {
+    "id": "f040",
+    "idioma": "es",
+    "categoria": "poesia",
+    "genero_texto": "poema en rueda de amigos",
+    "titulo": "Versos del taller",
+    "personajes": [
+      {
+        "nombre": "Bruno",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 34 años, voz firme que recita con orgullo y se ríe.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Alma",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 30 años, voz clara, comentarista del grupo.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Teodora",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 62 años, voz grave, humor seco y sabio.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "orgullo",
+        "estilo": "Declamando con voz grande, pausas teatrales.",
+        "texto": "Mi poema se llama «Domingo». «El domingo es un perro que duerme a la puerta de la semana… y mueve la cola… cuando por fin lo miras»."
+      },
+      {
+        "p": 1,
+        "emocion": "entusiasmo",
+        "estilo": "Rápida, alegre, aplaudiendo.",
+        "texto": "¡Qué bueno! «Un perro que duerme a la puerta de la semana». ¡Me gustó muchísimo, Bruno! ¡Se siente el aire de la tarde! ¡Fuuu!"
+      },
+      {
+        "p": 2,
+        "emocion": "ironía suave",
+        "estilo": "Seca, pausada, con una sonrisa.",
+        "texto": "Está lindo, hijo. Aunque… el perro, ¿no estará un poco aburrido? Digo, mover la cola todo el domingo… ¡se le cansa el rabo!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo, ligeramente avergonzado.",
+        "texto": "¡Jajaja! Doña Teodora, ¡qué ocurrente! Tiene razón. Quizá le falta… un paseo. Al verso… no al perro."
+      },
+      {
+        "p": 2,
+        "emocion": "sabiduría",
+        "estilo": "Lenta, pausada, cálida.",
+        "texto": "Ya ves: mejor un verso con un poco de cansancio… que un domingo sin descanso. Eso… eso sí es poesía, Bruno."
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Cálida, animando.",
+        "texto": "Entonces vamos a escribirle un segundo verso, entre los tres: el paseo del domingo. Yo pongo la correa… ¡clic!… y ustedes, la calle."
+      }
+    ],
+    "que_prueba": "Recitado orgulloso, comentarios con ironía seca, risas y cierre colaborativo."
+  },
+  {
+    "id": "f041",
+    "idioma": "en",
+    "categoria": "poesia",
+    "genero_texto": "evening poem",
+    "titulo": "The Kettle Sings",
+    "personajes": [
+      {
+        "nombre": "Helena",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her 50s, warm, slow poetic voice, reciting.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Arthur",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 50s, thoughtful deep voice, a little humorous.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "solemn",
+        "estilo": "Slow, reverent, with long pauses.",
+        "texto": "Listen: ‘The kettle sings a small, warm song… of steam and tea and Sunday long. And someone, somewhere, hums along… and the house forgets it was ever alone.’"
+      },
+      {
+        "p": 1,
+        "emocion": "moved",
+        "estilo": "Quiet, a bit hoarse with emotion.",
+        "texto": "‘The house forgets it was ever alone.’ Helena… that last line is so quiet. It lands like a… like a soft ‘plink’ in a bowl of water."
+      },
+      {
+        "p": 0,
+        "emocion": "playful",
+        "estilo": "Teasing, smiling in the voice.",
+        "texto": "Careful, Arthur. A compliment from you is rarer than a Sunday without rain. Are you sure the kettle isn't going to whistle… ‘Wheeeeee!’… for dramatic effect?"
+      },
+      {
+        "p": 1,
+        "emocion": "laughing",
+        "estilo": "Laughing, then more serious.",
+        "texto": "Ha ha! Ha! Fine, fine, I'm a softie. But truly: why a kettle? Why not a violin, or a river, or the moon?"
+      },
+      {
+        "p": 0,
+        "emocion": "tender",
+        "estilo": "Tender, softly spoken.",
+        "texto": "Because the small things carry the loudest love. A river sings for everyone… a kettle sings only for the people in the kitchen."
+      },
+      {
+        "p": 1,
+        "emocion": "admiring",
+        "estilo": "Slow, warm, almost whispering.",
+        "texto": "Then I'd like to be in your kitchen. Would you read it once more? This time, I'll make the tea."
+      }
+    ],
+    "que_prueba": "Slow reverent recital in English with long pauses, onomatopoeia ‘plink’ and ‘wheee’, then a light reflective chat."
+  },
+  {
+    "id": "f042",
+    "idioma": "en",
+    "categoria": "poesia",
+    "genero_texto": "street poem",
+    "titulo": "Rain on Elm Street",
+    "personajes": [
+      {
+        "nombre": "Jonah",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 30s, energetic spoken-word voice, rhythmic and bold.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Nora",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her 30s, calm, clear voice, a poet friend giving feedback.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Gran",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Grandmother in her 70s, kind, creaky voice, speaks slowly.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "bold",
+        "estilo": "Rhythmic and bold, like spoken word, punchy.",
+        "texto": "‘Rain on Elm Street! Drip, drop, stop! Puddles in the pockets of the sidewalk, sneakers sing, and the whole street… hums its little tune.’"
+      },
+      {
+        "p": 1,
+        "emocion": "enthusiastic",
+        "estilo": "Quick, warm, clapping.",
+        "texto": "Jonah! That rhythm! ‘Drip, drop, stop!’ I could dance to it. But tell me, what's the heart of it? What is the street really humming?"
+      },
+      {
+        "p": 0,
+        "emocion": "thoughtful",
+        "estilo": "Slower, quieter than before.",
+        "texto": "Honestly? My grandmother's laugh. Every time it rains, I hear her on the porch, saying: ‘Let it come, child, let it come.’"
+      },
+      {
+        "p": 2,
+        "emocion": "amused",
+        "estilo": "Creaky and kind, chuckling.",
+        "texto": "Well, well, Jonah. You put my porch in a poem. Hee, hee. I only said that because my knees were hurting… and I didn't want to move!"
+      },
+      {
+        "p": 0,
+        "emocion": "surprised laughing",
+        "estilo": "Bursting into laughter.",
+        "texto": "Gran! You were here the whole time? Ha ha ha! Oh, that is so much better. ‘Let it come’… a verse born of bad knees!"
+      },
+      {
+        "p": 1,
+        "emocion": "tender",
+        "estilo": "Gentle, smiling.",
+        "texto": "And that's the best kind of poem, Jonah. The one that happens by accident… and then stays forever."
+      }
+    ],
+    "que_prueba": "Rhythmic spoken-word with onomatopoeia, an older creaky voice joining, laughter and tender closing in English."
+  },
+  {
+    "id": "f043",
+    "idioma": "es",
+    "categoria": "rima",
+    "genero_texto": "juego de rimas",
+    "titulo": "La rima del tendero",
+    "personajes": [
+      {
+        "nombre": "Tendero Anselmo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 50 años, voz alegre y cantarina de mercado.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Clienta Nelly",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz rápida y burlona, contesta en rima.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "pregón rimado",
+        "estilo": "Cantando como pregonero, alargando las vocales.",
+        "texto": "¡Pasen, pasen al mercado! Tengo el pan recién horneado, la manzana y el durazno, ¡y el queso bien curado!"
+      },
+      {
+        "p": 1,
+        "emocion": "retadora",
+        "estilo": "Rápida, juguetona, siguiendo el ritmo.",
+        "texto": "¡Qué bonito su pregón! Pero dígame, patrón: ¿tiene cebolla de alcurnia… o de las que hacen lloriqueo… y mucho dolor de ojo?"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo, con ritmo.",
+        "texto": "¡Jajaja! ¡Con rima me ha ganado! Cebolla, cebolla, cebollita, para el guiso y la ensalada, ¡y una lagrimita…ay… sin pena de nada!"
+      },
+      {
+        "p": 1,
+        "emocion": "entusiasmo",
+        "estilo": "Acelerando, aplaudiendo.",
+        "texto": "¡Qué rapidez, qué talento! ¡Plas, plas, plas, al momento! Entonces deme un kilo de zanahoria, y medio de tomate… ¡sin regateo!"
+      },
+      {
+        "p": 0,
+        "emocion": "orgullo",
+        "estilo": "Fuerte, cantando.",
+        "texto": "¡Aquí están, bien frescas, bien crujientes! ¡Crac, crac, crac! Y de regalo, un limón: que el que rima… ¡merece un montón!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Cantarina, despidiéndose.",
+        "texto": "¡Gracias, tendero cantor! Mañana vuelvo, con más rima y mejor humor. ¡Hasta luego, hasta pronto, que viva el mercado… y el tono!"
+      }
+    ],
+    "que_prueba": "Rimas rápidas en ping-pong, pregón cantado y onomatopeyas; los versos obligan a conservar ritmo y entonación."
+  },
+  {
+    "id": "f044",
+    "idioma": "es",
+    "categoria": "rima",
+    "genero_texto": "canto de fiesta infantil",
+    "titulo": "La fiesta de Lucas",
+    "personajes": [
+      {
+        "nombre": "Tía Marcela",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz animadísima de animadora de fiestas.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Tío Beto",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 42 años, voz grave y chistosa, repite el canto.",
+        "voz_lista": "ryan"
+      },
+      {
+        "nombre": "Papá Lucas",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 38 años, voz risueña, cumpleañero, aunque ya adulto.",
+        "voz_lista": "aiden"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "animación",
+        "estilo": "Cantando muy fuerte, como animadora.",
+        "texto": "¡Atención, atención, todos al salón! ¡Que empieza el cántico del cumpleañero campeón! ¡Una palmada! ¡Dos palmadas! ¡Plas, plas!"
+      },
+      {
+        "p": 1,
+        "emocion": "ritmo",
+        "estilo": "Grave y rítmico, repitiendo.",
+        "texto": "¡Una palmada, dos palmadas, la torta está preparada! ¡Plas, plas! ¡Tres palmadas, cuatro palmadas, la sonrisa está lanzada!"
+      },
+      {
+        "p": 2,
+        "emocion": "risa",
+        "estilo": "Riendo, tímido.",
+        "texto": "¡Jajaja! ¡Basta, basta, que me ruborizo! ¡Si hasta las velas se reían, miren! ¡Ffff! ¡Ffff! ¡Me falta aire!"
+      },
+      {
+        "p": 0,
+        "emocion": "ánimo",
+        "estilo": "Subiendo la energía, gritando.",
+        "texto": "¡Que sople, que sople, que no se detenga! ¡Una, dos, tres, y que las velitas se vayan… «¡fuuuu!»… como un suspiro de tren!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Carcajada grave, aplaudiendo.",
+        "texto": "¡Bravo, Lucas, bravo! ¡Plas, plas, plas, plas! ¡Que viva el pastel, que viva el sabor, que viva la fiesta, que viva el amor!"
+      },
+      {
+        "p": 2,
+        "emocion": "alegría",
+        "estilo": "Cantando fuerte, ya sin vergüenza.",
+        "texto": "¡Y que viva la torta de chocolate! ¡Con crema, con fresas, con dulce, con todo! ¡Hip, hip, hurra! ¡Hip, hip, hurra! ¡Jajaja!"
+      }
+    ],
+    "que_prueba": "Cántico de fiesta con palmadas, soplidos y vítores, tres voces con mucha energía y repeticiones rítmicas."
+  },
+  {
+    "id": "f045",
+    "idioma": "es",
+    "categoria": "rima",
+    "genero_texto": "adivinanzas en rima",
+    "titulo": "Adivina, adivinador",
+    "personajes": [
+      {
+        "nombre": "Abuelo Genaro",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Hombre de unos 74 años, voz pausada y traviesa, gran adivinador.",
+        "voz_lista": "uncle_fu"
+      },
+      {
+        "nombre": "Nieta Julia",
+        "genero": "mujer",
+        "edad": "joven",
+        "descripcion": "Nieta de unos 20 años, voz rápida y alegre, participa en el juego.",
+        "voz_lista": "sohee"
+      },
+      {
+        "nombre": "Abuela Berta",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 70 años, voz dulce y burlona.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "misterio juguetón",
+        "estilo": "Misterioso, bajando la voz, saboreando.",
+        "texto": "Adivina, adivinanza: tiene alas y no es ave, tiene manto y no es rey… ¡ni se sienta en un trono, pero vuela con ley!"
+      },
+      {
+        "p": 1,
+        "emocion": "pensativa",
+        "estilo": "Murmurando, pensativa, rápida.",
+        "texto": "Hmmm… ¿un murciélago? ¡No! ¿Una mariposa? ¿Con manto de colores? ¡Ay, abuelo, estás jugando sucio!"
+      },
+      {
+        "p": 2,
+        "emocion": "burla",
+        "estilo": "Burlona, con una risita.",
+        "texto": "Ay, Genaro, si es tan fácil… ¡es la mariposa, mi niña! Alas de seda… y vuelo sin prisa. ¡Eso lo sabe hasta el gato!"
+      },
+      {
+        "p": 0,
+        "emocion": "falsa indignación",
+        "estilo": "Ofendido, exagerando.",
+        "texto": "¡Berta! ¡Me arruinas el acertijo! ¡Con la ceja levantada y todo! Pues ahora te toca a ti: ¿Qué cosa, qué cosa, mientras más la usas… más se acorta?"
+      },
+      {
+        "p": 2,
+        "emocion": "reflexión",
+        "estilo": "Lenta, saboreando.",
+        "texto": "Mmm… mientras más se usa… más se acorta… ¡el lápiz! ¡Claro, el lápiz! ¡Y con la goma, se gasta… y se borra!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Aplaudiendo, entusiasmada.",
+        "texto": "¡Bravo, abuela! ¡Plas, plas! ¡Gana la abuela, gana la tarde, gana la rima! ¡Y gana el que lleve el pastel de manzana… a la mesa!"
+      }
+    ],
+    "que_prueba": "Rimas de adivinanza con entonación misteriosa y respuestas rápidas, voces mayores y jóvenes, aplausos y risas."
+  },
+  {
+    "id": "f046",
+    "idioma": "es",
+    "categoria": "rima",
+    "genero_texto": "pregón rimado",
+    "titulo": "El heladero poeta",
+    "personajes": [
+      {
+        "nombre": "Heladero Rubén",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 45 años, voz alegre y cantarina, pregona rimas.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Clienta Paula",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 35 años, voz burlona y simpática, contesta en rima.",
+        "voz_lista": "vivian"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "pregón",
+        "estilo": "Cantando como heladero ambulante, alargando las vocales.",
+        "texto": "¡Helaaaados, helados! ¡De fresa y de coco, de menta y de mango! ¡Si no los pruebas hoy, te quedas con el antojo… tango, tango!"
+      },
+      {
+        "p": 1,
+        "emocion": "juguetona",
+        "estilo": "Rápida, con ritmo, riendo.",
+        "texto": "¡Ay, qué rima tan poquita! ¡«Mango» con «tango» ya se usó! Pero dígame, poeta: ¿tiene helado de lúcuma… sin pagar demasiado?"
+      },
+      {
+        "p": 0,
+        "emocion": "reto",
+        "estilo": "Pausado, con picardía.",
+        "texto": "¡Lúcuma, lúcuma! La reina de la cuma, ¡suave como la espuma, dulce como la bruma! ¡Un cono por una sonrisa, una bola por una pluma!"
+      },
+      {
+        "p": 1,
+        "emocion": "risa",
+        "estilo": "Riéndose, aplaudiendo.",
+        "texto": "¡Jajaja! ¡Una pluma! ¡Traeré la del loro! Pero venga, no se me enoje: póngame dos bolas, y que no se derritan… ¡ni se pongan flojas!"
+      },
+      {
+        "p": 0,
+        "emocion": "orgullo",
+        "estilo": "Fuerte, entusiasmado.",
+        "texto": "¡Aquí tiene, señora, dos bolas de gloria, con crema y con cono, para el que recuerda… una linda historia! ¡Tin, tin, tin!, suena la campanita."
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Cantarina, despidiéndose.",
+        "texto": "¡Gracias, heladero cantor! Mañana vuelvo, con una rima… de limón y de calor. ¡Que viva el helado, que viva el sabor!"
+      }
+    ],
+    "que_prueba": "Pregón rimado con vocales largas y campanita, ping-pong de rimas y cambios de ritmo."
+  },
+  {
+    "id": "f047",
+    "idioma": "es",
+    "categoria": "rima",
+    "genero_texto": "canción de rueda",
+    "titulo": "La ronda de los colores",
+    "personajes": [
+      {
+        "nombre": "Profesora Inés",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 40 años, voz cantarina y animada, líder del taller de rimas.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Samuel",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 35 años, voz grave, entra tarde pero contagia el ritmo.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Noemí",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 28 años, voz alta y alegre.",
+        "voz_lista": "sohee"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "animación",
+        "estilo": "Cantando y dando palmas, muy rítmica.",
+        "texto": "¡Rueda, rueda, ronda, ronda! Rojo, rojo como la fresa, azul, azul como la mar, verde, verde como la hoja… ¡y amarillo, a cantar!"
+      },
+      {
+        "p": 2,
+        "emocion": "alegría",
+        "estilo": "Muy aguda, animada, aplaudiendo.",
+        "texto": "¡Naranja, naranja, la mandarina! ¡Morado, morado, la uva madura! ¡Blanco, blanco, la leche tibia! ¡Y negro, negro… la noche pura!"
+      },
+      {
+        "p": 1,
+        "emocion": "entrada tardía",
+        "estilo": "Grave, jadeando, con una risa.",
+        "texto": "¡Perdón por llegar tarde! ¡Ya me subo al tren! ¡Chu, chu, chu, chu! ¡Rosa, rosa, la flor del prado, y gris, gris, el elefante… cansado!"
+      },
+      {
+        "p": 0,
+        "emocion": "risa",
+        "estilo": "Riendo, animando.",
+        "texto": "¡Jajaja! ¡Samuel con su tren! ¡Qué gracioso! ¡Todos juntos, un, dos, tres: rojo, azul, verde… ¡y al revés!"
+      },
+      {
+        "p": 2,
+        "emocion": "reto",
+        "estilo": "Rápida, con un giro cómico.",
+        "texto": "¡Al revés! ¡Verde, azul, rojo! ¡Amarillo, naranja, ojo! ¡Ay, no, me enredé! ¡Jajaja! ¡Se me cruzaron los colores!"
+      },
+      {
+        "p": 1,
+        "emocion": "carcajada",
+        "estilo": "Carcajada grave y aplauso.",
+        "texto": "¡Jajaja! ¡Un arcoíris descompuesto! ¡Plas, plas! ¡Una vez más y con más ritmo! ¡Ronda, ronda… que no pare la rima!"
+      }
+    ],
+    "que_prueba": "Canto de ronda con colores, ritmo de palmas, entrada tardía con tren, inversión que enreda y risas."
+  },
+  {
+    "id": "f048",
+    "idioma": "es",
+    "categoria": "rima",
+    "genero_texto": "pelea de rimas amistosa",
+    "titulo": "Duelo de rimas",
+    "personajes": [
+      {
+        "nombre": "Tomi",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 30 años, voz rápida y rítmica, estilo de batalla de rimas amistosa.",
+        "voz_lista": "aiden"
+      },
+      {
+        "nombre": "Lupita",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 28 años, voz pícara y ágil, responde con rima.",
+        "voz_lista": "ono_anna"
+      },
+      {
+        "nombre": "Presentador Víctor",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 45 años, voz de presentador de concurso.",
+        "voz_lista": "ryan"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 2,
+        "emocion": "locución",
+        "estilo": "Voz de concurso, grande y animada.",
+        "texto": "¡Damas y caballeros, bienvenidos al duelo de rimas! ¡A mi derecha, Tomi, el relámpago! ¡A mi izquierda, Lupita, la brisa! ¡Y… arranca!"
+      },
+      {
+        "p": 0,
+        "emocion": "reto",
+        "estilo": "Rápido, rítmico, con swing.",
+        "texto": "Yo soy Tomi, el que rima sin parar, rápido como el viento, ¡tic, tac, a volar! No hay palabra que me asuste, ni verso que me frene… ¡pum, pum, pum! ¡Aquí viene!"
+      },
+      {
+        "p": 1,
+        "emocion": "picardía",
+        "estilo": "Ágil, rítmica, burlona.",
+        "texto": "Soy Lupita, la que rima con arte, tu relámpago es ruido… ¡yo soy el baluarte! Tú vienes con prisa, yo traigo canción, y mi estribillo… ¡es mejor que tu ración!"
+      },
+      {
+        "p": 0,
+        "emocion": "tropiezo",
+        "estilo": "Atropellado, tratando de no perder el ritmo.",
+        "texto": "¡Eso es mentira, yo… yo no me asusto! Tengo un verso… un verso… ¡un verso con… bus… basto! ¡No! ¡Con… susto! ¡Pff! ¡Perdí el ritmo!"
+      },
+      {
+        "p": 2,
+        "emocion": "risa",
+        "estilo": "Riendo en micrófono, aplaudiendo.",
+        "texto": "¡Jajaja! ¡Un verso con basto! ¡Quedó en la historia! ¡Plas, plas! ¡Gana Lupita! ¡Pero Tomi se lleva el premio al tropiezo más gracioso!"
+      },
+      {
+        "p": 1,
+        "emocion": "alegría",
+        "estilo": "Cantarina, triunfal.",
+        "texto": "¡Ganó la brisa, perdió el ruido, pero ambos rimamos y hasta nos reímos! ¡Que viva el duelo, que viva la rima, que viva el aplauso… y el que se anima!"
+      }
+    ],
+    "que_prueba": "Batalla de rimas amistosa a ritmo rápido, locutor de concurso, tropiezo cómico y risa; respuesta de ritmo y rima."
+  },
+  {
+    "id": "f049",
+    "idioma": "es",
+    "categoria": "rima",
+    "genero_texto": "canción de cuna rimada",
+    "titulo": "Arrullo de la tarde",
+    "personajes": [
+      {
+        "nombre": "Madre Elvira",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Mujer de unos 45 años, voz muy suave, arrulladora y cálida.",
+        "voz_lista": "vivian"
+      },
+      {
+        "nombre": "Papá Rodrigo",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Hombre de unos 47 años, voz grave, baja, ternura contenida.",
+        "voz_lista": "eric"
+      },
+      {
+        "nombre": "Abuela Dora",
+        "genero": "mujer",
+        "edad": "mayor",
+        "descripcion": "Mujer de unos 75 años, voz suave y arrulladora, interviene desde el sillón.",
+        "voz_lista": "serena"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "arrullo",
+        "estilo": "Susurrando cantado, muy suave y lento.",
+        "texto": "Duerme, duerme, luna clara, que la noche ya te arrulla, ¡ronrón, ronrón! Duerme, duerme, flor temprana… hasta que el sol te dé ternura."
+      },
+      {
+        "p": 1,
+        "emocion": "ternura",
+        "estilo": "Grave y bajito, repitiendo.",
+        "texto": "Duerme, duerme, pajarito, que el nido ya está tibio y blando, ¡piu, piu! Duerme, duerme, sueño mío… que mañana vamos jugando."
+      },
+      {
+        "p": 2,
+        "emocion": "dulzura",
+        "estilo": "Muy lenta, con voz temblorosa de abuela.",
+        "texto": "Y yo, desde mi sillón, les canto un cuplé de ayer: ¡Duerme, duerme, nubecita! Que te cuida el mundo entero… tic, tac, tic, tac, hasta mañana."
+      },
+      {
+        "p": 0,
+        "emocion": "emoción",
+        "estilo": "Casi sin voz, risa muy suave.",
+        "texto": "Mamá… qué dulce. Hmm. Mira, ya se le cerraron los ojitos. ¡Shhh! Hablemos bajito, que el sueño es un animal tímido."
+      },
+      {
+        "p": 1,
+        "emocion": "susurro",
+        "estilo": "Susurrando, casi sin voz.",
+        "texto": "Ya está dormida. Qué cosa tan bonita: una rima… y el silencio la termina."
+      },
+      {
+        "p": 2,
+        "emocion": "cierre",
+        "estilo": "Muy lenta y suave, cerrando.",
+        "texto": "Que duerman en paz. Buenas noches… y ¡clic!, apago la lamparita."
+      }
+    ],
+    "que_prueba": "Arrullo susurrado con rimas suaves, tres voces en volumen muy bajo y onomatopeyas de lamparita."
+  },
+  {
+    "id": "f050",
+    "idioma": "en",
+    "categoria": "rima",
+    "genero_texto": "playful rhyming",
+    "titulo": "The Market Rhyme-Off",
+    "personajes": [
+      {
+        "nombre": "Sam",
+        "genero": "hombre",
+        "edad": "adulto",
+        "descripcion": "Man in his 30s, cheerful, singsong voice, a market vendor.",
+        "voz_lista": "dylan"
+      },
+      {
+        "nombre": "Lily",
+        "genero": "mujer",
+        "edad": "adulta",
+        "descripcion": "Woman in her 30s, sharp and quick, answers in rhyme.",
+        "voz_lista": "serena"
+      },
+      {
+        "nombre": "Grandpa Leo",
+        "genero": "hombre",
+        "edad": "mayor",
+        "descripcion": "Man in his 70s, slow warm voice, loves a good rhyme.",
+        "voz_lista": "uncle_fu"
+      }
+    ],
+    "turnos": [
+      {
+        "p": 0,
+        "emocion": "singsong",
+        "estilo": "Singsong, bouncy, like a street vendor.",
+        "texto": "Come one, come all, to the market stall! Plums so sweet and pears so tall! Buy two, buy three, buy a pound for me!"
+      },
+      {
+        "p": 1,
+        "emocion": "teasing",
+        "estilo": "Quick, playful, rhythmic.",
+        "texto": "Oh, Sam, you sing a silly song, but is your fruit all fresh and strong? I'll take a bunch of grapes today, and rhyme my way along the way!"
+      },
+      {
+        "p": 0,
+        "emocion": "laughing",
+        "estilo": "Laughing, tapping a beat.",
+        "texto": "Ha ha! You rhyme as fast as rain! Tap, tap, tap! Again, again! Here's a bag of grapes for you… a juicy, purple, plump, ‘pop-pop’ chew!"
+      },
+      {
+        "p": 2,
+        "emocion": "warm",
+        "estilo": "Slow, warm, a little hoarse.",
+        "texto": "Hmm, hmm! Let an old man try: ‘Apples red and apples round, tumbling softly to the ground… catch them, kids, don't make a sound!’"
+      },
+      {
+        "p": 1,
+        "emocion": "delighted",
+        "estilo": "Delighted, clapping.",
+        "texto": "Grandpa Leo! Clap, clap, clap! That one deserves a standing cheer! You win the rhyme, you win the day. Now, who's got apples… on the way?"
+      },
+      {
+        "p": 0,
+        "emocion": "joyful",
+        "estilo": "Joyful, singsong ending.",
+        "texto": "Hip, hip, hooray! The market's ringing, voices rising, people singing! Come back tomorrow, there's more to say… rhyme by rhyme, and day by day!"
+      }
+    ],
+    "que_prueba": "English rhyming back-and-forth with sing-song rhythm, onomatopoeia and a slower voice mixed with quick ones."
+  }
+]

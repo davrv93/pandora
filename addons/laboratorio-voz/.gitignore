@@ -1,0 +1,6 @@
+modelos/
+.venv/
+__pycache__/
+pruebas/resultados/
+*.log
+*.wav
