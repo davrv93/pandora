@@ -1,0 +1,9 @@
+# Windows, Linux y Mac Intel. Instala antes torch y torchaudio:
+#   con GPU NVIDIA: --index-url https://download.pytorch.org/whl/cu124
+#   sin GPU:        --index-url https://download.pytorch.org/whl/cpu
+qwen-tts==0.1.1
+huggingface_hub
+soundfile
+numpy
+imageio-ffmpeg
+faster-whisper

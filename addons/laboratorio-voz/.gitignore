@@ -4,3 +4,7 @@ __pycache__/
 pruebas/resultados/
 *.log
 *.wav
+cantar/seed-vc/
+cantar/.venv/
+cantar/hf/
+cantar/*.log

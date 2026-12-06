@@ -1,4 +1,9 @@
-"""Laboratorio de voz de Pandora: Qwen3-TTS (MLX) en la Mac, servido en 127.0.0.1.
+"""Laboratorio de voz de Pandora: Qwen3-TTS en tu computadora, servido en 127.0.0.1.
+
+Dos motores (variable LAB_MOTOR, «auto» por defecto):
+  - mlx:   Mac con chip Apple. Modelos MLX de 8 bits (mlx-community).
+  - torch: Windows, Linux y Mac Intel. Paquete oficial qwen-tts con PyTorch (GPU NVIDIA si hay, si no CPU).
+LAB_DATOS: carpeta donde viven los modelos (por defecto, la del laboratorio).
 
 Tres modos:
   - «describir»: Qwen3-TTS 1.7B VoiceDesign. La voz sale de una descripción en texto.
@@ -15,7 +20,11 @@ import io
 import tempfile
 import json
 import os
+import platform
 import re
+import shutil
+import subprocess
+import sys
 import threading
 import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -26,22 +35,37 @@ os.environ.setdefault("HF_HUB_OFFLINE", "1")
 os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 
 AQUI = Path(__file__).parent
+DATOS = Path(os.environ.get("LAB_DATOS") or AQUI)
+_motor = (os.environ.get("LAB_MOTOR") or "auto").lower()
+if _motor not in ("mlx", "torch"):
+    _motor = "mlx" if sys.platform == "darwin" and platform.machine() == "arm64" else "torch"
+MOTOR = _motor
 PUERTO = int(os.environ.get("PUERTO", "18820"))
 INACTIVO_S = 5 * 60           # descarga el modelo tras 5 min sin uso
 MAX_TEXTO = 800
 MAX_DESCRIPCION = 400
 MAX_COLA = int(os.environ.get("MAX_COLA", "4"))   # peticiones esperando a la vez; la quinta recibe 429
 
-MODELOS = {
-    "describir": AQUI / "modelos" / "1.7B-VoiceDesign",
-    # «Clonar»: el 1.7B Base si está (copia mejor el timbre); si no, el 0.6B.
-    "clonar": next((r for r in (AQUI / "modelos" / "1.7B-Base", AQUI / "modelos" / "0.6B-Base")
-                    if (r / "model.safetensors").exists()), AQUI / "modelos" / "0.6B-Base"),
-    # «Voces listas»: el 0.6B si se bajó; si no, el 1.7B CustomVoice que ya trae JM VideoGen.
-    "voces": next((r for r in (AQUI / "modelos" / "0.6B-CustomVoice",
-                               Path.home() / "Downloads/wan-cpu-4gb/voz/modelos/mlx-1.7B")
-                   if (r / "config.json").exists()), AQUI / "modelos" / "0.6B-CustomVoice"),
-}
+M = DATOS / "modelos"
+if MOTOR == "mlx":
+    MODELOS = {
+        "describir": M / "1.7B-VoiceDesign",
+        # «Clonar»: el 1.7B Base si está (copia mejor el timbre); si no, el 0.6B.
+        "clonar": next((r for r in (M / "1.7B-Base", M / "0.6B-Base") if (r / "model.safetensors").exists()),
+                       M / "0.6B-Base"),
+        # «Voces listas»: el 0.6B si se bajó; si no, el 1.7B CustomVoice que ya trae JM VideoGen.
+        "voces": next((r for r in (M / "0.6B-CustomVoice", Path.home() / "Downloads/wan-cpu-4gb/voz/modelos/mlx-1.7B")
+                       if (r / "config.json").exists()), M / "0.6B-CustomVoice"),
+    }
+    ESPERADO_MB = {"describir": 2390, "clonar": 1305, "voces": 1310}
+else:
+    # Modelos oficiales de Qwen (bf16). En CPU conviene el 0.6B; el 1.7B VoiceDesign es el único que describe voces.
+    MODELOS = {
+        "describir": M / "torch-1.7B-VoiceDesign",
+        "clonar": M / "torch-0.6B-Base",
+        "voces": M / "torch-0.6B-CustomVoice",
+    }
+    ESPERADO_MB = {"describir": 3833, "clonar": 1829, "voces": 1812}
 MAX_CUERPO = 4_000_000        # la grabación viaja en base64 (WAV 16 bits mono 24 kHz: ~48 KB por segundo)
 IDIOMAS = {"es": "spanish", "en": "english"}
 
@@ -60,7 +84,6 @@ def _instalado(modo):
         and (r / "speech_tokenizer" / "model.safetensors").exists()
 
 
-ESPERADO_MB = {"describir": 2390, "clonar": 1305, "voces": 1310}   # el 1.7B Base pesa 2417   # pesos sin tokenizador
 
 
 def _avance(modo):
@@ -81,23 +104,83 @@ def _modelo(modo):
         for otro in list(_cargados):
             del _cargados[otro]
         _libera()
-        from mlx_audio.tts.utils import load_model
-        _cargados[modo] = load_model(str(MODELOS[modo]))
+        _cargados[modo] = _carga(MODELOS[modo])
     _ultimo_uso[modo] = time.time()
     return _cargados[modo]
+
+
+def _dispositivo():
+    import torch
+    if torch.cuda.is_available():
+        return "cuda:0", torch.bfloat16
+    if torch.backends.mps.is_available():
+        return "mps", torch.float16
+    return "cpu", torch.float32
+
+
+def _carga(ruta):
+    if MOTOR == "mlx":
+        from mlx_audio.tts.utils import load_model
+        return load_model(str(ruta))
+    import torch
+    from qwen_tts import Qwen3TTSModel
+    disp, tipo = _dispositivo()
+    if disp == "cpu":
+        torch.set_num_threads(max(1, (os.cpu_count() or 2) - 1))
+    return Qwen3TTSModel.from_pretrained(str(ruta), device_map=disp, dtype=tipo, attn_implementation="sdpa")
 
 
 def _libera():
     gc.collect()
     try:
-        import mlx.core as mx
-        mx.clear_cache()
+        if MOTOR == "mlx":
+            import mlx.core as mx
+            mx.clear_cache()
+        else:
+            import torch
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+            elif torch.backends.mps.is_available():
+                torch.mps.empty_cache()
     except Exception:
         pass
 
 
+def _ffmpeg():
+    """ffmpeg del sistema o, si no hay, el que trae el paquete imageio-ffmpeg."""
+    global _FFMPEG
+    if not _FFMPEG:
+        _FFMPEG = shutil.which("ffmpeg")
+        if not _FFMPEG:
+            import imageio_ffmpeg
+            _FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
+    return _FFMPEG
+
+
+_FFMPEG = None
+
+
+class _Temporal:
+    """Archivo temporal que otro proceso puede abrir también en Windows (allí no se puede mientras está abierto)."""
+    def __init__(self, datos, sufijo):
+        fd, self.nombre = tempfile.mkstemp(suffix=sufijo)
+        with os.fdopen(fd, "wb") as f:
+            f.write(datos)
+
+    def __enter__(self):
+        return self.nombre
+
+    def __exit__(self, *_):
+        try:
+            os.unlink(self.nombre)
+        except OSError:
+            pass
+
+
 def _limita_cache():
     """El caché de MLX crece sin tope entre generaciones; se limita a 512 MB."""
+    if MOTOR != "mlx":
+        return
     try:
         import mlx.core as mx
         (getattr(mx, "set_cache_limit", None) or mx.metal.set_cache_limit)(512 * 1024 * 1024)
@@ -112,12 +195,7 @@ def _descargar_inactivos():
             for modo in list(_cargados):
                 if time.time() - _ultimo_uso.get(modo, 0) > INACTIVO_S:
                     del _cargados[modo]
-                    gc.collect()
-                    try:
-                        import mlx.core as mx
-                        mx.clear_cache()
-                    except Exception:
-                        pass
+                    _libera()
 
 
 def voces():
@@ -262,7 +340,7 @@ def ajusta(audio, sr, velocidad=1.0, tono=0.0):
     while tempo < 0.5:
         cadena.append("atempo=0.5"); tempo /= 0.5
     cadena.append(f"atempo={tempo:.4f}")
-    r = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "pipe:0",
+    r = subprocess.run([_ffmpeg(), "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "pipe:0",
                         "-af", ",".join(cadena), "-f", "f32le", "-ar", str(sr), "-ac", "1", "pipe:1"],
                        input=audio.astype(np.float32).tobytes(), capture_output=True)
     if r.returncode != 0:
@@ -300,6 +378,28 @@ def intro_arpa(sr=24000, semilla=7):
 
 
 WHISPER = Path.home() / ".cache/hyperframes/whisper/models/ggml-small.bin"
+WHISPER_FW = DATOS / "modelos" / "whisper-base"      # faster-whisper, lo baja bajar_modelos.py
+_whisper_fw = None
+
+
+def transcribe(wav, idioma):
+    """Texto de un WAV: whisper.cpp si está instalado; si no, faster-whisper; si no hay ninguno, vacío."""
+    global _whisper_fw
+    try:
+        if shutil.which("whisper-cli") and WHISPER.exists():
+            with _Temporal(wav, ".wav") as nombre:
+                t = subprocess.run(["whisper-cli", "-m", str(WHISPER), "-l", idioma or "auto", "-f", nombre, "-nt"],
+                                   capture_output=True, text=True)
+            return " ".join(t.stdout.split())
+        if (WHISPER_FW / "model.bin").exists():
+            if _whisper_fw is None:
+                from faster_whisper import WhisperModel
+                _whisper_fw = WhisperModel(str(WHISPER_FW), device="cpu", compute_type="int8")
+            segs, _ = _whisper_fw.transcribe(io.BytesIO(wav), language=idioma, beam_size=1)
+            return " ".join(" ".join(x.text for x in segs).split())
+    except Exception as e:  # noqa: BLE001
+        print("sin transcripción:", repr(e)[:200], flush=True)
+    return ""
 MAX_AUDIO_SUBIDO = 60_000_000       # base64 de un audio o video de hasta ~45 MB
 
 
@@ -316,10 +416,8 @@ def preparar_referencia(d):
         raise ValueError("El archivo llegó dañado.")
     if len(crudo) < 1000:
         raise ValueError("Sube un audio o un video con voz.")
-    with tempfile.NamedTemporaryFile(suffix=".bin") as f:
-        f.write(crudo)
-        f.flush()
-        r = subprocess.run(["ffmpeg", "-v", "error", "-i", f.name, "-t", "600", "-vn", "-ac", "1", "-ar", "24000",
+    with _Temporal(crudo, ".bin") as nombre:
+        r = subprocess.run([_ffmpeg(), "-v", "error", "-i", nombre, "-t", "600", "-vn", "-ac", "1", "-ar", "24000",
                             "-f", "f32le", "pipe:1"], capture_output=True)
     if r.returncode != 0 or not r.stdout:
         raise ValueError("No pude leer ese archivo. Prueba con mp3, m4a, wav, ogg o mp4.")
@@ -360,23 +458,160 @@ def preparar_referencia(d):
     buf = io.BytesIO()
     sf.write(buf, tramo, sr, format="WAV", subtype="PCM_16")
     wav = buf.getvalue()
-    texto = ""
-    if WHISPER.exists():
-        idioma = {"es": "es", "en": "en"}.get(d.get("idioma"), "auto")
-        with tempfile.NamedTemporaryFile(suffix=".wav") as f:
-            f.write(wav)
-            f.flush()
-            t = subprocess.run(["whisper-cli", "-m", str(WHISPER), "-l", idioma, "-f", f.name, "-nt"],
-                               capture_output=True, text=True)
-        texto = " ".join(t.stdout.split())
+    texto = transcribe(wav, {"es": "es", "en": "en"}.get(d.get("idioma")))
     k = max(1, n // 120)                                     # 120 picos del audio completo para dibujarlo
     picos = [round(float(rms[i:i + k].max()), 4) for i in range(0, n, k)][:120]
     return {"referencia": base64.b64encode(wav).decode(), "texto": texto, "inicio": round(a, 2),
             "fin": round(b, 2), "total": round(total, 2), "picos": picos}
 
 
+# ── Modo Cantar: tu voz cantando -> otra voz, mismos tiempos (cantar/cantar.py, PyTorch aparte) ──
+CANTAR = AQUI / "cantar"
+MAX_CANCION = 160_000_000           # base64 de canción + música + muestra (~110 MB de archivos)
+_cantos = {}                        # id -> estado del trabajo
+_canto_lock = threading.Lock()      # un canto a la vez: usa casi toda la memoria
+
+
+def cantar_instalado():
+    hub = CANTAR / "hf" / "hub"
+    return ((CANTAR / ".venv" / "bin" / "python").exists() and (CANTAR / "seed-vc" / "inference.py").exists()
+            and any(hub.glob("models--Plachta--Seed-VC/snapshots/*/DiT_seed_v2_uvit_whisper_base_f0_44k*.pth"))
+            and any(hub.glob("models--openai--whisper-small/snapshots/*/model.safetensors"))
+            and any(hub.glob("models--nvidia--bigvgan_v2_44khz_128band_512x/snapshots/*/bigvgan_generator.pt")))
+
+
+def _cantar_avance():
+    """Porcentaje aproximado de la descarga de pesos del modo Cantar (~2,5 GB)."""
+    if cantar_instalado():
+        return 100
+    total = sum(f.stat().st_size for f in (CANTAR / "hf").rglob("*") if f.is_file()) if (CANTAR / "hf").exists() else 0
+    return min(99, int(total / 2_490_000_000 * 100))
+
+
+def _guarda_b64(texto, destino):
+    try:
+        crudo = base64.b64decode(texto or "", validate=True)
+    except Exception:
+        raise ValueError("Un archivo llegó dañado.")
+    if len(crudo) < 1000:
+        raise ValueError("Falta un archivo o está vacío.")
+    destino.write_bytes(crudo)
+    return destino
+
+
+def _limpia_cantos():
+    import shutil
+    for k, t in list(_cantos.items()):
+        if time.time() - t["creado"] > 3 * 3600:
+            shutil.rmtree(t["carpeta"], ignore_errors=True)
+            _cantos.pop(k, None)
+
+
+def nuevo_canto(d):
+    import secrets
+    import subprocess
+    if not cantar_instalado():
+        raise LookupError("El modo Cantar todavía se está instalando en esta Mac.")
+    if any(t["estado"] in ("cola", "trabajando") for t in _cantos.values()):
+        raise ValueError("Ya hay una canción en proceso. Espera a que termine.")
+    _limpia_cantos()
+    ident = secrets.token_hex(6)
+    carpeta = Path(tempfile.mkdtemp(prefix="canto-"))
+    entrada = carpeta / "entrada"
+    entrada.mkdir()
+    cancion = _guarda_b64(d.get("cancion"), entrada / "cancion")
+    muestra = _guarda_b64(d.get("muestra"), entrada / "muestra")
+    musica = _guarda_b64(d.get("musica"), entrada / "musica") if d.get("musica") else None
+    semitonos = max(-24, min(24, int(d.get("semitonos") or 0)))
+    mezcla = d.get("mezcla") if d.get("mezcla") in ("solo", "duo", "partes") else "solo"
+    tramos = ",".join(f"{float(a):.2f}-{float(b):.2f}" for a, b in (d.get("tramos") or []) if float(b) > float(a))
+    separar = d.get("separar") if d.get("separar") in ("auto", "si", "no") else "auto"
+    pasos = max(10, min(50, int(d.get("pasos") or 30)))
+    cmd = [str(CANTAR / ".venv" / "bin" / "python"), str(CANTAR / "cantar.py"), "--cancion", str(cancion),
+           "--muestra", str(muestra), "--salida", str(carpeta / "salida"), "--semitonos", str(semitonos),
+           "--mezcla", mezcla, "--tramos", tramos, "--separar", separar, "--pasos", str(pasos)]
+    if musica:
+        cmd += ["--musica", str(musica)]
+    if d.get("limpiar_muestra"):
+        cmd.append("--limpiar-muestra")
+    t = {"id": ident, "estado": "cola", "avance": 0, "texto": "En espera", "error": "", "carpeta": carpeta,
+         "creado": time.time(), "inicio": None, "fin": None}
+    _cantos[ident] = t
+
+    def corre():
+        with _canto_lock:
+            t["estado"], t["inicio"] = "trabajando", time.time()
+            with _lock:                       # suelta el modelo de voz: Seed-VC necesita la memoria
+                _cargados.clear()
+                _libera()
+            p = subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, cwd=CANTAR)
+            cola = []
+            for linea in p.stdout:
+                linea = linea.strip()
+                if linea.startswith("AVANCE "):
+                    _, num, *txt = linea.split(" ", 2)
+                    t["avance"], t["texto"] = int(num), (txt[0] if txt else "")
+                elif linea.startswith("ERROR "):
+                    t["error"] = linea[6:]
+                cola = (cola + [linea])[-20:]
+            p.wait()
+            t["fin"] = time.time()
+            for f in entrada.iterdir():       # las entradas no se guardan
+                f.unlink(missing_ok=True)
+            if p.returncode == 0 and (carpeta / "salida" / "mezcla.wav").exists():
+                t["estado"], t["avance"] = "listo", 100
+            else:
+                t["estado"] = "error"
+                t["error"] = t["error"] or "No se pudo convertir la canción."
+                print("error cantar", " | ".join(cola[-6:]), flush=True)
+
+    threading.Thread(target=corre, daemon=True).start()
+    return {"id": ident}
+
+
+def estado_canto(ident):
+    t = _cantos.get(ident)
+    if not t:
+        return None
+    sal = t["carpeta"] / "salida"
+    archivos = [n for n in ("mezcla", "voz", "musica") if (sal / f"{n}.wav").exists()] if t["estado"] == "listo" else []
+    dur = 0.0
+    if archivos:
+        import soundfile as sf
+        dur = sf.info(str(sal / "mezcla.wav")).duration
+    fin = t["fin"] or time.time()
+    return {"id": ident, "estado": t["estado"], "avance": t["avance"], "texto": t["texto"], "error": t["error"],
+            "archivos": archivos, "duracion": round(dur, 2),
+            "segundos": round(fin - t["inicio"], 1) if t["inicio"] else 0}
+
+
+IDIOMA_TORCH = {"spanish": "Spanish", "english": "English"}
+
+
+def _sintetiza(m, kw):
+    """Una lista de (audio float32, sr) por línea del texto, con el motor que toque."""
+    import numpy as np
+    if MOTOR == "mlx":
+        import mlx.core as mx
+        return [(np.asarray(r.audio.astype(mx.float32)), r.sample_rate) for r in m.generate(**kw)]
+    lineas = [x.strip() for x in kw["text"].split("\n") if x.strip()]
+    gen = {"temperature": kw["temperature"], "max_new_tokens": kw.get("max_tokens", 2400), "do_sample": True}
+    idioma = IDIOMA_TORCH.get(kw["lang_code"], "Auto")
+    salida = []
+    for linea in lineas:
+        if "ref_audio" in kw:
+            wavs, sr = m.generate_voice_clone(text=linea, language=idioma, ref_audio=kw["ref_audio"],
+                                              ref_text=kw["ref_text"], **gen)
+        elif "voice" in kw:
+            extra = {"instruct": kw["instruct"]} if kw.get("instruct") else {}
+            wavs, sr = m.generate_custom_voice(text=linea, language=idioma, speaker=kw["voice"], **extra, **gen)
+        else:
+            wavs, sr = m.generate_voice_design(text=linea, language=idioma, instruct=kw["instruct"], **gen)
+        salida.append((np.asarray(wavs[0], dtype=np.float32), sr))
+    return salida
+
+
 def generar(d):
-    import mlx.core as mx
     import numpy as np
     import soundfile as sf
 
@@ -442,11 +677,10 @@ def generar(d):
 
     def una_pasada(kw):
         partes, sr = [], None
-        for r in m.generate(**kw):
+        for audio_linea, sr in _sintetiza(m, kw):
             if partes:   # pausa real entre líneas
-                partes.append(np.zeros(int(0.35 * r.sample_rate), dtype=np.float32))
-            partes.append(np.asarray(r.audio.astype(mx.float32)))
-            sr = r.sample_rate
+                partes.append(np.zeros(int(0.35 * sr), dtype=np.float32))
+            partes.append(audio_linea)
         if not partes:
             return None, sr
         return compacta_silencios(np.concatenate(partes), sr), sr
@@ -555,14 +789,37 @@ class Manejador(BaseHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(cuerpo)
             return
+        m = re.fullmatch(r"/api/cantar/([0-9a-f]{12})(?:/(mezcla|voz|musica)\.wav)?", ruta)
+        if m:
+            e = estado_canto(m.group(1))
+            if not e:
+                return self._json(404, {"error": "Esa canción ya no está. Vuelve a convertirla."})
+            if not m.group(2):
+                return self._json(200, e)
+            f = _cantos[m.group(1)]["carpeta"] / "salida" / f"{m.group(2)}.wav"
+            if not f.exists():
+                return self._json(404, {"error": "Ese archivo no existe."})
+            self.send_response(200)
+            self._cors()
+            self.send_header("Content-Type", "audio/wav")
+            self.send_header("Content-Length", str(f.stat().st_size))
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            with open(f, "rb") as fh:
+                while trozo := fh.read(1 << 20):
+                    self.wfile.write(trozo)
+            return
         if ruta == "/api/estado":
             return self._json(200, {
+                "cantar": {"instalado": cantar_instalado(), "avance": _cantar_avance(),
+                           "trabajando": any(t["estado"] in ("cola", "trabajando") for t in _cantos.values())},
                 "modelos": {m: {"instalado": _instalado(m), "cargado": m in _cargados, "avance": _avance(m)} for m in MODELOS},
                 "voces": voces(),
                 "tamanos": {m: ("1.7B" if "1.7B" in str(r) else "0.6B") for m, r in MODELOS.items()},
-                "clon_1_7b_descargando": not (AQUI / "modelos/1.7B-Base/model.safetensors").exists()
-                                          and (AQUI / "modelos/1.7B-Base").exists(),
+                "clon_1_7b_descargando": MOTOR == "mlx" and not (M / "1.7B-Base/model.safetensors").exists()
+                                          and (M / "1.7B-Base").exists(),
                 "idiomas": list(IDIOMAS),
+                "motor": MOTOR,
                 "limites": {"texto": MAX_TEXTO, "descripcion": MAX_DESCRIPCION},
             })
         self._json(404, {"error": "No existe."})
@@ -580,6 +837,17 @@ class Manejador(BaseHTTPRequestHandler):
             except Exception as e:  # noqa: BLE001
                 print("error referencia", repr(e), flush=True)
                 return self._json(500, {"error": "No pude preparar ese audio."})
+        if ruta == "/api/cantar":
+            try:
+                n = int(self.headers.get("Content-Length") or 0)
+                if n > MAX_CANCION:
+                    return self._json(413, {"error": "Los archivos pesan demasiado (máximo ~110 MB entre todos)."})
+                return self._json(200, nuevo_canto(json.loads(self.rfile.read(n) or b"{}")))
+            except (ValueError, LookupError) as e:
+                return self._json(400, {"error": str(e)})
+            except Exception as e:  # noqa: BLE001
+                print("error cantar", repr(e), flush=True)
+                return self._json(500, {"error": "No pude empezar la conversión."})
         if ruta != "/api/generar":
             return self._json(404, {"error": "No existe."})
         try:

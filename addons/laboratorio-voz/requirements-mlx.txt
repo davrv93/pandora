@@ -1,0 +1,7 @@
+# Mac con chip Apple (M1 o posterior)
+mlx-audio==0.6.9
+huggingface_hub
+soundfile
+numpy
+imageio-ffmpeg
+faster-whisper

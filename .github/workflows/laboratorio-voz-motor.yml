@@ -1,0 +1,75 @@
+name: Laboratorio de voz · motor PyTorch
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "addons/laboratorio-voz/servidor.py"
+      - "addons/laboratorio-voz/bajar_modelos.py"
+      - "addons/laboratorio-voz/requirements-torch.txt"
+      - ".github/workflows/laboratorio-voz-motor.yml"
+
+jobs:
+  prueba:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+        working-directory: addons/laboratorio-voz
+    env:
+      LAB_MOTOR: torch
+      LAB_DATOS: ${{ github.workspace }}/datos
+      PUERTO: "18820"
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Dependencias (PyTorch CPU + qwen-tts)
+        run: |
+          python -m pip install -q --upgrade pip
+          python -m pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q -r requirements-torch.txt
+      - name: Modelos (voces y clonar, 0.6B)
+        run: |
+          python bajar_modelos.py --motor torch --solo voces
+          python bajar_modelos.py --motor torch --solo clonar
+      - name: Servidor y generación real
+        run: |
+          python servidor.py > servidor.log 2>&1 &
+          for i in $(seq 1 60); do curl -sf localhost:18820/api/estado >/dev/null && break; sleep 2; done
+          curl -sf localhost:18820/api/estado | python -c "import json,sys;d=json.load(sys.stdin);print(d['motor'],{k:v['instalado'] for k,v in d['modelos'].items()});assert d['motor']=='torch' and d['modelos']['voces']['instalado']"
+          mkdir -p salida
+          t0=$(date +%s)
+          curl -sf -o salida/voces.wav -D salida/voces.h -X POST localhost:18820/api/generar -H 'Content-Type: application/json' \
+            -d '{"modo":"voces","idioma":"es","texto":"Hola, esta es una prueba.\nInscríbete en jmd-learn.online.","voz":"serena"}' || { cat servidor.log; exit 1; }
+          echo "voces: $(( $(date +%s) - t0 )) s"; grep -i "x-duracion\|x-tiempo" salida/voces.h
+          python - <<'PY'
+          import base64, json
+          json.dump({"audio": base64.b64encode(open("salida/voces.wav", "rb").read()).decode(), "idioma": "es"}, open("salida/ref.json", "w"))
+          PY
+          curl -sf -X POST localhost:18820/api/referencia -H 'Content-Type: application/json' --data-binary @salida/ref.json -o salida/ref-out.json || { cat servidor.log; exit 1; }
+          python - <<'PY'
+          import json
+          r = json.load(open("salida/ref-out.json"))
+          print("transcripción:", r["texto"], r["inicio"], r["fin"])
+          json.dump({"modo": "clonar", "idioma": "es", "texto": "Ahora hablo con la voz clonada.", "referencia": r["referencia"],
+                     "referencia_texto": r["texto"] or "Hola, esta es una prueba."}, open("salida/clon.json", "w"))
+          PY
+          t0=$(date +%s)
+          curl -sf -o salida/clonar.wav -D salida/clonar.h -X POST localhost:18820/api/generar -H 'Content-Type: application/json' --data-binary @salida/clon.json || { cat servidor.log; exit 1; }
+          echo "clonar: $(( $(date +%s) - t0 )) s"; grep -i "x-duracion\|x-tiempo" salida/clonar.h
+          cat servidor.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: audios-${{ matrix.os }}
+          path: |
+            addons/laboratorio-voz/salida/*.wav
+            addons/laboratorio-voz/servidor.log
