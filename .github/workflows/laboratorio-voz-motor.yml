@@ -47,8 +47,11 @@ jobs:
           curl -sf localhost:18820/api/estado | python -c "import json,sys;d=json.load(sys.stdin);print(d['motor'],{k:v['instalado'] for k,v in d['modelos'].items()});assert d['motor']=='torch' and d['modelos']['voces']['instalado']"
           mkdir -p salida
           t0=$(date +%s)
-          curl -sf -o salida/voces.wav -D salida/voces.h -X POST localhost:18820/api/generar -H 'Content-Type: application/json' \
-            -d '{"modo":"voces","idioma":"es","texto":"Hola, esta es una prueba.\nInscríbete en jmd-learn.online.","voz":"serena"}' || { cat servidor.log; exit 1; }
+          # el cuerpo sale de Python para que viaje en UTF-8 también en Windows (Git Bash pasa los argumentos en otra codificación)
+          python -c "import json;json.dump({'modo':'voces','idioma':'es','texto':'Hola, esta es una prueba.\nInscr\u00edbete en jmd-learn.online.','voz':'serena'},open('salida/voces.json','w'))"
+          curl -s -o salida/voces.wav -D salida/voces.h -X POST localhost:18820/api/generar -H 'Content-Type: application/json' \
+            --data-binary @salida/voces.json
+          grep -q " 200" salida/voces.h || { head -c 300 salida/voces.wav; cat servidor.log; exit 1; }
           echo "voces: $(( $(date +%s) - t0 )) s"; grep -i "x-duracion\|x-tiempo" salida/voces.h
           python - <<'PY'
           import base64, json
