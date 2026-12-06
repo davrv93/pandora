@@ -13,7 +13,7 @@ import { crearPincel } from '../fotoviva/pincel.js';
 import { grabar } from '../fotoviva/video.js';
 import '../fotoviva/foto-viva.css';
 
-const BASE = import.meta.env.BASE_URL + 'foto-viva/';
+const BASE = import.meta.env.BASE_URL + 'fv-datos/';
 const LADO = 1280;           // lado largo de trabajo
 const RAPIDEZ = { calma: 1.2, normal: 2.2, rapida: 3.4 };   // px por cuadro a 24 cps en una foto de 720 de alto
 
