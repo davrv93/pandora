@@ -322,6 +322,7 @@ async function cargaEstado() {
     if (sinCantar && S.modo === 'cantar') ponModo('describir', false);
     if (d.cantar && !sinCantar) {
       S.modelos.cantar = { instalado: !!d.cantar.instalado, avance: d.cantar.avance || 0, cargado: false };
+      pintaModelosCanto(d.cantar.modelos || []);
       const antes = S.canto.ajeno;
       S.canto.ajeno = !!d.cantar.trabajando && !S.canto.id;
       if (S.canto.ajeno && S.modo === 'cantar' && !S.ocupado) aviso('Ya hay una canción en proceso en esta Mac. Espera a que termine.');
@@ -1514,13 +1515,36 @@ const sigueCancion = () => { dibujaCancion(); if (!aux.paused && aux.dataset.que
 aux.addEventListener('play', () => { cancelAnimationFrame(rafCancion); if (aux.dataset.que === 'canto-cancion') sigueCancion(); });
 aux.addEventListener('pause', () => { cancelAnimationFrame(rafCancion); if (aux.dataset.que === 'canto-cancion') dibujaCancion(); });
 
+/* voz entrenada (seed-vc/runs/<nombre>): opcional; con muestra guardada, la grabación deja de ser obligatoria */
+let modelosCanto = [];
+function pintaModelosCanto(lista) {
+  const clave = lista.map((m) => m.nombre + (m.con_muestra ? '+' : '')).join(',');
+  if (clave === modelosCanto.map((m) => m.nombre + (m.con_muestra ? '+' : '')).join(',')) return;
+  modelosCanto = lista;
+  const sel = $('modelo-canto'), antes = sel.value;
+  sel.replaceChildren(new Option('Ninguna: uso solo la grabación', ''), ...lista.map((m) => new Option(m.nombre, m.nombre)));
+  sel.value = lista.some((m) => m.nombre === antes) ? antes : (lista.length === 1 && !C.muestra ? lista[0].nombre : '');
+  $('modelo-canto-caja').classList.toggle('oculto', !lista.length);
+  cambiaModeloCanto();
+}
+function cambiaModeloCanto() {
+  const m = modelosCanto.find((x) => x.nombre === $('modelo-canto').value);
+  C.modelo = m ? m.nombre : '';
+  $('modelo-canto-nota').classList.toggle('oculto', !m);
+  $('modelo-canto-nota').textContent = m && m.con_muestra
+    ? 'Con la voz entrenada se parece mucho más. La grabación es opcional: si no subes una, uso la que guardé al entrenar.'
+    : 'Con la voz entrenada se parece mucho más. Igual sube o graba una muestra de esa misma voz.';
+}
+$('modelo-canto').addEventListener('change', cambiaModeloCanto);
+const muestraGuardada = () => !!modelosCanto.find((x) => x.nombre === C.modelo)?.con_muestra;
+
 /* convertir: se suben los archivos y se sondea el avance cada 1,5 s */
 function validaCanto() {
   if (S.modelos?.cantar && !S.modelos.cantar.instalado) { aviso('El modo Cantar todavía se está descargando en esta Mac. Podrás convertir cuando termine.', true); return false; }
   if (C.ajeno) { aviso('Ya hay una canción en proceso en esta Mac. Espera a que termine.', true); return false; }
   if (!C.cancion) { aviso('Falta el paso 1: elige la canción original.', true); $('subir-cancion')?.focus(); return false; }
   if (C.cancion.leyendo || C.muestra?.leyendo) { aviso('Espera un momento: estoy leyendo los archivos.', true); return false; }
-  if (!C.muestra) { aviso('Graba o sube la voz que va a cantar.', true); $('grabar-canto').focus(); return false; }
+  if (!C.muestra && !muestraGuardada()) { aviso('Graba o sube la voz que va a cantar, o elige una voz entrenada.', true); $('grabar-canto').focus(); return false; }
   if (C.mezcla === 'partes') {
     const mal = C.tramos.findIndex((t) => (t.ini != null || t.fin != null) && !tramoListo(t));
     if (mal >= 0) { aviso(`Revisa el tramo ${mal + 1}: necesita inicio y final, y que dure al menos medio segundo.`, true); $('tramos').children[mal]?.querySelector('input')?.focus(); return false; }
@@ -1535,9 +1559,11 @@ async function convierte() {
   S.cantando = true; ocupa(true); aviso(null);
   empiezaEspera('Subiendo los archivos a esta Mac'); R.avance = 0;
   try {
-    const [cancion, muestraB64, musica] = await Promise.all([aBase64(C.cancion.blob), aBase64(C.muestra.blob), C.musica ? aBase64(C.musica.blob) : null]);
+    const [cancion, muestraB64, musica] = await Promise.all([aBase64(C.cancion.blob), C.muestra ? aBase64(C.muestra.blob) : null, C.musica ? aBase64(C.musica.blob) : null]);
     const b = { cancion, muestra: muestraB64, semitonos: conf.semitonos, mezcla: conf.mezcla, separar: musica ? 'no' : 'auto', limpiar_muestra: $('limpiar-muestra').checked, pasos: conf.pasos };
     if (musica) b.musica = musica;
+    if (C.modelo) b.modelo = C.modelo;
+    if (!muestraB64) delete b.muestra;
     if (conf.mezcla === 'partes') b.tramos = tramosValidos().map(([x, y]) => [redondea(x, 2), redondea(y, 2)]);
     const r = await pide('/api/cantar', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(b) }, reconectando);
     const d = await r.json().catch(() => ({}));

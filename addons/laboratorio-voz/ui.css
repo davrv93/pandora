@@ -539,6 +539,10 @@ select:focus { outline: none; border-color: var(--violeta); box-shadow: 0 0 0 3p
 .paso-n { display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 8px; border-radius: 50%;
   background: var(--violeta-tenue); color: var(--violeta); font: 700 12px/1 var(--texto); font-style: normal; vertical-align: 1px; }
 #campo-cantar .nota.guia { margin: 2px 0 10px; }
+.modelo-canto { display: grid; gap: 4px; margin: 0 0 8px; }
+.modelo-canto > span { font: 500 12.5px var(--texto); color: var(--suave); }
+.modelo-canto select { height: 40px; }
+.modelo-canto.oculto, #modelo-canto-nota.oculto { display: none; }
 
 /* ── clonar por pasos: muestra con apuntador, tomas, permiso ── */
 #campo-clonar { gap: 16px; }

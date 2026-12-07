@@ -103,6 +103,11 @@
         <div class="bloque">
           <span class="rotulo"><i class="paso-n">3</i>La voz nueva</span>
           <p class="nota guia">La persona que quieres oír cantando. Graba o sube de 30 a 60&nbsp;s de su voz, cantando o hablando, sola y sin eco.</p>
+          <label class="modelo-canto oculto" id="modelo-canto-caja">
+            <span>Voz entrenada</span>
+            <select id="modelo-canto"><option value="">Ninguna: uso solo la grabación</option></select>
+          </label>
+          <p class="nota guia oculto" id="modelo-canto-nota">Con la voz entrenada se parece mucho más. La grabación es opcional: si no subes una, uso la que guardé al entrenar.</p>
           <div class="archivo" id="archivo-muestra"></div>
           <div class="grabadora" id="grabadora-canto" data-grabando="false">
             <button class="grabar" id="grabar-canto" type="button" data-grabando="false"><span class="rec" aria-hidden="true"></span><span id="grabar-canto-txt">Grabar</span></button>

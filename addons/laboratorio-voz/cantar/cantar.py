@@ -12,7 +12,7 @@ Pasos:
 Uso:
   python cantar.py --cancion tema.mp3 --muestra hijo.m4a --salida dir/ [--musica pista.wav]
                    [--separar auto|si|no] [--semitonos 12] [--mezcla solo|duo|partes]
-                   [--tramos "12.5-30,61-75"] [--pasos 30] [--limpiar-muestra]
+                   [--tramos "12.5-30,61-75"] [--pasos 30] [--limpiar-muestra] [--modelo mi-voz]
 Escribe en dir/: mezcla.wav, voz.wav (solo la voz nueva) y, si hubo música, musica.wav.
 """
 import argparse
@@ -76,8 +76,18 @@ def tiene_musica(wav):
     return float(np.mean(rms < pico * 0.03)) < 0.08
 
 
-def convierte(voz, muestra, carpeta, semitonos, pasos):
-    """Seed-VC voz cantada. Devuelve la ruta del WAV convertido (44,1 kHz)."""
+def modelo_entrenado(nombre):
+    """(checkpoint, config) de un modelo afinado con la voz de alguien (seed-vc/runs/<nombre>/)."""
+    run = SEED / "runs" / Path(nombre).name
+    ck, cfg = run / "ft_model.pth", sorted(run.glob("*.yml"))
+    if not ck.exists() or not cfg:
+        raise RuntimeError(f"No encuentro el modelo entrenado «{nombre}».")
+    return ck, cfg[0]
+
+
+def convierte(voz, muestra, carpeta, semitonos, pasos, modelo=None):
+    """Seed-VC voz cantada. Devuelve la ruta del WAV convertido (44,1 kHz).
+    Con `modelo`, usa el afinado con esa voz: se parece mucho más que sin entrenar (0,64 frente a 0,44)."""
     import torch
     out = carpeta / "seed"
     out.mkdir()
@@ -85,6 +95,9 @@ def convierte(voz, muestra, carpeta, semitonos, pasos):
            "--diffusion-steps", str(pasos), "--length-adjust", "1.0", "--inference-cfg-rate", "0.7",
            "--f0-condition", "True", "--auto-f0-adjust", "False", "--semi-tone-shift", str(int(semitonos)),
            "--fp16", "True" if torch.backends.mps.is_available() else "False"]
+    if modelo:
+        ck, cfg = modelo_entrenado(modelo)
+        cmd += ["--checkpoint", str(ck), "--config", str(cfg)]
     p = subprocess.Popen(cmd, cwd=SEED, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     cola = []
     for linea in p.stdout:
@@ -160,6 +173,7 @@ def main():
     ap.add_argument("--tramos", default="")
     ap.add_argument("--pasos", type=int, default=30)
     ap.add_argument("--limpiar-muestra", action="store_true")
+    ap.add_argument("--modelo", help="nombre de un modelo entrenado en seed-vc/runs/")
     a = ap.parse_args()
     salida = Path(a.salida)
     salida.mkdir(parents=True, exist_ok=True)
@@ -188,7 +202,7 @@ def main():
         avance(30, "Cambiando la voz (esto es lo que más tarda)")
         voz_mono = t / "voz.wav"
         a_wav(voz, voz_mono, canales=1)
-        nueva = convierte(voz_mono, corta, t, a.semitonos, a.pasos)
+        nueva = convierte(voz_mono, corta, t, a.semitonos, a.pasos, a.modelo)
         avance(92, "Mezclando con la música")
         mezcla(voz_mono, nueva, musica, a.mezcla, tramos(a.tramos), salida / "voz.wav", salida / "mezcla.wav")
         if musica:

@@ -491,6 +491,16 @@ def _cantar_avance():
     return min(99, int(total / 2_490_000_000 * 100))
 
 
+def modelos_canto():
+    """Modelos afinados con la voz de alguien (cantar/seed-vc/runs/<nombre>/ft_model.pth).
+    Si la carpeta trae referencia.wav, la grabación de la voz nueva pasa a ser opcional."""
+    runs = CANTAR / "seed-vc" / "runs"
+    if not runs.exists():
+        return []
+    return [{"nombre": r.name, "con_muestra": (r / "referencia.wav").exists()}
+            for r in sorted(runs.iterdir()) if (r / "ft_model.pth").exists() and any(r.glob("*.yml"))]
+
+
 def _guarda_b64(texto, destino):
     try:
         crudo = base64.b64decode(texto or "", validate=True)
@@ -523,7 +533,13 @@ def nuevo_canto(d):
     entrada = carpeta / "entrada"
     entrada.mkdir()
     cancion = _guarda_b64(d.get("cancion"), entrada / "cancion")
-    muestra = _guarda_b64(d.get("muestra"), entrada / "muestra")
+    modelo = next((m for m in modelos_canto() if m["nombre"] == d.get("modelo")), None)
+    if d.get("modelo") and not modelo:
+        raise ValueError("Ese modelo entrenado ya no está en esta computadora.")
+    if not d.get("muestra") and modelo and modelo["con_muestra"]:
+        muestra = CANTAR / "seed-vc" / "runs" / modelo["nombre"] / "referencia.wav"   # la guardada al entrenar
+    else:
+        muestra = _guarda_b64(d.get("muestra"), entrada / "muestra")
     musica = _guarda_b64(d.get("musica"), entrada / "musica") if d.get("musica") else None
     semitonos = max(-24, min(24, int(d.get("semitonos") or 0)))
     mezcla = d.get("mezcla") if d.get("mezcla") in ("solo", "duo", "partes") else "solo"
@@ -537,6 +553,8 @@ def nuevo_canto(d):
         cmd += ["--musica", str(musica)]
     if d.get("limpiar_muestra"):
         cmd.append("--limpiar-muestra")
+    if modelo:
+        cmd += ["--modelo", modelo["nombre"]]
     t = {"id": ident, "estado": "cola", "avance": 0, "texto": "En espera", "error": "", "carpeta": carpeta,
          "creado": time.time(), "inicio": None, "fin": None}
     _cantos[ident] = t
@@ -580,8 +598,9 @@ def estado_canto(ident):
     archivos = [n for n in ("mezcla", "voz", "musica") if (sal / f"{n}.wav").exists()] if t["estado"] == "listo" else []
     dur = 0.0
     if archivos:
-        import soundfile as sf
-        dur = sf.info(str(sal / "mezcla.wav")).duration
+        import wave                       # mezcla.wav es PCM 16 bits: no hace falta soundfile
+        with wave.open(str(sal / "mezcla.wav")) as w:
+            dur = w.getnframes() / w.getframerate()
     fin = t["fin"] or time.time()
     return {"id": ident, "estado": t["estado"], "avance": t["avance"], "texto": t["texto"], "error": t["error"],
             "archivos": archivos, "duracion": round(dur, 2),
@@ -815,7 +834,7 @@ class Manejador(BaseHTTPRequestHandler):
         if ruta == "/api/estado":
             return self._json(200, {
                 "cantar": {"disponible": (CANTAR / "cantar.py").exists(), "instalado": cantar_instalado(),
-                           "avance": _cantar_avance(),
+                           "avance": _cantar_avance(), "modelos": modelos_canto(),
                            "trabajando": any(t["estado"] in ("cola", "trabajando") for t in _cantos.values())},
                 "modelos": {m: {"instalado": _instalado(m), "cargado": m in _cargados, "avance": _avance(m)} for m in MODELOS},
                 "voces": voces(),
