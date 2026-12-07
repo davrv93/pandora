@@ -539,3 +539,25 @@ select:focus { outline: none; border-color: var(--violeta); box-shadow: 0 0 0 3p
 .paso-n { display: inline-grid; place-items: center; width: 20px; height: 20px; margin-right: 8px; border-radius: 50%;
   background: var(--violeta-tenue); color: var(--violeta); font: 700 12px/1 var(--texto); font-style: normal; vertical-align: 1px; }
 #campo-cantar .nota.guia { margin: 2px 0 10px; }
+
+/* ── clonar por pasos: muestra con apuntador, tomas, permiso ── */
+#campo-clonar { gap: 16px; }
+.num {
+  display: inline-grid; place-items: center; width: 20px; height: 20px; border-radius: 7px; margin-right: 8px; vertical-align: 1px;
+  background: var(--violeta-tenue); color: var(--violeta); font: 700 12px/1 var(--titulo); font-style: normal;
+}
+.apuntador { display: grid; gap: 8px; padding: 10px 12px 14px; border-radius: 16px; background: var(--fondo); border: 1px solid var(--linea); transition: border-color .15s, box-shadow .15s; }
+@media (prefers-color-scheme: dark) { .apuntador { background: var(--bruma); border-color: rgb(255 255 255 / .06); } }
+.apuntador-cabeza { display: flex; align-items: center; justify-content: space-between; gap: 6px 8px; flex-wrap: wrap; }
+.apuntador-cabeza .enlace { min-height: 32px; font-size: 13px; }
+.apuntador .chip { background: var(--lienzo); }
+.frase-lectura { margin: 0; padding: 0 2px; font: 500 17px/1.5 var(--titulo); color: var(--tinta); text-wrap: pretty; transition: font-size .2s var(--salida); }
+.apuntador textarea { background: var(--lienzo); }
+#campo-clonar:has(.grabadora[data-grabando="true"]) .apuntador { border-color: var(--violeta); box-shadow: 0 0 0 3px var(--violeta-tenue); }
+#campo-clonar:has(.grabadora[data-grabando="true"]) .frase-lectura { font-size: 19px; }
+#campo-clonar:has(.grabadora[data-grabando="true"]) .apuntador-cabeza { display: none; }
+.crono[data-basta] { color: var(--ok); }
+.grabadora[data-preparando] .grabar, .grabadora[data-preparando] .subir { opacity: .5; cursor: progress; }
+.toma .toma-texto:not(:focus) { max-height: 36px; overflow: hidden; white-space: nowrap; }
+@media (pointer: coarse) { .apuntador-cabeza .enlace { min-height: 40px; } .toma .toma-texto:not(:focus) { max-height: 40px; } }
+.apuntador-cabeza .enlace { margin-left: auto; }

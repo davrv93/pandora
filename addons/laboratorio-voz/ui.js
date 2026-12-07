@@ -216,6 +216,7 @@ function ponModo(m, animar) {
   $('campo-voces').classList.toggle('oculto', m !== 'voces');
   $('campo-clonar').classList.toggle('oculto', m !== 'clonar');
   $('campo-cantar').classList.toggle('oculto', m !== 'cantar');
+  if (S.vista === 'una') $('rotulo-texto').textContent = rotuloTexto();
   $('campo-texto').classList.toggle('oculto', m === 'cantar');
   document.querySelector('.intro-caja').classList.toggle('oculto', m === 'cantar');
   atajoVerbo.textContent = m === 'cantar' ? 'convierte' : 'genera';
@@ -235,9 +236,11 @@ function ponIdioma(i, animar) {
   pintaChips();
   const ref = $('ref-texto');
   if (!ref.value.trim() || esFraseConocida(ref.value)) ref.value = FRASES[i][ANIMOS.includes(S.animo) ? S.animo : 'Neutra'];
+  pintaFrase();
   for (const n of document.querySelectorAll('#texto, #descripcion, #ref-texto, #estilo, .escena textarea')) n.lang = i; // la interfaz sigue en español
   refrescaEstados();
 }
+const rotuloTexto = () => (S.modo === 'clonar' ? 'Qué quieres que diga' : 'Texto');
 function ponVista(v, animar) {
   if (v === S.vista) return;
   S.vista = v;
@@ -253,7 +256,7 @@ function ponVista(v, animar) {
       S.escenas = (partes.length ? partes.slice(0, MAX_ESCENAS) : ['']).map(nuevaEscena);
     }
     pintaEscenas();
-  } else { r.textContent = 'Texto'; r.setAttribute('for', 'texto'); }
+  } else { r.textContent = rotuloTexto(); r.setAttribute('for', 'texto'); }
   revisaIdioma();
   if (animar && mueve()) gsap.fromTo(v === 'una' ? '#vista-una' : '#vista-escenas', { autoAlpha: 0, y: 6 }, { autoAlpha: 1, y: 0, duration: 0.28, ease: 'power3.out', clearProps: 'transform,opacity,visibility' });
 }
@@ -372,14 +375,24 @@ function eligeAnimo(a) {
   pintaAnimos();
   const ref = $('ref-texto');
   if (FRASES[S.idioma][a] && (!ref.value.trim() || esFraseConocida(ref.value))) ref.value = FRASES[S.idioma][a];
+  pintaFrase();
 }
+function pintaFrase() { $('frase').textContent = $('ref-texto').value.trim() || 'Escribe una frase para leer.'; }
+$('ref-texto').addEventListener('input', pintaFrase);
+$('cambiar-frase').addEventListener('click', () => {
+  const ta = $('ref-texto'), abre = ta.classList.contains('oculto');
+  ta.classList.toggle('oculto', !abre); $('frase').classList.toggle('oculto', abre);
+  $('cambiar-frase').textContent = abre ? 'Listo' : 'Cambiar frase';
+  $('cambiar-frase').setAttribute('aria-expanded', String(abre));
+  if (abre) { ta.focus(); ta.setSelectionRange(ta.value.length, ta.value.length); } else pintaFrase();
+});
 $('animo-otro').addEventListener('input', (e) => { S.animo = e.target.value.trim() || 'Neutra'; pintaAnimos(); });
 
 const tomaSel = () => S.tomas.find((t) => t.id === S.tomaSel) || S.tomas[0] || null;
 const tomaDe = (e) => S.tomas.find((t) => t.id === e.toma) || tomaSel();
 function pintaTomas() {
   const ul = $('tomas'); ul.innerHTML = '';
-  ul.classList.toggle('oculto', !S.tomas.length);
+  $('bloque-tomas').classList.toggle('oculto', !S.tomas.length);
   S.tomas.forEach((t, i) => {
     const li = el('li', 'toma');
     if (t.id === tomaSel()?.id && S.tomas.length > 1) li.setAttribute('aria-current', 'true');
@@ -400,6 +413,7 @@ function pintaTomas() {
     }
     li.append(icono(SVG.quitar, `Quitar la toma ${i + 1}`, () => quitaToma(t), false, 'quitar'));
     const texto = el('textarea', 'toma-texto'); texto.rows = 1; texto.value = t.texto; texto.lang = S.idioma;
+    texto.placeholder = 'Lo que se oye en la toma, palabra por palabra';
     texto.setAttribute('aria-label', `Lo que se dice en la toma ${i + 1}`);
     texto.addEventListener('input', () => { t.texto = texto.value; refrescaEstados(); });
     li.append(texto);
@@ -1058,16 +1072,28 @@ async function aWav(blob, sr = SR) {
   return { wav: wv, b64, dur: dec.duration };
 }
 async function usaReferencia(blob) {
+  preparando(true, 'grabacion');
   try {
-    const ref = await aWav(blob);
-    if (ref.dur < 3 || ref.dur > 25) { aviso(`La grabación dura ${segs(ref.dur)}. Necesito entre 3 y 25 s.`, true); return; }
-    const t = { id: S.nid++, animo: S.animo, texto: $('ref-texto').value.trim(), b64: ref.b64, url: URL.createObjectURL(ref.wav), dur: ref.dur };
-    S.tomas.push(t); S.tomaSel = t.id;
+    let ref;
+    try { ref = await aWav(blob); } catch { throw new Aviso('No pude leer la grabación. Prueba otra vez.'); }
+    if (ref.dur < 3) throw new Aviso(`La grabación dura ${segs(ref.dur)}. Necesito al menos 3 s; mejor 10 a 15.`);
+    const d = await pideReferencia({ audio: ref.b64, idioma: S.idioma });
+    const t = nuevaToma(d, null);
     $('crono').textContent = segs(ref.dur);
-    pintaTomas();
-    if (S.vista === 'escenas') pintaEscenas();
-    aviso(`Toma ${S.tomas.length} lista: ${t.animo}, ${segs(t.dur)}. Escúchala para ver que se oiga clara.`);
-  } catch { aviso('No pude leer ese audio. Prueba con otro.', true); }
+    aviso(`Toma ${S.tomas.length} lista: ${segs(t.dur)}. Revisa que el texto diga exactamente lo que se oye.`);
+  } catch (e) { aviso(msg(e), true); }
+  finally { preparando(false); }
+}
+/* la toma usa el audio normalizado y lo que Whisper oyó; si no oyó nada, la frase del apuntador */
+function nuevaToma(d, fuente) {
+  const texto = (d.texto || '').trim() || $('ref-texto').value.trim();
+  const t = { id: S.nid++, animo: S.animo, texto, b64: d.referencia, url: URL.createObjectURL(wavDeBase64(d.referencia)), dur: (d.fin - d.inicio) || 0, fuente };
+  S.tomas.push(t); S.tomaSel = t.id;
+  pintaTomas();
+  if (S.vista === 'escenas') pintaEscenas();
+  const ta = $('tomas').lastElementChild?.querySelector('.toma-texto');
+  if (ta && mueve()) gsap.from($('tomas').lastElementChild, { autoAlpha: 0, y: 6, duration: 0.3, ease: 'power3.out', clearProps: 'transform,opacity,visibility' });
+  return t;
 }
 /* grabadora reutilizable: la de clonar (20 s) y la de cantar (60 s) */
 const SIN_MIC = 'No llegó sonido del micrófono. Si estás en el navegador de VS Code, abre http://127.0.0.1:18820 en Chrome o Safari, o usa «Subir grabación».';
@@ -1096,12 +1122,13 @@ function grabadora(c) {
       if (blob.size < 2000 || G.pico < 3) { aviso(SIN_MIC, true); return; }
       await c.listo(blob, info);
     };
-    G.rec.start(); G.t0 = performance.now(); G.pico = 0;
+    G.rec.start(); G.t0 = performance.now(); delete $(c.crono).dataset.basta; G.pico = 0;
     $(c.btn).dataset.grabando = 'true'; $(c.caja).dataset.grabando = 'true';
     $(c.txt).textContent = 'Detener'; aviso(c.inicio);
     const tick = () => {
       const s = (performance.now() - G.t0) / 1000;
       $(c.crono).textContent = `${coma(s)} / ${c.max} s`;
+      if (c.basta && s >= c.basta && !$(c.crono).dataset.basta) { $(c.crono).dataset.basta = '1'; aviso('Con 10 a 15 s basta. Detén al terminar la frase.'); }
       an.getByteTimeDomainData(datos); let m = 0; for (const v of datos) m = Math.max(m, Math.abs(v - 128));
       G.pico = Math.max(G.pico, m);
       $(c.nivel).style.transform = `scaleX(${Math.min(1, m / 128 * 1.6)})`;
@@ -1111,7 +1138,7 @@ function grabadora(c) {
     tick();
   };
 }
-const grabar = grabadora({ btn: 'grabar', caja: 'grabadora', txt: 'grabar-txt', nivel: 'nivel', crono: 'crono', max: 20, otra: 'Grabar otra toma', inicio: 'Grabando. Lee la frase con calma y pulsa Detener.', listo: usaReferencia });
+const grabar = grabadora({ btn: 'grabar', caja: 'grabadora', txt: 'grabar-txt', nivel: 'nivel', crono: 'crono', max: 25, basta: 10, otra: 'Grabar otra toma', inicio: 'Grabando. Lee la frase con calma y pulsa Detener.', listo: usaReferencia });
 $('grabar').addEventListener('click', grabar);
 $('subir-btn').addEventListener('click', () => $('subir').click());
 $('subir').addEventListener('change', (e) => { const f = e.target.files[0]; if (f) subeArchivo(f); e.target.value = ''; });
@@ -1127,10 +1154,12 @@ async function pideReferencia(cuerpoRef) {
   quitaAvisoRed();
   return d;
 }
-function preparando(si) {
+function preparando(si, de) {
   const b = $('subir-btn');
-  b.disabled = si; b.lastChild.textContent = si ? ' Preparando audio…' : ' Subir audio';
-  if (si) aviso('Preparando audio… Busco el mejor tramo y lo transcribo.');
+  b.disabled = si; $('grabar').disabled = si;
+  b.lastChild.textContent = si && de !== 'grabacion' ? ' Preparando audio…' : ' Subir audio';
+  $('grabadora').toggleAttribute('data-preparando', si);
+  if (si) aviso(de === 'grabacion' ? 'Transcribiendo la toma… Escucho lo que dijiste para copiarlo tal cual.' : 'Preparando audio… Busco el mejor tramo y lo transcribo.');
 }
 async function subeArchivo(f) {
   if (f.size > MAX_ARCHIVO) { aviso('El archivo pesa más de 45 MB. Recórtalo o súbelo en un formato más liviano.', true); return; }
@@ -1138,15 +1167,8 @@ async function subeArchivo(f) {
   try {
     const b64 = await aBase64(f);
     const d = await pideReferencia({ audio: b64, idioma: S.idioma });
-    const t = {
-      id: S.nid++, animo: S.animo, texto: (d.texto || '').trim(), b64: d.referencia, url: URL.createObjectURL(wavDeBase64(d.referencia)),
-      dur: d.fin - d.inicio, fuente: { b64, total: d.total, picos: d.picos || [], inicio: d.inicio, fin: d.fin, nombre: f.name },
-    };
-    S.tomas.push(t); S.tomaSel = t.id;
-    pintaTomas();
-    if (S.vista === 'escenas') pintaEscenas();
-    $('tomas').lastElementChild?.querySelector('.toma-texto')?.focus();
-    aviso(`Toma ${S.tomas.length} lista: tramo ${fmt(d.inicio)} a ${fmt(d.fin)}. Revisa el texto: debe decir exactamente lo del audio.`);
+    nuevaToma(d, { b64, total: d.total, picos: d.picos || [], inicio: d.inicio, fin: d.fin, nombre: f.name });
+    aviso(`Toma ${S.tomas.length} lista: tramo ${fmt(d.inicio)} a ${fmt(d.fin)}. Revisa que el texto diga exactamente lo que se oye.`);
   } catch (e) { aviso(msg(e), true); }
   finally { preparando(false); }
 }
@@ -1587,7 +1609,7 @@ revisaTono();
 
 /* ── arranque ── */
 pintaAnimos();
-ponIdioma('es', false); ponModo('describir', false); cuentas(); aviso(''); pintaLinea();
+ponIdioma('es', false); pintaFrase(); ponModo('describir', false); cuentas(); aviso(''); pintaLinea();
 if (mueve()) gsap.from('.cabecera, .tarjeta', { autoAlpha: 0, y: 12, duration: 0.6, ease: 'power3.out', stagger: 0.06, clearProps: 'transform,opacity,visibility' });
 cargaEstado();
 retomaCanto();
